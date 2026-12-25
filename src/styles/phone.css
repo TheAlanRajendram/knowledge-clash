@@ -1,0 +1,429 @@
+.phone-shell {
+  height: 100dvh;
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  padding: max(0.85rem, env(safe-area-inset-top)) 1rem max(1rem, env(safe-area-inset-bottom));
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+
+.phone-shell.scrollable {
+  overflow-y: auto;
+  height: auto;
+  min-height: 100dvh;
+}
+
+.phone-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  flex-shrink: 0;
+}
+
+.phone-identity {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-width: 0;
+}
+
+.phone-identity-name {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1rem;
+  color: var(--ivory);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.phone-identity-meta {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--gold-bright);
+}
+
+.phone-room-pill {
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  background: rgba(255, 253, 247, 0.12);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 0.82rem;
+  letter-spacing: 0.1em;
+  color: var(--text-dim);
+  flex-shrink: 0;
+}
+
+/* Join form */
+.phone-join-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  padding: 1.5rem 1.25rem;
+  border-radius: var(--radius-lg);
+  background: var(--ivory);
+  color: var(--ink);
+  box-shadow: var(--shadow-card);
+  margin: auto 0;
+}
+
+.phone-join-title {
+  text-align: center;
+  font-size: 1.75rem;
+  font-weight: 900;
+  color: var(--ink);
+}
+
+.phone-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.phone-label {
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.phone-input {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border-radius: 14px;
+  border: 2px solid #d7deea;
+  background: #ffffff;
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 800;
+  outline: none;
+  user-select: text;
+  -webkit-user-select: text;
+  transition: border-color 0.15s ease;
+}
+
+.phone-input:focus {
+  border-color: var(--opt-b);
+}
+
+.phone-input.code-input {
+  text-align: center;
+  font-size: 1.6rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+}
+
+.phone-avatar-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.65rem;
+}
+
+.phone-avatar-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.45rem 0.25rem;
+  border-radius: 14px;
+  border: 2.5px solid transparent;
+  background: #f2f5fa;
+  color: var(--ink);
+  font-size: 0.72rem;
+  font-weight: 800;
+  transition: transform 0.12s ease, border-color 0.12s ease;
+}
+
+.phone-avatar-btn.selected {
+  border-color: var(--ink);
+  background: #fef3c7;
+  transform: scale(1.04);
+}
+
+.phone-avatar-btn.taken {
+  opacity: 0.38;
+}
+
+.phone-error {
+  padding: 0.7rem 0.9rem;
+  border-radius: 12px;
+  background: #ffe4e6;
+  color: #9f1239;
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* Main phone card */
+.phone-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.9rem;
+  min-height: 0;
+}
+
+.phone-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 1rem;
+  padding: 1.75rem 1.35rem;
+  border-radius: var(--radius-lg);
+  background: rgba(24, 46, 84, 0.94);
+  box-shadow: var(--shadow-card);
+}
+
+.phone-panel h2 {
+  font-size: 1.6rem;
+  font-weight: 900;
+  color: var(--ivory);
+}
+
+.phone-panel p {
+  margin: 0;
+  color: var(--text-dim);
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+/* Category vote */
+.phone-vote-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  flex: 1;
+  min-height: 0;
+}
+
+.phone-vote-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  padding: 1rem 0.75rem;
+  border-radius: var(--radius-md);
+  background: var(--ivory);
+  color: var(--ink);
+  font-weight: 900;
+  font-size: 1.02rem;
+  text-align: center;
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.25);
+  transition: transform 0.1s ease, opacity 0.2s ease;
+}
+
+.phone-vote-card:active:not(:disabled) {
+  transform: translateY(3px);
+}
+
+.phone-vote-card.picked {
+  outline: 4px solid var(--gold-bright);
+  transform: scale(1.02);
+}
+
+.phone-vote-card.dimmed {
+  opacity: 0.45;
+}
+
+.phone-vote-icon {
+  width: 54px;
+  height: 54px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+/* Question answering */
+.phone-question-box {
+  padding: 0.9rem 1rem;
+  border-radius: var(--radius-md);
+  background: var(--ivory);
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1rem, 4.2vw, 1.2rem);
+  line-height: 1.28;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.phone-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  flex: 1;
+  min-height: 0;
+}
+
+.phone-option-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.8rem 1rem;
+  border-radius: var(--radius-md);
+  color: #fff;
+  text-align: left;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1rem, 4.1vw, 1.18rem);
+  line-height: 1.22;
+  box-shadow: 0 5px 0 rgba(0, 0, 0, 0.28);
+  transition: transform 0.08s ease, opacity 0.18s ease;
+}
+
+.phone-option-btn:active:not(:disabled) {
+  transform: translateY(3px);
+}
+
+.phone-option-btn.selected {
+  outline: 4px solid var(--ivory);
+}
+
+.phone-option-btn.muted {
+  opacity: 0.4;
+}
+
+.phone-option-badge {
+  width: 40px;
+  height: 40px;
+  border-radius: 11px;
+  background: rgba(0, 0, 0, 0.22);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-weight: 900;
+  font-size: 1rem;
+}
+
+.phone-locked-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1rem;
+  border-radius: 12px;
+  background: rgba(15, 157, 110, 0.25);
+  color: #a7f3d0;
+  font-weight: 800;
+  font-size: 0.95rem;
+  flex-shrink: 0;
+}
+
+/* Reveal & feedback */
+.phone-reveal-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.85rem;
+  padding: 1.6rem 1.25rem;
+  border-radius: var(--radius-lg);
+  color: #fff;
+  box-shadow: var(--shadow-card);
+}
+
+.phone-reveal-card.correct {
+  background: linear-gradient(165deg, #16a34a, #0f766e);
+}
+
+.phone-reveal-card.wrong {
+  background: linear-gradient(165deg, #e11d48, #9f1239);
+}
+
+.phone-reveal-pts {
+  font-family: var(--font-display);
+  font-size: 2.3rem;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.phone-breakdown {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.45rem;
+}
+
+.phone-breakdown span {
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.22);
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
+.phone-answer-note {
+  padding: 0.7rem 0.95rem;
+  border-radius: 12px;
+  background: rgba(255, 253, 247, 0.14);
+  font-size: 0.92rem;
+  font-weight: 700;
+  width: 100%;
+}
+
+.phone-rank-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.phone-rank-row {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.55rem 0.85rem;
+  border-radius: 12px;
+  background: rgba(255, 253, 247, 0.08);
+  font-weight: 700;
+}
+
+.phone-rank-row.me {
+  background: rgba(245, 166, 35, 0.24);
+}
+
+.phone-rank-num {
+  width: 24px;
+  font-family: var(--font-display);
+  font-weight: 900;
+  color: var(--gold-bright);
+}
+
+.phone-rank-name {
+  flex: 1;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.phone-rank-score {
+  font-family: var(--font-display);
+  font-weight: 900;
+}
+
+.phone-footer-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  flex-shrink: 0;
+}
