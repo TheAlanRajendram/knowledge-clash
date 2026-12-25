@@ -2,9 +2,14 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import QRCode from 'qrcode';
 import confetti from 'canvas-confetti';
 import {
+  ArrowRight,
+  Bell,
+  Bomb,
   Check,
+  Coins,
   Crown,
   Flame,
+  Mountain,
   Play,
   RotateCcw,
   SkipForward,
@@ -16,15 +21,24 @@ import {
   WifiOff,
   Zap,
 } from 'lucide-react';
-import type { TvState } from '../types/game';
+import type { GameMode, TvState } from '../types/game';
 import { getSocket } from '../utils/socket';
 import { sound } from '../utils/sound';
 import { useWakeLock } from '../utils/wakeLock';
 import { Avatar } from '../components/Avatars';
 import { CategoryIcon, OPTION_META, OptionShape } from '../components/Icons';
 import { TimerBar, TimerRing } from '../components/TimerBar';
+import { PyramidBoard } from '../components/PyramidBoard';
 
 const TV_ROOM_KEY = 'kc_tv_room';
+
+const ACT_LABELS: Record<number, string> = {
+  1: 'Act 1 · Point Builder',
+  2: 'Act 2 · Point Stealer',
+  3: 'Act 3 · Pass the Bomb',
+  4: 'Act 4 · High Stakes',
+  5: 'Act 5 · Pyramid Finale',
+};
 
 export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
   const [state, setState] = useState<TvState | null>(null);
@@ -103,9 +117,7 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
     socket.on('state:tv', onTvState);
     socket.on('room:error', onRoomError);
 
-    if (socket.connected) {
-      ensureRoom();
-    }
+    if (socket.connected) ensureRoom();
 
     return () => {
       socket.off('connect', onConnect);
@@ -115,7 +127,6 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
     };
   }, []);
 
-  // Generate QR code whenever roomCode changes
   useEffect(() => {
     if (!state?.roomCode) return;
     const joinUrl = `${window.location.origin}/play?room=${state.roomCode}`;
@@ -128,7 +139,7 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
       .catch(() => {});
   }, [state?.roomCode]);
 
-  // Trigger TV SFX & podium confetti on state transitions
+  // SFX & confetti triggers across all Buzz + Knowledge is Power phases
   useEffect(() => {
     if (!state) return;
     const prev = prevStateRef.current;
@@ -142,8 +153,13 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
         const curVotes = Object.values(state.voteCounts || {}).reduce((a, b) => a + b, 0);
         if (curVotes > prevVotes) sound.playVote();
       }
-      if (state.phase === 'QUESTION_ACTIVE') {
-        if (prev.phase !== 'QUESTION_ACTIVE' || prev.question?.id !== state.question?.id) {
+      if (state.phase === 'HIGH_STAKES_WAGER') {
+        const prevWag = prev.players.filter((p) => p.hasWagered).length;
+        const curWag = state.players.filter((p) => p.hasWagered).length;
+        if (curWag > prevWag) sound.playLockIn();
+      }
+      if (state.phase === 'QUESTION_ACTIVE' || state.phase === 'PYRAMID_QUESTION') {
+        if (prev.phase !== state.phase || prev.question?.id !== state.question?.id) {
           sound.playQuestionStart();
           lastTickSecondRef.current = null;
         } else {
@@ -152,9 +168,25 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
           if (curAns > prevAns) sound.playLockIn();
         }
       }
+      if (state.phase === 'STEALER_ANSWER' && prev.phase !== 'STEALER_ANSWER') {
+        sound.playBuzzer();
+      }
+      if (state.phase === 'STEALER_RESULT' && prev.phase !== 'STEALER_RESULT') {
+        if (state.stealer?.result?.outcome === 'stolen') sound.playSteal();
+        else sound.playReveal(state.stealer?.result?.outcome === 'correct_no_target');
+      }
+      if (state.phase === 'BOMB_ACTIVE' && prev.bomb?.holderId && state.bomb?.holderId !== prev.bomb?.holderId) {
+        sound.playBombPass();
+      }
+      if (state.phase === 'BOMB_EXPLODED' && prev.phase !== 'BOMB_EXPLODED') {
+        sound.playBombBoom();
+      }
       if (state.phase === 'ANSWER_REVEAL' && prev.phase !== 'ANSWER_REVEAL') {
         const anyCorrect = Object.values(state.reveal?.results || {}).some((r) => r.correct);
         sound.playReveal(anyCorrect);
+      }
+      if (state.phase === 'PYRAMID_CLIMB' && prev.phase !== 'PYRAMID_CLIMB') {
+        sound.playClimb();
       }
       if (state.phase === 'PODIUM' && prev.phase !== 'PODIUM') {
         sound.playPodium();
@@ -163,10 +195,10 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
 
     if (state.phase === 'PODIUM' && !podiumConfettiDoneRef.current) {
       podiumConfettiDoneRef.current = true;
-      confetti({ particleCount: 90, spread: 80, origin: { y: 0.6, x: 0.25 } });
-      confetti({ particleCount: 90, spread: 80, origin: { y: 0.6, x: 0.75 } });
+      confetti({ particleCount: 95, spread: 80, origin: { y: 0.6, x: 0.25 } });
+      confetti({ particleCount: 95, spread: 80, origin: { y: 0.6, x: 0.75 } });
       setTimeout(() => {
-        confetti({ particleCount: 110, spread: 100, origin: { y: 0.45 } });
+        confetti({ particleCount: 120, spread: 100, origin: { y: 0.45 } });
       }, 450);
     } else if (state.phase !== 'PODIUM') {
       podiumConfettiDoneRef.current = false;
@@ -175,9 +207,15 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
     prevStateRef.current = state;
   }, [state]);
 
-  // Countdown tick sound during last 5 seconds of Question Active
+  // Countdown tick during final 5s of timed question phases
   useEffect(() => {
-    if (!state || state.phase !== 'QUESTION_ACTIVE' || !state.phaseEndsAt) return;
+    if (
+      !state ||
+      (state.phase !== 'QUESTION_ACTIVE' && state.phase !== 'PYRAMID_QUESTION') ||
+      !state.phaseEndsAt
+    ) {
+      return;
+    }
     const offset = state.serverTime - Date.now();
     const id = window.setInterval(() => {
       const sec = Math.ceil((state.phaseEndsAt! - (Date.now() + offset)) / 1000);
@@ -188,6 +226,19 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
     }, 150);
     return () => window.clearInterval(id);
   }, [state?.phase, state?.phaseEndsAt, state?.serverTime]);
+
+  // Bomb ticking sound that speeds up with intensity
+  useEffect(() => {
+    if (!state || (state.phase !== 'BOMB_ACTIVE' && state.phase !== 'BOMB_PASS') || !state.bomb) {
+      return;
+    }
+    const intensity = state.bomb.intensity;
+    const intervalMs = intensity === 'frantic' ? 240 : intensity === 'warm' ? 460 : 780;
+    const id = window.setInterval(() => {
+      sound.playBombTick(intensity);
+    }, intervalMs);
+    return () => window.clearInterval(id);
+  }, [state?.phase, state?.bomb?.intensity]);
 
   const handleNewRoom = () => {
     unlockAudio();
@@ -200,7 +251,11 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
     });
   };
 
-  const handleUpdateSettings = (partial: { totalRounds?: 2 | 3; questionSeconds?: 15 | 20 }) => {
+  const handleUpdateSettings = (partial: {
+    mode?: GameMode;
+    totalRounds?: 2 | 3;
+    questionSeconds?: 15 | 20;
+  }) => {
     unlockAudio();
     getSocket().emit('tv:updateSettings', partial);
   };
@@ -243,6 +298,20 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
 
   const podiumTop3 = [state.players[1], state.players[0], state.players[2]];
   const others = state.players.slice(3);
+  const isGameShow = state.settings.mode === 'gameshow';
+  const stageBadge = isGameShow
+    ? ACT_LABELS[state.act] || `Act ${state.act}`
+    : `Round ${state.round}/${state.totalRounds}`;
+
+  const bombHolder = state.bomb?.holderId
+    ? state.players.find((p) => p.id === state.bomb?.holderId) || null
+    : null;
+  const buzzedPlayer = state.stealer?.buzzedPlayerId
+    ? state.players.find((p) => p.id === state.stealer?.buzzedPlayerId) || null
+    : null;
+  const stealerWinner = state.stealer?.winnerId
+    ? state.players.find((p) => p.id === state.stealer?.winnerId) || null
+    : null;
 
   return (
     <div className="tv-stage" onClick={() => !audioUnlocked && unlockAudio()}>
@@ -280,11 +349,21 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
 
           {state.phase !== 'LOBBY' && state.phase !== 'PODIUM' && (
             <div className="tv-round-badge">
-              Round {state.round}/{state.totalRounds}
-              {(state.phase === 'QUESTION_ACTIVE' || state.phase === 'ANSWER_REVEAL') && (
+              {stageBadge}
+              {(state.phase === 'QUESTION_ACTIVE' ||
+                state.phase === 'ANSWER_REVEAL' ||
+                state.phase.startsWith('STEALER')) && (
                 <span>
                   · Q{state.questionInRound}/{state.questionsPerRound}
                 </span>
+              )}
+              {state.phase.startsWith('BOMB') && state.bomb && (
+                <span>
+                  · Bomb {state.bomb.bombRound}/{state.bomb.totalBombRounds}
+                </span>
+              )}
+              {state.phase === 'PYRAMID_QUESTION' && state.pyramid && (
+                <span>· Q{state.pyramid.questionNumber}</span>
               )}
             </div>
           )}
@@ -328,8 +407,9 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
                 <div>
                   <h1 className="tv-lobby-title">Grab your phones!</h1>
                   <p className="tv-lobby-sub">
-                    {state.players.length} of {state.maxPlayers} players ready · Best with 4+
-                    players
+                    {state.settings.mode === 'gameshow'
+                      ? '5-Act Show: Point Builder → Point Stealer → Pass the Bomb → High Stakes → Pyramid Finale'
+                      : `${state.settings.totalRounds} classic trivia rounds · Best with 4+ players`}
                   </p>
                 </div>
                 <div className="tv-round-badge">
@@ -374,19 +454,40 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
               <div className="tv-lobby-controls">
                 <div className="tv-settings-group">
                   <div className="tv-setting">
-                    <span className="tv-setting-label">Rounds</span>
+                    <span className="tv-setting-label">Mode</span>
                     <div className="tv-seg">
-                      {([2, 3] as const).map((n) => (
-                        <button
-                          key={n}
-                          className={state.settings.totalRounds === n ? 'active' : ''}
-                          onClick={() => handleUpdateSettings({ totalRounds: n })}
-                        >
-                          {n} ({n * 3} Qs)
-                        </button>
-                      ))}
+                      <button
+                        className={state.settings.mode === 'gameshow' ? 'active' : ''}
+                        onClick={() => handleUpdateSettings({ mode: 'gameshow' })}
+                      >
+                        Game Show
+                      </button>
+                      <button
+                        className={state.settings.mode === 'classic' ? 'active' : ''}
+                        onClick={() => handleUpdateSettings({ mode: 'classic' })}
+                      >
+                        Classic
+                      </button>
                     </div>
                   </div>
+
+                  {state.settings.mode === 'classic' && (
+                    <div className="tv-setting">
+                      <span className="tv-setting-label">Rounds</span>
+                      <div className="tv-seg">
+                        {([2, 3] as const).map((n) => (
+                          <button
+                            key={n}
+                            className={state.settings.totalRounds === n ? 'active' : ''}
+                            onClick={() => handleUpdateSettings({ totalRounds: n })}
+                          >
+                            {n}
+                          </button>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+
                   <div className="tv-setting">
                     <span className="tv-setting-label">Timer</span>
                     <div className="tv-seg">
@@ -412,10 +513,22 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
                   <Play size={22} fill="currentColor" />
                   {state.players.length < state.minPlayers
                     ? `Need ${state.minPlayers}+ Players`
-                    : 'Start Match'}
+                    : 'Start Show'}
                 </button>
               </div>
             </section>
+          </div>
+        )}
+
+        {/* === ROUND INTRO === */}
+        {state.phase === 'ROUND_INTRO' && state.intro && (
+          <div className="tv-intro-card animate-pop">
+            <span className="tv-intro-badge">{state.intro.badge}</span>
+            <h1 className="tv-intro-title">{state.intro.title}</h1>
+            <p className="tv-intro-sub">{state.intro.subtitle}</p>
+            <button className="btn-primary" onClick={handleNextPhase}>
+              <SkipForward size={20} /> Let&apos;s Go
+            </button>
           </div>
         )}
 
@@ -424,7 +537,7 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
           <div style={{ display: 'flex', flexDirection: 'column', gap: '1.6rem', flex: 1 }}>
             <div className="tv-vote-header">
               <div>
-                <h1 className="tv-phase-title">Choose Round {state.round} Category</h1>
+                <h1 className="tv-phase-title">Choose the Category</h1>
                 <p className="tv-phase-sub">Vote secretly on your phone before time runs out!</p>
               </div>
               <TimerRing
@@ -468,10 +581,57 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
           </div>
         )}
 
-        {/* === QUESTION ACTIVE & ANSWER REVEAL === */}
+        {/* === HIGH STAKES WAGER === */}
+        {state.phase === 'HIGH_STAKES_WAGER' && state.highStakesCategory && (
+          <div className="tv-wager-stage animate-pop">
+            <div style={{ display: 'flex', alignItems: 'center', gap: '1.5rem' }}>
+              <div>
+                <h1 className="tv-phase-title">Place Your Wager!</h1>
+                <p className="tv-phase-sub">
+                  High Stakes Question {state.questionInRound} of {state.questionsPerRound} — bet
+                  before you see the question!
+                </p>
+              </div>
+              <TimerRing
+                phaseEndsAt={state.phaseEndsAt}
+                durationMs={12_000}
+                serverTime={state.serverTime}
+                size={90}
+              />
+            </div>
+
+            <div className="tv-wager-category-card">
+              <div className="tv-door-icon" style={{ background: state.highStakesCategory.color }}>
+                <CategoryIcon icon={state.highStakesCategory.icon} size={44} />
+              </div>
+              <div style={{ fontSize: '0.9rem', fontWeight: 800, color: '#4b5d7a', letterSpacing: '0.08em' }}>
+                NEXT CATEGORY
+              </div>
+              <div className="tv-door-title" style={{ fontSize: '2.1rem' }}>
+                {state.highStakesCategory.label}
+              </div>
+            </div>
+
+            <div className="tv-player-dock">
+              {state.players.map((p) => (
+                <div key={p.id} className={`tv-dock-pill ${p.hasWagered ? 'ready' : ''}`}>
+                  <Avatar id={p.avatarId} size={32} />
+                  <span>{p.name}</span>
+                  {p.hasWagered && (
+                    <span className="tv-dock-status">
+                      <Check size={14} strokeWidth={3} />
+                    </span>
+                  )}
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {/* === QUESTION ACTIVE & ANSWER REVEAL (Act 1, Classic, High Stakes) === */}
         {(state.phase === 'QUESTION_ACTIVE' || state.phase === 'ANSWER_REVEAL') &&
           state.question && (
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem', flex: 1 }}>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '1.15rem', flex: 1 }}>
               <div className="tv-question-header">
                 <div style={{ display: 'flex', alignItems: 'center', flexWrap: 'wrap' }}>
                   {state.selectedCategory && (
@@ -483,7 +643,12 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
                       {state.selectedCategory.label}
                     </span>
                   )}
-                  {state.wasTieBreak && state.questionInRound === 1 && (
+                  {state.isHighStakes && (
+                    <span className="tv-highstakes-tag">
+                      <Coins size={16} /> HIGH STAKES
+                    </span>
+                  )}
+                  {state.wasTieBreak && !state.isHighStakes && state.questionInRound === 1 && (
                     <span className="tv-tiebreak-note">Tie-break pick!</span>
                   )}
                 </div>
@@ -493,7 +658,7 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
                     phaseEndsAt={state.phaseEndsAt}
                     durationMs={state.questionDurationMs}
                     serverTime={state.serverTime}
-                    size={88}
+                    size={86}
                   />
                 ) : (
                   <button className="btn-secondary" onClick={handleNextPhase}>
@@ -551,8 +716,10 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
                               <span key={p.id} className="tv-voter-chip">
                                 <Avatar id={p.avatarId} size={24} />
                                 <span>{p.name}</span>
-                                {r && r.correct && (
-                                  <span className="tv-voter-pts">+{r.pointsEarned}</span>
+                                {r && r.pointsEarned !== 0 && (
+                                  <span className={`tv-voter-pts ${r.pointsEarned < 0 ? 'neg' : ''}`}>
+                                    {r.pointsEarned > 0 ? `+${r.pointsEarned}` : r.pointsEarned}
+                                  </span>
                                 )}
                                 {r?.isFastest && <Zap size={13} color="#FFCB62" fill="#FFCB62" />}
                               </span>
@@ -578,6 +745,11 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
                     <div key={p.id} className={`tv-dock-pill ${p.hasAnswered ? 'ready' : ''}`}>
                       <Avatar id={p.avatarId} size={32} />
                       <span>{p.name}</span>
+                      {state.isHighStakes && p.wager !== null && (
+                        <span style={{ color: '#FFCB62', fontWeight: 900 }}>
+                          {p.wager}
+                        </span>
+                      )}
                       {p.hasAnswered && (
                         <span className="tv-dock-status">
                           <Check size={14} strokeWidth={3} />
@@ -590,14 +762,409 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
             </div>
           )}
 
+        {/* === ACT 2: POINT STEALER (BUZZ!) === */}
+        {state.phase.startsWith('STEALER') && state.question && state.stealer && (
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '1.1rem', flex: 1 }}>
+            <div className="tv-question-header">
+              {state.selectedCategory ? (
+                <span className="tv-cat-tag" style={{ background: state.selectedCategory.color }}>
+                  <CategoryIcon icon={state.selectedCategory.icon} size={20} />
+                  {state.selectedCategory.label}
+                </span>
+              ) : (
+                <span />
+              )}
+
+              {state.phase === 'STEALER_RESULT' ? (
+                <button className="btn-secondary" onClick={handleNextPhase}>
+                  <SkipForward size={18} /> Next
+                </button>
+              ) : (
+                <TimerRing
+                  phaseEndsAt={state.phaseEndsAt}
+                  durationMs={
+                    state.phase === 'STEALER_ANSWER'
+                      ? 7_000
+                      : state.phase === 'STEALER_PICK_TARGET'
+                        ? 10_000
+                        : 14_000
+                  }
+                  serverTime={state.serverTime}
+                  size={84}
+                />
+              )}
+            </div>
+
+            {state.phase === 'STEALER_BUZZ' && (
+              <div className="tv-stealer-banner open animate-pop">
+                <Bell size={26} /> BUZZER OPEN! Hit the Big Red Button on your phone to answer &amp;
+                steal 600 pts!
+              </div>
+            )}
+
+            {state.phase === 'STEALER_ANSWER' && buzzedPlayer && (
+              <div className="tv-stealer-banner buzzed animate-pop">
+                <Avatar id={buzzedPlayer.avatarId} size={42} />
+                <span>{buzzedPlayer.name} buzzed in first — answering now!</span>
+              </div>
+            )}
+
+            {state.phase === 'STEALER_PICK_TARGET' && stealerWinner && (
+              <div className="tv-stealer-banner steal animate-pop">
+                <Avatar id={stealerWinner.avatarId} size={42} />
+                <span>
+                  CORRECT (+400)! {stealerWinner.name} is choosing who to steal 600 pts from…
+                </span>
+              </div>
+            )}
+
+            {state.phase === 'STEALER_RESULT' && state.stealer.result && (
+              <div className="tv-steal-duel animate-pop">
+                {state.stealer.result.outcome === 'stolen' &&
+                state.stealer.result.winnerAvatarId &&
+                state.stealer.result.victimAvatarId ? (
+                  <>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem' }}>
+                      <Avatar id={state.stealer.result.victimAvatarId} size={52} />
+                      <div>
+                        <div style={{ fontWeight: 900, fontSize: '1.25rem' }}>
+                          {state.stealer.result.victimName}
+                        </div>
+                        <div style={{ color: '#fda4af', fontWeight: 800 }}>
+                          -{state.stealer.result.stolenAmount} pts
+                        </div>
+                      </div>
+                    </div>
+                    <span className="tv-steal-arrow">
+                      <ArrowRight size={30} /> STOLEN! <ArrowRight size={30} />
+                    </span>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem' }}>
+                      <Avatar id={state.stealer.result.winnerAvatarId} size={52} />
+                      <div>
+                        <div style={{ fontWeight: 900, fontSize: '1.25rem' }}>
+                          {state.stealer.result.winnerName}
+                        </div>
+                        <div style={{ color: '#86efac', fontWeight: 800 }}>
+                          +{state.stealer.result.bonusPoints + state.stealer.result.stolenAmount} pts
+                        </div>
+                      </div>
+                    </div>
+                  </>
+                ) : (
+                  <div style={{ fontFamily: 'var(--font-display)', fontSize: '1.5rem', fontWeight: 900 }}>
+                    {state.stealer.result.message}
+                  </div>
+                )}
+              </div>
+            )}
+
+            <div className="tv-question-card">
+              <div className="tv-question-text">{state.question.prompt}</div>
+            </div>
+
+            <div className="tv-options-grid">
+              {state.question.options.map((opt, idx) => {
+                const meta = OPTION_META[idx];
+                const isResult = state.phase === 'STEALER_RESULT';
+                const isCorrect = isResult && state.stealer?.result?.correctIndex === idx;
+                return (
+                  <div
+                    key={idx}
+                    className={`tv-option-tile ${
+                      isResult ? (isCorrect ? 'tv-option-correct' : 'tv-option-dimmed') : ''
+                    }`}
+                    style={{ background: meta.color }}
+                  >
+                    <div className="tv-option-row">
+                      <span className="tv-option-badge">
+                        <OptionShape index={idx} size={18} />
+                        <span>{meta.letter}</span>
+                      </span>
+                      <span className="tv-option-text">{opt}</span>
+                      {isCorrect && (
+                        <span className="tv-correct-mark">
+                          <Check size={24} strokeWidth={3.2} />
+                        </span>
+                      )}
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+
+            {state.phase === 'STEALER_RESULT' && state.stealer.result?.funFact ? (
+              <div className="tv-funfact-bar">
+                <div className="tv-funfact-text">
+                  <strong>Did you know?</strong>
+                  {state.stealer.result.funFact}
+                </div>
+              </div>
+            ) : (
+              <div className="tv-player-dock">
+                {state.players.map((p) => (
+                  <div
+                    key={p.id}
+                    className={`tv-dock-pill ${
+                      p.id === state.stealer?.buzzedPlayerId
+                        ? 'ready'
+                        : p.isLockedOut
+                          ? 'locked-out'
+                          : ''
+                    }`}
+                  >
+                    <Avatar id={p.avatarId} size={32} />
+                    <span>{p.name}</span>
+                    <span style={{ color: '#FFCB62', fontWeight: 800 }}>{p.score}</span>
+                  </div>
+                ))}
+              </div>
+            )}
+          </div>
+        )}
+
+        {/* === ACT 3: PASS THE BOMB (BUZZ!) === */}
+        {(state.phase === 'BOMB_ACTIVE' || state.phase === 'BOMB_PASS') && state.bomb && (
+          <div className="tv-bomb-stage">
+            <div className={`tv-bomb-spotlight ${state.bomb.intensity}`}>
+              <div className="tv-bomb-holder">
+                <div className="tv-bomb-icon-box">
+                  <Bomb size={38} strokeWidth={2.2} />
+                </div>
+                {bombHolder && <Avatar id={bombHolder.avatarId} size={68} />}
+                <div>
+                  <div
+                    style={{
+                      fontFamily: 'var(--font-display)',
+                      fontSize: 'clamp(1.4rem, 2.8vw, 2.1rem)',
+                      fontWeight: 900,
+                    }}
+                  >
+                    {bombHolder?.name} has the Bomb!
+                  </div>
+                  <div style={{ color: 'var(--text-dim)', fontWeight: 700, fontSize: '1.05rem' }}>
+                    {state.phase === 'BOMB_PASS'
+                      ? 'DEFUSED! Picking who gets the bomb next…'
+                      : state.bomb.feedback?.type === 'wrong'
+                        ? state.bomb.feedback.message
+                        : 'Answer right to pass it before BOOM!'}
+                  </div>
+                </div>
+              </div>
+              <div style={{ textAlign: 'right' }}>
+                <div
+                  style={{
+                    fontFamily: 'var(--font-display)',
+                    fontSize: '0.88rem',
+                    fontWeight: 900,
+                    letterSpacing: '0.08em',
+                    color: '#FFCB62',
+                  }}
+                >
+                  FUSE STATUS
+                </div>
+                <div
+                  style={{
+                    fontFamily: 'var(--font-display)',
+                    fontSize: '1.5rem',
+                    fontWeight: 900,
+                    textTransform: 'uppercase',
+                  }}
+                >
+                  {state.bomb.intensity === 'frantic'
+                    ? 'ABOUT TO BLOW!'
+                    : state.bomb.intensity === 'warm'
+                      ? 'BURNING FAST'
+                      : 'SIZZLING…'}
+                </div>
+              </div>
+            </div>
+
+            {state.question && state.phase === 'BOMB_ACTIVE' && (
+              <>
+                <div className="tv-question-card animate-pop">
+                  <div className="tv-question-text">{state.question.prompt}</div>
+                </div>
+                <div className="tv-options-grid">
+                  {state.question.options.map((opt, idx) => {
+                    const meta = OPTION_META[idx];
+                    return (
+                      <div key={idx} className="tv-option-tile" style={{ background: meta.color }}>
+                        <div className="tv-option-row">
+                          <span className="tv-option-badge">
+                            <OptionShape index={idx} size={18} />
+                            <span>{meta.letter}</span>
+                          </span>
+                          <span className="tv-option-text">{opt}</span>
+                        </div>
+                      </div>
+                    );
+                  })}
+                </div>
+              </>
+            )}
+
+            <div className="tv-player-dock">
+              {state.players.map((p) => (
+                <div key={p.id} className={`tv-dock-pill ${p.hasBomb ? 'bomb-holder' : ''}`}>
+                  <Avatar id={p.avatarId} size={32} />
+                  <span>{p.name}</span>
+                  {p.hasBomb && <Bomb size={16} color="#FFCB62" />}
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {state.phase === 'BOMB_EXPLODED' && state.bomb?.explosion && (
+          <div className="tv-bomb-explosion animate-pop">
+            <div className="tv-boom-word">BOOM!</div>
+            <Avatar id={state.bomb.explosion.victimAvatarId} size={96} />
+            <h1 style={{ fontSize: '2.2rem', fontWeight: 900 }}>
+              {state.bomb.explosion.victimName} got caught!
+            </h1>
+            <p style={{ margin: 0, fontSize: '1.3rem', fontWeight: 800, color: '#fde68a' }}>
+              -{state.bomb.explosion.pointsLost} pts · All survivors earn +
+              {state.bomb.explosion.survivorBonus} pts!
+            </p>
+            <button className="btn-primary" onClick={handleNextPhase}>
+              <SkipForward size={20} />{' '}
+              {state.bomb.explosion.bombRound < state.bomb.explosion.totalBombRounds
+                ? 'Next Bomb'
+                : 'Continue'}
+            </button>
+          </div>
+        )}
+
+        {/* === ACT 5: PYRAMID OF KNOWLEDGE FINALE === */}
+        {state.phase === 'PYRAMID_INTRO' && state.pyramid && (
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '1.2rem' }} className="animate-pop">
+            <div style={{ textAlign: 'center' }}>
+              <span className="tv-intro-badge">
+                <Mountain size={16} /> GRAND FINALE · PYRAMID OF KNOWLEDGE
+              </span>
+              <h1 className="tv-phase-title" style={{ marginTop: '0.5rem' }}>
+                Race to the Summit!
+              </h1>
+              <p className="tv-phase-sub">
+                Your points set your starting step. Fastest correct = +3 steps, 2nd = +2, other
+                correct = +1. First to Step 10 wins!
+              </p>
+            </div>
+            <PyramidBoard players={state.players} summit={state.pyramid.summit} />
+            <div style={{ display: 'flex', justifyContent: 'center' }}>
+              <button className="btn-primary" onClick={handleNextPhase}>
+                <Play size={20} fill="currentColor" /> Start Climb
+              </button>
+            </div>
+          </div>
+        )}
+
+        {state.phase === 'PYRAMID_QUESTION' && state.question && state.pyramid && (
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '1.15rem', flex: 1 }}>
+            <div className="tv-question-header">
+              <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', flexWrap: 'wrap' }}>
+                <span className="tv-highstakes-tag" style={{ marginLeft: 0 }}>
+                  <Mountain size={16} /> PYRAMID Q{state.pyramid.questionNumber}
+                </span>
+                {state.selectedCategory && (
+                  <span className="tv-cat-tag" style={{ background: state.selectedCategory.color }}>
+                    <CategoryIcon icon={state.selectedCategory.icon} size={18} />
+                    {state.selectedCategory.label}
+                  </span>
+                )}
+              </div>
+              <TimerRing
+                phaseEndsAt={state.phaseEndsAt}
+                durationMs={state.questionDurationMs}
+                serverTime={state.serverTime}
+                size={86}
+              />
+            </div>
+
+            <div className="tv-question-card animate-pop">
+              <div className="tv-question-text">{state.question.prompt}</div>
+            </div>
+
+            <TimerBar
+              phaseEndsAt={state.phaseEndsAt}
+              durationMs={state.questionDurationMs}
+              serverTime={state.serverTime}
+            />
+
+            <div className="tv-options-grid">
+              {state.question.options.map((opt, idx) => {
+                const meta = OPTION_META[idx];
+                return (
+                  <div key={idx} className="tv-option-tile" style={{ background: meta.color }}>
+                    <div className="tv-option-row">
+                      <span className="tv-option-badge">
+                        <OptionShape index={idx} size={18} />
+                        <span>{meta.letter}</span>
+                      </span>
+                      <span className="tv-option-text">{opt}</span>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+
+            <div className="tv-player-dock">
+              {state.players.map((p) => (
+                <div key={p.id} className={`tv-dock-pill ${p.hasAnswered ? 'ready' : ''}`}>
+                  <Avatar id={p.avatarId} size={32} />
+                  <span>{p.name}</span>
+                  <span style={{ color: '#FFCB62', fontWeight: 900 }}>
+                    Step {p.pyramidStep}/{state.pyramid?.summit}
+                  </span>
+                  {p.hasAnswered && (
+                    <span className="tv-dock-status">
+                      <Check size={14} strokeWidth={3} />
+                    </span>
+                  )}
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {state.phase === 'PYRAMID_CLIMB' && state.pyramid?.climb && state.question && (
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }} className="animate-pop">
+            <div className="tv-question-header">
+              <div>
+                <h1 className="tv-phase-title" style={{ fontSize: 'clamp(1.6rem, 3vw, 2.3rem)' }}>
+                  Answer: {state.question.options[state.pyramid.climb.correctIndex]}
+                </h1>
+                <p className="tv-phase-sub" style={{ fontSize: '1rem', marginTop: '0.2rem' }}>
+                  {state.pyramid.climb.winnerId
+                    ? 'Someone reached the Summit!'
+                    : 'Climbing toward Step 10…'}
+                </p>
+              </div>
+              <button className="btn-primary" onClick={handleNextPhase}>
+                <SkipForward size={18} /> {state.pyramid.climb.winnerId ? 'Crown Winner' : 'Next Question'}
+              </button>
+            </div>
+            <PyramidBoard
+              players={state.players}
+              summit={state.pyramid.summit}
+              climb={state.pyramid.climb}
+            />
+          </div>
+        )}
+
         {/* === ROUND STANDINGS === */}
         {state.phase === 'ROUND_STANDINGS' && (
           <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }} className="animate-pop">
             <div style={{ textAlign: 'center' }}>
-              <h1 className="tv-phase-title">Standings After Round {state.round}</h1>
+              <h1 className="tv-phase-title">
+                {isGameShow ? `Standings After Act ${state.act}` : `Standings After Round ${state.round}`}
+              </h1>
               <p className="tv-phase-sub">
-                {state.totalRounds - state.round} more{' '}
-                {state.totalRounds - state.round === 1 ? 'round' : 'rounds'} to go!
+                {isGameShow
+                  ? `Up next: ${ACT_LABELS[state.act + 1] || 'Grand Finale'}`
+                  : `${state.totalRounds - state.round} more ${
+                      state.totalRounds - state.round === 1 ? 'round' : 'rounds'
+                    } to go!`}
               </p>
             </div>
 
@@ -630,7 +1197,7 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
 
             <div style={{ display: 'flex', justifyContent: 'center' }}>
               <button className="btn-primary" onClick={handleNextPhase}>
-                <SkipForward size={20} /> Next Round
+                <SkipForward size={20} /> Continue
               </button>
             </div>
           </div>
@@ -657,7 +1224,13 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
                   <div key={p.id} className="tv-podium-slot">
                     <Avatar id={p.avatarId} size={place === 1 ? 94 : 74} />
                     <div className="tv-podium-name">{p.name}</div>
-                    <div className="tv-podium-score">{p.score.toLocaleString()} pts</div>
+                    <div className="tv-podium-score">
+                      {state.pyramid
+                        ? p.pyramidStep >= state.pyramid.summit
+                          ? `Summit! · ${p.score.toLocaleString()} pts`
+                          : `Step ${p.pyramidStep}/${state.pyramid.summit} · ${p.score.toLocaleString()} pts`
+                        : `${p.score.toLocaleString()} pts`}
+                    </div>
                     <div className={`tv-podium-pedestal tv-pedestal-${place}`}>{place}</div>
                   </div>
                 );
@@ -671,7 +1244,10 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
                     <strong style={{ color: '#FFCB62' }}>#{p.rank}</strong>
                     <Avatar id={p.avatarId} size={28} />
                     <span>{p.name}</span>
-                    <span>{p.score.toLocaleString()} pts</span>
+                    <span>
+                      {state.pyramid ? `Step ${p.pyramidStep} · ` : ''}
+                      {p.score.toLocaleString()} pts
+                    </span>
                   </div>
                 ))}
               </div>

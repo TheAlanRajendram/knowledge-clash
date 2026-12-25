@@ -33,10 +33,15 @@ describe('4-player real-time Socket.IO flow', () => {
 
   beforeEach(async () => {
     appServer = createAppServer({
+      introMs: 5000,
       categoryVoteMs: 2500,
       revealMs: 2500,
       standingsMs: 2500,
-      earlyAdvanceMs: 40,
+      earlyAdvanceMs: 35,
+      stealerBuzzMs: 4000,
+      stealerAnswerMs: 4000,
+      stealerPickMs: 4000,
+      stealerResultMs: 4000,
     });
     await new Promise((resolve) => appServer.server.listen(0, '127.0.0.1', resolve));
     const addr = appServer.server.address();
@@ -57,7 +62,7 @@ describe('4-player real-time Socket.IO flow', () => {
     });
   }
 
-  it('runs a full Lobby -> Vote -> Question -> Reveal -> Reconnect flow with 1 TV and 4 phones', async () => {
+  it('runs Game Show Lobby -> Point Builder -> Point Stealer Buzzer -> Reconnect with 1 TV and 4 phones', async () => {
     const tv = await connectClient();
     const created = await emitAck(tv, 'tv:createRoom');
     expect(created.ok).toBe(true);
@@ -66,6 +71,7 @@ describe('4-player real-time Socket.IO flow', () => {
     const names = ['Maya', 'Liam', 'Sofia', 'Noah'];
     const phones = [];
     const tokens = [];
+    const playerIds = [];
 
     for (const n of names) {
       const p = await connectClient();
@@ -73,38 +79,60 @@ describe('4-player real-time Socket.IO flow', () => {
       expect(joined.ok).toBe(true);
       phones.push(p);
       tokens.push(joined.playerToken);
+      playerIds.push(joined.playerId);
     }
 
-    const tvLobby = appServer.game.getTvState(roomCode);
-    expect(tvLobby.players.length).toBe(4);
-
-    // Health endpoint check
     const health = await fetch(`${baseUrl}/api/health`).then((r) => r.json());
     expect(health.ok).toBe(true);
 
-    // VIP phone starts the game
+    // VIP starts Game Show -> ROUND_INTRO Act 1 -> skip to CATEGORY_VOTE
+    const introPromise = waitForEvent(tv, 'state:tv', (s) => s.phase === 'ROUND_INTRO');
+    expect((await emitAck(phones[0], 'player:startGame')).ok).toBe(true);
+    await introPromise;
+
     const votePromise = waitForEvent(tv, 'state:tv', (s) => s.phase === 'CATEGORY_VOTE');
-    const started = await emitAck(phones[0], 'player:startGame');
-    expect(started.ok).toBe(true);
+    await emitAck(tv, 'tv:nextPhase');
     const voteState = await votePromise;
     expect(voteState.categoryOptions.length).toBe(4);
 
-    // All 4 phones vote -> auto-advances to QUESTION_ACTIVE
-    const qPromise = waitForEvent(tv, 'state:tv', (s) => s.phase === 'QUESTION_ACTIVE');
+    // Vote -> Q1..Q3 -> Standings -> Act 2 Point Stealer
+    const q1Promise = waitForEvent(tv, 'state:tv', (s) => s.phase === 'QUESTION_ACTIVE');
     const pickedCat = voteState.categoryOptions[0].id;
     await Promise.all(phones.map((p) => emitAck(p, 'player:voteCategory', { categoryId: pickedCat })));
-    const qState = await qPromise;
-    expect(qState.question.options.length).toBe(4);
-    expect(qState.reveal).toBeNull();
+    await q1Promise;
 
-    // All 4 phones answer -> auto-advances to ANSWER_REVEAL
-    const revealPromise = waitForEvent(tv, 'state:tv', (s) => s.phase === 'ANSWER_REVEAL');
-    await Promise.all(phones.map((p, idx) => emitAck(p, 'player:submitAnswer', { optionIndex: idx })));
-    const revealState = await revealPromise;
-    expect(revealState.reveal).toBeTruthy();
-    expect(Object.keys(revealState.reveal.results).length).toBe(4);
+    const room = appServer.game.rooms.get(roomCode);
+    for (let q = 0; q < 3; q++) {
+      const revPromise = waitForEvent(tv, 'state:tv', (s) => s.phase === 'ANSWER_REVEAL');
+      const correct = room.currentQuestion.correctIndex;
+      await Promise.all(phones.map((p) => emitAck(p, 'player:submitAnswer', { optionIndex: correct })));
+      await revPromise;
+      await emitAck(tv, 'tv:nextPhase');
+    }
 
-    // Disconnect and reconnect phone #2 with playerToken
+    // Now at ROUND_STANDINGS -> advance to Act 2 Intro -> STEALER_BUZZ
+    expect(appServer.game.getTvState(roomCode).phase).toBe('ROUND_STANDINGS');
+    await emitAck(tv, 'tv:nextPhase'); // Act 2 intro
+    const buzzPromise = waitForEvent(tv, 'state:tv', (s) => s.phase === 'STEALER_BUZZ');
+    await emitAck(tv, 'tv:nextPhase');
+    await buzzPromise;
+
+    // Phone 2 buzzes in via Socket.IO and steals from Phone 0!
+    const ansPromise = waitForEvent(tv, 'state:tv', (s) => s.phase === 'STEALER_ANSWER');
+    expect((await emitAck(phones[2], 'player:buzzIn')).ok).toBe(true);
+    await ansPromise;
+
+    const pickPromise = waitForEvent(tv, 'state:tv', (s) => s.phase === 'STEALER_PICK_TARGET');
+    await emitAck(phones[2], 'player:submitAnswer', { optionIndex: room.currentQuestion.correctIndex });
+    await pickPromise;
+
+    const resPromise = waitForEvent(tv, 'state:tv', (s) => s.phase === 'STEALER_RESULT');
+    expect((await emitAck(phones[2], 'player:pickStealTarget', { targetPlayerId: playerIds[0] })).ok).toBe(true);
+    const stealResult = await resPromise;
+    expect(stealResult.stealer.result.outcome).toBe('stolen');
+    expect(stealResult.stealer.result.stolenAmount).toBe(600);
+
+    // Disconnect and reconnect phone #1 mid-show
     phones[1].disconnect();
     const reconnectedPhone = await connectClient();
     const rejoined = await emitAck(reconnectedPhone, 'player:rejoinRoom', {

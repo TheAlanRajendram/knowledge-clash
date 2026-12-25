@@ -9,8 +9,8 @@ export function HomePage({ onNavigate }: { onNavigate: (to: string) => void }) {
         </div>
         <h1 className="home-title">Knowledge Clash</h1>
         <p className="home-subtitle">
-          Fast-paced couch trivia built for a big TV and every player&apos;s phone. Scan, pick a
-          character, and race the clock across 10 general knowledge categories.
+          Couch trivia built for a big TV and every player&apos;s phone — featuring Category Doors,
+          Point Stealer Buzzers, Pass the Bomb, High Stakes Wagers, and the Pyramid Finale.
         </p>
       </header>
 

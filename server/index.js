@@ -170,7 +170,31 @@ export function createAppServer(options = {}) {
     socket.on('player:submitAnswer', ({ optionIndex } = {}, ack) => {
       if (activeRole !== 'player' || !activeRoomCode || !activePlayerId) return;
       const result = game.submitAnswer(activeRoomCode, activePlayerId, optionIndex);
-      if (typeof ack === 'function') ack(result.error ? { ok: false, error: result.error } : { ok: true, responseMs: result.responseMs });
+      if (typeof ack === 'function') ack(result.error ? { ok: false, error: result.error } : { ok: true, ...result });
+    });
+
+    socket.on('player:buzzIn', (ack) => {
+      if (activeRole !== 'player' || !activeRoomCode || !activePlayerId) return;
+      const result = game.buzzIn(activeRoomCode, activePlayerId);
+      if (typeof ack === 'function') ack(result.error ? { ok: false, error: result.error } : { ok: true });
+    });
+
+    socket.on('player:pickStealTarget', ({ targetPlayerId } = {}, ack) => {
+      if (activeRole !== 'player' || !activeRoomCode || !activePlayerId) return;
+      const result = game.pickStealTarget(activeRoomCode, activePlayerId, targetPlayerId);
+      if (typeof ack === 'function') ack(result.error ? { ok: false, error: result.error } : { ok: true });
+    });
+
+    socket.on('player:passBomb', ({ targetPlayerId } = {}, ack) => {
+      if (activeRole !== 'player' || !activeRoomCode || !activePlayerId) return;
+      const result = game.passBomb(activeRoomCode, activePlayerId, targetPlayerId);
+      if (typeof ack === 'function') ack(result.error ? { ok: false, error: result.error } : { ok: true });
+    });
+
+    socket.on('player:submitWager', ({ amount } = {}, ack) => {
+      if (activeRole !== 'player' || !activeRoomCode || !activePlayerId) return;
+      const result = game.submitWager(activeRoomCode, activePlayerId, amount);
+      if (typeof ack === 'function') ack(result.error ? { ok: false, error: result.error } : { ok: true, wager: result.wager });
     });
 
     socket.on('player:nextPhase', (ack) => {
