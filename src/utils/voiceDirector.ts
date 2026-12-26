@@ -74,7 +74,7 @@ class VoiceDirector {
   private speaking = false;
   private syntheticTalkUntil = 0;
   private subtitleClearTimer: number | null = null;
-  private queue: Array<{ clipId: string; isQuestion?: boolean; fallbackText?: string }> = [];
+  private queue: Array<{ clipId: string; isQuestion?: boolean; fallbackText?: string; customMeta?: VoiceClipMeta }> = [];
   private currentSubtitle: ActiveSubtitle | null = null;
   private subtitleListeners = new Set<SubtitleListener>();
   private duckListeners = new Set<DuckListener>();
@@ -282,11 +282,179 @@ class VoiceDirector {
     }
   }
 
-  playRandom(clipIds: string[], opts?: { interrupt?: boolean; cooldownMs?: number }) {
+  private poolHistory = new Map<string, string[]>();
+
+  /**
+   * Picks a fresh clip from a pool without repeating recent lines back-to-back.
+   */
+  pickFreshClip(clipIds: string[], poolKey?: string): string | null {
+    const valid = clipIds.filter((id) => Boolean(VOICE_CLIPS[id]));
+    if (valid.length === 0) return null;
+    if (valid.length === 1) return valid[0];
+
+    const key = poolKey || valid.join(',');
+    let used = this.poolHistory.get(key) || [];
+    let candidates = valid.filter((id) => !used.includes(id));
+    if (candidates.length === 0) {
+      // Reset cycle while still avoiding the immediately previous clip
+      const last = used[used.length - 1];
+      used = last ? [last] : [];
+      candidates = valid.filter((id) => id !== last);
+      if (candidates.length === 0) candidates = valid;
+    }
+    const chosen = candidates[Math.floor(Math.random() * candidates.length)];
+    used.push(chosen);
+    this.poolHistory.set(key, used);
+    return chosen;
+  }
+
+  playRandom(clipIds: string[], opts?: { interrupt?: boolean; cooldownMs?: number; poolKey?: string }) {
+    const chosen = this.pickFreshClip(clipIds, opts?.poolKey);
+    if (!chosen) return;
+    this.playClip(chosen, opts);
+  }
+
+  /**
+   * Seamlessly stitches multiple clips back-to-back (e.g., character reaction + Rex quip).
+   */
+  playSequence(clipIds: string[], opts?: { interrupt?: boolean; cooldownMs?: number }) {
     const valid = clipIds.filter((id) => Boolean(VOICE_CLIPS[id]));
     if (valid.length === 0) return;
-    const chosen = valid[Math.floor(Math.random() * valid.length)];
-    this.playClip(chosen, opts);
+    this.playClip(valid[0], { interrupt: opts?.interrupt, cooldownMs: opts?.cooldownMs });
+    for (let i = 1; i < valid.length; i += 1) {
+      if (this.queue.length < 4) {
+        this.queue.push({ clipId: valid[i] });
+      }
+    }
+  }
+
+  /**
+   * Announces rich match-story moments (Shard forged, 4x Lineup hit/bust, lead change,
+   * photo finish, huge comeback, all-in win/bust). Automatically uses dedicated studio clips
+   * when synthesized later, or pairs existing Gemini 2.5 Pro clips with custom live subtitles now.
+   */
+  announceStoryEvent(event: {
+    type:
+      | 'shardForged'
+      | 'crownMatchPoint'
+      | 'lineup4xHit'
+      | 'lineup4xBust'
+      | 'photoFinish'
+      | 'leadChange'
+      | 'allInWin'
+      | 'allInBust'
+      | 'hugeComeback'
+      | 'unanimousCorrect'
+      | 'totalWipeout';
+    playerName?: string;
+    avatarId?: string;
+    detail?: string;
+  }) {
+    const dedicatedId = `story_${event.type.toLowerCase()}`;
+    if (VOICE_CLIPS[dedicatedId]) {
+      this.playClip(dedicatedId, { interrupt: false, cooldownMs: 1800 });
+      return;
+    }
+
+    const name = event.playerName || 'A challenger';
+    const fallbackMap: Record<
+      typeof event.type,
+      { clips: string[]; text: string; mood: HostMood }
+    > = {
+      shardForged: {
+        clips: ['host_correct_high_1', 'host_correct_high_2'],
+        text: `${name} just forged a Knowledge Crown Shard${event.detail ? ` in ${event.detail}` : ''}!`,
+        mood: 'celebrate',
+      },
+      crownMatchPoint: {
+        clips: ['host_act5_intro', 'host_act4_intro'],
+        text: `Match point! ${name} is ONE Crown Shard away from the Center Summit Finale!`,
+        mood: 'hype',
+      },
+      lineup4xHit: {
+        clips: ['host_correct_high_1', 'host_correct_high_2'],
+        text: `Masterstroke! ${name} nailed their 4x Lineup multiplier${event.detail ? ` on ${event.detail}` : ''}!`,
+        mood: 'celebrate',
+      },
+      lineup4xBust: {
+        clips: ['host_correct_none_1', 'host_correct_none_2'],
+        text: `Ouch! ${name}'s 4x multiplier card goes up in smoke!`,
+        mood: 'shock',
+      },
+      photoFinish: {
+        clips: ['host_podium_1', 'host_podium_2'],
+        text: `A razor-thin photo finish! Every single point mattered tonight!`,
+        mood: 'celebrate',
+      },
+      leadChange: {
+        clips: ['host_standings_1', 'host_standings_2'],
+        text: `We have a brand-new leader at the top of Studio One — ${name} takes the crown!`,
+        mood: 'hype',
+      },
+      allInWin: {
+        clips: ['host_correct_high_1', 'host_correct_high_2'],
+        text: `Nerves of steel! ${name} went ALL IN and doubled the vault!`,
+        mood: 'celebrate',
+      },
+      allInBust: {
+        clips: ['host_correct_none_1', 'host_correct_none_2'],
+        text: `Heartbreak in the vault! ${name} gambled everything and came up short!`,
+        mood: 'shock',
+      },
+      hugeComeback: {
+        clips: ['host_standings_1', 'host_standings_2'],
+        text: `What a surge! ${name} rockets up the leaderboard!`,
+        mood: 'hype',
+      },
+      unanimousCorrect: {
+        clips: ['host_correct_high_1', 'host_correct_high_2'],
+        text: `Clean sweep! Every single contestant nailed that one!`,
+        mood: 'celebrate',
+      },
+      totalWipeout: {
+        clips: ['host_correct_none_1', 'host_correct_none_2'],
+        text: `Total studio wipeout! Not a single contestant got that right!`,
+        mood: 'shock',
+      },
+    };
+
+    const spec = fallbackMap[event.type];
+    const clipId = this.pickFreshClip(spec.clips, `story_${event.type}`);
+    if (!clipId) return;
+    const baseMeta = VOICE_CLIPS[clipId];
+    if (!baseMeta) return;
+
+    // Play the studio vocal clip with custom context-aware lower-third subtitle
+    this.playClipWithSubtitle(
+      {
+        ...baseMeta,
+        text: spec.text,
+        mood: spec.mood,
+      },
+      { interrupt: false, cooldownMs: 1800 },
+    );
+  }
+
+  playClipWithSubtitle(meta: VoiceClipMeta, opts?: { interrupt?: boolean; cooldownMs?: number }) {
+    const now = Date.now();
+    const cooldown = opts?.cooldownMs ?? 700;
+    const key = `${meta.id}:${meta.text.slice(0, 24)}`;
+    const prev = this.lastPlayedByKey.get(key) || 0;
+    if (now - prev < cooldown) return;
+    this.lastPlayedByKey.set(key, now);
+
+    if (opts?.interrupt) {
+      this.stopAll();
+      this.startClipPlayback(meta);
+      return;
+    }
+    if (this.speaking) {
+      if (this.queue.length < 3) {
+        this.queue.push({ clipId: meta.id, customMeta: meta });
+      }
+      return;
+    }
+    this.startClipPlayback(meta);
   }
 
   playCharacterReaction(
@@ -506,7 +674,7 @@ class VoiceDirector {
         this.speakQuestionFallback(next.fallbackText);
         return;
       }
-      const nextMeta = VOICE_CLIPS[next.clipId];
+      const nextMeta = next.customMeta || VOICE_CLIPS[next.clipId];
       if (nextMeta) {
         this.startClipPlayback(nextMeta);
         return;

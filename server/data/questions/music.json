@@ -1,0 +1,2914 @@
+[
+  {
+    "id": "mus-1",
+    "category": "music",
+    "prompt": "Which band released the iconic 1973 album \"The Dark Side of the Moon\"?",
+    "options": [
+      "Led Zeppelin",
+      "Queen",
+      "Pink Floyd",
+      "The Who"
+    ],
+    "correctIndex": 2,
+    "funFact": "It spent an astonishing 900+ weeks on the Billboard 200 chart.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-2",
+    "category": "music",
+    "prompt": "How many keys are on a standard full-size acoustic piano?",
+    "options": [
+      "72",
+      "76",
+      "88",
+      "96"
+    ],
+    "correctIndex": 2,
+    "funFact": "That equals 52 white keys and 36 black keys spanning over seven octaves.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-3",
+    "category": "music",
+    "prompt": "Which artist famously popularized the Moonwalk dance move in 1983?",
+    "options": [
+      "Prince",
+      "Michael Jackson",
+      "Madonna",
+      "James Brown"
+    ],
+    "correctIndex": 1,
+    "funFact": "He unveiled it during a live TV performance of \"Billie Jean\" at Motown 25.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-4",
+    "category": "music",
+    "prompt": "Which country is the pop supergroup ABBA originally from?",
+    "options": [
+      "Norway",
+      "Denmark",
+      "Sweden",
+      "Finland"
+    ],
+    "correctIndex": 2,
+    "funFact": "The band’s name is an acronym of the four members’ first names.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-5",
+    "category": "music",
+    "prompt": "What is the highest-selling physical album of all time?",
+    "options": [
+      "Back in Black",
+      "Thriller",
+      "Abbey Road",
+      "Rumours"
+    ],
+    "correctIndex": 1,
+    "funFact": "Michael Jackson’s Thriller has sold an estimated 70 million copies worldwide.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-6",
+    "category": "music",
+    "prompt": "Which musical instrument has strings tuned to G, C, E, and A by default?",
+    "options": [
+      "Violin",
+      "Banjo",
+      "Ukulele",
+      "Mandolin"
+    ],
+    "correctIndex": 2,
+    "funFact": "The name ukulele roughly translates from Hawaiian as “jumping flea.”",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-7",
+    "category": "music",
+    "prompt": "Which city is widely known as the birthplace of jazz music?",
+    "options": [
+      "Chicago",
+      "New Orleans",
+      "Memphis",
+      "Detroit"
+    ],
+    "correctIndex": 1,
+    "funFact": "New Orleans blended brass bands, blues, ragtime, and African rhythms at the turn of the 20th century.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-8",
+    "category": "music",
+    "prompt": "Who holds the record for the most Grammy Awards won in history?",
+    "options": [
+      "Stevie Wonder",
+      "Quincy Jones",
+      "Beyoncé",
+      "Georg Solti"
+    ],
+    "correctIndex": 2,
+    "funFact": "Beyoncé broke the all-time record in 2023 and added even more wins afterward.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-9",
+    "category": "music",
+    "prompt": "Which Beatles album cover shows the band walking across a zebra crossing?",
+    "options": [
+      "Let It Be",
+      "Revolver",
+      "Sgt. Pepper’s",
+      "Abbey Road"
+    ],
+    "correctIndex": 3,
+    "funFact": "The crossing outside Abbey Road Studios in London is now a Grade II listed landmark.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-10",
+    "category": "music",
+    "prompt": "What genre of music originated in Jamaica in the late 1960s?",
+    "options": [
+      "Salsa",
+      "Reggae",
+      "Bossa nova",
+      "Calypso"
+    ],
+    "correctIndex": 1,
+    "funFact": "Reggae evolved out of ska and rocksteady, later championed globally by Bob Marley.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-11",
+    "category": "music",
+    "prompt": "In an orchestra, which section contains the oboe and bassoon?",
+    "options": [
+      "Brass",
+      "Strings",
+      "Woodwinds",
+      "Percussion"
+    ],
+    "correctIndex": 2,
+    "funFact": "Both the oboe and bassoon are double-reed instruments.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-12",
+    "category": "music",
+    "prompt": "Who composed the famous \"Four Seasons\" violin concertos?",
+    "options": [
+      "Mozart",
+      "Beethoven",
+      "Vivaldi",
+      "Bach"
+    ],
+    "correctIndex": 2,
+    "funFact": "Antonio Vivaldi published them in 1725 alongside four descriptive sonnets.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-13",
+    "category": "music",
+    "prompt": "Which singer performed the 2020 hit song \"Blinding Lights\"?",
+    "options": [
+      "Bruno Mars",
+      "The Weeknd",
+      "Dua Lipa",
+      "Harry Styles"
+    ],
+    "correctIndex": 1,
+    "funFact": "Blinding Lights became the first song to surpass 4 billion streams on Spotify.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-14",
+    "category": "music",
+    "prompt": "Which British rock band was fronted by charismatic lead singer Freddie Mercury?",
+    "options": [
+      "The Who",
+      "Queen",
+      "The Rolling Stones",
+      "Led Zeppelin"
+    ],
+    "correctIndex": 1,
+    "funFact": "Freddie Mercury was born Farrokh Bulsara in Zanzibar and possessed a famously wide four-octave vocal range.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-15",
+    "category": "music",
+    "prompt": "Which English port city was the hometown of all four members of The Beatles?",
+    "options": [
+      "Manchester",
+      "Liverpool",
+      "Birmingham",
+      "Bristol"
+    ],
+    "correctIndex": 1,
+    "funFact": "The band honed their live act by playing nearly 300 shows at Liverpool’s underground Cavern Club.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-16",
+    "category": "music",
+    "prompt": "Which pop superstar broke records with her 2023–2024 \"Eras Tour\" and albums like \"1989\" and \"Midnights\"?",
+    "options": [
+      "Taylor Swift",
+      "Katy Perry",
+      "Selena Gomez",
+      "Ariana Grande"
+    ],
+    "correctIndex": 0,
+    "funFact": "Taylor Swift became the first performer in Grammy history to win Album of the Year four times.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-17",
+    "category": "music",
+    "prompt": "What is the name of Elvis Presley’s famous Memphis mansion, now one of the most visited homes in the United States?",
+    "options": [
+      "Heartbreak Hall",
+      "Graceland",
+      "Neverland",
+      "Sun House"
+    ],
+    "correctIndex": 1,
+    "funFact": "Elvis purchased the 14-acre estate in 1957 for just over $100,000 when he was only 22 years old.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-18",
+    "category": "music",
+    "prompt": "Which classical composer wrote his monumental Ninth Symphony—including \"Ode to Joy\"—even though he had become completely deaf?",
+    "options": [
+      "Johannes Brahms",
+      "Franz Schubert",
+      "Wolfgang Amadeus Mozart",
+      "Ludwig van Beethoven"
+    ],
+    "correctIndex": 3,
+    "funFact": "At the 1824 Vienna premiere, a singer had to gently turn Beethoven around so he could see the audience wildly applauding.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-19",
+    "category": "music",
+    "prompt": "How many strings does a standard acoustic or electric guitar have?",
+    "options": [
+      "Six",
+      "Five",
+      "Four",
+      "Eight"
+    ],
+    "correctIndex": 0,
+    "funFact": "Standard guitar tuning from lowest pitch to highest is E, A, D, G, B, and E.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-20",
+    "category": "music",
+    "prompt": "Which singer famously dubbed the \"Queen of Pop\" rose to global superstardom in the 1980s with \"Like a Virgin\" and \"Material Girl\"?",
+    "options": [
+      "Madonna",
+      "Janet Jackson",
+      "Cyndi Lauper",
+      "Cher"
+    ],
+    "correctIndex": 0,
+    "funFact": "Madonna holds the Guinness World Record as the best-selling female recording artist of all time.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-21",
+    "category": "music",
+    "prompt": "Which iconic 1975 Queen rock anthem opens with the a cappella question \"Is this the real life? Is this just fantasy?\"?",
+    "options": [
+      "Don’t Stop Me Now",
+      "Bohemian Rhapsody",
+      "Somebody to Love",
+      "We Are the Champions"
+    ],
+    "correctIndex": 1,
+    "funFact": "Clocking in at nearly six minutes with no traditional chorus, the track was initially deemed far too long for radio.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-22",
+    "category": "music",
+    "prompt": "Which American rapper from Detroit starred in the semi-autobiographical 2002 movie \"8 Mile\"?",
+    "options": [
+      "Snoop Dogg",
+      "Ice Cube",
+      "Eminem",
+      "50 Cent"
+    ],
+    "correctIndex": 2,
+    "funFact": "Its anthem \"Lose Yourself\" became the very first rap song to win the Academy Award for Best Original Song.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-23",
+    "category": "music",
+    "prompt": "Which British singer-songwriter titled her first four studio albums after her ages: \"19\", \"21\", \"25\", and \"30\"?",
+    "options": [
+      "Lorde",
+      "Amy Winehouse",
+      "Dua Lipa",
+      "Adele"
+    ],
+    "correctIndex": 3,
+    "funFact": "Released in 2011, Adele’s album 21 went on to sell more than 30 million copies worldwide.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-24",
+    "category": "music",
+    "prompt": "Which legendary British rock band is represented by the iconic red lips-and-tongue logo?",
+    "options": [
+      "KISS",
+      "The Rolling Stones",
+      "AC/DC",
+      "Aerosmith"
+    ],
+    "correctIndex": 1,
+    "funFact": "Art student John Pasche designed the tongue emblem in 1970 for a fee of just £50.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-25",
+    "category": "music",
+    "prompt": "Which musical instrument did jazz legend Louis Armstrong famously play alongside his unmistakable gravelly singing voice?",
+    "options": [
+      "Trumpet",
+      "Clarinet",
+      "Piano",
+      "Saxophone"
+    ],
+    "correctIndex": 0,
+    "funFact": "Armstrong’s virtuosic solos transformed jazz from an ensemble style into a showcase for individual improvisation.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-26",
+    "category": "music",
+    "prompt": "Which holiday mega-hit by Mariah Carey returns to the top of the charts every December?",
+    "options": [
+      "All I Want for Christmas Is You",
+      "Santa Tell Me",
+      "Rockin’ Around the Christmas Tree",
+      "Last Christmas"
+    ],
+    "correctIndex": 0,
+    "funFact": "Mariah Carey and co-writer Walter Afanasieff reportedly composed the melody and lyrics in just 15 minutes during August 1994.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-27",
+    "category": "music",
+    "prompt": "In 1991, which Seattle grunge band exploded into the mainstream with \"Smells Like Teen Spirit\"?",
+    "options": [
+      "Nirvana",
+      "Soundgarden",
+      "Pearl Jam",
+      "Alice in Chains"
+    ],
+    "correctIndex": 0,
+    "funFact": "Frontman Kurt Cobain got the song title after a friend spray-painted \"Kurt smells like Teen Spirit\" on his wall, referring to a deodorant brand.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-28",
+    "category": "music",
+    "prompt": "Which South Korean boy band became a global chart sensation with English-language hits like \"Dynamite\" and \"Butter\"?",
+    "options": [
+      "BTS",
+      "EXO",
+      "SEVENTEEN",
+      "Stray Kids"
+    ],
+    "correctIndex": 0,
+    "funFact": "Their name is an acronym for Bangtan Sonyeondan, which translates from Korean as \"Bulletproof Boy Scouts.\"",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-29",
+    "category": "music",
+    "prompt": "Which legendary soul singer was crowned the \"Queen of Soul\" and made Otis Redding’s \"Respect\" an unforgettable anthem?",
+    "options": [
+      "Etta James",
+      "Tina Turner",
+      "Aretha Franklin",
+      "Diana Ross"
+    ],
+    "correctIndex": 2,
+    "funFact": "In 1987, Aretha Franklin became the very first woman inducted into the Rock & Roll Hall of Fame.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-30",
+    "category": "music",
+    "prompt": "Which classical instrument is the largest and lowest-pitched member of the modern orchestral string family?",
+    "options": [
+      "Harp",
+      "Viola",
+      "Double bass",
+      "Cello"
+    ],
+    "correctIndex": 2,
+    "funFact": "Standing around six feet tall, the double bass is typically played while standing or perched on a high stool.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-31",
+    "category": "music",
+    "prompt": "Which British singer-songwriter uses mathematical symbols (\"+\", \"×\", \"÷\", \"=\", and \"−\") as titles for his main studio albums?",
+    "options": [
+      "Harry Styles",
+      "Lewis Capaldi",
+      "Sam Smith",
+      "Ed Sheeran"
+    ],
+    "correctIndex": 3,
+    "funFact": "Ed Sheeran’s 2017 single \"Shape of You\" was originally written with Rihanna in mind before his label convinced him to keep it.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-32",
+    "category": "music",
+    "prompt": "Which iconic Broadway hip-hop musical by Lin-Manuel Miranda tells the story of an American Founding Father?",
+    "options": [
+      "Hamilton",
+      "Rent",
+      "In the Heights",
+      "Wicked"
+    ],
+    "correctIndex": 0,
+    "funFact": "Hamilton won 11 Tony Awards in 2016 as well as the Pulitzer Prize for Drama.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-33",
+    "category": "music",
+    "prompt": "Which pop star released the 1984 movie and soundtrack album \"Purple Rain\" and hails from Minneapolis?",
+    "options": [
+      "Prince",
+      "George Michael",
+      "Stevie Wonder",
+      "Lionel Richie"
+    ],
+    "correctIndex": 0,
+    "funFact": "Prince was a musical prodigy who played 27 different instruments himself on his 1978 debut album For You.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-34",
+    "category": "music",
+    "prompt": "Which Australian hard rock band is famous for hits like \"Highway to Hell\" and guitarist Angus Young’s schoolboy uniform?",
+    "options": [
+      "AC/DC",
+      "Silverchair",
+      "INXS",
+      "Midnight Oil"
+    ],
+    "correctIndex": 0,
+    "funFact": "Their 1980 album Back in Black is one of the best-selling albums in recorded music history.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-35",
+    "category": "music",
+    "prompt": "Which Jamaican musician and Wailers frontman popularized songs such as \"No Woman, No Cry\" and \"One Love\"?",
+    "options": [
+      "Bob Marley",
+      "Jimmy Cliff",
+      "Peter Tosh",
+      "Shaggy"
+    ],
+    "correctIndex": 0,
+    "funFact": "His posthumous 1984 greatest-hits compilation Legend remains the best-selling reggae album of all time.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-36",
+    "category": "music",
+    "prompt": "Which American rock band opens their 1981 arena anthem \"Don’t Stop Believin’\" with the line \"Just a small town girl, livin’ in a lonely world\"?",
+    "options": [
+      "Boston",
+      "Journey",
+      "Foreigner",
+      "Bon Jovi"
+    ],
+    "correctIndex": 1,
+    "funFact": "Its surge in popularity after the 2007 finale of The Sopranos helped make it one of the most-downloaded classic rock tracks ever.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-37",
+    "category": "music",
+    "prompt": "Which Canadian vocalist sang the Oscar-winning \"Titanic\" theme song \"My Heart Will Go On\"?",
+    "options": [
+      "Celine Dion",
+      "Avril Lavigne",
+      "Shania Twain",
+      "Alanis Morissette"
+    ],
+    "correctIndex": 0,
+    "funFact": "Celine Dion initially hesitated to record the song, yet nailed the final studio version in a single vocal demo take.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-38",
+    "category": "music",
+    "prompt": "What kind of wind instrument is traditionally associated with Scotland and features a chanter, blowpipe, and drones?",
+    "options": [
+      "Ocarina",
+      "Accordion",
+      "Tin whistle",
+      "Bagpipes"
+    ],
+    "correctIndex": 3,
+    "funFact": "Although iconic in Scotland, historical forms of bagpipes have been played for centuries across Europe, North Africa, and West Asia.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-39",
+    "category": "music",
+    "prompt": "Which singer rose to fame with her brother Finneas recording songs like \"Bad Guy\" in their childhood bedroom?",
+    "options": [
+      "Billie Eilish",
+      "Lorde",
+      "Tate McRae",
+      "Olivia Rodrigo"
+    ],
+    "correctIndex": 0,
+    "funFact": "At age 18, Billie Eilish became the youngest artist ever to sweep all four general-field Grammy Awards in a single night.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-40",
+    "category": "music",
+    "prompt": "Which flamboyant British pianist and singer collaborated with lyricist Bernie Taupin on classics like \"Rocket Man\" and \"Tiny Dancer\"?",
+    "options": [
+      "Billy Joel",
+      "David Bowie",
+      "Rod Stewart",
+      "Elton John"
+    ],
+    "correctIndex": 3,
+    "funFact": "Elton John and Bernie Taupin famously rarely sit in the same room to write; Taupin hands over finished lyrics and John composes the music.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-41",
+    "category": "music",
+    "prompt": "Which country music icon wrote and originally recorded \"I Will Always Love You\" before Whitney Houston’s powerhouse cover?",
+    "options": [
+      "Dolly Parton",
+      "Reba McEntire",
+      "Loretta Lynn",
+      "Patsy Cline"
+    ],
+    "correctIndex": 0,
+    "funFact": "Dolly Parton wrote \"I Will Always Love You\" and \"Jolene\" on the very same day in 1973.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-42",
+    "category": "music",
+    "prompt": "Which French electronic duo performed for decades wearing futuristic robot helmets and created hits like \"Get Lucky\"?",
+    "options": [
+      "Air",
+      "Justice",
+      "Disclosure",
+      "Daft Punk"
+    ],
+    "correctIndex": 3,
+    "funFact": "Thomas Bangalter and Guy-Manuel de Homem-Christo joked that a studio sampler explosion in 1999 turned them into robots.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-43",
+    "category": "music",
+    "prompt": "Which legendary guitarist famously ignited his Fender Stratocaster on stage at the 1967 Monterey Pop Festival?",
+    "options": [
+      "Jimi Hendrix",
+      "Eric Clapton",
+      "Carlos Santana",
+      "Jimmy Page"
+    ],
+    "correctIndex": 0,
+    "funFact": "Hendrix was left-handed and often played standard right-handed Stratocasters flipped upside down and restrung.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-44",
+    "category": "music",
+    "prompt": "Which classic Broadway musical by Andrew Lloyd Webber features a masked musical genius haunting the Paris Opera House?",
+    "options": [
+      "The Phantom of the Opera",
+      "Les Misérables",
+      "Cats",
+      "Miss Saigon"
+    ],
+    "correctIndex": 0,
+    "funFact": "Before closing in 2023, Phantom ran on Broadway for 35 years and nearly 14,000 performances—a Broadway longevity record.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-45",
+    "category": "music",
+    "prompt": "Which pop superstar from Barbados launched hits like \"Umbrella\" and \"Diamonds\" before founding the Fenty Beauty empire?",
+    "options": [
+      "Rihanna",
+      "Alicia Keys",
+      "Cardi B",
+      "Nicki Minaj"
+    ],
+    "correctIndex": 0,
+    "funFact": "Barbados officially honors Rihanna every year with a public holiday called Rihanna Day on February 22.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-46",
+    "category": "music",
+    "prompt": "In music notation, what Italian word instructs musicians to play loudly?",
+    "options": [
+      "Piano",
+      "Staccato",
+      "Forte",
+      "Adagio"
+    ],
+    "correctIndex": 2,
+    "funFact": "The modern piano’s full original Italian name, pianoforte, literally means \"soft-loud\" because players could vary its volume by touch.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-47",
+    "category": "music",
+    "prompt": "Which 1990s British girl group conquered charts worldwide with \"Wannabe\" and nicknames like Scary, Sporty, and Posh?",
+    "options": [
+      "All Saints",
+      "Destiny’s Child",
+      "Spice Girls",
+      "TLC"
+    ],
+    "correctIndex": 2,
+    "funFact": "Their 1996 debut album Spice remains the best-selling album by a girl group in history.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-48",
+    "category": "music",
+    "prompt": "Which American heavy metal band released the 1991 \"Black Album\" featuring \"Enter Sandman\" and \"Nothing Else Matters\"?",
+    "options": [
+      "Metallica",
+      "Anthrax",
+      "Megadeth",
+      "Slayer"
+    ],
+    "correctIndex": 0,
+    "funFact": "Metallica became the first band ever to perform concerts on all seven continents after playing a dome show in Antarctica in 2013.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-49",
+    "category": "music",
+    "prompt": "Which iconic Beatles member wrote and recorded the 1971 solo peace anthem \"Imagine\"?",
+    "options": [
+      "Ringo Starr",
+      "George Harrison",
+      "John Lennon",
+      "Paul McCartney"
+    ],
+    "correctIndex": 2,
+    "funFact": "Lennon composed much of the song on a white Steinway grand piano at his Tittenhurst Park estate in England.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-50",
+    "category": "music",
+    "prompt": "Which 1977 Fleetwood Mac album—fueled by internal band breakups—includes \"Go Your Own Way\" and \"Dreams\"?",
+    "options": [
+      "Tusk",
+      "Tango in the Night",
+      "Mirage",
+      "Rumours"
+    ],
+    "correctIndex": 3,
+    "funFact": "Despite intense personal tensions during recording, Rumours won Album of the Year at the Grammys and sold over 40 million copies.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-51",
+    "category": "music",
+    "prompt": "Which iconic folk-rock duo opened their 1964 classic \"The Sound of Silence\" with the line \"Hello darkness, my old friend\"?",
+    "options": [
+      "Simon & Garfunkel",
+      "The Everly Brothers",
+      "Crosby, Stills & Nash",
+      "Hall & Oates"
+    ],
+    "correctIndex": 0,
+    "funFact": "Their acoustic original flopped at first until producer Tom Wilson overdubbed electric instruments without telling them, turning it into a #1 hit.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-52",
+    "category": "music",
+    "prompt": "Which pop icon performed in a famous meat dress at the 2010 MTV Video Music Awards and starred in \"A Star Is Born\"?",
+    "options": [
+      "Miley Cyrus",
+      "Björk",
+      "Lady Gaga",
+      "Katy Perry"
+    ],
+    "correctIndex": 2,
+    "funFact": "Born Stefani Germanotta, she took her stage name from Queen’s 1984 hit song \"Radio Ga Ga.\"",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-53",
+    "category": "music",
+    "prompt": "What is the famous two-word nickname of New Jersey rock legend Bruce Springsteen?",
+    "options": [
+      "The Chief",
+      "The King",
+      "The Duke",
+      "The Boss"
+    ],
+    "correctIndex": 3,
+    "funFact": "He earned the nickname early in his career because he was the bandmate responsible for collecting gig pay and splitting it evenly.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-54",
+    "category": "music",
+    "prompt": "Which Russian composer wrote the beloved Christmas ballet \"The Nutcracker\" as well as \"Swan Lake\"?",
+    "options": [
+      "Nikolai Rimsky-Korsakov",
+      "Igor Stravinsky",
+      "Pyotr Ilyich Tchaikovsky",
+      "Sergei Rachmaninoff"
+    ],
+    "correctIndex": 2,
+    "funFact": "Tchaikovsky showcased a brand-new Parisian keyboard instrument called the celesta to give the \"Dance of the Sugar Plum Fairy\" its shimmering sound.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-55",
+    "category": "music",
+    "prompt": "Which 1977 disco movie soundtrack—dominated by the Bee Gees—featured hits like \"Stayin’ Alive\" and \"Night Fever\"?",
+    "options": [
+      "Footloose",
+      "Grease",
+      "Saturday Night Fever",
+      "Flashdance"
+    ],
+    "correctIndex": 2,
+    "funFact": "The tempo of \"Stayin’ Alive\" (roughly 103 beats per minute) is widely taught by medical instructors as the ideal pace for CPR chest compressions.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-56",
+    "category": "music",
+    "prompt": "Which American rapper and producer founded Death Row Records with Suge Knight and later co-founded Beats Electronics?",
+    "options": [
+      "Timbaland",
+      "Snoop Dogg",
+      "Ice-T",
+      "Dr. Dre"
+    ],
+    "correctIndex": 3,
+    "funFact": "Dr. Dre’s 1992 solo debut The Chronic popularized the funk-infused West Coast sound known as G-funk.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-57",
+    "category": "music",
+    "prompt": "Which Colombian superstar sang \"Hips Don’t Lie\" and the 2010 FIFA World Cup anthem \"Waka Waka\"?",
+    "options": [
+      "Rosalía",
+      "Karol G",
+      "Shakira",
+      "Jennifer Lopez"
+    ],
+    "correctIndex": 2,
+    "funFact": "Shakira’s name comes from Arabic and translates to \"grateful.\"",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-58",
+    "category": "music",
+    "prompt": "What small device clamps across the neck of a guitar to raise the pitch of all the open strings at once?",
+    "options": [
+      "Metronome",
+      "Mute",
+      "Plectrum",
+      "Capo"
+    ],
+    "correctIndex": 3,
+    "funFact": "The word comes from the Italian \"capotasto,\" meaning \"head of the fretboard.\"",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-59",
+    "category": "music",
+    "prompt": "Which classic rock band created the towering eight-minute 1971 epic \"Stairway to Heaven\"?",
+    "options": [
+      "Black Sabbath",
+      "Lynyrd Skynyrd",
+      "Deep Purple",
+      "Led Zeppelin"
+    ],
+    "correctIndex": 3,
+    "funFact": "Although it became one of the most requested songs in FM radio history, \"Stairway to Heaven\" was never released as a commercial single in the U.S. or UK.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-60",
+    "category": "music",
+    "prompt": "Which Irish rock band fronted by Bono recorded \"With or Without You\" and \"Sunday Bloody Sunday\"?",
+    "options": [
+      "Oasis",
+      "The Cranberries",
+      "Thin Lizzy",
+      "U2"
+    ],
+    "correctIndex": 3,
+    "funFact": "U2 holds the record for the most Grammy Awards ever won by a rock band, with 22 trophies.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-61",
+    "category": "music",
+    "prompt": "Which Broadway musical tells the untold origin story of the Wicked Witch of the West and features the showstopper \"Defying Gravity\"?",
+    "options": [
+      "Chicago",
+      "Wicked",
+      "The Wiz",
+      "Into the Woods"
+    ],
+    "correctIndex": 1,
+    "funFact": "Composer Stephen Schwartz adapted the show from Gregory Maguire’s 1995 revisionist Oz novel.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-62",
+    "category": "music",
+    "prompt": "Which British rock chameleon created the flamboyant alien alter ego Ziggy Stardust in 1972?",
+    "options": [
+      "Brian Eno",
+      "Peter Gabriel",
+      "Marc Bolan",
+      "David Bowie"
+    ],
+    "correctIndex": 3,
+    "funFact": "Bowie’s two pupils appeared different sizes due to anisocoria caused by a childhood schoolyard punch, not differently colored irises.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-63",
+    "category": "music",
+    "prompt": "Which American country-folk singer praised West Virginia in his beloved 1971 sing-along \"Take Me Home, Country Roads\"?",
+    "options": [
+      "Willie Nelson",
+      "Glen Campbell",
+      "Johnny Cash",
+      "John Denver"
+    ],
+    "correctIndex": 3,
+    "funFact": "Co-writers Bill Danoff and Taffy Nivert actually started composing the song while driving along Clopper Road in Maryland.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-64",
+    "category": "music",
+    "prompt": "Which 1998 teen pop single launched Britney Spears to instant stardom with its iconic school-hallway music video?",
+    "options": [
+      "Toxic",
+      "Oops!... I Did It Again",
+      "Genie in a Bottle",
+      "...Baby One More Time"
+    ],
+    "correctIndex": 3,
+    "funFact": "Swedish hitmaker Max Martin originally pitched the song to TLC before it landed with the 16-year-old Spears.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-65",
+    "category": "music",
+    "prompt": "What is the name of the famous three-day 1969 rock festival held on a dairy farm in upstate New York?",
+    "options": [
+      "Altamont",
+      "Monterey Pop",
+      "Woodstock",
+      "Coachella"
+    ],
+    "correctIndex": 2,
+    "funFact": "Organizers expected around 50,000 attendees, but more than 400,000 music fans flooded Max Yasgur’s farm in Bethel.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-66",
+    "category": "music",
+    "prompt": "Which Motown virtuoso—blind since shortly after birth—recorded classics including \"Superstition\" and \"Isn’t She Lovely\"?",
+    "options": [
+      "Marvin Gaye",
+      "Ray Charles",
+      "Smokey Robinson",
+      "Stevie Wonder"
+    ],
+    "correctIndex": 3,
+    "funFact": "Signed to Motown at age 11 as \"Little Stevie Wonder,\" he went on to win 25 Grammy Awards.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-67",
+    "category": "music",
+    "prompt": "Which rock band’s 1987 debut album \"Appetite for Destruction\" features \"Sweet Child o’ Mine\" and \"Welcome to the Jungle\"?",
+    "options": [
+      "Guns N’ Roses",
+      "Def Leppard",
+      "Mötley Crüe",
+      "Van Halen"
+    ],
+    "correctIndex": 0,
+    "funFact": "Slash originally considered the opening guitar riff of \"Sweet Child o’ Mine\" a silly string-skipping warm-up exercise.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-68",
+    "category": "music",
+    "prompt": "Which traditional stringed instrument from India did virtuoso Ravi Shankar introduce to Western rock audiences in the 1960s?",
+    "options": [
+      "Sitar",
+      "Koto",
+      "Balalaika",
+      "Tabla"
+    ],
+    "correctIndex": 0,
+    "funFact": "Beatles guitarist George Harrison studied sitar directly under Ravi Shankar and featured it on \"Norwegian Wood.\"",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-69",
+    "category": "music",
+    "prompt": "Which American singer-songwriter won a massive streaming hit in 2021 with her heartbreak ballad \"Drivers License\"?",
+    "options": [
+      "Sabrina Carpenter",
+      "Chappell Roan",
+      "Gracie Abrams",
+      "Olivia Rodrigo"
+    ],
+    "correctIndex": 3,
+    "funFact": "Her debut album Sour made her the youngest artist at the time to debut an album and two singles at #1 on the Billboard charts.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-70",
+    "category": "music",
+    "prompt": "Which musical time signature gives a traditional ballroom waltz its familiar \"ONE-two-three, ONE-two-three\" rhythm?",
+    "options": [
+      "5/4 time",
+      "3/4 time",
+      "2/4 time",
+      "4/4 time"
+    ],
+    "correctIndex": 1,
+    "funFact": "Vienna became the European capital of the 3/4 waltz thanks to Johann Strauss I and his son Johann Strauss II.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-71",
+    "category": "music",
+    "prompt": "Which 1992 film soundtrack—led by Whitney Houston’s soaring cover of \"I Will Always Love You\"—is the best-selling movie soundtrack album of all time?",
+    "options": [
+      "Dirty Dancing",
+      "The Bodyguard",
+      "Titanic",
+      "The Lion King"
+    ],
+    "correctIndex": 1,
+    "funFact": "The album sold over 45 million copies worldwide and spent 20 non-consecutive weeks at #1 on the Billboard 200.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-72",
+    "category": "music",
+    "prompt": "Which American funk and soul pioneer earned the title \"The Godfather of Soul\" with hits like \"Papa’s Got a Brand New Bag\"?",
+    "options": [
+      "Curtis Mayfield",
+      "Al Green",
+      "Sam Cooke",
+      "James Brown"
+    ],
+    "correctIndex": 3,
+    "funFact": "James Brown’s syncopated drum breaks—especially Clyde Stubblefield’s beat on \"Funky Drummer\"—became the most sampled grooves in hip-hop.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-73",
+    "category": "music",
+    "prompt": "Which Austrian child prodigy composed over 600 classical works, including \"Eine kleine Nachtmusik\" and \"The Magic Flute\"?",
+    "options": [
+      "Antonio Salieri",
+      "Joseph Haydn",
+      "Franz Liszt",
+      "Wolfgang Amadeus Mozart"
+    ],
+    "correctIndex": 3,
+    "funFact": "Mozart began composing minuets at age five and toured royal courts across Europe as a boy with his equally talented sister Nannerl.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-74",
+    "category": "music",
+    "prompt": "Which rock band fronted by Dave Grohl took its name from a World War II pilots’ slang term for unidentified flying objects?",
+    "options": [
+      "Soundgarden",
+      "Blink-182",
+      "Green Day",
+      "Foo Fighters"
+    ],
+    "correctIndex": 3,
+    "funFact": "After Nirvana ended, Dave Grohl recorded nearly every single instrument and vocal on the Foo Fighters’ 1995 debut album himself.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-75",
+    "category": "music",
+    "prompt": "Which California desert city hosts the annual Coachella Valley Music and Arts Festival?",
+    "options": [
+      "Palm Springs",
+      "Indio",
+      "Fresno",
+      "Bakersfield"
+    ],
+    "correctIndex": 1,
+    "funFact": "Coachella began in 1999 as a two-day event inspired partly by Pearl Jam’s 1993 boycott concert at the Empire Polo Club.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-76",
+    "category": "music",
+    "prompt": "Which legendary country star known as \"The Man in Black\" recorded iconic live albums inside Folsom and San Quentin prisons?",
+    "options": [
+      "Johnny Cash",
+      "Merle Haggard",
+      "Waylon Jennings",
+      "Hank Williams"
+    ],
+    "correctIndex": 0,
+    "funFact": "Johnny Cash’s 1968 live album At Folsom Prison revitalized his career and spotlighted prison reform.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-77",
+    "category": "music",
+    "prompt": "What is the name of the famous mechanical or digital device that ticks at a steady tempo to help musicians keep time?",
+    "options": [
+      "Barometer",
+      "Metronome",
+      "Oscillator",
+      "Tuner"
+    ],
+    "correctIndex": 1,
+    "funFact": "Johann Nepomuk Maelzel patented the spring-driven pendulum metronome in 1815, and Beethoven was among the very first composers to add tempo markings for it.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-78",
+    "category": "music",
+    "prompt": "Which British rock band formed in London in 1997 became stadium headliners with hits like \"Yellow\", \"Clocks\", and \"Viva la Vida\"?",
+    "options": [
+      "Muse",
+      "Arctic Monkeys",
+      "Blur",
+      "Coldplay"
+    ],
+    "correctIndex": 3,
+    "funFact": "Bandmate Tim Crompton had previously considered the name Coldplay for his own group before letting Chris Martin’s band use it.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-79",
+    "category": "music",
+    "prompt": "Which Disney animated musical featured Lin-Manuel Miranda’s surprise #1 Billboard Hot 100 hit \"We Don’t Talk About Bruno\"?",
+    "options": [
+      "Coco",
+      "Frozen II",
+      "Moana",
+      "Encanto"
+    ],
+    "correctIndex": 3,
+    "funFact": "It became only the second song from an animated Disney movie to top the Billboard Hot 100, following Aladdin’s \"A Whole New World.\"",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-80",
+    "category": "music",
+    "prompt": "Which American rapper from Brooklyn married Beyoncé in 2008 and co-founded Roc-A-Fella Records?",
+    "options": [
+      "Pharrell Williams",
+      "Nas",
+      "Jay-Z",
+      "Kanye West"
+    ],
+    "correctIndex": 2,
+    "funFact": "In 2021, Jay-Z became the first living solo rapper inducted into the Rock & Roll Hall of Fame.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-81",
+    "category": "music",
+    "prompt": "Which blues guitar legend affectionately named his signature Gibson ES-355 guitars \"Lucille\"?",
+    "options": [
+      "Muddy Waters",
+      "Buddy Guy",
+      "B.B. King",
+      "Stevie Ray Vaughan"
+    ],
+    "correctIndex": 2,
+    "funFact": "King named his guitar after a woman two men fought over in a 1949 Arkansas dance hall fire—a blaze he ran back into just to rescue his $30 instrument.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-82",
+    "category": "music",
+    "prompt": "Which British singer-songwriter released the 2020 disco-pop smash album \"Future Nostalgia\" featuring \"Levitating\" and \"Don’t Start Now\"?",
+    "options": [
+      "Dua Lipa",
+      "Charli XCX",
+      "Ellie Goulding",
+      "Jessie J"
+    ],
+    "correctIndex": 0,
+    "funFact": "Before her breakthrough, Dua Lipa worked as a hostess and posted cover songs on YouTube in London.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-83",
+    "category": "music",
+    "prompt": "What handheld percussion instrument consists of a circular frame fitted with pairs of jingling metal zills?",
+    "options": [
+      "Triangle",
+      "Maraca",
+      "Castanet",
+      "Tambourine"
+    ],
+    "correctIndex": 3,
+    "funFact": "Ancient frame drums resembling tambourines appear in archaeological art from Mesopotamia, Egypt, and Greece.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mus-84",
+    "category": "music",
+    "prompt": "What was the very first music video ever broadcast when MTV went on the air on August 1, 1981?",
+    "options": [
+      "\"Take On Me\" by a-ha",
+      "\"Thriller\" by Michael Jackson",
+      "\"Video Killed the Radio Star\" by The Buggles",
+      "\"Money for Nothing\" by Dire Straits"
+    ],
+    "correctIndex": 2,
+    "funFact": "Pat Benatar’s \"You Better Run\" was the second video aired that midnight, launching a cultural revolution in music television.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-85",
+    "category": "music",
+    "prompt": "Which 1959 Miles Davis masterpiece—featuring John Coltrane and Bill Evans—is the best-selling jazz album of all time?",
+    "options": [
+      "A Love Supreme",
+      "Time Out",
+      "Kind of Blue",
+      "Bitches Brew"
+    ],
+    "correctIndex": 2,
+    "funFact": "Davis handed musicians sparse modal sketches rather than finished sheet music so almost every track on Kind of Blue was captured on the first complete take.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-86",
+    "category": "music",
+    "prompt": "In which American city did Berry Gordy Jr. found Motown Records in 1959 at the studio nicknamed \"Hitsville U.S.A.\"?",
+    "options": [
+      "Chicago",
+      "Memphis",
+      "Detroit",
+      "Philadelphia"
+    ],
+    "correctIndex": 2,
+    "funFact": "Motown’s name is a contraction of \"Motor Town,\" reflecting Detroit’s automotive industry—and Gordy even modeled his hit-making studio workflow on an assembly line.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-87",
+    "category": "music",
+    "prompt": "Which 1974 song launched ABBA to international fame when it won the Eurovision Song Contest in Brighton, England?",
+    "options": [
+      "Dancing Queen",
+      "Mamma Mia",
+      "SOS",
+      "Waterloo"
+    ],
+    "correctIndex": 3,
+    "funFact": "Conductor Sven-Olof Walldoff walked onstage dressed in a full Napoleon costume to lead the orchestra for ABBA’s performance.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-88",
+    "category": "music",
+    "prompt": "Which American rapper made history in 2018 when his album \"DAMN.\" became the first non-classical, non-jazz work to win the Pulitzer Prize for Music?",
+    "options": [
+      "Tyler, the Creator",
+      "Jay-Z",
+      "Kendrick Lamar",
+      "J. Cole"
+    ],
+    "correctIndex": 2,
+    "funFact": "The Pulitzer board praised DAMN. as \"a virtuosic song collection unified by its vernacular authenticity and rhythmic dynamism.\"",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-89",
+    "category": "music",
+    "prompt": "Which Belgian instrument maker invented the saxophone in the 1840s to bridge the tonal gap between brass and woodwinds?",
+    "options": [
+      "Theobald Boehm",
+      "Adolphe Sax",
+      "Antonio Stradivari",
+      "Bartolomeo Cristofori"
+    ],
+    "correctIndex": 1,
+    "funFact": "Even though its body is made of brass, the saxophone is classified as a woodwind because it produces sound using a single cane reed.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-90",
+    "category": "music",
+    "prompt": "Which massive 1985 dual-venue benefit concert organized by Bob Geldof and Midge Ure raised funds for Ethiopian famine relief?",
+    "options": [
+      "The Concert for Bangladesh",
+      "Farm Aid",
+      "We Are the World Live",
+      "Live Aid"
+    ],
+    "correctIndex": 3,
+    "funFact": "Staged simultaneously at London’s Wembley Stadium and Philadelphia’s JFK Stadium, Live Aid reached an estimated 1.9 billion TV viewers worldwide.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-91",
+    "category": "music",
+    "prompt": "Which pioneering hip-hop DJ threw a 1973 back-to-school party at 1520 Sedgwick Avenue in the Bronx that is widely hailed as the birth of hip-hop?",
+    "options": [
+      "Grandmaster Flash",
+      "Jam Master Jay",
+      "DJ Kool Herc",
+      "Afrika Bambaataa"
+    ],
+    "correctIndex": 2,
+    "funFact": "Using two turntables with identical funk records, Herc isolated and extended the rhythmic drum \"breaks\" so dancers—whom he called break-boys—could shine.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-92",
+    "category": "music",
+    "prompt": "What eerie early electronic instrument invented in 1920 is played entirely without physical contact by moving hands near two metal antennas?",
+    "options": [
+      "Moog synthesizer",
+      "Mellotron",
+      "Ondes Martenot",
+      "Theremin"
+    ],
+    "correctIndex": 3,
+    "funFact": "Russian physicist Léon Theremin originally stumbled upon the technology while researching proximity sensors for the Soviet government.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-93",
+    "category": "music",
+    "prompt": "Which Birmingham rock band—featuring Ozzy Osbourne and guitarist Tony Iommi—is widely credited with inventing heavy metal in 1970?",
+    "options": [
+      "Iron Maiden",
+      "Deep Purple",
+      "Black Sabbath",
+      "Judas Priest"
+    ],
+    "correctIndex": 2,
+    "funFact": "After losing two fingertips in a factory accident, Tony Iommi tuned his guitar strings down to make them easier to bend, unintentionally forging metal’s dark, heavy sound.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-94",
+    "category": "music",
+    "prompt": "Which 1997 Radiohead album—famous for \"Paranoid Android\" and \"Karma Police\"—is routinely ranked among the greatest rock records of the 1990s?",
+    "options": [
+      "Kid A",
+      "The Bends",
+      "OK Computer",
+      "In Rainbows"
+    ],
+    "correctIndex": 2,
+    "funFact": "Much of OK Computer was recorded inside St Catherine’s Court, a historic 15th-century manor house near Bath owned by actress Jane Seymour.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-95",
+    "category": "music",
+    "prompt": "Which famous pop-art designer created the peelable banana cover artwork for \"The Velvet Underground & Nico\" in 1967?",
+    "options": [
+      "Keith Haring",
+      "Peter Blake",
+      "Andy Warhol",
+      "Roy Lichtenstein"
+    ],
+    "correctIndex": 2,
+    "funFact": "Early vinyl pressings featured an actual banana sticker labeled \"Peel slowly and see,\" revealing a pink fruit underneath.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-96",
+    "category": "music",
+    "prompt": "Which American rock-and-roll pioneer’s signature \"duckwalk\" and guitar riff on \"Johnny B. Goode\" shaped generations of guitarists?",
+    "options": [
+      "Chuck Berry",
+      "Buddy Holly",
+      "Little Richard",
+      "Bo Diddley"
+    ],
+    "correctIndex": 0,
+    "funFact": "In 1977, NASA included Chuck Berry’s \"Johnny B. Goode\" on the Voyager Golden Record as rock music’s ambassador to interstellar space.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-97",
+    "category": "music",
+    "prompt": "In 1965, at which iconic American music festival did Bob Dylan provoke boos from folk purists by plugging in an electric guitar?",
+    "options": [
+      "Woodstock",
+      "Newport Folk Festival",
+      "Isle of Wight Festival",
+      "Monterey Pop Festival"
+    ],
+    "correctIndex": 1,
+    "funFact": "Backed by members of the Paul Butterfield Blues Band, Dylan played a brief three-song electric set including \"Maggie’s Farm\" and \"Like a Rolling Stone.\"",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-98",
+    "category": "music",
+    "prompt": "Which 1959 Dave Brubeck Quartet jazz standard—composed by saxophonist Paul Desmond—is famously written in unusual 5/4 time?",
+    "options": [
+      "My Favorite Things",
+      "So What",
+      "Take Five",
+      "Round Midnight"
+    ],
+    "correctIndex": 2,
+    "funFact": "\"Take Five\" became the first jazz single in history to sell over a million copies.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-99",
+    "category": "music",
+    "prompt": "Which legendary Memphis record label founded by Sam Phillips discovered Elvis Presley, Johnny Cash, Jerry Lee Lewis, and Carl Perkins?",
+    "options": [
+      "Sun Records",
+      "Chess Records",
+      "Stax Records",
+      "Atlantic Records"
+    ],
+    "correctIndex": 0,
+    "funFact": "A famous impromptu 1956 jam session uniting those four stars at Sun Studio became known as the \"Million Dollar Quartet.\"",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-100",
+    "category": "music",
+    "prompt": "Which 1966 Beach Boys studio masterpiece—orchestrated by Brian Wilson—featured bicycle bells, barking dogs, and \"God Only Knows\"?",
+    "options": [
+      "Endless Summer",
+      "Smile",
+      "Pet Sounds",
+      "Surfin’ U.S.A."
+    ],
+    "correctIndex": 2,
+    "funFact": "Paul McCartney has repeatedly named \"God Only Knows\" his favorite song of all time and credited Pet Sounds with inspiring Sgt. Pepper’s.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-101",
+    "category": "music",
+    "prompt": "Which Italian city was home to master luthier Antonio Stradivari, whose 17th- and 18th-century violins remain priceless?",
+    "options": [
+      "Venice",
+      "Cremona",
+      "Florence",
+      "Bologna"
+    ],
+    "correctIndex": 1,
+    "funFact": "Roughly 650 Stradivarius stringed instruments survive today, with the finest specimens fetching upwards of $15 million at auction.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-102",
+    "category": "music",
+    "prompt": "In what U.S. city is the Rock & Roll Hall of Fame and Museum located?",
+    "options": [
+      "Cleveland",
+      "Nashville",
+      "Detroit",
+      "Memphis"
+    ],
+    "correctIndex": 0,
+    "funFact": "Cleveland won the bid partly because local DJ Alan Freed popularized the phrase \"rock and roll\" on WJW radio there in the early 1950s.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-103",
+    "category": "music",
+    "prompt": "Which 1998 album by Lauryn Hill became the first hip-hop album ever to win the Grammy Award for Album of the Year?",
+    "options": [
+      "The Miseducation of Lauryn Hill",
+      "Speakerboxxx/The Love Below",
+      "Illmatic",
+      "The Score"
+    ],
+    "correctIndex": 0,
+    "funFact": "She swept five Grammys in a single night in 1999, setting a record for female artists at the time.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-104",
+    "category": "music",
+    "prompt": "Which 1986 collaboration between Run-DMC and Aerosmith helped smash down the wall between hip-hop and mainstream rock radio?",
+    "options": [
+      "Fight for Your Right",
+      "Walk This Way",
+      "Bring the Noise",
+      "Rock Box"
+    ],
+    "correctIndex": 1,
+    "funFact": "Producer Rick Rubin sparked the idea after noticing Run-DMC constantly rapping over the opening drum break of Aerosmith’s 1975 original.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-105",
+    "category": "music",
+    "prompt": "Which classic Southern rock band named itself as a playful jab at their strict high school gym teacher, Leonard Skinner?",
+    "options": [
+      "Lynyrd Skynyrd",
+      "The Allman Brothers Band",
+      "ZZ Top",
+      "Creedence Clearwater Revival"
+    ],
+    "correctIndex": 0,
+    "funFact": "Skinner had famously sent band members to the principal’s office for violating the school dress code with their long hair—though he later befriended them.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-106",
+    "category": "music",
+    "prompt": "Which British punk band released the sprawling 1979 double album \"London Calling\", whose cover shows Paul Simonon smashing his bass guitar?",
+    "options": [
+      "Buzzcocks",
+      "The Clash",
+      "The Jam",
+      "Sex Pistols"
+    ],
+    "correctIndex": 1,
+    "funFact": "The album’s pink-and-green lettering deliberately homages the cover design of Elvis Presley’s 1956 self-titled debut.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-107",
+    "category": "music",
+    "prompt": "In music theory, what standard concert pitch frequency is the note A above middle C (A4) tuned to internationally?",
+    "options": [
+      "440 Hz",
+      "432 Hz",
+      "512 Hz",
+      "480 Hz"
+    ],
+    "correctIndex": 0,
+    "funFact": "The International Organization for Standardization officially adopted A = 440 Hz in 1955 to unify orchestra tuning across countries.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-108",
+    "category": "music",
+    "prompt": "Which English rock band derived its name from the first names of two obscure Carolina bluesmen, Pink Anderson and Floyd Council?",
+    "options": [
+      "Steely Dan",
+      "Fleetwood Mac",
+      "Dire Straits",
+      "Pink Floyd"
+    ],
+    "correctIndex": 3,
+    "funFact": "Co-founder Syd Barrett spotted both musicians’ names in the liner notes of a 1962 Blind Boy Fuller blues record.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-109",
+    "category": "music",
+    "prompt": "Which French composer’s hypnotic 1928 orchestral showpiece \"Boléro\" repeats a single snare-drum rhythm and melody in one giant crescendo?",
+    "options": [
+      "Hector Berlioz",
+      "Maurice Ravel",
+      "Erik Satie",
+      "Claude Debussy"
+    ],
+    "correctIndex": 1,
+    "funFact": "Ravel dryly called the piece \"an orchestral tissue without music,\" yet it became his most famous work worldwide.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-110",
+    "category": "music",
+    "prompt": "Which landmark 1971 Marvin Gaye album broke away from Motown’s polished love songs to confront war, poverty, and environmental crisis?",
+    "options": [
+      "Super Fly",
+      "Innervisions",
+      "What’s Going On",
+      "Let’s Get It On"
+    ],
+    "correctIndex": 2,
+    "funFact": "Motown founder Berry Gordy initially resisted releasing the title track, calling it \"the worst thing I ever heard,\" before its massive sales proved him wrong.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-111",
+    "category": "music",
+    "prompt": "Which two countries are tied for the most all-time Eurovision Song Contest victories, with seven wins apiece?",
+    "options": [
+      "Germany and Netherlands",
+      "Ireland and Sweden",
+      "Italy and Norway",
+      "United Kingdom and France"
+    ],
+    "correctIndex": 1,
+    "funFact": "Sweden matched Ireland’s long-standing record of seven trophies when Loreen won her second Eurovision title in 2023 with \"Tattoo.\"",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-112",
+    "category": "music",
+    "prompt": "Which New York hip-hop collective from Staten Island—nicknamed \"Shaolin\"—released the raw 1993 classic \"Enter the Wu-Tang (36 Chambers)\"?",
+    "options": [
+      "Mobb Deep",
+      "Wu-Tang Clan",
+      "A Tribe Called Quest",
+      "Public Enemy"
+    ],
+    "correctIndex": 1,
+    "funFact": "Mastermind RZA structured the nine-member group’s record deal so every member remained free to sign solo contracts with rival labels.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-113",
+    "category": "music",
+    "prompt": "Which 1998 Cher dance hit became famous for its robotic vocal effect, sparking widespread mainstream use of Auto-Tune?",
+    "options": [
+      "Believe",
+      "Gimme! Gimme! Gimme!",
+      "Strong Enough",
+      "If I Could Turn Back Time"
+    ],
+    "correctIndex": 0,
+    "funFact": "Producers Mark Taylor and Brian Rawling initially pretended the effect came from a vintage vocoder to keep their Auto-Tune trick a studio secret.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-114",
+    "category": "music",
+    "prompt": "What is the name of the iconic British open-air music festival held on Worthy Farm in Somerset, known for its Pyramid Stage?",
+    "options": [
+      "Isle of Wight Festival",
+      "Reading Festival",
+      "Download Festival",
+      "Glastonbury Festival"
+    ],
+    "correctIndex": 3,
+    "funFact": "At the very first festival in 1970, tickets cost just £1 and included free milk fresh from farmer Michael Eavis’s dairy cows.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-115",
+    "category": "music",
+    "prompt": "Which iconic English composer wrote the orchestral suite \"The Planets\", inspiring decades of sci-fi film scores including \"Star Wars\"?",
+    "options": [
+      "Edward Elgar",
+      "Ralph Vaughan Williams",
+      "Gustav Holst",
+      "Benjamin Britten"
+    ],
+    "correctIndex": 2,
+    "funFact": "Holst intentionally left out Earth and composed the suite around the astrological character of each planet—before Pluto had even been discovered.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-116",
+    "category": "music",
+    "prompt": "Which 1979 single by The Sugarhill Gang became the first hip-hop track to crack the Billboard Top 40?",
+    "options": [
+      "Planet Rock",
+      "The Message",
+      "Rapper’s Delight",
+      "Walk This Way"
+    ],
+    "correctIndex": 2,
+    "funFact": "Built over the infectious bassline of Chic’s disco hit \"Good Times,\" the full 12-inch version runs nearly 15 minutes long.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-117",
+    "category": "music",
+    "prompt": "Which legendary jazz singer—known as the \"First Lady of Song\"—was celebrated for her crystal-clear diction and dazzling improvised scat singing?",
+    "options": [
+      "Billie Holiday",
+      "Nina Simone",
+      "Ella Fitzgerald",
+      "Sarah Vaughan"
+    ],
+    "correctIndex": 2,
+    "funFact": "Fitzgerald won 13 Grammy Awards and became the first African American woman ever to win a Grammy at the inaugural 1959 ceremony.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-118",
+    "category": "music",
+    "prompt": "Which Seattle independent record label founded by Bruce Pavitt and Jonathan Poneman launched Nirvana, Soundgarden, and Mudhoney?",
+    "options": [
+      "Matador Records",
+      "Sub Pop",
+      "SST Records",
+      "4AD"
+    ],
+    "correctIndex": 1,
+    "funFact": "Sub Pop famously sold a monthly \"Singles Club\" subscription by mail that introduced indie fans around the world to the Pacific Northwest grunge sound.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-119",
+    "category": "music",
+    "prompt": "Which 1957 Broadway musical—retelling \"Romeo and Juliet\" on Manhattan’s streets—featured music by Leonard Bernstein and lyrics by Stephen Sondheim?",
+    "options": [
+      "West Side Story",
+      "Guys and Dolls",
+      "My Fair Lady",
+      "Fiddler on the Roof"
+    ],
+    "correctIndex": 0,
+    "funFact": "West Side Story was a 27-year-old Stephen Sondheim’s very first Broadway lyricist credit.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-120",
+    "category": "music",
+    "prompt": "In musical notation, what curved symbol with a dot underneath tells a performer to hold a note or rest longer than its normal duration?",
+    "options": [
+      "Slur",
+      "Caesura",
+      "Fermata",
+      "Staccato"
+    ],
+    "correctIndex": 2,
+    "funFact": "Often nicknamed a \"bird’s eye,\" a fermata leaves the exact length of the pause up to the soloist or conductor.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-121",
+    "category": "music",
+    "prompt": "Which German electronic quartet from Düsseldorf pioneered synth-pop and techno in the 1970s with albums like \"Autobahn\" and \"Trans-Europe Express\"?",
+    "options": [
+      "Kraftwerk",
+      "Tangerine Dream",
+      "New Order",
+      "Depeche Mode"
+    ],
+    "correctIndex": 0,
+    "funFact": "Afrika Bambaataa’s 1982 electro-hip-hop landmark \"Planet Rock\" directly interpolated Kraftwerk’s melody from \"Trans-Europe Express.\"",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-122",
+    "category": "music",
+    "prompt": "Which iconic soul singer died in a 1967 plane crash just three days after recording his timeless #1 hit \"(Sittin’ on) The Dock of the Bay\"?",
+    "options": [
+      "Sam Cooke",
+      "Donny Hathaway",
+      "Marvin Gaye",
+      "Otis Redding"
+    ],
+    "correctIndex": 3,
+    "funFact": "The famous whistled outro was originally just a placeholder because Redding hadn’t finished writing the final verse before the studio session ended.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-123",
+    "category": "music",
+    "prompt": "Which 1986 Paul Simon album blended American folk-pop with South African mbaqanga rhythms and featured choral group Ladysmith Black Mambazo?",
+    "options": [
+      "Still Crazy After All These Years",
+      "Bridge over Troubled Water",
+      "The Rhythm of the Saints",
+      "Graceland"
+    ],
+    "correctIndex": 3,
+    "funFact": "Graceland won Album of the Year at the 1987 Grammys and introduced millions of Western listeners to South African musicians.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-124",
+    "category": "music",
+    "prompt": "Which legendary bluesman of the 1930s is at the center of folklore claiming he sold his soul to the devil at a Mississippi crossroads for guitar mastery?",
+    "options": [
+      "Son House",
+      "Lead Belly",
+      "Robert Johnson",
+      "Howlin’ Wolf"
+    ],
+    "correctIndex": 2,
+    "funFact": "Johnson recorded only 29 songs in two Texas hotel-room sessions before his death at age 27, yet influenced everyone from Muddy Waters to Eric Clapton.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-125",
+    "category": "music",
+    "prompt": "Which iconic 1971 Carole King album—featuring \"It’s Too Late\" and \"You’ve Got a Friend\"—swept all four major Grammy Awards?",
+    "options": [
+      "Blue",
+      "Harvest",
+      "Tapestry",
+      "Rumours"
+    ],
+    "correctIndex": 2,
+    "funFact": "King had already spent a decade writing hit songs for other artists in New York’s Brill Building before stepping behind the microphone herself.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-126",
+    "category": "music",
+    "prompt": "Which British heavy metal band is famous for its skeletal zombie mascot \"Eddie\", who appears on nearly every album cover?",
+    "options": [
+      "Judas Priest",
+      "Iron Maiden",
+      "Megadeth",
+      "Motörhead"
+    ],
+    "correctIndex": 1,
+    "funFact": "Lead singer Bruce Dickinson is also a licensed commercial airline pilot who has personally flown the band’s Boeing 747 tour jet, \"Ed Force One.\"",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-127",
+    "category": "music",
+    "prompt": "In an orchestra, which pitched percussion instruments—also known as kettledrums—can be tuned to specific notes using foot pedals?",
+    "options": [
+      "Congas",
+      "Tubular bells",
+      "Snare drums",
+      "Timpani"
+    ],
+    "correctIndex": 3,
+    "funFact": "A skilled timpanist often tunes drums quietly with their ear close to the drumhead while the rest of the orchestra is still playing.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-128",
+    "category": "music",
+    "prompt": "Which 1996 Broadway rock musical by Jonathan Larson asks \"How do you measure a year in the life?\" in its anthem \"Seasons of Love\"?",
+    "options": [
+      "Spring Awakening",
+      "Rent",
+      "Tick, Tick... Boom!",
+      "Next to Normal"
+    ],
+    "correctIndex": 1,
+    "funFact": "Tragically, Jonathan Larson died suddenly from an aortic dissection the very morning of Rent’s first Off-Broadway preview.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-129",
+    "category": "music",
+    "prompt": "Which Canadian singer-songwriter’s deeply personal 1971 folk album \"Blue\"—featuring \"A Case of You\" and \"River\"—is hailed as a songwriting pinnacle?",
+    "options": [
+      "Joni Mitchell",
+      "Neil Young",
+      "Gordon Lightfoot",
+      "Leonard Cohen"
+    ],
+    "correctIndex": 0,
+    "funFact": "Mitchell wrote much of Blue using unconventional open guitar tunings and the Appalachian dulcimer.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-130",
+    "category": "music",
+    "prompt": "Which legendary trumpeter, arranger, and record producer helmed Michael Jackson’s landmark trio of albums \"Off the Wall\", \"Thriller\", and \"Bad\"?",
+    "options": [
+      "Rick Rubin",
+      "George Martin",
+      "Quincy Jones",
+      "Phil Spector"
+    ],
+    "correctIndex": 2,
+    "funFact": "Over a remarkable seven-decade career spanning jazz, film scoring, and pop, Quincy Jones won 28 Grammy Awards.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-131",
+    "category": "music",
+    "prompt": "Which traditional wind instrument developed by Indigenous Australians produces a continuous deep drone using circular breathing?",
+    "options": [
+      "Alphorn",
+      "Didgeridoo",
+      "Shofar",
+      "Vuvuzela"
+    ],
+    "correctIndex": 1,
+    "funFact": "Traditionally crafted from eucalyptus trunks hollowed out by termites, the instrument has been played in northern Australia for well over a thousand years.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-132",
+    "category": "music",
+    "prompt": "Which iconic Beatles producer—often called the \"Fifth Beatle\"—arranged strings for \"Yesterday\" and \"Eleanor Rigby\"?",
+    "options": [
+      "Brian Epstein",
+      "Phil Spector",
+      "Geoff Emerick",
+      "George Martin"
+    ],
+    "correctIndex": 3,
+    "funFact": "Before signing The Beatles in 1962, Martin was best known at Parlophone Records for producing British comedy albums by Peter Sellers and Spike Milligan.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-133",
+    "category": "music",
+    "prompt": "Which 1994 debut album by Queens rapper Nas—recorded when he was just 20 years old—is widely regarded as a hip-hop masterwork?",
+    "options": [
+      "The Infamous",
+      "Illmatic",
+      "Ready to Die",
+      "Reasonable Doubt"
+    ],
+    "correctIndex": 1,
+    "funFact": "Illmatic broke convention by uniting an all-star roster of East Coast producers—including DJ Premier, Large Professor, Pete Rock, and Q-Tip—on one 10-track LP.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-134",
+    "category": "music",
+    "prompt": "Which pop star won the 1988 Eurovision Song Contest representing Switzerland—despite being born in Quebec—with the French ballad \"Ne partez pas sans moi\"?",
+    "options": [
+      "Celine Dion",
+      "Lara Fabian",
+      "Shania Twain",
+      "Patricia Kaas"
+    ],
+    "correctIndex": 0,
+    "funFact": "She edged out the United Kingdom’s Scott Fitzgerald by a single point in one of the tightest finishes in Eurovision history.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-135",
+    "category": "music",
+    "prompt": "Which American hip-hop label was co-founded in 1984 in a New York University dorm room by Rick Rubin and Russell Simmons?",
+    "options": [
+      "Ruthless Records",
+      "Bad Boy Records",
+      "Priority Records",
+      "Def Jam Recordings"
+    ],
+    "correctIndex": 3,
+    "funFact": "Its early roster helped launch LL Cool J, Beastie Boys, Public Enemy, and Slick Rick.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-136",
+    "category": "music",
+    "prompt": "Which 19th-century Polish virtuoso wrote almost exclusively for the solo piano, creating famous nocturnes, preludes, and polonaises?",
+    "options": [
+      "Frédéric Chopin",
+      "Robert Schumann",
+      "Felix Mendelssohn",
+      "Franz Liszt"
+    ],
+    "correctIndex": 0,
+    "funFact": "Although buried in Paris, Chopin’s heart was removed at his dying request, sealed in a jar of cognac, and smuggled back to Warsaw.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-137",
+    "category": "music",
+    "prompt": "Which iconic 2006 Amy Winehouse album—produced largely by Mark Ronson and Salaam Remi—won five Grammys and featured \"Rehab\"?",
+    "options": [
+      "21",
+      "Lioness",
+      "Back to Black",
+      "Frank"
+    ],
+    "correctIndex": 2,
+    "funFact": "Winehouse recorded much of the album’s retro soul backing tracks with Brooklyn’s Dap-Kings, the house band of Sharon Jones.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-138",
+    "category": "music",
+    "prompt": "Which iconic 1979 Pink Floyd rock opera opens with the schoolchildren’s chorus chanting \"We don’t need no education\" on \"Another Brick in the Wall, Part 2\"?",
+    "options": [
+      "The Wall",
+      "Meddle",
+      "Animals",
+      "Wish You Were Here"
+    ],
+    "correctIndex": 0,
+    "funFact": "Students from Islington Green School near the London studio recorded the vocals in just 40 minutes without their headmaster initially knowing.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-139",
+    "category": "music",
+    "prompt": "Which Atlanta hip-hop duo—comprising André 3000 and Big Boi—scored a massive #1 hit with \"Hey Ya!\" and won Album of the Year in 2004?",
+    "options": [
+      "Goodie Mob",
+      "Migos",
+      "Run the Jewels",
+      "OutKast"
+    ],
+    "correctIndex": 3,
+    "funFact": "Their winning double album Speakerboxxx/The Love Below was essentially two separate solo albums packaged together.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-140",
+    "category": "music",
+    "prompt": "Which Welsh vocal powerhouse is the only singer to have performed three official James Bond movie theme songs, starting with 1964’s \"Goldfinger\"?",
+    "options": [
+      "Tina Turner",
+      "Adele",
+      "Gladys Knight",
+      "Shirley Bassey"
+    ],
+    "correctIndex": 3,
+    "funFact": "After \"Goldfinger,\" Bassey returned to belt out the title songs for \"Diamonds Are Forever\" (1971) and \"Moonraker\" (1979).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-141",
+    "category": "music",
+    "prompt": "In musical terminology, what Italian tempo marking instructs performers to play briskly, cheerfully, and fast?",
+    "options": [
+      "Andante",
+      "Largo",
+      "Allegro",
+      "Adagio"
+    ],
+    "correctIndex": 2,
+    "funFact": "Literally translating to \"cheerful\" or \"lively,\" allegro typically corresponds to roughly 120–156 beats per minute.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-142",
+    "category": "music",
+    "prompt": "Which Chicago record label founded by brothers Leonard and Phil Chess shaped electric blues and early rock with Muddy Waters, Howlin’ Wolf, and Etta James?",
+    "options": [
+      "Vee-Jay Records",
+      "Specialty Records",
+      "Chess Records",
+      "Motown Records"
+    ],
+    "correctIndex": 2,
+    "funFact": "The Rolling Stones were such devoted fans of the label that they recorded an instrumental tribute titled \"2120 South Michigan Avenue\" after its studio address.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-143",
+    "category": "music",
+    "prompt": "Which Baroque composer wrote the \"Messiah\" oratorio, whose soaring \"Hallelujah\" chorus traditionally prompts audiences to stand?",
+    "options": [
+      "Johann Sebastian Bach",
+      "Domenico Scarlatti",
+      "Henry Purcell",
+      "George Frideric Handel"
+    ],
+    "correctIndex": 3,
+    "funFact": "Legend says the standing tradition began when King George II rose to his feet during a 1743 London performance, obliging everyone else to stand too.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-144",
+    "category": "music",
+    "prompt": "Which Manchester Britpop band dominated the 1990s with their blockbuster album \"(What’s the Story) Morning Glory?\", featuring \"Wonderwall\" and \"Champagne Supernova\"?",
+    "options": [
+      "Suede",
+      "Pulp",
+      "Blur",
+      "Oasis"
+    ],
+    "correctIndex": 3,
+    "funFact": "Led by famously feuding brothers Noel and Liam Gallagher, the album became one of the best-selling records in UK chart history.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-145",
+    "category": "music",
+    "prompt": "Which 1939 protest ballad hauntingly recorded by Billie Holiday confronted the horror of racial lynchings in the American South?",
+    "options": [
+      "Mississippi Goddam",
+      "Strange Fruit",
+      "A Change Is Gonna Come",
+      "God Bless the Child"
+    ],
+    "correctIndex": 1,
+    "funFact": "Bronx high school teacher Abel Meeropol originally wrote \"Strange Fruit\" as a poem before setting it to music.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-146",
+    "category": "music",
+    "prompt": "How does a harpsichord produce sound differently from a modern acoustic piano?",
+    "options": [
+      "It uses compressed air pushed through wooden pipes",
+      "Its strings are bowed by a rosin-coated wheel",
+      "It amplifies steel reeds with brass bells",
+      "Its strings are plucked by quills instead of struck by hammers"
+    ],
+    "correctIndex": 3,
+    "funFact": "Because plucking always produces roughly the same volume regardless of finger force, harpsichords cannot easily crescendo like pianos.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-147",
+    "category": "music",
+    "prompt": "Which Broadway musical—featuring dazzling animal puppetry designed by Julie Taymor—is the highest-grossing Broadway production of all time?",
+    "options": [
+      "The Phantom of the Opera",
+      "Wicked",
+      "Hamilton",
+      "The Lion King"
+    ],
+    "correctIndex": 3,
+    "funFact": "Since opening in 1997, The Lion King has grossed well over $2 billion on Broadway alone.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-148",
+    "category": "music",
+    "prompt": "Which pioneering British rock band’s 1967 album \"Sgt. Pepper’s Lonely Hearts Club Band\" featured a collage cover designed by Pop artists Peter Blake and Jann Haworth?",
+    "options": [
+      "The Beatles",
+      "The Rolling Stones",
+      "The Beach Boys",
+      "The Kinks"
+    ],
+    "correctIndex": 0,
+    "funFact": "The life-sized cardboard cutouts behind the band include Albert Einstein, Marilyn Monroe, Edgar Allan Poe, and Bob Dylan.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mus-149",
+    "category": "music",
+    "prompt": "Which avant-garde 1913 ballet score by Igor Stravinsky sparked an infamous uproar at its Paris premiere due to its jagged rhythms and dissonant chords?",
+    "options": [
+      "The Firebird",
+      "The Rite of Spring",
+      "Petrushka",
+      "Boléro"
+    ],
+    "correctIndex": 1,
+    "funFact": "Conductor Pierre Monteux kept the orchestra playing straight through whistling, shouting, and scuffles in the Théâtre des Champs-Élysées.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-150",
+    "category": "music",
+    "prompt": "In music theory, what six-semitone interval spanning three whole tones was nicknamed \"diabolus in musica\" (the devil in music)?",
+    "options": [
+      "Perfect fifth",
+      "Tritone",
+      "Minor second",
+      "Major seventh"
+    ],
+    "correctIndex": 1,
+    "funFact": "Its restless tension made medieval theorists wary of it, yet modern jazz, blues, and heavy metal—like Black Sabbath’s title track—thrive on its dark sound.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-151",
+    "category": "music",
+    "prompt": "What is the name of the chronological catalog—denoted by the letter \"K.\"—used to number Wolfgang Amadeus Mozart’s works?",
+    "options": [
+      "BWV catalog",
+      "Köchel catalog",
+      "Deutsch catalog",
+      "Opus catalog"
+    ],
+    "correctIndex": 1,
+    "funFact": "Austrian botanist and musicologist Ludwig von Köchel first published the monumental listing in 1862, starting with K. 1 for a minuet Mozart wrote at age five.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-152",
+    "category": "music",
+    "prompt": "In which Swiss city was the very first Eurovision Song Contest held on May 24, 1956?",
+    "options": [
+      "Montreux",
+      "Zurich",
+      "Geneva",
+      "Lugano"
+    ],
+    "correctIndex": 3,
+    "funFact": "Only seven nations competed in that inaugural broadcast, and Switzerland’s Lys Assia won with \"Refrain.\"",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-153",
+    "category": "music",
+    "prompt": "Which orchestral string instrument reads music primarily in the alto clef, where middle C sits on the center line of the staff?",
+    "options": [
+      "Harp",
+      "Viola",
+      "Violin",
+      "Cello"
+    ],
+    "correctIndex": 1,
+    "funFact": "Using the alto clef keeps most of the viola’s middle-register notes neatly inside the five staff lines without awkward ledger lines.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-154",
+    "category": "music",
+    "prompt": "Which pioneering jazz saxophonist nicknamed \"Bird\" teamed with Dizzy Gillespie in the 1940s to revolutionize jazz with the lightning-fast bebop style?",
+    "options": [
+      "Charlie Parker",
+      "Lester Young",
+      "Sonny Rollins",
+      "Coleman Hawkins"
+    ],
+    "correctIndex": 0,
+    "funFact": "Parker’s landmark 1945 recording \"Ko-Ko\" set a blisteringly fast harmonic standard that reshaped jazz improvisation forever.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-155",
+    "category": "music",
+    "prompt": "Which 18th-century Italian instrument maker in Florence is credited with inventing the pianoforte—the ancestor of the modern piano—around the year 1700?",
+    "options": [
+      "Bartolomeo Cristofori",
+      "Antonio Stradivari",
+      "Giuseppe Guarneri",
+      "Andrea Amati"
+    ],
+    "correctIndex": 0,
+    "funFact": "Employed by the Medici court, Cristofori devised an ingenious hammer-escapement mechanism that let hammers bounce clear of strings immediately after striking.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-156",
+    "category": "music",
+    "prompt": "Which 1965 John Coltrane four-part spiritual jazz suite—anchored by the chanted mantra of its title—is hailed as one of the greatest jazz albums ever recorded?",
+    "options": [
+      "A Love Supreme",
+      "Blue Train",
+      "Giant Steps",
+      "My Favorite Things"
+    ],
+    "correctIndex": 0,
+    "funFact": "Coltrane recorded the entire 33-minute masterpiece in a single evening session at Rudy Van Gelder’s New Jersey studio.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-157",
+    "category": "music",
+    "prompt": "Which celebrated jazz record label—founded in New York in 1939 by German immigrants Alfred Lion and Francis Wolff—is famed for Reid Miles’s modernist sleeve typography?",
+    "options": [
+      "Blue Note Records",
+      "Verve Records",
+      "Prestige Records",
+      "Impulse! Records"
+    ],
+    "correctIndex": 0,
+    "funFact": "Blue Note paid musicians for paid rehearsal days prior to recording, giving albums by Art Blakey, Herbie Hancock, and Horace Silver unmatched polish.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-158",
+    "category": "music",
+    "prompt": "In which year were the very first Grammy Awards held, honoring recordings from 1958 including Domenico Modugno’s \"Volare\"?",
+    "options": [
+      "1962",
+      "1959",
+      "1965",
+      "1954"
+    ],
+    "correctIndex": 1,
+    "funFact": "Originally proposed as the \"Eddie\" in honor of Thomas Edison, the trophy was named the Grammy after the gramophone.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-159",
+    "category": "music",
+    "prompt": "Which German Baroque composer wrote \"The Well-Tempered Clavier\"—two complete books of preludes and fugues in all 24 major and minor keys?",
+    "options": [
+      "Johann Pachelbel",
+      "Dietrich Buxtehude",
+      "Johann Sebastian Bach",
+      "Georg Philipp Telemann"
+    ],
+    "correctIndex": 2,
+    "funFact": "Bach composed the collection partly to demonstrate the versatility of newer keyboard tuning systems that let musicians play cleanly in every key.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-160",
+    "category": "music",
+    "prompt": "Which 12th-century German Benedictine abbess is the earliest named Western composer whose musical biography and dozens of liturgical chants survive intact?",
+    "options": [
+      "Hildegard of Bingen",
+      "Clara Schumann",
+      "Barbara Strozzi",
+      "Fanny Mendelssohn"
+    ],
+    "correctIndex": 0,
+    "funFact": "Her sweeping vocal melodies spanned unusually wide ranges compared to traditional Gregorian chant and were recorded alongside her visionary writings.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-161",
+    "category": "music",
+    "prompt": "Which classical work by Pyotr Ilyich Tchaikovsky famously incorporates live artillery cannons and church bells in its triumphant finale?",
+    "options": [
+      "Capriccio Italien",
+      "1812 Overture",
+      "Marche Slave",
+      "Romeo and Juliet"
+    ],
+    "correctIndex": 1,
+    "funFact": "Written to commemorate Russia’s defense against Napoleon’s invasion, the score literally specifies cannon fire as part of the percussion.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-162",
+    "category": "music",
+    "prompt": "Which pioneering 1969 concept album by The Who—centering on a \"deaf, dumb, and blind kid\" who excels at pinball—popularized the term \"rock opera\"?",
+    "options": [
+      "Quadrophenia",
+      "Tommy",
+      "The Wall",
+      "Who’s Next"
+    ],
+    "correctIndex": 1,
+    "funFact": "Pete Townshend drew spiritual inspiration for the storyline from the teachings of Indian mystic Meher Baba.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-163",
+    "category": "music",
+    "prompt": "What is the technical musical term for placing rhythmic emphasis on normally weak or off-beat pulses—a foundational element of jazz, funk, and ragtime?",
+    "options": [
+      "Modulation",
+      "Arpeggio",
+      "Syncopation",
+      "Polyphony"
+    ],
+    "correctIndex": 2,
+    "funFact": "Without syncopation, genres from New Orleans jazz to reggae and hip-hop would lose their irresistible forward bounce.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-164",
+    "category": "music",
+    "prompt": "Which 1970 jazz-rock fusion double album by Miles Davis shattered genre boundaries by blending electric keyboards, rock drums, and studio tape splicing?",
+    "options": [
+      "In a Silent Way",
+      "Bitches Brew",
+      "Heavy Weather",
+      "Head Hunters"
+    ],
+    "correctIndex": 1,
+    "funFact": "Producer Teo Macero edited hours of sprawling studio jams into hypnotic structures, creating a blueprint for studio-as-instrument jazz.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-165",
+    "category": "music",
+    "prompt": "Which renowned 19th-century concert pianist and composer—married to Robert Schumann—helped establish the modern tradition of performing solo piano recitals from memory?",
+    "options": [
+      "Fanny Mendelssohn",
+      "Clara Schumann",
+      "Cécile Chaminade",
+      "Amy Beach"
+    ],
+    "correctIndex": 1,
+    "funFact": "Over a 61-year performing career, Clara Schumann championed the works of both her husband and close family friend Johannes Brahms.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-166",
+    "category": "music",
+    "prompt": "What rare musical scale consisting of only five notes per octave forms the melodic backbone of countless folk traditions worldwide as well as rock guitar solos?",
+    "options": [
+      "Chromatic scale",
+      "Whole-tone scale",
+      "Phrygian mode",
+      "Pentatonic scale"
+    ],
+    "correctIndex": 3,
+    "funFact": "You can instantly play a major pentatonic scale simply by playing only the black keys on a piano.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-167",
+    "category": "music",
+    "prompt": "Which experimental 1952 composition by American avant-garde composer John Cage instructs the performer to sit silently without playing a single note for four minutes and thirty-three seconds?",
+    "options": [
+      "In C",
+      "4′33″",
+      "Ionisation",
+      "Music for 18 Musicians"
+    ],
+    "correctIndex": 1,
+    "funFact": "Cage designed the piece to make audiences hear ambient coughs, rustling programs, and outdoor wind as the real music.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-168",
+    "category": "music",
+    "prompt": "Which iconic Memphis soul label—nicknamed \"Soulsville U.S.A.\"—was home to Otis Redding, Booker T. & the M.G.’s, and Isaac Hayes?",
+    "options": [
+      "Hi Records",
+      "Stax Records",
+      "Motown Records",
+      "Muscle Shoals Sound"
+    ],
+    "correctIndex": 1,
+    "funFact": "Its racially integrated house band, Booker T. & the M.G.’s, backed dozens of gritty Southern soul classics inside a converted movie theater.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-169",
+    "category": "music",
+    "prompt": "Which Czech composer wrote his beloved Symphony No. 9, \"From the New World\", in 1893 while serving as director of the National Conservatory of Music in New York?",
+    "options": [
+      "Leoš Janáček",
+      "Bedřich Smetana",
+      "Antonín Dvořák",
+      "Gustav Mahler"
+    ],
+    "correctIndex": 2,
+    "funFact": "Astronaut Neil Armstrong carried a cassette recording of Dvořák’s New World Symphony aboard Apollo 11 to the Moon in 1969.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-170",
+    "category": "music",
+    "prompt": "Which jazz-rock duo—Walter Becker and Donald Fagen—took their band name from an outrageous mechanical object in William S. Burroughs’s novel \"Naked Lunch\"?",
+    "options": [
+      "Talking Heads",
+      "Steely Dan",
+      "King Crimson",
+      "Roxy Music"
+    ],
+    "correctIndex": 1,
+    "funFact": "Renowned as studio perfectionists, Steely Dan famously hired dozens of elite session guitarists just to nail a single solo on their 1977 masterpiece Aja.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-171",
+    "category": "music",
+    "prompt": "What is the name of the 1960s American girl-group producer whose dense, echoing \"Wall of Sound\" technique defined hits like The Ronettes’ \"Be My Baby\"?",
+    "options": [
+      "Phil Spector",
+      "Quincy Jones",
+      "Berry Gordy",
+      "Brian Wilson"
+    ],
+    "correctIndex": 0,
+    "funFact": "Spector packed multiple pianos, guitars, and percussionists into Gold Star Studios’ tiny room and ran the blend through a basement echo chamber.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-172",
+    "category": "music",
+    "prompt": "Which Russian composer wrote the symphonic fairy tale \"Peter and the Wolf\", pairing each character with a distinct orchestral instrument?",
+    "options": [
+      "Dmitri Shostakovich",
+      "Alexander Borodin",
+      "Modest Mussorgsky",
+      "Sergei Prokofiev"
+    ],
+    "correctIndex": 3,
+    "funFact": "In Prokofiev’s 1936 score, the bird is played by a flute, the duck by an oboe, the cat by a clarinet, and the wolf by three French horns.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-173",
+    "category": "music",
+    "prompt": "Which legendary 1971 concert film and live album recorded by Aretha Franklin inside New Temple Missionary Baptist Church in Los Angeles is the best-selling gospel album ever?",
+    "options": [
+      "Spirit in the Dark",
+      "Lady Soul",
+      "I Never Loved a Man the Way I Love You",
+      "Amazing Grace"
+    ],
+    "correctIndex": 3,
+    "funFact": "Mick Jagger and Charlie Watts of The Rolling Stones quietly slipped into the back pew of the church during the live recording.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-174",
+    "category": "music",
+    "prompt": "In opera, what Italian term refers to a virtuoso female singer with an exceptionally high, agile voice capable of rapid trills and ornaments—like the Queen of the Night?",
+    "options": [
+      "Contralto",
+      "Coloratura soprano",
+      "Mezzo-soprano",
+      "Spinto tenor"
+    ],
+    "correctIndex": 1,
+    "funFact": "Mozart wrote the Queen of the Night’s blistering aria in The Magic Flute specifically for his sister-in-law Josepha Hofer.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-175",
+    "category": "music",
+    "prompt": "Which 1973 album by Stevie Wonder—recorded largely on the revolutionary TONTO analog synthesizer—won Album of the Year and included \"Living for the City\"?",
+    "options": [
+      "Talking Book",
+      "Innervisions",
+      "Songs in the Key of Life",
+      "Fulfillingness’ First Finale"
+    ],
+    "correctIndex": 1,
+    "funFact": "Wonder became the first artist to win Album of the Year three times in four years for Innervisions, Fulfillingness’ First Finale, and Songs in the Key of Life.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-176",
+    "category": "music",
+    "prompt": "Which French Impressionist composer wrote the dreamy piano piece \"Clair de Lune\" as the third movement of his \"Suite bergamasque\"?",
+    "options": [
+      "Gabriel Fauré",
+      "Claude Debussy",
+      "Maurice Ravel",
+      "Camille Saint-Saëns"
+    ],
+    "correctIndex": 1,
+    "funFact": "Debussy took the title from a poem by French Symbolist Paul Verlaine meaning \"moonlight.\"",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-177",
+    "category": "music",
+    "prompt": "Which legendary drummer was replaced by Ringo Starr in The Beatles in August 1962, just weeks before the band recorded \"Love Me Do\"?",
+    "options": [
+      "Andy White",
+      "Pete Best",
+      "Stuart Sutcliffe",
+      "Jimmie Nicol"
+    ],
+    "correctIndex": 1,
+    "funFact": "Best had played with The Beatles throughout their grueling Hamburg club residencies before producer George Martin voiced doubts about his studio timing.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-178",
+    "category": "music",
+    "prompt": "Which 1977 punk-inspired studio album by David Bowie—recorded in West Berlin with Brian Eno—inaugurated his celebrated \"Berlin Trilogy\"?",
+    "options": [
+      "Scary Monsters",
+      "Lodger",
+      "Low",
+      "Station to Station"
+    ],
+    "correctIndex": 2,
+    "funFact": "Splitting side one into fragmented pop sketches and side two into stark ambient instrumentals, Low baffled Bowie’s record label before becoming a post-punk blueprint.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-179",
+    "category": "music",
+    "prompt": "Which giant four-opera cycle by Richard Wagner—comprising \"Das Rheingold\", \"Die Walküre\", \"Siegfried\", and \"Götterdämmerung\"—takes around 15 hours to perform in full?",
+    "options": [
+      "Der Ring des Nibelungen",
+      "Lohengrin",
+      "Tristan und Isolde",
+      "Parsifal"
+    ],
+    "correctIndex": 0,
+    "funFact": "Wagner had a custom opera house built in Bayreuth, Germany specifically with a sunken orchestra pit to stage the Ring Cycle.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-180",
+    "category": "music",
+    "prompt": "Which 1991 album by A Tribe Called Quest—featuring \"Check the Rhime\" and \"Scenario\"—fused jazz upright basslines with laid-back hip-hop storytelling?",
+    "options": [
+      "Midnight Marauders",
+      "Paul’s Boutique",
+      "People’s Instinctive Travels",
+      "The Low End Theory"
+    ],
+    "correctIndex": 3,
+    "funFact": "Jazz bass icon Ron Carter agreed to play acoustic upright bass on \"Verses from the Abstract\" only after Q-Tip promised the song wouldn’t contain profanity.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-181",
+    "category": "music",
+    "prompt": "What is the musical term for a rapid, continuous slide smoothly through every pitch between two notes—as heard in the opening clarinet wail of Gershwin’s \"Rhapsody in Blue\"?",
+    "options": [
+      "Vibrato",
+      "Tremolo",
+      "Glissando",
+      "Pizzicato"
+    ],
+    "correctIndex": 2,
+    "funFact": "Clarinetist Ross Gorman originally slid up the scale as a joke during rehearsal, and George Gershwin loved it so much he made it permanent.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-182",
+    "category": "music",
+    "prompt": "Which Austrian composer died at age 31 leaving behind his famous Symphony No. 8 in B minor, nicknamed the \"Unfinished Symphony\" because only two movements were completed?",
+    "options": [
+      "Anton Bruckner",
+      "Felix Mendelssohn",
+      "Franz Schubert",
+      "Gustav Mahler"
+    ],
+    "correctIndex": 2,
+    "funFact": "Schubert’s Unfinished Symphony sat forgotten in a friend’s drawer for over 40 years before finally receiving its Vienna premiere in 1865.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-183",
+    "category": "music",
+    "prompt": "Which pioneering British electronic music studio at the BBC—featuring composer Delia Derbyshire—realized Ron Grainer’s eerie 1963 \"Doctor Who\" theme using spliced tape loops?",
+    "options": [
+      "BBC Radiophonic Workshop",
+      "Decca Sound Works",
+      "Abbey Road Tape Lab",
+      "Maida Vale Unit"
+    ],
+    "correctIndex": 0,
+    "funFact": "Without a single modern synthesizer, Derbyshire built the Doctor Who theme note by note by recording plucked strings and sine-wave oscillators onto reel-to-reel tape.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-184",
+    "category": "music",
+    "prompt": "Which biting 1976 Afrobeat album by Nigerian bandleader Fela Kuti satirized military soldiers and triggered a notorious raid on his Kalakuta Republic compound?",
+    "options": [
+      "Gentleman",
+      "Water No Get Enemy",
+      "Zombie",
+      "Expensive Shit"
+    ],
+    "correctIndex": 2,
+    "funFact": "Alongside master drummer Tony Allen, Fela Kuti fused West African highlife, Yoruba percussion, jazz, and funk to pioneer Afrobeat.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-185",
+    "category": "music",
+    "prompt": "Which 1975 progressive-rock opus by Pink Floyd was conceived as an emotional tribute to estranged founding bandmate Syd Barrett?",
+    "options": [
+      "Animals",
+      "Meddle",
+      "Atom Heart Mother",
+      "Wish You Were Here"
+    ],
+    "correctIndex": 3,
+    "funFact": "In an eerie real-life coincidence, a heavy-set, shaven-headed Syd Barrett unexpectedly wandered into Abbey Road Studios on the very day the band was mixing \"Shine On You Crazy Diamond.\"",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-186",
+    "category": "music",
+    "prompt": "Which American minimalist composer wrote the 1964 landmark \"In C\", made up of 53 short melodic fragments that any number of musicians repeat at their own pace?",
+    "options": [
+      "Terry Riley",
+      "Philip Glass",
+      "La Monte Young",
+      "Steve Reich"
+    ],
+    "correctIndex": 0,
+    "funFact": "Riley’s shimmering pulse-based work helped launch musical minimalism and directly influenced The Who’s synth intro to \"Baba O’Riley.\"",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-187",
+    "category": "music",
+    "prompt": "Which British post-punk band formed in Manchester in 1976 recorded \"Love Will Tear Us Apart\" shortly before lead singer Ian Curtis’s tragic death?",
+    "options": [
+      "Joy Division",
+      "Siouxsie and the Banshees",
+      "The Smiths",
+      "The Cure"
+    ],
+    "correctIndex": 0,
+    "funFact": "The surviving members regrouped as New Order and went on to create the best-selling 12-inch dance single of all time, \"Blue Monday.\"",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-188",
+    "category": "music",
+    "prompt": "In jazz history, which eccentric pianist and composer wrote thorny, angular standards like \"’Round Midnight\", \"Straight, No Chaser\", and \"Blue Monk\"?",
+    "options": [
+      "Thelonious Monk",
+      "Bill Evans",
+      "Bud Powell",
+      "Oscar Peterson"
+    ],
+    "correctIndex": 0,
+    "funFact": "Monk is the second-most-recorded jazz composer in history, trailing only Duke Ellington.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-189",
+    "category": "music",
+    "prompt": "Which towering American musical-theater legend wrote both the music and lyrics for \"Company\", \"Sweeney Todd\", and \"Into the Woods\"?",
+    "options": [
+      "Stephen Sondheim",
+      "Richard Rodgers",
+      "Andrew Lloyd Webber",
+      "Cole Porter"
+    ],
+    "correctIndex": 0,
+    "funFact": "Sondheim won eight Tony Awards, eight Grammys, an Oscar, and a Pulitzer Prize, revolutionizing Broadway with psychological complexity.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-190",
+    "category": "music",
+    "prompt": "Which legendary jazz composer and bandleader led his orchestra for over fifty years, famously holding residency at Harlem’s Cotton Club and making \"Take the ‘A’ Train\" his theme?",
+    "options": [
+      "Count Basie",
+      "Benny Goodman",
+      "Glenn Miller",
+      "Duke Ellington"
+    ],
+    "correctIndex": 3,
+    "funFact": "Ellington’s longtime composing partner Billy Strayhorn actually wrote \"Take the ‘A’ Train\" after Ellington gave him subway directions to his Harlem apartment.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-191",
+    "category": "music",
+    "prompt": "Which Russian pianist and composer—famed for hands large enough to span a 12th on the keyboard—wrote the notoriously challenging Piano Concerto No. 3?",
+    "options": [
+      "Alexander Scriabin",
+      "Igor Stravinsky",
+      "Modest Mussorgsky",
+      "Sergei Rachmaninoff"
+    ],
+    "correctIndex": 3,
+    "funFact": "Rachmaninoff joked that he wrote his Third Piano Concerto \"for elephants\" due to its dense chords and relentless technical demands.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-192",
+    "category": "music",
+    "prompt": "Which 1988 hip-hop group from Compton, California released the controversial landmark album \"Straight Outta Compton\"?",
+    "options": [
+      "Public Enemy",
+      "Geto Boys",
+      "Cypress Hill",
+      "N.W.A"
+    ],
+    "correctIndex": 3,
+    "funFact": "Featuring Ice Cube, Dr. Dre, Eazy-E, MC Ren, and DJ Yella, the album went double platinum despite receiving almost zero mainstream radio airplay.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-193",
+    "category": "music",
+    "prompt": "What is the name of the plucked Italian Baroque string technique in which violinists or cellists pluck the strings with their fingertips instead of using the bow?",
+    "options": [
+      "Pizzicato",
+      "Legato",
+      "Arco",
+      "Portamento"
+    ],
+    "correctIndex": 0,
+    "funFact": "When the composer wants players to switch back to using their bows, the sheet music reads \"arco.\"",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-194",
+    "category": "music",
+    "prompt": "Which Soviet composer’s gripping Symphony No. 7 (\"Leningrad\") was broadcast over loudspeakers to starving citizens and advancing troops during the 1942 Siege of Leningrad?",
+    "options": [
+      "Dmitri Shostakovich",
+      "Sergei Prokofiev",
+      "Aram Khachaturian",
+      "Alfred Schnittke"
+    ],
+    "correctIndex": 0,
+    "funFact": "Musicians who were weak from famine received extra rations so they could muster the strength to rehearse and perform the 75-minute symphony.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-195",
+    "category": "music",
+    "prompt": "Which 1978 debut album by Kate Bush—recorded when she was just 19—made \"Wuthering Heights\" the first self-written song by a female artist to hit #1 in the UK?",
+    "options": [
+      "Hounds of Love",
+      "Never for Ever",
+      "The Dreaming",
+      "The Kick Inside"
+    ],
+    "correctIndex": 3,
+    "funFact": "Pink Floyd guitarist David Gilmour discovered Bush at age 16 and financed the professional demo tape that landed her deal with EMI.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-196",
+    "category": "music",
+    "prompt": "Which 1989 album by the Beastie Boys—constructed from hundreds of kaleidoscopic audio samples produced by the Dust Brothers—was initially a commercial flop before being hailed as a masterpiece?",
+    "options": [
+      "Licensed to Ill",
+      "Paul’s Boutique",
+      "Check Your Head",
+      "Ill Communication"
+    ],
+    "correctIndex": 1,
+    "funFact": "Clearing all of Paul’s Boutique’s dense samples under today’s copyright rates would reportedly cost tens of millions of dollars.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-197",
+    "category": "music",
+    "prompt": "Which prestigious annual British music prize—awarded since 1992—honors the best album released in the United Kingdom and Ireland regardless of sales?",
+    "options": [
+      "BRIT Award",
+      "Ivor Novello Award",
+      "Mercury Prize",
+      "Polar Music Prize"
+    ],
+    "correctIndex": 2,
+    "funFact": "PJ Harvey became the first artist ever to win the Mercury Prize twice, taking home the trophy in 2001 and 2011.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-198",
+    "category": "music",
+    "prompt": "Which Italian opera composer wrote \"The Barber of Seville\" and \"William Tell\"—before astonishingly retiring from opera at age 37 to focus on gourmet cooking?",
+    "options": [
+      "Giuseppe Verdi",
+      "Gaetano Donizetti",
+      "Gioachino Rossini",
+      "Giacomo Puccini"
+    ],
+    "correctIndex": 2,
+    "funFact": "The rich steak dish Tournedos Rossini—topped with foie gras and black truffle—is named directly in honor of his culinary passion.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-199",
+    "category": "music",
+    "prompt": "Which 1973 funk-jazz crossover album by Herbie Hancock—featuring \"Chameleon\" and a reimagined \"Watermelon Man\"—became the first jazz album to go platinum?",
+    "options": [
+      "Thrust",
+      "Head Hunters",
+      "Future Shock",
+      "Maiden Voyage"
+    ],
+    "correctIndex": 1,
+    "funFact": "Hancock opened \"Watermelon Man\" with percussionist Bill Summers blowing into an empty beer bottle to imitate Central African hindewhu whistles.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-200",
+    "category": "music",
+    "prompt": "Which Alabama recording studio at 3614 Jackson Highway—founded in 1969 by session quartet \"The Swampers\"—hosted The Rolling Stones, Paul Simon, and Bob Seger?",
+    "options": [
+      "Electric Lady Studios",
+      "Muscle Shoals Sound Studio",
+      "Sun Studio",
+      "Criteria Studios"
+    ],
+    "correctIndex": 1,
+    "funFact": "Lynyrd Skynyrd immortalized the studio’s rhythm section in \"Sweet Home Alabama\" with the lyric, \"Now Muscle Shoals has got the Swampers.\"",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-201",
+    "category": "music",
+    "prompt": "Which 1972 double album by The Rolling Stones was recorded largely in the humid, dimly lit basement of Keith Richards’s rented villa in southern France?",
+    "options": [
+      "Exile on Main St.",
+      "Let It Bleed",
+      "Beggars Banquet",
+      "Sticky Fingers"
+    ],
+    "correctIndex": 0,
+    "funFact": "The band fled to Villa Nellcôte in Villefranche-sur-Mer as British tax exiles, giving the sprawling roots-rock album its famous title.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-202",
+    "category": "music",
+    "prompt": "Which American singer-songwriter and pianist—born Eunice Waymon—trained in classical Bach before becoming a towering civil rights voice with \"Mississippi Goddam\"?",
+    "options": [
+      "Roberta Flack",
+      "Mavis Staples",
+      "Mahalia Jackson",
+      "Nina Simone"
+    ],
+    "correctIndex": 3,
+    "funFact": "Simone originally aspired to be America’s first Black classical concert pianist before turning to jazz and club singing to pay for lessons.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-203",
+    "category": "music",
+    "prompt": "In classical harmony, what is a \"cadence\" at the end of a musical phrase?",
+    "options": [
+      "A rapid alternating trill between two adjacent notes",
+      "A chord progression that creates a sense of resolution or pause",
+      "A sudden shift from soft to loud volume",
+      "A solo improvised passage right before a concerto ends"
+    ],
+    "correctIndex": 1,
+    "funFact": "A \"perfect authentic cadence\" moves from the dominant (V) chord back home to the tonic (I), giving listeners a satisfying full stop.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-204",
+    "category": "music",
+    "prompt": "Which groundbreaking 1995 hip-hop album by Raekwon—produced almost entirely by RZA—popularized mafioso rap with its cinematic Staten Island storytelling?",
+    "options": [
+      "Ironman",
+      "Liquid Swords",
+      "Only Built 4 Cuban Linx...",
+      "Ready to Die"
+    ],
+    "correctIndex": 2,
+    "funFact": "Original cassette copies were famously molded in translucent purple plastic so fans immediately dubbed it \"The Purple Tape.\"",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-205",
+    "category": "music",
+    "prompt": "Which pioneering Brazilian genre—whose name means \"new trend\"—blended cool jazz harmony with gentle samba rhythms via Antônio Carlos Jobim and João Gilberto?",
+    "options": [
+      "Choro",
+      "Tropicália",
+      "Forró",
+      "Bossa nova"
+    ],
+    "correctIndex": 3,
+    "funFact": "Jobim and Gilberto’s 1964 collaboration \"The Girl from Ipanema\" (with Stan Getz and Astrud Gilberto) became the second-most-recorded pop song after \"Yesterday.\"",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-206",
+    "category": "music",
+    "prompt": "Which 1975 concert album recorded live in Germany by solo jazz pianist Keith Jarrett became the best-selling solo piano album in history?",
+    "options": [
+      "Standards, Vol. 1",
+      "Solo Concerts: Bremen/Lausanne",
+      "The Köln Concert",
+      "My Song"
+    ],
+    "correctIndex": 2,
+    "funFact": "Jarrett nearly canceled the performance after finding a tiny, tinny rehearsal baby grand with sticking pedals instead of the concert grand he had requested.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-207",
+    "category": "music",
+    "prompt": "Which legendary 1984 concert film directed by Jonathan Demme captured Talking Heads in Hollywood—complete with David Byrne’s iconic oversized gray suit?",
+    "options": [
+      "Gimme Shelter",
+      "Stop Making Sense",
+      "Monterey Pop",
+      "The Last Waltz"
+    ],
+    "correctIndex": 1,
+    "funFact": "The show begins with David Byrne walking onto a completely bare stage carrying only an acoustic guitar and a boombox, adding one band member per song.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mus-208",
+    "category": "music",
+    "prompt": "Which 1970 folk-rock classic by Cat Stevens—later known as Yusuf—featured \"Wild World\", \"Father and Son\", and \"Where Do the Children Play?\"?",
+    "options": [
+      "Mona Bone Jakon",
+      "Tea for the Tillerman",
+      "Teaser and the Firecat",
+      "Catch Bull at Four"
+    ],
+    "correctIndex": 1,
+    "funFact": "Paul Samwell-Smith, former bassist of The Yardbirds, produced the album’s warm, intimate acoustic sound.",
+    "difficulty": "hard"
+  }
+]

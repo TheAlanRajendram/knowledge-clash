@@ -243,6 +243,52 @@ CAST_LINES = [
     ("char_cactus_panic", "cactus", "Algenib", "en-US", PRO_MODEL, "bomb",
      "Speak as Spike, startled cowboy hollering while holding a sizzling stick of dynamite.",
      "Whoa there! This ain't my first rodeo, get it off me!"),
+
+    # === NEW SHOW MODES: THE LINEUP & CROWN QUEST (STAGED FOR FINAL POLISH PASS) ===
+    ("ann_lineup", "announcer", ANNOUNCER_VOICE, ANNOUNCER_LANG, PRO_MODEL, "hype", ANN_STYLE,
+     "Next up! The Lineup! Four categories! One-X through Four-X gold chips! Bet on your own brain!"),
+    ("ann_crown", "announcer", ANNOUNCER_VOICE, ANNOUNCER_LANG, PRO_MODEL, "finale", ANN_STYLE,
+     "Welcome to Crown Quest! Light up the studio ring, choose your stride, and forge the Knowledge Crown!"),
+    ("host_lineup_open", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "hype", REX_HYPE,
+     "Four gorgeous category cards on your phones! Slap that four-X multiplier on your dream topic, and hide the one-X where nobody can see it!"),
+    ("host_crown_stride", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "hype", REX_HYPE,
+     "Pick your direction around the Studio Ring and choose your Stride Risk! Play it safe for one step, or leap three spaces straight into a Crown Hub!"),
+    ("host_crown_move", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "celebrate", REX_CELEBRATE,
+     "Look at those challengers flying around the broadcast ring! That's how you hunt a Knowledge Crown!"),
+
+    # === MATCH STORY EVENTS ===
+    ("story_shardforged", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "celebrate", REX_CELEBRATE,
+     "Boom! A gleaming Knowledge Crown Shard forged live in Studio One!"),
+    ("story_crownmatchpoint", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "shock", REX_SHOCK,
+     "Match point in the studio! One more Crown Shard and we are heading straight to the Center Summit Finale!"),
+    ("story_lineup4xhit", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "celebrate", REX_CELEBRATE,
+     "Absolute masterstroke! That four-X multiplier just detonated the scoreboard!"),
+    ("story_lineup4xbust", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "roast", REX_ROAST,
+     "Ooh, tragic! A four-X gold chip goes straight up in smoke!"),
+    ("story_leadchange", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "hype", REX_HYPE,
+     "Stop the presses! We have a brand-new leader sitting at the top of Studio One!"),
+    ("story_hugecomeback", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "celebrate", REX_CELEBRATE,
+     "What a rocket-powered comeback! Look at that climb up the leaderboard!"),
+    ("story_photofinish", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "finale", REX_FINALE,
+     "A razor-thin photo finish at the summit! Every millisecond counted tonight!"),
+    ("story_allinwin", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "celebrate", REX_CELEBRATE,
+     "Ice in their veins! Went ALL IN at the vault and doubled the fortune!"),
+    ("story_allinbust", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "shock", REX_SHOCK,
+     "Heartbreak at the gold vault! Risked everything and watched it vanish!"),
+
+    # === 12 CATEGORY CALLOUTS ===
+    ("cat_geography", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "hype", REX_HYPE, "Pack your passports — it's World Geography!"),
+    ("cat_science", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "hype", REX_HYPE, "Safety goggles on — it's Science and Nature!"),
+    ("cat_movies", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "hype", REX_HYPE, "Lights, camera, action — Movies and TV!"),
+    ("cat_music", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "hype", REX_HYPE, "Crank up the studio speakers — Music and Pop Culture!"),
+    ("cat_history", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "hype", REX_HYPE, "Fire up the time machine — History and Myths!"),
+    ("cat_food", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "hype", REX_HYPE, "Hope you brought an appetite — Food and Drink!"),
+    ("cat_sports", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "hype", REX_HYPE, "Game on in the arena — Sports and Games!"),
+    ("cat_tech", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "hype", REX_HYPE, "Powering up the mainframe — Tech and Inventions!"),
+    ("cat_animals", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "hype", REX_HYPE, "Unleash the wild side — Animals and Wildlife!"),
+    ("cat_literature", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "hype", REX_HYPE, "Masterpieces and page-turners — Art and Literature!"),
+    ("cat_videogames", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "hype", REX_HYPE, "Press start, gamers — Video Games and Geek Culture!"),
+    ("cat_space", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "hype", REX_HYPE, "Three, two, one, liftoff — Space and Cosmos!"),
 ]
 
 
@@ -371,12 +417,12 @@ def main():
         for q in q_list
     ]
 
-    if args.cast_only:
-        to_run = CAST_LINES
-    elif args.questions_only:
+    if args.questions_only:
         to_run = question_lines
-    else:
+    elif getattr(args, "include_questions", False):
         to_run = CAST_LINES + question_lines
+    else:
+        to_run = CAST_LINES
 
     print(f"Synthesizing {len(to_run)} Gemini 2.5 TTS clips (workers={args.workers}, force={args.force})...")
     done = 0

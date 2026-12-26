@@ -1,0 +1,2914 @@
+[
+  {
+    "id": "food-1",
+    "category": "food",
+    "prompt": "Which spice is the most expensive in the world by weight?",
+    "options": [
+      "Vanilla",
+      "Cardamom",
+      "Saffron",
+      "Star anise"
+    ],
+    "correctIndex": 2,
+    "funFact": "Each crocus flower yields only three tiny saffron threads, harvested by hand.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-2",
+    "category": "food",
+    "prompt": "What is the primary ingredient in traditional hummus?",
+    "options": [
+      "Lentils",
+      "Chickpeas",
+      "White beans",
+      "Fava beans"
+    ],
+    "correctIndex": 1,
+    "funFact": "Hummus combines mashed chickpeas with tahini, lemon juice, garlic, and olive oil.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-3",
+    "category": "food",
+    "prompt": "Which country is the birthplace of the croissant?",
+    "options": [
+      "France",
+      "Austria",
+      "Belgium",
+      "Switzerland"
+    ],
+    "correctIndex": 1,
+    "funFact": "It descended from the Austrian kipferl pastry, later perfected with laminated French dough.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-4",
+    "category": "food",
+    "prompt": "What nut is used to make traditional marzipan?",
+    "options": [
+      "Hazelnut",
+      "Walnut",
+      "Almond",
+      "Pistachio"
+    ],
+    "correctIndex": 2,
+    "funFact": "True marzipan blends finely ground almonds with sugar or honey.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-5",
+    "category": "food",
+    "prompt": "Which fruit was historically called a \"love apple\" when it arrived in Europe?",
+    "options": [
+      "Strawberry",
+      "Pomegranate",
+      "Tomato",
+      "Peach"
+    ],
+    "correctIndex": 2,
+    "funFact": "Europeans first grew tomatoes as ornamental plants before embracing them in cooking.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-6",
+    "category": "food",
+    "prompt": "What type of cheese is traditionally used on an authentic Neapolitan Margherita pizza?",
+    "options": [
+      "Cheddar",
+      "Provolone",
+      "Mozzarella",
+      "Gruyère"
+    ],
+    "correctIndex": 2,
+    "funFact": "Its white color joins red tomato and green basil to mirror the Italian flag.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-7",
+    "category": "food",
+    "prompt": "Which Japanese dish consists of raw fish sliced thinly without rice?",
+    "options": [
+      "Ramen",
+      "Tempura",
+      "Sashimi",
+      "Udon"
+    ],
+    "correctIndex": 2,
+    "funFact": "Unlike sushi, sashimi contains no vinegared rice at all.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-8",
+    "category": "food",
+    "prompt": "What grain is fermented to brew traditional sake?",
+    "options": [
+      "Barley",
+      "Wheat",
+      "Rice",
+      "Corn"
+    ],
+    "correctIndex": 2,
+    "funFact": "Brewers polish the outer layer of the rice grains to refine sake’s clean flavor.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-9",
+    "category": "food",
+    "prompt": "Which country produces the most coffee beans globally?",
+    "options": [
+      "Colombia",
+      "Ethiopia",
+      "Vietnam",
+      "Brazil"
+    ],
+    "correctIndex": 3,
+    "funFact": "Brazil has been the world’s top coffee producer for over 150 years.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-10",
+    "category": "food",
+    "prompt": "What is the main herb in classic Italian Genovese pesto?",
+    "options": [
+      "Parsley",
+      "Oregano",
+      "Basil",
+      "Rosemary"
+    ],
+    "correctIndex": 2,
+    "funFact": "Traditional pesto combines fresh basil, pine nuts, garlic, Parmesan, and olive oil.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-11",
+    "category": "food",
+    "prompt": "Which Spanish dish features saffron rice cooked in a wide, shallow pan?",
+    "options": [
+      "Tapas",
+      "Gazpacho",
+      "Paella",
+      "Tortilla"
+    ],
+    "correctIndex": 2,
+    "funFact": "The prized crispy rice layer at the bottom of a paella pan is called socarrat.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-12",
+    "category": "food",
+    "prompt": "Which vitamin is famously abundant in citrus fruits like oranges and lemons?",
+    "options": [
+      "Vitamin A",
+      "Vitamin B12",
+      "Vitamin C",
+      "Vitamin D"
+    ],
+    "correctIndex": 2,
+    "funFact": "18th-century sailors carried citrus to prevent scurvy on long ocean voyages.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-13",
+    "category": "food",
+    "prompt": "What sweet syrup comes primarily from the sap of sugar maple trees?",
+    "options": [
+      "Agave",
+      "Maple syrup",
+      "Molasses",
+      "Treacle"
+    ],
+    "correctIndex": 1,
+    "funFact": "It takes roughly 40 liters of sap to boil down into just 1 liter of maple syrup.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-14",
+    "category": "food",
+    "prompt": "Which cured pork product is traditionally used to make authentic Roman carbonara?",
+    "options": [
+      "Guanciale",
+      "Mortadella",
+      "Prosciutto",
+      "Salami"
+    ],
+    "correctIndex": 0,
+    "funFact": "Guanciale is cured pork jowl, prized for its rich fat that emulsifies with Pecorino Romano and egg yolks.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-15",
+    "category": "food",
+    "prompt": "What coffee-flavored Italian dessert literally translates to \"pick me up\"?",
+    "options": [
+      "Panna cotta",
+      "Zabaglione",
+      "Semifreddo",
+      "Tiramisu"
+    ],
+    "correctIndex": 3,
+    "funFact": "Tiramisu layers espresso-soaked savoiardi ladyfingers with sweetened mascarpone cream and cocoa powder.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-16",
+    "category": "food",
+    "prompt": "Which short-grain Italian rice variety is most famously used to make creamy risotto?",
+    "options": [
+      "Jasmine",
+      "Calrose",
+      "Basmati",
+      "Arborio"
+    ],
+    "correctIndex": 3,
+    "funFact": "Arborio rice releases high amounts of amylopectin starch when stirred with warm broth, creating risotto’s signature velvet texture.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-17",
+    "category": "food",
+    "prompt": "What stuffed Sicilian street food consists of fried rice balls coated in breadcrumbs?",
+    "options": [
+      "Arancini",
+      "Bruschetta",
+      "Cannoli",
+      "Zeppole"
+    ],
+    "correctIndex": 0,
+    "funFact": "Named after little oranges for their golden round shape, arancini are often filled with ragù, mozzarella, and peas.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-18",
+    "category": "food",
+    "prompt": "Which Italian cheese is the classic filling inside crispy Sicilian cannoli shells?",
+    "options": [
+      "Ricotta",
+      "Gorgonzola",
+      "Fontina",
+      "Taleggio"
+    ],
+    "correctIndex": 0,
+    "funFact": "Traditional Sicilian cannoli use sweet sheep’s milk ricotta often accented with candied citrus peel or chocolate chips.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-19",
+    "category": "food",
+    "prompt": "Which thin strand pasta shape translates from Italian as \"little worms\"?",
+    "options": [
+      "Linguine",
+      "Vermicelli",
+      "Tagliatelle",
+      "Capellini"
+    ],
+    "correctIndex": 1,
+    "funFact": "Italian pasta names are famously playful—farfalle means butterflies and orecchiette means little ears.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-20",
+    "category": "food",
+    "prompt": "Which Italian city is world-famous for producing traditional aged balsamic vinegar?",
+    "options": [
+      "Palermo",
+      "Verona",
+      "Bologna",
+      "Modena"
+    ],
+    "correctIndex": 3,
+    "funFact": "Aceto Balsamico Tradizionale di Modena is aged for at least 12 years in a battery of wooden barrels.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-21",
+    "category": "food",
+    "prompt": "What creamy Apulian cheese consists of an outer shell of mozzarella filled with stracciatella and cream?",
+    "options": [
+      "Scamorza",
+      "Provolone",
+      "Caciocavallo",
+      "Burrata"
+    ],
+    "correctIndex": 3,
+    "funFact": "Burrata means \"buttered\" in Italian and was invented in Andria in the early 20th century to use leftover mozzarella scraps.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-22",
+    "category": "food",
+    "prompt": "Which braised Milanese dish features cross-cut veal shanks topped with citrusy gremolata?",
+    "options": [
+      "Osso buco",
+      "Piccata",
+      "Vitello tonnato",
+      "Saltimbocca"
+    ],
+    "correctIndex": 0,
+    "funFact": "Osso buco translates to \"bone with a hole,\" referring to the prized marrow cavity at the center of the shank.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-23",
+    "category": "food",
+    "prompt": "What traditional northern Italian porridge is made by simmering coarse yellow cornmeal?",
+    "options": [
+      "Couscous",
+      "Polenta",
+      "Farro",
+      "Gnocchi"
+    ],
+    "correctIndex": 1,
+    "funFact": "Before maize arrived from the Americas, ancient Romans made similar porridges called puls using spelt or millet.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-24",
+    "category": "food",
+    "prompt": "Which sparkling Italian white wine is primarily produced from the Glera grape in Veneto?",
+    "options": [
+      "Lambrusco",
+      "Asti Spumante",
+      "Franciacorta",
+      "Prosecco"
+    ],
+    "correctIndex": 3,
+    "funFact": "Unlike Champagne, Prosecco typically undergoes its secondary fermentation in pressurized stainless-steel tanks.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-25",
+    "category": "food",
+    "prompt": "What Piedmontese red wine made exclusively from the Nebbiolo grape is nicknamed the \"King of Wines\"?",
+    "options": [
+      "Barolo",
+      "Valpolicella",
+      "Montepulciano",
+      "Chianti"
+    ],
+    "correctIndex": 0,
+    "funFact": "Nebbiolo takes its name from nebbia, the thick autumn fog that blankets Piedmont’s hillsides during harvest.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-26",
+    "category": "food",
+    "prompt": "Which spreadable, fiery Calabrian pork salumi gets its bright red hue from local chili peppers?",
+    "options": [
+      "Lardo",
+      "Nduja",
+      "Bresaola",
+      "Coppa"
+    ],
+    "correctIndex": 1,
+    "funFact": "Originally a peasant food in Spilinga, nduja melts effortlessly into warm pasta sauces or onto crusty bread.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-27",
+    "category": "food",
+    "prompt": "What simple Roman pasta dish relies solely on Pecorino Romano cheese, pasta water, and cracked black pepper?",
+    "options": [
+      "Amatriciana",
+      "Cacio e pepe",
+      "Alla Norma",
+      "Puttanesca"
+    ],
+    "correctIndex": 1,
+    "funFact": "Shepherds traveling across Lazio carried aged sheep’s cheese, pepper, and dried pasta because none required refrigeration.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-28",
+    "category": "food",
+    "prompt": "Which medieval Italian flatbread from Liguria is dimpled with olive oil and coarse salt before baking?",
+    "options": [
+      "Ciabatta",
+      "Grissini",
+      "Piadina",
+      "Focaccia"
+    ],
+    "correctIndex": 3,
+    "funFact": "Genoese bakers often brush focaccia with a brine of water and olive oil so the dimples stay moist while the crust crisps.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-29",
+    "category": "food",
+    "prompt": "What chilled Piedmontese dish pairs thinly sliced veal with a savory tuna and caper mayonnaise?",
+    "options": [
+      "Vitello tonnato",
+      "Bagna càuda",
+      "Carpaccio",
+      "Bollito misto"
+    ],
+    "correctIndex": 0,
+    "funFact": "Despite combining meat and seafood, vitello tonnato has been a staple antipasto in northern Italy since the 19th century.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-30",
+    "category": "food",
+    "prompt": "Which pasta dish from Catania honors a Bellini opera and combines eggplant, tomatoes, basil, and ricotta salata?",
+    "options": [
+      "Pasta alla Norma",
+      "Pasta alla Gricia",
+      "Pasta al Forno",
+      "Pasta alla Trapanese"
+    ],
+    "correctIndex": 0,
+    "funFact": "Sicilian playwright Nino Martoglio reportedly exclaimed that the dish was a true \"Norma,\" comparing it to Vincenzo Bellini’s masterpiece.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-31",
+    "category": "food",
+    "prompt": "What warm Piedmontese dipping sauce is made by gently melting anchovies and garlic into olive oil and butter?",
+    "options": [
+      "Mostarda",
+      "Bagna càuda",
+      "Pesto rosso",
+      "Salsa verde"
+    ],
+    "correctIndex": 1,
+    "funFact": "Served in a terracotta warmer called a fojòt, bagna càuda is traditionally scooped up with crisp raw winter vegetables.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-32",
+    "category": "food",
+    "prompt": "Which Venetian raw beef dish was invented at Harry’s Bar in 1950 and named after a Renaissance painter?",
+    "options": [
+      "Crudo",
+      "Bresaola",
+      "Battuta",
+      "Carpaccio"
+    ],
+    "correctIndex": 3,
+    "funFact": "Restaurateur Giuseppe Cipriani named it after Vittore Carpaccio, whose paintings were celebrated for their vibrant red tones.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-33",
+    "category": "food",
+    "prompt": "What crisp almond cookies from Tuscany are traditionally baked twice and dipped in Vin Santo?",
+    "options": [
+      "Amaretti",
+      "Pignoli",
+      "Sfogliatelle",
+      "Cantucci"
+    ],
+    "correctIndex": 3,
+    "funFact": "The word biscotti literally means \"twice-cooked,\" a technique that kept the biscuits shelf-stable for travelers and soldiers.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-34",
+    "category": "food",
+    "prompt": "Which Japanese condiment made from fermented soybeans is the base of a classic breakfast soup?",
+    "options": [
+      "Miso",
+      "Ponzu",
+      "Tamari",
+      "Mirin"
+    ],
+    "correctIndex": 0,
+    "funFact": "Miso ranges from sweet, pale shiro miso fermented for weeks to deep, savory aka miso aged for over a year.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-35",
+    "category": "food",
+    "prompt": "What delicate Japanese noodles are traditionally made from buckwheat flour?",
+    "options": [
+      "Somen",
+      "Soba",
+      "Udon",
+      "Ramen"
+    ],
+    "correctIndex": 1,
+    "funFact": "In Japan, eating toshikoshi soba on New Year’s Eve symbolizes cutting away the hardships of the past year.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-36",
+    "category": "food",
+    "prompt": "Which Korean side dish consists of fermented vegetables, most commonly napa cabbage and radish?",
+    "options": [
+      "Banchan",
+      "Japchae",
+      "Kimchi",
+      "Bulgogi"
+    ],
+    "correctIndex": 2,
+    "funFact": "More than 180 varieties of kimchi exist across Korea, seasoned with ingredients like gochugaru chili flakes, garlic, and ginger.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-37",
+    "category": "food",
+    "prompt": "What Chinese dish features crispy-skinned roast duck traditionally served with thin pancakes and hoisin sauce?",
+    "options": [
+      "Kung Pao duck",
+      "Tea-smoked duck",
+      "Char siu",
+      "Peking duck"
+    ],
+    "correctIndex": 3,
+    "funFact": "Chefs pump air between the duck’s skin and flesh before glazing and drying it so the skin roasts to glass-like crispness.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-38",
+    "category": "food",
+    "prompt": "Which chewy Japanese rice cake is made by pounding steamed glutinous rice into a smooth paste?",
+    "options": [
+      "Mochi",
+      "Dorayaki",
+      "Dango",
+      "Taiyaki"
+    ],
+    "correctIndex": 0,
+    "funFact": "Traditional mochitsuki pounding ceremonies bring communities together each winter to celebrate the upcoming New Year.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-39",
+    "category": "food",
+    "prompt": "What Korean mixed rice bowl topped with sautéed vegetables, meat, and chili paste means \"mixed rice\"?",
+    "options": [
+      "Tteokbokki",
+      "Bibimbap",
+      "Samgyeopsal",
+      "Jajangmyeon"
+    ],
+    "correctIndex": 1,
+    "funFact": "When served in a sizzling stone pot called a dolsot, the bottom layer of rice crisps into a golden crust known as nurungji.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-40",
+    "category": "food",
+    "prompt": "Which Cantonese tradition involves sharing small steamed and fried bites alongside pots of tea?",
+    "options": [
+      "Kaiseki",
+      "Teppanyaki",
+      "Dim sum",
+      "Hot pot"
+    ],
+    "correctIndex": 2,
+    "funFact": "Dim sum translates roughly to \"touch the heart\" and is paired with yum cha, meaning \"drink tea.\"",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-41",
+    "category": "food",
+    "prompt": "Which two primary ingredients are steeped to make traditional Japanese awase dashi stock?",
+    "options": [
+      "Shiitake and sesame oil",
+      "Soy sauce and ginger",
+      "Miso paste and scallions",
+      "Kombu kelp and bonito flakes"
+    ],
+    "correctIndex": 3,
+    "funFact": "Kombu provides glutamate while dried katsuobushi bonito flakes supply inosinate, creating a synergistic umami boost.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-42",
+    "category": "food",
+    "prompt": "Which European sailors introduced the batter-frying technique that evolved into Japanese tempura?",
+    "options": [
+      "Portuguese",
+      "Dutch",
+      "Spanish",
+      "British"
+    ],
+    "correctIndex": 0,
+    "funFact": "Portuguese missionaries in 16th-century Nagasaki fried vegetables during Lenten fasting days called tempora.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-43",
+    "category": "food",
+    "prompt": "What savory Japanese pancake is cooked on a griddle and topped with shredded cabbage, sauces, and bonito flakes?",
+    "options": [
+      "Tamagoyaki",
+      "Okonomiyaki",
+      "Onigiri",
+      "Takoyaki"
+    ],
+    "correctIndex": 1,
+    "funFact": "Okonomiyaki literally means \"grilled as you like it,\" with Osaka and Hiroshima famous for their rival regional styles.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-44",
+    "category": "food",
+    "prompt": "Which savory fermented Korean chili paste gives tteokbokki and bibimbap their sweet-spicy depth?",
+    "options": [
+      "Chunjang",
+      "Doenjang",
+      "Gochujang",
+      "Ssamjang"
+    ],
+    "correctIndex": 2,
+    "funFact": "Traditional gochujang is fermented outdoors in breathable earthenware jars called onggi for months or years.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-45",
+    "category": "food",
+    "prompt": "What rich Japanese ramen broth is simmered from pork bones for hours until it turns creamy white?",
+    "options": [
+      "Shoyu",
+      "Shio",
+      "Tsukemen",
+      "Tonkotsu"
+    ],
+    "correctIndex": 3,
+    "funFact": "Originating in Fukuoka on the island of Kyushu, tonkotsu broth gets its opaque richness from emulsified collagen and marrow.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-46",
+    "category": "food",
+    "prompt": "Which iconic Sichuan dish pairs silken tofu with minced meat in a fiery fermented bean and chili sauce?",
+    "options": [
+      "Mapo tofu",
+      "Kung Pao chicken",
+      "Twice-cooked pork",
+      "Dan dan noodles"
+    ],
+    "correctIndex": 0,
+    "funFact": "Mapo tofu combines chili heat with the tongue-tingling sensation known as málà from Sichuan peppercorns.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-47",
+    "category": "food",
+    "prompt": "What potentially deadly Japanese delicacy requires chefs to hold a special license before preparing it?",
+    "options": [
+      "Ikura",
+      "Fugu",
+      "Uni",
+      "Natto"
+    ],
+    "correctIndex": 1,
+    "funFact": "Pufferfish organs contain tetrodotoxin, a neurotoxin over a thousand times more potent than cyanide.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-48",
+    "category": "food",
+    "prompt": "Which Chinese pastry filled with lotus seed paste and salted egg yolk is shared during the Mid-Autumn Festival?",
+    "options": [
+      "Pineapple cake",
+      "Egg tart",
+      "Mooncake",
+      "Wife cake"
+    ],
+    "correctIndex": 2,
+    "funFact": "Intricate wooden molds stamp auspicious characters and floral patterns onto the top crust of every mooncake.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-49",
+    "category": "food",
+    "prompt": "Which Japanese chemist identified umami as the fifth basic taste in 1908 after studying kombu broth?",
+    "options": [
+      "Umetaro Suzuki",
+      "Hideyo Noguchi",
+      "Jokichi Takamine",
+      "Kikunae Ikeda"
+    ],
+    "correctIndex": 3,
+    "funFact": "Ikeda isolated monosodium glutamate from kelp and coined the word umami from the Japanese for \"pleasant savory taste.\"",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-50",
+    "category": "food",
+    "prompt": "Botanically, what part of the plant is grated to make authentic fresh Japanese wasabi?",
+    "options": [
+      "Rhizome",
+      "Flower bud",
+      "Leaf",
+      "Seed pod"
+    ],
+    "correctIndex": 0,
+    "funFact": "Because genuine wasabi rhizomes are finicky to grow in cool mountain streams, most restaurant \"wasabi\" is dyed horseradish.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-51",
+    "category": "food",
+    "prompt": "Sichuan peppercorns are not true peppercorns at all, but the dried husks of berries from which plant family?",
+    "options": [
+      "Mint family",
+      "Citrus family",
+      "Nightshade family",
+      "Ginger family"
+    ],
+    "correctIndex": 1,
+    "funFact": "They belong to the Rutaceae (citrus) family, and a compound called hydroxy-alpha-sanshool triggers their electric buzzing sensation.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-52",
+    "category": "food",
+    "prompt": "What sticky, pungent Japanese breakfast food consists of soybeans fermented with Bacillus subtilis?",
+    "options": [
+      "Tofu skin",
+      "Edamame",
+      "Natto",
+      "Tempeh"
+    ],
+    "correctIndex": 2,
+    "funFact": "Natto is famously polarized among eaters for its stringy texture, but it is one of the richest natural sources of vitamin K2.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-53",
+    "category": "food",
+    "prompt": "Which traditional multi-course Japanese haute cuisine meal emphasizes seasonality and artistic presentation?",
+    "options": [
+      "Shabu-shabu",
+      "Izakaya",
+      "Bento",
+      "Kaiseki"
+    ],
+    "correctIndex": 3,
+    "funFact": "Kaiseki evolved from simple meals served alongside the tea ceremony into an elaborate culinary art form.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-54",
+    "category": "food",
+    "prompt": "Which three chopped vegetables form the classic French aromatic base known as mirepoix?",
+    "options": [
+      "Onion, carrot, and celery",
+      "Garlic, leek, and potato",
+      "Tomato, pepper, and onion",
+      "Shallot, fennel, and turnip"
+    ],
+    "correctIndex": 0,
+    "funFact": "A standard mirepoix uses two parts onion to one part carrot and one part celery to build soups, stocks, and stews.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-55",
+    "category": "food",
+    "prompt": "What equal-parts cooked mixture of flour and fat is used to thicken French sauces like béchamel?",
+    "options": [
+      "Velouté",
+      "Roux",
+      "Gastrique",
+      "Coulis"
+    ],
+    "correctIndex": 1,
+    "funFact": "Cooking a roux longer turns it from white to blond to dark brown, deepening its nutty flavor while reducing its thickening power.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-56",
+    "category": "food",
+    "prompt": "Which Provençal vegetable stew became even more famous thanks to a 2007 Pixar film?",
+    "options": [
+      "Pot-au-feu",
+      "Cassoulet",
+      "Ratatouille",
+      "Bouillabaisse"
+    ],
+    "correctIndex": 2,
+    "funFact": "Traditional ratatouille stews eggplant, zucchini, bell peppers, and tomatoes with garlic and herbs de Provence.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-57",
+    "category": "food",
+    "prompt": "What classic French dessert consists of rich vanilla custard topped with a torched layer of caramelized sugar?",
+    "options": [
+      "Crème caramel",
+      "Clafoutis",
+      "Île flottante",
+      "Crème brûlée"
+    ],
+    "correctIndex": 3,
+    "funFact": "Crème brûlée translates directly to \"burnt cream\" and is prized for the contrast between its crisp sugar crust and cool custard.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-58",
+    "category": "food",
+    "prompt": "Which company originally published the Michelin Guide in 1900 to encourage motorists to travel more?",
+    "options": [
+      "A tire manufacturer",
+      "A Parisian hotel group",
+      "A wine consortium",
+      "A railway syndicate"
+    ],
+    "correctIndex": 0,
+    "funFact": "Brothers André and Édouard Michelin gave away the first red guides free to French drivers to wear out more tires.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-59",
+    "category": "food",
+    "prompt": "What buttery, egg-rich French bread is famously associated with the apocryphal quote \"Let them eat cake\"?",
+    "options": [
+      "Fougasse",
+      "Brioche",
+      "Baguette",
+      "Pain de campagne"
+    ],
+    "correctIndex": 1,
+    "funFact": "Jean-Jacques Rousseau wrote the phrase about a \"great princess\" years before Marie Antoinette even arrived in France.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-60",
+    "category": "food",
+    "prompt": "Which French culinary term means cooking vacuum-sealed food in a precisely temperature-controlled water bath?",
+    "options": [
+      "Flambé",
+      "Bain-marie",
+      "Sous-vide",
+      "En papillote"
+    ],
+    "correctIndex": 2,
+    "funFact": "Sous-vide means \"under vacuum\" and was popularized in 1970s France by chef Georges Pralus to reduce shrinkage in foie gras.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-61",
+    "category": "food",
+    "prompt": "Which legendary French chef codified the five classic \"mother sauces\" in his 1903 book Le Guide Culinaire?",
+    "options": [
+      "Marie-Antoine Carême",
+      "Fernand Point",
+      "Paul Bocuse",
+      "Auguste Escoffier"
+    ],
+    "correctIndex": 3,
+    "funFact": "Escoffier’s five mother sauces are béchamel, velouté, espagnole, hollandaise, and sauce tomate.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-62",
+    "category": "food",
+    "prompt": "Which traditional fish stew scented with saffron, fennel, and orange zest hails from the port of Marseille?",
+    "options": [
+      "Bouillabaisse",
+      "Bourride",
+      "Matelote",
+      "Brandade"
+    ],
+    "correctIndex": 0,
+    "funFact": "Authentic Marseille bouillabaisse is served in two courses—first the aromatic broth with garlicky rouille, then the poached fish.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-63",
+    "category": "food",
+    "prompt": "What French pastry dough cooked on the stovetop before baking puffs into hollow shells for éclairs and profiteroles?",
+    "options": [
+      "Pâte sucrée",
+      "Pâte à choux",
+      "Pâte brisée",
+      "Pâte feuilletée"
+    ],
+    "correctIndex": 1,
+    "funFact": "Because choux dough contains no chemical leaveners, it relies entirely on trapped steam to puff dramatically in the oven.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-64",
+    "category": "food",
+    "prompt": "Which upside-down caramelized apple tart was famously created by accident at a hotel in Lamotte-Beuvron?",
+    "options": [
+      "Tarte Tropézienne",
+      "Tarte Normande",
+      "Tarte Tatin",
+      "Tarte Bourdaloue"
+    ],
+    "correctIndex": 2,
+    "funFact": "Legend holds that Stéphanie Tatin overcooked apples in butter and sugar, then hastily draped pastry on top and baked it.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-65",
+    "category": "food",
+    "prompt": "In French kitchens, what bundle of herbs tied with twine or wrapped in leek leaves flavors stocks and stews?",
+    "options": [
+      "Duxelles",
+      "Mirepoix",
+      "Fines herbes",
+      "Bouquet garni"
+    ],
+    "correctIndex": 3,
+    "funFact": "A classic bouquet garni combines parsley stems, thyme, and bay leaf, making them easy to fish out before serving.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-66",
+    "category": "food",
+    "prompt": "What gentle cooking technique uses a double boiler or hot water bath to melt chocolate or bake custards evenly?",
+    "options": [
+      "Bain-marie",
+      "Poaching",
+      "Blanching",
+      "Braising"
+    ],
+    "correctIndex": 0,
+    "funFact": "Named after the ancient alchemist Mary the Jewess, a bain-marie prevents delicate mixtures from scorching or curdling.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-67",
+    "category": "food",
+    "prompt": "Which slow-cooked southwestern French dish preserves duck legs by simmering them gently in their own fat?",
+    "options": [
+      "Cassoulet",
+      "Duck confit",
+      "Blanquette",
+      "Coq au vin"
+    ],
+    "correctIndex": 1,
+    "funFact": "Before refrigeration, submerging salted, slow-cooked duck beneath a solid seal of fat preserved it for months in cool cellars.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-68",
+    "category": "food",
+    "prompt": "What delicate French meringue cookie sandwiched with ganache or buttercream is made with almond flour?",
+    "options": [
+      "Canelé",
+      "Madeleine",
+      "Macaron",
+      "Financier"
+    ],
+    "correctIndex": 2,
+    "funFact": "Parisian patisserie Ladurée popularized the double-decker filled macaron in the 1930s.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-69",
+    "category": "food",
+    "prompt": "What finely chopped sauté of mushrooms, shallots, and herbs is traditionally smeared around beef inside a Wellington?",
+    "options": [
+      "Persillade",
+      "Tapenade",
+      "Gremolata",
+      "Duxelles"
+    ],
+    "correctIndex": 3,
+    "funFact": "Duxelles was named in the 17th century after the Marquis d’Uxelles by his chef, François Pierre La Varenne.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-70",
+    "category": "food",
+    "prompt": "In the Michelin Guide’s original 1936 star definitions, what did a coveted three-star rating signify?",
+    "options": [
+      "Worth a special journey",
+      "Worth a detour",
+      "Best in the region",
+      "Worth a stop"
+    ],
+    "correctIndex": 0,
+    "funFact": "One star signified a very good restaurant in its category, two stars meant worth a detour, and three meant worth a special journey.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-71",
+    "category": "food",
+    "prompt": "Which Bordeaux pastry baked in fluted copper molds features a dark caramelized beeswax crust and rum-vanilla center?",
+    "options": [
+      "Saint-Honoré",
+      "Canelé",
+      "Kouign-amann",
+      "Paris-Brest"
+    ],
+    "correctIndex": 1,
+    "funFact": "Nuns in 18th-century Bordeaux originally created canelés using leftover egg yolks donated by local winemakers who clarified wine with whites.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-72",
+    "category": "food",
+    "prompt": "Which knife cut slices vegetables into uniform matchsticks roughly 2 millimeters thick?",
+    "options": [
+      "Brunoise",
+      "Chiffonade",
+      "Julienne",
+      "Batonnet"
+    ],
+    "correctIndex": 2,
+    "funFact": "Dicing julienne strips crosswise creates brunoise, the finest tiny cubes in classic French knife work.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-73",
+    "category": "food",
+    "prompt": "What traditional French culinary phrase literally means \"everything in its place\" before cooking begins?",
+    "options": [
+      "En croûte",
+      "Au jus",
+      "À la minute",
+      "Mise en place"
+    ],
+    "correctIndex": 3,
+    "funFact": "Professional line cooks treat mise en place as a discipline of mental clarity as much as physical prep.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-74",
+    "category": "food",
+    "prompt": "What creamy Mexican dip gets its name from the Nahuatl word ahuacamolli, meaning \"avocado sauce\"?",
+    "options": [
+      "Guacamole",
+      "Pico de gallo",
+      "Salsa verde",
+      "Queso"
+    ],
+    "correctIndex": 0,
+    "funFact": "Aztecs were mashing avocados with chili and salt as early as the 14th century.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-75",
+    "category": "food",
+    "prompt": "Which South American dish cures fresh raw fish in citrus juice—typically lime—alongside onions and chilies?",
+    "options": [
+      "Tiradito",
+      "Ceviche",
+      "Empanada",
+      "Causas"
+    ],
+    "correctIndex": 1,
+    "funFact": "Peru considers ceviche a national heritage dish and celebrates National Ceviche Day every June 28.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-76",
+    "category": "food",
+    "prompt": "What rich, complex Mexican sauce from Puebla famously blends dried chilies, spices, nuts, and unsweetened chocolate?",
+    "options": [
+      "Salsa roja",
+      "Recado negro",
+      "Mole poblano",
+      "Adobo"
+    ],
+    "correctIndex": 2,
+    "funFact": "Despite its reputation as a \"chocolate sauce,\" authentic mole poblano uses only a small amount of dark chocolate to balance over 20 savory ingredients.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-77",
+    "category": "food",
+    "prompt": "Which vibrant green Argentinian herb sauce made with parsley, garlic, oregano, and vinegar is served over grilled steak?",
+    "options": [
+      "Aji amarillo",
+      "Salsa criolla",
+      "Mojo verde",
+      "Chimichurri"
+    ],
+    "correctIndex": 3,
+    "funFact": "Chimichurri is the quintessential accompaniment to an Argentinian asado barbecue.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-78",
+    "category": "food",
+    "prompt": "What hearty Brazilian national stew simmers black beans with salted pork and beef cuts?",
+    "options": [
+      "Feijoada",
+      "Moqueca",
+      "Vatapá",
+      "Churrasco"
+    ],
+    "correctIndex": 0,
+    "funFact": "Feijoada is traditionally eaten on Wednesdays and Saturdays alongside rice, sautéed collard greens, orange slices, and toasted cassava flour.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-79",
+    "category": "food",
+    "prompt": "Which distilled Mexican spirit can legally be made only from the blue Weber agave plant?",
+    "options": [
+      "Cachaça",
+      "Tequila",
+      "Pisco",
+      "Rum"
+    ],
+    "correctIndex": 1,
+    "funFact": "While mezcal can be distilled from dozens of agave species, tequila is restricted to blue agave grown mostly in Jalisco.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-80",
+    "category": "food",
+    "prompt": "What Latin American sponge cake is soaked in evaporated milk, condensed milk, and heavy cream?",
+    "options": [
+      "Churro",
+      "Flan",
+      "Tres leches cake",
+      "Alfajor"
+    ],
+    "correctIndex": 2,
+    "funFact": "Its airy sponge absorbs all three milks without falling apart, leaving a cool, custardy crumb.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-81",
+    "category": "food",
+    "prompt": "What ancient Mesoamerican process soaks dried corn in an alkaline limewater solution to make masa?",
+    "options": [
+      "Malting",
+      "Pasteurization",
+      "Clarification",
+      "Nixtamalization"
+    ],
+    "correctIndex": 3,
+    "funFact": "Nixtamalization unlocks niacin (vitamin B3) in corn and enables the dough to bind into tortillas and tamales.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-82",
+    "category": "food",
+    "prompt": "Which dried chili pepper is simply a ripe, smoked jalapeño?",
+    "options": [
+      "Chipotle",
+      "Guajillo",
+      "Pasilla",
+      "Ancho"
+    ],
+    "correctIndex": 0,
+    "funFact": "Its name comes from the Nahuatl word chilpoctli, meaning \"smoked chili.\"",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-83",
+    "category": "food",
+    "prompt": "What round, griddled cornmeal cake is a beloved everyday staple stuffed with cheese or meats in Venezuela and Colombia?",
+    "options": [
+      "Sope",
+      "Arepa",
+      "Pupusa",
+      "Gordita"
+    ],
+    "correctIndex": 1,
+    "funFact": "Made from pre-cooked corn flour called masarepa, arepas have been eaten across northern South America since pre-Columbian times.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-84",
+    "category": "food",
+    "prompt": "Which two signature ingredients define authentic Jamaican jerk seasoning alongside thyme and scallions?",
+    "options": [
+      "Cumin and paprika",
+      "Coriander and jalapeño",
+      "Allspice and Scotch bonnet pepper",
+      "Star anise and habanero"
+    ],
+    "correctIndex": 2,
+    "funFact": "In Jamaica, allspice berries and the wood of the pimento tree are both essential for authentic smoky jerk flavor.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-85",
+    "category": "food",
+    "prompt": "When a fresh poblano pepper is ripened and dried, what name does it take in Mexican cooking?",
+    "options": [
+      "Mulato",
+      "Serrano",
+      "Arbol",
+      "Ancho"
+    ],
+    "correctIndex": 3,
+    "funFact": "Ancho chilies are mild, sweet, and raisiny, forming the backbone of many enchilada sauces and moles.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-86",
+    "category": "food",
+    "prompt": "What stringy, mild white Mexican cheese is famously braided into balls like mozzarella?",
+    "options": [
+      "Oaxaca",
+      "Manchego",
+      "Cotija",
+      "Panela"
+    ],
+    "correctIndex": 0,
+    "funFact": "Known locally as quesillo, Oaxaca cheese melts smoothly and is the classic filling for quesadillas and tlayudas.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-87",
+    "category": "food",
+    "prompt": "Which tangy green fruit wrapped in a papery husk is the base of Mexican salsa verde?",
+    "options": [
+      "Chayote",
+      "Tomatillo",
+      "Green tomato",
+      "Nopal"
+    ],
+    "correctIndex": 1,
+    "funFact": "Tomatillos belong to the nightshade family like tomatoes, but they are more closely related to Cape gooseberries.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-88",
+    "category": "food",
+    "prompt": "What reddish-orange condiment paste used in Yucatecan cochinita pibil is made from ground annatto seeds?",
+    "options": [
+      "Chamoy",
+      "Tajín",
+      "Achiote",
+      "Sofrito"
+    ],
+    "correctIndex": 2,
+    "funFact": "Annatto seeds give achiote its earthy, peppery taste and vivid crimson hue, which is also used naturally to color cheddar cheese.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-89",
+    "category": "food",
+    "prompt": "Which Salvadoran thick corn tortilla stuffed with beans, cheese, or pork is served with pickled cabbage curtido?",
+    "options": [
+      "Tlacoyo",
+      "Tamale",
+      "Huarache",
+      "Pupusa"
+    ],
+    "correctIndex": 3,
+    "funFact": "El Salvador declared the pupusa its national dish in 2005 and marks National Pupusa Day every second Sunday of November.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-90",
+    "category": "food",
+    "prompt": "Which distilled grape brandy is the signature base of the frothy cocktail claimed by both Peru and Chile?",
+    "options": [
+      "Pisco",
+      "Grappa",
+      "Aguardiente",
+      "Singani"
+    ],
+    "correctIndex": 0,
+    "funFact": "A classic Peruvian Pisco Sour shakes pisco with key lime juice, simple syrup, egg white, and drops of Angostura bitters.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-91",
+    "category": "food",
+    "prompt": "What Mexican delicacy nicknamed \"corn smut\" or \"Mexican truffle\" is actually an edible fungus that grows on maize?",
+    "options": [
+      "Chaya",
+      "Huitlacoche",
+      "Quelites",
+      "Epazote"
+    ],
+    "correctIndex": 1,
+    "funFact": "Prized since Aztec times, huitlacoche has an earthy, smoky, mushroom-like flavor prized in quesadillas and soups.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-92",
+    "category": "food",
+    "prompt": "What clarified butter simmered until its milk solids toast is a cornerstone of Indian cooking?",
+    "options": [
+      "Kulfi",
+      "Paneer",
+      "Ghee",
+      "Lassi"
+    ],
+    "correctIndex": 2,
+    "funFact": "Because its water and milk solids are removed, ghee has a high smoke point and keeps without refrigeration.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-93",
+    "category": "food",
+    "prompt": "Which fragrant Vietnamese noodle soup pairs flat rice noodles with a spiced beef or chicken broth?",
+    "options": [
+      "Bun cha",
+      "Banh mi",
+      "Cao lau",
+      "Pho"
+    ],
+    "correctIndex": 3,
+    "funFact": "Northern Vietnamese pho originated near Hanoi in the early 20th century, charring ginger and onions for depth.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-94",
+    "category": "food",
+    "prompt": "What crispy Middle Eastern fritters are made from ground chickpeas or fava beans mixed with herbs and spices?",
+    "options": [
+      "Falafel",
+      "Dolma",
+      "Borek",
+      "Kibbeh"
+    ],
+    "correctIndex": 0,
+    "funFact": "Using soaked uncooked chickpeas rather than canned cooked ones gives falafel its fluffy, bright-green interior.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-95",
+    "category": "food",
+    "prompt": "Which stir-fried rice noodle dish balancing tamarind, fish sauce, palm sugar, and peanuts is Thailand’s street-food icon?",
+    "options": [
+      "Larb",
+      "Pad thai",
+      "Pad see ew",
+      "Tom yum"
+    ],
+    "correctIndex": 1,
+    "funFact": "Pad thai was promoted by Thailand’s prime minister in the late 1930s to foster national identity and boost domestic rice noodle production.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-96",
+    "category": "food",
+    "prompt": "What fresh, non-melting Indian curd cheese is cubed into dishes like palak paneer and tikka?",
+    "options": [
+      "Halloumi",
+      "Khoa",
+      "Paneer",
+      "Chhena"
+    ],
+    "correctIndex": 2,
+    "funFact": "Paneer is coagulated with acid like lemon juice or vinegar rather than rennet, making it strictly vegetarian.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-97",
+    "category": "food",
+    "prompt": "Which creamy paste made from ground sesame seeds is essential to both hummus and baba ganoush?",
+    "options": [
+      "Labneh",
+      "Touma",
+      "Harissa",
+      "Tahini"
+    ],
+    "correctIndex": 3,
+    "funFact": "Hulled, lightly toasted sesame seeds produce the smoothest, least bitter tahini.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-98",
+    "category": "food",
+    "prompt": "What layered pastry of paper-thin phyllo dough, chopped nuts, and sweet syrup is beloved across the Eastern Mediterranean?",
+    "options": [
+      "Baklava",
+      "Lokum",
+      "Kunafa",
+      "Halva"
+    ],
+    "correctIndex": 0,
+    "funFact": "Historians trace modern layered baklava to the imperial kitchens of Topkapi Palace in Ottoman Istanbul.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-99",
+    "category": "food",
+    "prompt": "Which North African and Middle Eastern dish poaches eggs directly in a spiced tomato and bell pepper sauce?",
+    "options": [
+      "Ful medames",
+      "Shakshuka",
+      "Menemen",
+      "Fatteh"
+    ],
+    "correctIndex": 1,
+    "funFact": "Shakshuka means \"all mixed up\" in Maghrebi Arabic and is traditionally eaten straight from the skillet with crusty bread.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-100",
+    "category": "food",
+    "prompt": "Which fiery Goan curry evolved from the Portuguese dish carne de vinha d’alhos (meat marinated in wine and garlic)?",
+    "options": [
+      "Korma",
+      "Madras",
+      "Vindaloo",
+      "Rogan josh"
+    ],
+    "correctIndex": 2,
+    "funFact": "Goan cooks swapped Portuguese wine for local palm vinegar and added fiery Kashmiri chilies and warm spices.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-101",
+    "category": "food",
+    "prompt": "What crispy, thin South Indian crepe is made from a fermented batter of rice and urad dal lentils?",
+    "options": [
+      "Puri",
+      "Paratha",
+      "Chapati",
+      "Dosa"
+    ],
+    "correctIndex": 3,
+    "funFact": "A classic masala dosa wraps spiced mashed potatoes inside a lacy golden crepe served with coconut chutney and sambar.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-102",
+    "category": "food",
+    "prompt": "Which slow-simmered Indonesian beef dish from West Sumatra cooks meat in coconut milk and spices until caramelized?",
+    "options": [
+      "Rendang",
+      "Nasi goreng",
+      "Satay",
+      "Gado-gado"
+    ],
+    "correctIndex": 0,
+    "funFact": "Slowly evaporating the coconut milk creates a rich, dry spice coating that naturally preserved meat for Minangkabau travelers.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-103",
+    "category": "food",
+    "prompt": "What tangy, deep-red Middle Eastern spice made from dried ground berries gives fattoush salad its citrusy zing?",
+    "options": [
+      "Paprika",
+      "Sumac",
+      "Cardamom",
+      "Saffron"
+    ],
+    "correctIndex": 1,
+    "funFact": "Before lemons became widespread in the ancient Mediterranean, Romans and Middle Eastern cooks relied on sumac for acidity.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-104",
+    "category": "food",
+    "prompt": "Which aromatic Levantine spice blend typically combines wild thyme, toasted sesame seeds, and sumac?",
+    "options": [
+      "Dukkah",
+      "Ras el hanout",
+      "Za’atar",
+      "Baharat"
+    ],
+    "correctIndex": 2,
+    "funFact": "Mixed with olive oil, za’atar is generously brushed onto flatbread dough to bake manakish.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-105",
+    "category": "food",
+    "prompt": "What cylindrical clay oven heated by charcoal or wood gives naan and tandoori chicken their smoky char?",
+    "options": [
+      "Tagine",
+      "Tawa",
+      "Kadai",
+      "Tandoor"
+    ],
+    "correctIndex": 3,
+    "funFact": "Interior temperatures inside a tandoor can exceed 480°C (900°F), baking flatbread slapped against its walls in under two minutes.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-106",
+    "category": "food",
+    "prompt": "Which Malaysian and Singaporean spicy noodle soup comes in rich coconut-curry and tangy tamarind-fish varieties?",
+    "options": [
+      "Laksa",
+      "Mohinga",
+      "Batchoy",
+      "Pho"
+    ],
+    "correctIndex": 0,
+    "funFact": "Laksa grew out of Peranakan cuisine, blending Chinese noodle traditions with Malay herbs and spices.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-107",
+    "category": "food",
+    "prompt": "What smoky North African chili paste seasoned with roasted red peppers, caraway, coriander, and garlic hails from Tunisia?",
+    "options": [
+      "Muhammara",
+      "Harissa",
+      "Chermoula",
+      "Zhoug"
+    ],
+    "correctIndex": 1,
+    "funFact": "UNESCO added Tunisian harissa to its Intangible Cultural Heritage list in 2022.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-108",
+    "category": "food",
+    "prompt": "What aromatic Indian spice blend literally translates to \"warm spice mix\" in Hindi?",
+    "options": [
+      "Chaat masala",
+      "Panch phoron",
+      "Garam masala",
+      "Sambar powder"
+    ],
+    "correctIndex": 2,
+    "funFact": "Unlike fiery chili blends, garam masala refers to warming spices like cardamom, cinnamon, cloves, and black pepper.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-109",
+    "category": "food",
+    "prompt": "Which pungent resin derived from Ferula roots is fried briefly in oil to add onion-and-garlic aroma to vegetarian Indian dishes?",
+    "options": [
+      "Ajwain",
+      "Amchur",
+      "Fenugreek",
+      "Asafoetida"
+    ],
+    "correctIndex": 3,
+    "funFact": "Known in India as hing, raw asafoetida smells sulfurous—earning the nickname \"devil’s dung\"—but mellows into savory sweetness when cooked.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-110",
+    "category": "food",
+    "prompt": "Which citrusy rhizome closely related to ginger is indispensable in Thai tom kha kai soup and curry pastes?",
+    "options": [
+      "Galangal",
+      "Kaffir lime",
+      "Turmeric",
+      "Lemongrass"
+    ],
+    "correctIndex": 0,
+    "funFact": "Galangal has tougher, woodier flesh than ginger and delivers piney, camphor-like notes rather than fiery heat.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-111",
+    "category": "food",
+    "prompt": "What souring powder made from dried unripe green mangoes adds bright tang to Indian chaat snacks?",
+    "options": [
+      "Sumac",
+      "Amchur",
+      "Tamarind",
+      "Kokum"
+    ],
+    "correctIndex": 1,
+    "funFact": "Amchur lets cooks add sharp fruity acidity to dry spice rubs without introducing extra liquid.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-112",
+    "category": "food",
+    "prompt": "Which amber fermented condiment made from salted anchovies is known as nuoc mam in Vietnam and nam pla in Thailand?",
+    "options": [
+      "Shrimp paste",
+      "Black bean sauce",
+      "Fish sauce",
+      "Oyster sauce"
+    ],
+    "correctIndex": 2,
+    "funFact": "Ancient Romans made a remarkably similar fermented fish sauce called garum, trading it across the entire empire.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-113",
+    "category": "food",
+    "prompt": "What traditional Levantine strained yogurt thickened to the consistency of cream cheese is drizzled with olive oil for breakfast?",
+    "options": [
+      "Kishk",
+      "Ayran",
+      "Kaymak",
+      "Labneh"
+    ],
+    "correctIndex": 3,
+    "funFact": "Straining yogurt through cheesecloth removes whey, concentrating its tang and letting it be rolled into herb-coated spheres.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-114",
+    "category": "food",
+    "prompt": "Which vibrant crimson Eastern European soup gets its signature color and earthy sweetness from beetroot?",
+    "options": [
+      "Borscht",
+      "Goulash",
+      "Solyanka",
+      "Okroshka"
+    ],
+    "correctIndex": 0,
+    "funFact": "Borscht is served piping hot in winter or chilled in summer, almost always crowned with a dollop of sour cream.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-115",
+    "category": "food",
+    "prompt": "What baked English batter pudding puffed golden in hot drippings is traditionally served alongside roast beef?",
+    "options": [
+      "Spotted dick",
+      "Yorkshire pudding",
+      "Bubble and squeak",
+      "Toad in the hole"
+    ],
+    "correctIndex": 1,
+    "funFact": "Eighteenth-century cooks placed batter pans beneath roasting meat on a spit to catch flavorful falling fat.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-116",
+    "category": "food",
+    "prompt": "Which Hungarian stew gets its rich red hue and aromatic sweetness from generous amounts of paprika?",
+    "options": [
+      "Paprikash",
+      "Stroganoff",
+      "Goulash",
+      "Bigos"
+    ],
+    "correctIndex": 2,
+    "funFact": "Its Hungarian name, gulyás, originally referred to the cattle herders who simmered beef over open fires on the Great Plain.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-117",
+    "category": "food",
+    "prompt": "What Polish filled dumplings are commonly stuffed with potato and cheese, sauerkraut, or sweet berries?",
+    "options": [
+      "Pelmeni",
+      "Varenyky",
+      "Maultaschen",
+      "Pierogi"
+    ],
+    "correctIndex": 3,
+    "funFact": "In Poland, \"pierogi\" is already plural—a single dumpling is called a pieróg.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-118",
+    "category": "food",
+    "prompt": "Which traditional Scottish dish combines sheep’s pluck, oatmeal, suet, and spices served with neeps and tatties?",
+    "options": [
+      "Haggis",
+      "Black pudding",
+      "Stovies",
+      "Cullen skink"
+    ],
+    "correctIndex": 0,
+    "funFact": "Scots celebrate poet Robert Burns every January 25 by reciting his \"Address to a Haggis\" before slicing into the dish.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-119",
+    "category": "food",
+    "prompt": "What Scandinavian cured salmon dish takes its name from medieval fishermen who buried salted fish in the sand?",
+    "options": [
+      "Smoked kipper",
+      "Gravlax",
+      "Lutefisk",
+      "Surströmming"
+    ],
+    "correctIndex": 1,
+    "funFact": "Gravlax literally means \"grave salmon,\" though today it is cured in the refrigerator with salt, sugar, and fresh dill.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-120",
+    "category": "food",
+    "prompt": "Why were traditional Cornish pasties baked with a thick, crimped pastry crust along one side?",
+    "options": [
+      "To hold extra beef gravy",
+      "To prevent shrinking in salt air",
+      "To let tin miners grip them with dirty hands",
+      "To mark the baker’s village"
+    ],
+    "correctIndex": 2,
+    "funFact": "Miners in Cornwall held the sturdy edge with arsenic- and dirt-stained fingers, eating the filling and discarding the handle.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-121",
+    "category": "food",
+    "prompt": "Which alkaline solution are authentic Bavarian pretzels dipped into before baking to create their mahogany crust?",
+    "options": [
+      "Salted beer",
+      "Malted molasses",
+      "Vinegar brine",
+      "Food-grade lye"
+    ],
+    "correctIndex": 3,
+    "funFact": "A brief dip in sodium hydroxide triggers rapid Maillard browning and gives pretzels their glossy, slightly soapy-savory sheen.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-122",
+    "category": "food",
+    "prompt": "What boat-shaped Georgian cheese bread is topped with a pat of butter and a runny egg yolk stirred in at the table?",
+    "options": [
+      "Adjarian khachapuri",
+      "Lángos",
+      "Burek",
+      "Lahmacun"
+    ],
+    "correctIndex": 0,
+    "funFact": "Diners tear off the crusty tips of the Adjarian khachapuri to dip into the molten sulguni cheese and egg center.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-123",
+    "category": "food",
+    "prompt": "Which breaded, pan-fried cutlet must legally be made from veal to carry the authentic Viennese name Wiener Schnitzel?",
+    "options": [
+      "Pork",
+      "Veal",
+      "Chicken",
+      "Turkey"
+    ],
+    "correctIndex": 1,
+    "funFact": "In Austria and Germany, versions made with pork or poultry must be labeled \"Schnitzel Wiener Art\" (Viennese style).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-124",
+    "category": "food",
+    "prompt": "What classic British showstopper wraps seared beef tenderloin in mushroom duxelles, prosciutto, and puff pastry?",
+    "options": [
+      "Steak and kidney pie",
+      "Lancashire hotpot",
+      "Beef Wellington",
+      "Shepherd’s pie"
+    ],
+    "correctIndex": 2,
+    "funFact": "Though popularly linked to the Duke of Wellington after Waterloo, the name first appeared in print in the early 20th century.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-125",
+    "category": "food",
+    "prompt": "Which famously pungent Swedish delicacy consists of lightly salted Baltic herring fermented inside bulging cans?",
+    "options": [
+      "Kiviak",
+      "Hákarl",
+      "Rakfisk",
+      "Surströmming"
+    ],
+    "correctIndex": 3,
+    "funFact": "Fans of surströmming often open the pressurized tins underwater outdoors to contain the spray and intense aroma.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-126",
+    "category": "food",
+    "prompt": "What dense, dark Danish sourdough rye bread forms the sturdy foundation for open-faced smørrebrød sandwiches?",
+    "options": [
+      "Rugbrød",
+      "Knäckebröd",
+      "Pumpernickel",
+      "Limpabröd"
+    ],
+    "correctIndex": 0,
+    "funFact": "Packed with cracked rye kernels and seeds, Danish rugbrød is low in fat and contains almost no added sugar.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-127",
+    "category": "food",
+    "prompt": "Which traditional Icelandic dish consists of Greenland shark fermented underground and hung to dry for months?",
+    "options": [
+      "Svið",
+      "Hákarl",
+      "Gravlax",
+      "Lutefisk"
+    ],
+    "correctIndex": 1,
+    "funFact": "Fresh Greenland shark meat is toxic due to high urea and TMAO levels, which the long fermentation breaks down into safe—if ammonia-scented—bites.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-128",
+    "category": "food",
+    "prompt": "What sour Polish soup made from fermented rye flour starter is traditionally served with white sausage at Easter?",
+    "options": [
+      "Kapuśniak",
+      "Barszcz",
+      "Żurek",
+      "Flaki"
+    ],
+    "correctIndex": 2,
+    "funFact": "Żurek is often ladled directly into a hollowed-out round loaf of crusty rye bread.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-129",
+    "category": "food",
+    "prompt": "Which firm, salty cheese from Cyprus has a high melting point that makes it ideal for grilling or pan-frying?",
+    "options": [
+      "Feta",
+      "Kasseri",
+      "Manouri",
+      "Halloumi"
+    ],
+    "correctIndex": 3,
+    "funFact": "Halloumi is folded with dried mint leaves and prized for its characteristic squeaky bite when cooked.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-130",
+    "category": "food",
+    "prompt": "What aged Spanish cheese from the La Mancha region is made exclusively from sheep’s milk?",
+    "options": [
+      "Manchego",
+      "Mahón",
+      "Cabrales",
+      "Idiazabal"
+    ],
+    "correctIndex": 0,
+    "funFact": "Manchego’s distinctive zigzag rind pattern imitates the woven esparto grass molds once used to press the curds.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-131",
+    "category": "food",
+    "prompt": "Which nutty Swiss alpine cheese is the traditional foundation for melted fondue and French onion soup?",
+    "options": [
+      "Havarti",
+      "Gruyère",
+      "Edam",
+      "Gouda"
+    ],
+    "correctIndex": 1,
+    "funFact": "Named after the town of Gruyères in Switzerland, true Gruyère rarely has large holes—unlike Emmental.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-132",
+    "category": "food",
+    "prompt": "Under European Union Protected Designation of Origin rules, authentic Greek feta must contain at least 70 percent milk from which animal?",
+    "options": [
+      "Cow",
+      "Water buffalo",
+      "Sheep",
+      "Camel"
+    ],
+    "correctIndex": 2,
+    "funFact": "The remaining up to 30 percent may come from local Greek goats grazing on native Mediterranean herbs.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-133",
+    "category": "food",
+    "prompt": "Which tangy, spongy Ethiopian flatbread made from fermented teff flour serves as both plate and utensil?",
+    "options": [
+      "Pita",
+      "Matzo",
+      "Lavash",
+      "Injera"
+    ],
+    "correctIndex": 3,
+    "funFact": "Teff is an ancient, tiny gluten-free grain native to the Horn of Africa.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-134",
+    "category": "food",
+    "prompt": "Which Italian white bread introduced only in 1982 translates to \"slipper\" because of its flat, elongated shape?",
+    "options": [
+      "Ciabatta",
+      "Pane Toscano",
+      "Focaccia",
+      "Michetta"
+    ],
+    "correctIndex": 0,
+    "funFact": "Baker Arnaldo Cavallari invented ciabatta in Veneto to compete with the rising popularity of French baguettes in Italy.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-135",
+    "category": "food",
+    "prompt": "Under France’s 1993 \"Décret Pain,\" a traditional baguette may contain only four ingredients: flour, water, yeast, and what else?",
+    "options": [
+      "Butter",
+      "Salt",
+      "Sugar",
+      "Milk"
+    ],
+    "correctIndex": 1,
+    "funFact": "Traditional French baguettes must also be baked on the premises where they are sold and can never be frozen.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-136",
+    "category": "food",
+    "prompt": "What microbial partnership powers a wild sourdough starter instead of commercial baker’s yeast?",
+    "options": [
+      "Brewers yeast and rennet",
+      "Koji mold and baking soda",
+      "Wild yeasts and lactic acid bacteria",
+      "Blue mold and acetic bacteria"
+    ],
+    "correctIndex": 2,
+    "funFact": "Lactic and acetic acids produced by the bacteria give sourdough its tang and help keep loaves fresh longer.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-137",
+    "category": "food",
+    "prompt": "Which iconic blue-veined French cheese is aged exclusively in the natural limestone caves of Combalou?",
+    "options": [
+      "Fourme d’Ambert",
+      "Stilton",
+      "Bleu d’Auvergne",
+      "Roquefort"
+    ],
+    "correctIndex": 3,
+    "funFact": "Spores of Penicillium roqueforti thrive in the cool, humid air drafts flowing through the caves’ natural fissures.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-138",
+    "category": "food",
+    "prompt": "What thick, velvety cream from Devon and Cornwall is gently heated until a golden crust rises to the top?",
+    "options": [
+      "Clotted cream",
+      "Crème fraîche",
+      "Mascarpone",
+      "Chantilly"
+    ],
+    "correctIndex": 0,
+    "funFact": "In Cornwall scones get jam first then clotted cream, while Devon tradition insists on spreading clotted cream underneath the jam.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-139",
+    "category": "food",
+    "prompt": "Which fermented, mildly effervescent milk drink originated in the Caucasus Mountains using symbiotic starter grains?",
+    "options": [
+      "Buttermilk",
+      "Kefir",
+      "Kumis",
+      "Lassi"
+    ],
+    "correctIndex": 1,
+    "funFact": "Kefir grains look like tiny cauliflower florets and contain dozens of beneficial yeast and bacterial strains.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-140",
+    "category": "food",
+    "prompt": "What soft, bloomy-rind cow’s milk cheese from Normandy is traditionally packaged in thin circular poplar wood boxes?",
+    "options": [
+      "Époisses",
+      "Reblochon",
+      "Camembert",
+      "Brie de Meaux"
+    ],
+    "correctIndex": 2,
+    "funFact": "Engineer Eugène Ridel invented the light wooden Camembert box in 1890, letting the delicate cheese travel safely by rail.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-141",
+    "category": "food",
+    "prompt": "What causes the crunchy little white crystals found inside well-aged Parmigiano-Reggiano cheese?",
+    "options": [
+      "Sea salt grains",
+      "Crystallized butterfat",
+      "Calcium carbonate",
+      "Tyrosine amino acid crystals"
+    ],
+    "correctIndex": 3,
+    "funFact": "As proteins break down during 24 or more months of aging, the amino acid tyrosine forms savory crunchy crystals.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-142",
+    "category": "food",
+    "prompt": "How does traditional Westphalian German pumpernickel bread achieve its dark color and sweet flavor without molasses?",
+    "options": [
+      "Slow steam-baking for up to 24 hours",
+      "Added cocoa powder",
+      "Charred sourdough crust",
+      "Roasted rye husks"
+    ],
+    "correctIndex": 0,
+    "funFact": "Long, low-temperature baking in covered tins converts starches into sugars and drives deep Maillard browning.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-143",
+    "category": "food",
+    "prompt": "Which pungent Burgundy washed-rind cheese is bathed in Marc de Bourgogne pomace brandy as it matures?",
+    "options": [
+      "Munster",
+      "Époisses",
+      "Comté",
+      "Morbier"
+    ],
+    "correctIndex": 1,
+    "funFact": "Napoleon Bonaparte was reportedly so fond of Époisses that he paired it regularly with Chambertin red wine.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-144",
+    "category": "food",
+    "prompt": "What enzyme traditionally harvested from calf stomachs—or made via microbes today—coagulates milk into cheese curds?",
+    "options": [
+      "Amylase",
+      "Pepsin",
+      "Rennet",
+      "Lactase"
+    ],
+    "correctIndex": 2,
+    "funFact": "The key enzyme in rennet, chymosin, snips kappa-casein proteins so milk solids clump together into curds.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-145",
+    "category": "food",
+    "prompt": "Which two distinct spices come from the exact same fruit of the Myristica fragrans tree?",
+    "options": [
+      "Cardamom and ginger",
+      "Cumin and caraway",
+      "Cinnamon and clove",
+      "Nutmeg and mace"
+    ],
+    "correctIndex": 3,
+    "funFact": "Nutmeg is the hard inner seed, while mace is the lacy crimson aril wrapped around its shell.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-146",
+    "category": "food",
+    "prompt": "From which part of the Syzygium aromaticum tree are whole cloves harvested?",
+    "options": [
+      "Unopened flower buds",
+      "Toasted seeds",
+      "Dried bark",
+      "Crushed roots"
+    ],
+    "correctIndex": 0,
+    "funFact": "The word clove derives from the Latin clavus (\"nail\"), describing the dried bud’s tiny tack-like shape.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-147",
+    "category": "food",
+    "prompt": "What fermented, umami-packed English condiment famously contains salted anchovies, tamarind, and malt vinegar?",
+    "options": [
+      "HP Sauce",
+      "Worcestershire sauce",
+      "Marmite",
+      "Branston pickle"
+    ],
+    "correctIndex": 1,
+    "funFact": "Chemists John Lea and William Perrins first bottled Worcestershire sauce in 1837 after leaving an initially harsh batch to age in their cellar.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-148",
+    "category": "food",
+    "prompt": "True vanilla pods are the cured seed capsules of what kind of flowering plant?",
+    "options": [
+      "A desert cactus",
+      "A palm tree",
+      "A tropical orchid",
+      "A woody vine legume"
+    ],
+    "correctIndex": 2,
+    "funFact": "Vanilla planifolia is the only orchid family member widely cultivated for food, and outside Mexico its flowers must be hand-pollinated.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-149",
+    "category": "food",
+    "prompt": "How do black peppercorns and white peppercorns differ botanically?",
+    "options": [
+      "Black pepper is smoked over oak",
+      "They grow on different continents",
+      "White pepper is actually a mustard seed",
+      "They come from the same berry processed differently"
+    ],
+    "correctIndex": 3,
+    "funFact": "Black pepper is dried unripe berries with their dark skin intact; white pepper comes from ripe berries soaked to remove the outer skin.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-150",
+    "category": "food",
+    "prompt": "What tangy pickled garnishes often paired with smoked salmon and chicken piccata are actually unopened flower buds?",
+    "options": [
+      "Capers",
+      "Cornichons",
+      "Green peppercorns",
+      "Shallots"
+    ],
+    "correctIndex": 0,
+    "funFact": "Left unpicked on the prickly Capparis spinosa bush, caper buds bloom into fragrant flowers and later form larger caperberries.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-151",
+    "category": "food",
+    "prompt": "True Ceylon cinnamon is harvested by peeling and drying which part of the Cinnamomum verum tree?",
+    "options": [
+      "Dried leaves",
+      "Inner bark",
+      "Wood resin",
+      "Seed pods"
+    ],
+    "correctIndex": 1,
+    "funFact": "Most supermarket cinnamon in North America is actually cassia, which has thicker quills and a stronger, spicier kick than delicate Ceylon cinnamon.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-152",
+    "category": "food",
+    "prompt": "Which fiery American hot sauce has been aged in oak barrels on Louisiana’s Avery Island since 1868?",
+    "options": [
+      "Crystal",
+      "Frank’s RedHot",
+      "Tabasco",
+      "Cholula"
+    ],
+    "correctIndex": 2,
+    "funFact": "Edmund McIlhenny’s original recipe uses only three ingredients: mashed tabasco peppers, Avery Island salt, and distilled vinegar.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-153",
+    "category": "food",
+    "prompt": "What pale, sharp French mustard from Burgundy traditionally uses verjuice—unripe grape juice—or white wine instead of plain vinegar?",
+    "options": [
+      "English mustard",
+      "Bavarian mustard",
+      "Creole mustard",
+      "Dijon mustard"
+    ],
+    "correctIndex": 3,
+    "funFact": "In 1856, Jean Naigeon of Dijon substituted acidic verjuice for vinegar, creating the smooth, tangy condiment known worldwide.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-154",
+    "category": "food",
+    "prompt": "Which delicate anise-flavored herb is essential to classic French Béarnaise sauce?",
+    "options": [
+      "Tarragon",
+      "Marjoram",
+      "Savory",
+      "Chervil"
+    ],
+    "correctIndex": 0,
+    "funFact": "French tarragon rarely produces viable seeds, so culinary plants are propagated from root divisions or cuttings.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-155",
+    "category": "food",
+    "prompt": "What culinary mold (Aspergillus oryzae) kicks off the fermentation of soy sauce, miso, and sake?",
+    "options": [
+      "Kefir",
+      "Koji",
+      "Tempeh",
+      "Scoby"
+    ],
+    "correctIndex": 1,
+    "funFact": "Koji secretes enzymes that break starches into sweet sugars and proteins into savory amino acids.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-156",
+    "category": "food",
+    "prompt": "To qualify legally as \"extra virgin,\" olive oil must be extracted purely mechanically and have free acidity below what level?",
+    "options": [
+      "0.8%",
+      "2.5%",
+      "5.0%",
+      "10.0%"
+    ],
+    "correctIndex": 0,
+    "funFact": "Extra virgin olive oil must also pass a sensory panel test confirming zero flavor defects like rancidity or mustiness.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-157",
+    "category": "food",
+    "prompt": "Which prized subterranean fungi grow symbiotically on the roots of oak and hazelnut trees and are hunted with trained dogs?",
+    "options": [
+      "Chanterelles",
+      "Matsutake",
+      "Truffles",
+      "Morels"
+    ],
+    "correctIndex": 2,
+    "funFact": "White Alba truffles from Piedmont are never cooked—chefs shave them raw over warm pasta or eggs so heat won’t destroy their volatile aroma.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-158",
+    "category": "food",
+    "prompt": "Which crescent-shaped seed gives traditional rye bread and Bavarian sauerkraut their earthy, faintly licorice bite?",
+    "options": [
+      "Nigella",
+      "Anise",
+      "Fennel",
+      "Caraway"
+    ],
+    "correctIndex": 3,
+    "funFact": "Botanically, caraway \"seeds\" are actually the dried crescent-shaped fruits (achenes) of a carrot-family herb.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-159",
+    "category": "food",
+    "prompt": "What maple-scented seed used in Indian curries and Ethiopian berbere is also steeped to make artificial maple flavoring?",
+    "options": [
+      "Fenugreek",
+      "Coriander",
+      "Mustard seed",
+      "Cumin"
+    ],
+    "correctIndex": 0,
+    "funFact": "Fenugreek contains sotolon, the exact same aromatic compound responsible for the sweet scent of maple syrup.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-160",
+    "category": "food",
+    "prompt": "Which intensely savory British yeast-extract spread was invented in 1902 using leftover brewer’s yeast from Burton upon Trent?",
+    "options": [
+      "Vegemite",
+      "Marmite",
+      "Oxo",
+      "Bovril"
+    ],
+    "correctIndex": 1,
+    "funFact": "Marmite takes its name from the French earthenware cooking pot pictured on its iconic yellow-and-red label.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-161",
+    "category": "food",
+    "prompt": "Which fragrant citrus fruit oil gives Earl Grey black tea its unmistakable floral aroma?",
+    "options": [
+      "Meyer lemon",
+      "Yuzu",
+      "Bergamot",
+      "Blood orange"
+    ],
+    "correctIndex": 2,
+    "funFact": "Most of the world’s bergamot oranges are grown along a narrow coastal strip in Calabria, southern Italy.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-162",
+    "category": "food",
+    "prompt": "What are the two dominant coffee species cultivated commercially around the world?",
+    "options": [
+      "Mocha and Java",
+      "Liberica and Typica",
+      "Bourbon and Geisha",
+      "Arabica and Robusta"
+    ],
+    "correctIndex": 3,
+    "funFact": "Arabica accounts for roughly 60 percent of global production and has smoother flavor, while Robusta packs nearly twice the caffeine.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-163",
+    "category": "food",
+    "prompt": "Which three equal-part ingredients make up a classic Italian Negroni cocktail?",
+    "options": [
+      "Gin, Campari, and sweet vermouth",
+      "Bourbon, Campari, and amaro",
+      "Rum, triple sec, and lime juice",
+      "Vodka, Aperol, and dry vermouth"
+    ],
+    "correctIndex": 0,
+    "funFact": "Count Camillo Negroni reportedly invented the drink in Florence in 1919 by asking a bartender to swap soda water in his Americano for gin.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-164",
+    "category": "food",
+    "prompt": "Which dark red wine grape became Argentina’s signature export after thriving in the high-altitude Mendoza vineyards?",
+    "options": [
+      "Zinfandel",
+      "Malbec",
+      "Syrah",
+      "Merlot"
+    ],
+    "correctIndex": 1,
+    "funFact": "Originally a blending grape in Bordeaux and Cahors, Malbec flourished in Argentina’s sunny Andean foothills.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-165",
+    "category": "food",
+    "prompt": "What Japanese green tea is shade-grown and stone-ground into a vivid emerald powder whisked directly into hot water?",
+    "options": [
+      "Sencha",
+      "Genmaicha",
+      "Matcha",
+      "Hojicha"
+    ],
+    "correctIndex": 2,
+    "funFact": "Shading tea bushes for weeks before harvest boosts chlorophyll and L-theanine, giving matcha its bright color and smooth umami.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-166",
+    "category": "food",
+    "prompt": "Which classic cocktail blends white rum, fresh mint, lime juice, sugar, and soda water in Havana tradition?",
+    "options": [
+      "Caipirinha",
+      "Cuba Libre",
+      "Daiquiri",
+      "Mojito"
+    ],
+    "correctIndex": 3,
+    "funFact": "Ernest Hemingway helped immortalize the Mojito at Havana’s La Bodeguita del Medio.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-167",
+    "category": "food",
+    "prompt": "What golden-brown foam floats on top of a properly pulled shot of espresso?",
+    "options": [
+      "Crema",
+      "Krausen",
+      "Microfoam",
+      "Bloom"
+    ],
+    "correctIndex": 0,
+    "funFact": "Crema forms when high-pressure hot water emulsifies coffee oils with carbon dioxide gas trapped in freshly roasted beans.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-168",
+    "category": "food",
+    "prompt": "Which caffeine-free reddish herbal tea is brewed from the needle-like leaves of a shrub native to South Africa?",
+    "options": [
+      "Yerba mate",
+      "Rooibos",
+      "Hibiscus",
+      "Honeybush"
+    ],
+    "correctIndex": 1,
+    "funFact": "Rooibos means \"red bush\" in Afrikaans and grows naturally only in the Cederberg region near Cape Town.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-169",
+    "category": "food",
+    "prompt": "What 1516 Bavarian purity law originally restricted beer brewing to just water, barley, and hops?",
+    "options": [
+      "Stammwürze",
+      "Braurecht",
+      "Reinheitsgebot",
+      "Appellation Contrôlée"
+    ],
+    "correctIndex": 2,
+    "funFact": "Yeast wasn’t listed in the 1516 text because brewers didn’t yet understand the role of microorganisms in fermentation.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-170",
+    "category": "food",
+    "prompt": "Which notoriously thin-skinned red wine grape is the sole red variety allowed in classic French Burgundy?",
+    "options": [
+      "Gamay",
+      "Cabernet Sauvignon",
+      "Grenache",
+      "Pinot Noir"
+    ],
+    "correctIndex": 3,
+    "funFact": "Winemakers nickname Pinot Noir the \"heartbreak grape\" because it is finicky to grow yet yields some of the world’s most prized wines.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-171",
+    "category": "food",
+    "prompt": "How do black, green, white, and oolong teas differ at their botanical source?",
+    "options": [
+      "They all come from Camellia sinensis processed differently",
+      "They come from four distinct tree species",
+      "Only green tea comes from leaves",
+      "Oolong is blended with roasted barley"
+    ],
+    "correctIndex": 0,
+    "funFact": "The degree of leaf oxidation—from minimal in white and green tea to full in black tea—transforms the same plant into vastly different brews.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-172",
+    "category": "food",
+    "prompt": "Which bitter, aromatic plant’s cone-like flowers give India Pale Ales (IPAs) their piney and citrusy punch?",
+    "options": [
+      "Juniper",
+      "Hops",
+      "Gentian",
+      "Barley"
+    ],
+    "correctIndex": 1,
+    "funFact": "Historically, extra hops helped preserve English pale ales during long sea voyages to colonial India thanks to their natural antimicrobial resins.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-173",
+    "category": "food",
+    "prompt": "What smooth espresso drink featuring velvety microfoam and a higher coffee-to-milk ratio than a latte originated in Australia and New Zealand?",
+    "options": [
+      "Breve",
+      "Cortado",
+      "Flat white",
+      "Macchiato"
+    ],
+    "correctIndex": 2,
+    "funFact": "Sydney and Wellington cafés still engage in friendly rivalry over who poured the very first flat white in the 1980s.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-174",
+    "category": "food",
+    "prompt": "Which classic pre-Prohibition whiskey cocktail combines bourbon or rye with muddled sugar, bitters, and an orange twist?",
+    "options": [
+      "Manhattan",
+      "Sazerac",
+      "Whiskey Sour",
+      "Old Fashioned"
+    ],
+    "correctIndex": 3,
+    "funFact": "Its name emerged in the late 1800s when drinkers asked bartenders to skip fancy liqueurs and make a whiskey cocktail \"the old-fashioned way.\"",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-175",
+    "category": "food",
+    "prompt": "Which aged, post-fermented Chinese tea from Yunnan province is famously pressed into dense circular cakes?",
+    "options": [
+      "Pu-erh",
+      "Tieguanyin",
+      "Silver Needle",
+      "Lapsang souchong"
+    ],
+    "correctIndex": 0,
+    "funFact": "Like fine wine, raw sheng pu-erh cakes can be cellared for decades, mellowing into smooth, earthy complexity.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-176",
+    "category": "food",
+    "prompt": "In Champagne production, what is the process of gradually tilting and rotating bottles upside down to collect yeast sediment in the neck?",
+    "options": [
+      "Maceration",
+      "Riddling",
+      "Disgorgement",
+      "Dosage"
+    ],
+    "correctIndex": 1,
+    "funFact": "Madame Clicquot’s cellar master invented the wooden riddling rack (pupitre) in 1818, creating crystal-clear Champagne.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-177",
+    "category": "food",
+    "prompt": "Which rare, expensive Indonesian coffee is collected from beans that have passed through the digestive tract of a palm civet?",
+    "options": [
+      "Blue Mountain",
+      "Geisha",
+      "Kopi luwak",
+      "Monsooned Malabar"
+    ],
+    "correctIndex": 2,
+    "funFact": "Digestive enzymes alter proteins in the coffee cherry, though conservationists urge drinkers to verify ethical wild-harvesting.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-178",
+    "category": "food",
+    "prompt": "Which crisp, aromatic white wine grape native to Germany’s Rhine valley is celebrated for styles ranging from bone-dry to luscious ice wine?",
+    "options": [
+      "Grüner Veltliner",
+      "Chenin Blanc",
+      "Gewürztraminer",
+      "Riesling"
+    ],
+    "correctIndex": 3,
+    "funFact": "Riesling’s naturally high acidity allows top bottles to age gracefully for decades, developing distinctive honeyed and petrol-like notes.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-179",
+    "category": "food",
+    "prompt": "Which crisp meringue-based dessert topped with whipped cream and fresh fruit was named after a visiting Russian ballerina?",
+    "options": [
+      "Pavlova",
+      "Charlotte",
+      "Baked Alaska",
+      "Eton mess"
+    ],
+    "correctIndex": 0,
+    "funFact": "Both Australia and New Zealand fiercely claim credit for creating the pavlova during Anna Pavlova’s 1920s tour.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-180",
+    "category": "food",
+    "prompt": "Why is true white chocolate technically different from milk and dark chocolate?",
+    "options": [
+      "It uses vanilla beans instead of cacao",
+      "It contains cocoa butter but no cocoa solids",
+      "It is bleached with milk enzymes",
+      "It is made from carob pods"
+    ],
+    "correctIndex": 1,
+    "funFact": "Cocoa butter gives white chocolate its signature melt-in-your-mouth smoothness without the dark polyphenols of cocoa solids.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-181",
+    "category": "food",
+    "prompt": "Which iconic Italian hazelnut-chocolate spread evolved from Piedmontese gianduja paste created during a cocoa shortage?",
+    "options": [
+      "Kinder",
+      "Ovomaltine",
+      "Nutella",
+      "Biscoff"
+    ],
+    "correctIndex": 2,
+    "funFact": "Pietro Ferrero originally sold a sliceable loaf called Pasta Gianduja in 1946 before his son Michele reformulated it as spreadable Nutella in 1964.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-182",
+    "category": "food",
+    "prompt": "What flaky Portuguese custard tart with a blistered, caramelized top originated with monks in Lisbon’s Belém district?",
+    "options": [
+      "Alfajor",
+      "Flan pâtissier",
+      "Tarta de Santiago",
+      "Pastel de nata"
+    ],
+    "correctIndex": 3,
+    "funFact": "Monks at the Jerónimos Monastery used egg whites to starch habits, leaving mountains of spare yolks for pastries.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-183",
+    "category": "food",
+    "prompt": "Which layered German chocolate sponge cake filled with whipped cream and sour cherries is splashed with Kirsch brandy?",
+    "options": [
+      "Black Forest gateau",
+      "Sachertorte",
+      "Linzer torte",
+      "Prinzregententorte"
+    ],
+    "correctIndex": 0,
+    "funFact": "In Germany, Schwarzwälder Kirschtorte legally must contain genuine cherry Kirschwasser to bear its official name.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-184",
+    "category": "food",
+    "prompt": "What famous triangular Swiss chocolate bar packed with honey and almond nougat was created in Bern in 1908?",
+    "options": [
+      "Milka",
+      "Toblerone",
+      "Ritter Sport",
+      "Lindt"
+    ],
+    "correctIndex": 1,
+    "funFact": "Its name fuses founder Theodor Tobler’s surname with torrone, the Italian word for honey-almond nougat.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-185",
+    "category": "food",
+    "prompt": "Why does Italian gelato generally taste denser and richer than American-style ice cream despite often having less butterfat?",
+    "options": [
+      "It is frozen with liquid nitrogen",
+      "It is made with condensed milk",
+      "It is churned slower with less air",
+      "It contains cornstarch thickeners"
+    ],
+    "correctIndex": 2,
+    "funFact": "Gelato is also served slightly warmer than hard ice cream, allowing your taste buds to perceive its flavors more intensely.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-186",
+    "category": "food",
+    "prompt": "Which celebrated Viennese apricot-jam-glazed chocolate cake was invented in 1832 by a 16-year-old apprentice?",
+    "options": [
+      "Dobos torte",
+      "Esterházy torte",
+      "Kaiserschmarrn",
+      "Sachertorte"
+    ],
+    "correctIndex": 3,
+    "funFact": "Franz Sacher stepped in when Prince Metternich’s head chef fell ill, sparking a decades-long legal feud between Hotel Sacher and Demel bakery.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-187",
+    "category": "food",
+    "prompt": "In chocolate making, what precise heating and cooling process aligns cocoa butter crystals to give bars a glossy snap?",
+    "options": [
+      "Tempering",
+      "Bloom curing",
+      "Winnowing",
+      "Conching"
+    ],
+    "correctIndex": 0,
+    "funFact": "Untempered chocolate sets dull and crumbly and develops whitish fat bloom on its surface.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-188",
+    "category": "food",
+    "prompt": "Despite being served at Chinese restaurants across America, in which state did the modern folded fortune cookie originate?",
+    "options": [
+      "Massachusetts",
+      "California",
+      "New York",
+      "Hawaii"
+    ],
+    "correctIndex": 1,
+    "funFact": "Japanese immigrants in early 20th-century California adapted Kyoto’s tsujiura senbei crackers into the sweet vanilla fortune cookie.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-189",
+    "category": "food",
+    "prompt": "Which French pastry whose name means \"a thousand leaves\" alternates crisp puff pastry layers with rich pastry cream?",
+    "options": [
+      "Opera cake",
+      "Saint-Honoré",
+      "Mille-feuille",
+      "Religieuse"
+    ],
+    "correctIndex": 2,
+    "funFact": "Often called a Napoleon in North America, a classic mille-feuille is topped with marbled white-and-chocolate fondant.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-190",
+    "category": "food",
+    "prompt": "According to culinary legend, in which New York resort town were thin crispy potato chips popularized in 1853?",
+    "options": [
+      "Montauk",
+      "Cooperstown",
+      "Lake Placid",
+      "Saratoga Springs"
+    ],
+    "correctIndex": 3,
+    "funFact": "Chef George Crum and his sister Kate Wicks at Moon’s Lake House turned \"Saratoga chips\" into a nationwide craze.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-191",
+    "category": "food",
+    "prompt": "In industrial chocolate production, what prolonged grinding and aerating step invented by Rodolphe Lindt in 1879 creates silky smoothness?",
+    "options": [
+      "Conching",
+      "Milling",
+      "Winnowing",
+      "Dutching"
+    ],
+    "correctIndex": 0,
+    "funFact": "Legend says Lindt accidentally left a mixer running all weekend, discovering that extended agitation drove off harsh acids and smoothed cocoa particles.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-192",
+    "category": "food",
+    "prompt": "Which dense, almond-rich Catalan caramelized custard flavored with lemon peel and cinnamon is the Spanish cousin of crème brûlée?",
+    "options": [
+      "Natillas",
+      "Crema Catalana",
+      "Leche frita",
+      "Tocino de cielo"
+    ],
+    "correctIndex": 1,
+    "funFact": "Unlike oven-baked crème brûlée, Crema Catalana is cooked on the stovetop with cornstarch and traditionally caramelized with a hot iron.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-193",
+    "category": "food",
+    "prompt": "What process treats cocoa solids with an alkaline potassium carbonate solution to darken their color and mellow acidity?",
+    "options": [
+      "Roasting",
+      "Fermenting",
+      "Dutch processing",
+      "Swissing"
+    ],
+    "correctIndex": 2,
+    "funFact": "Invented by Dutch chemist Coenraad Johannes van Houten in 1828, Dutch-processed cocoa gives Oreo wafers their iconic jet-black hue.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-194",
+    "category": "food",
+    "prompt": "What chemical reaction between amino acids and reducing sugars creates the savory brown crust on seared steaks and toasted bread?",
+    "options": [
+      "Hydrogenation",
+      "Fermentation",
+      "Saponification",
+      "Maillard reaction"
+    ],
+    "correctIndex": 3,
+    "funFact": "Named after French chemist Louis-Camille Maillard in 1912, it generates hundreds of new aroma compounds above roughly 140°C (285°F).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-195",
+    "category": "food",
+    "prompt": "Botanically speaking, peanuts are not true tree nuts—they belong to which plant family?",
+    "options": [
+      "Legumes",
+      "Tubers",
+      "Drupes",
+      "Grains"
+    ],
+    "correctIndex": 0,
+    "funFact": "After flowering above ground, peanut plants push their fertilized pegs down into the soil where the pods mature underground.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-196",
+    "category": "food",
+    "prompt": "Which scale invented by an American pharmacist in 1912 measures the pungency of chili peppers?",
+    "options": [
+      "Mohs scale",
+      "Scoville scale",
+      "Beaufort scale",
+      "Brix scale"
+    ],
+    "correctIndex": 1,
+    "funFact": "Wilbur Scoville originally diluted chili extracts in sugar water until human tasters could no longer detect any heat.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-197",
+    "category": "food",
+    "prompt": "Which natural fruit compound helps jams and jellies thicken into a spreadable gel when heated with sugar and acid?",
+    "options": [
+      "Albumin",
+      "Gelatin",
+      "Pectin",
+      "Casein"
+    ],
+    "correctIndex": 2,
+    "funFact": "Tart apples, quinces, and citrus rinds are packed with natural pectin, while low-pectin berries often need extra added.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-198",
+    "category": "food",
+    "prompt": "Why should raw fresh pineapple never be mixed into a gelatin dessert?",
+    "options": [
+      "Its sugar melts gelatin",
+      "Its acidity turns gelatin bitter",
+      "Its fiber absorbs all the water",
+      "Its bromelain enzyme breaks down gelatin proteins"
+    ],
+    "correctIndex": 3,
+    "funFact": "Canned pineapple works fine in gelatin because the heat of canning permanently deactivates the bromelain enzyme.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-199",
+    "category": "food",
+    "prompt": "Which famously spiky Southeast Asian fruit is banned from many hotels and subways for its overpowering odor?",
+    "options": [
+      "Durian",
+      "Rambutan",
+      "Dragon fruit",
+      "Jackfruit"
+    ],
+    "correctIndex": 0,
+    "funFact": "Known as the \"King of Fruits,\" durian smells sulfurous to skeptics yet tastes like rich almond-caramel custard to devotees.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "food-200",
+    "category": "food",
+    "prompt": "In strict botanical terms, which of these familiar grocery items is actually a true berry?",
+    "options": [
+      "Blackberry",
+      "Banana",
+      "Strawberry",
+      "Raspberry"
+    ],
+    "correctIndex": 1,
+    "funFact": "Bananas, kiwis, and eggplants develop from a single flower with one ovary, making them true berries—unlike strawberries or raspberries.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-201",
+    "category": "food",
+    "prompt": "Which phospholipid molecule in egg yolks acts as an emulsifier to bind oil and vinegar smoothly into mayonnaise?",
+    "options": [
+      "Keratin",
+      "Glutenin",
+      "Lecithin",
+      "Collagen"
+    ],
+    "correctIndex": 2,
+    "funFact": "Lecithin molecules have one water-loving end and one fat-loving end, wrapping around tiny oil droplets so they stay suspended.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-202",
+    "category": "food",
+    "prompt": "What active chemical compound inside chili peppers tricks mammalian nerve receptors into feeling burning heat?",
+    "options": [
+      "Allicin",
+      "Eugenol",
+      "Piperine",
+      "Capsaicin"
+    ],
+    "correctIndex": 3,
+    "funFact": "Birds lack sensitivity to capsaicin, allowing them to eat wild chilies and disperse the seeds far and wide.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-203",
+    "category": "food",
+    "prompt": "Which pair of wheat proteins link up when hydrated and kneaded to form the elastic gluten network in bread dough?",
+    "options": [
+      "Gliadin and glutenin",
+      "Elastin and fibrin",
+      "Casein and whey",
+      "Actin and myosin"
+    ],
+    "correctIndex": 0,
+    "funFact": "Gliadin gives dough stretchiness while glutenin supplies strength and spring, trapping gas bubbles from yeast.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-204",
+    "category": "food",
+    "prompt": "Why do pediatricians warn against feeding honey to infants under one year old?",
+    "options": [
+      "It causes immediate milk allergies",
+      "It can contain Clostridium botulinum spores",
+      "Its fructose cannot be absorbed",
+      "It strips tooth enamel"
+    ],
+    "correctIndex": 1,
+    "funFact": "Older children and adults have mature gut flora that block the spores, whereas an infant’s digestive tract is still vulnerable.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "food-205",
+    "category": "food",
+    "prompt": "Raw cashews sold in supermarkets have actually been steamed or roasted to remove what irritating toxin found in their shells?",
+    "options": [
+      "Cyanide",
+      "Oxalic acid",
+      "Urushiol",
+      "Solanine"
+    ],
+    "correctIndex": 2,
+    "funFact": "Cashews belong to the same botanical family as poison ivy, and their shells contain the exact same rash-causing oil, urushiol.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-206",
+    "category": "food",
+    "prompt": "What sulfur-containing compound forms only after garlic cloves are crushed or chopped, creating their sharp pungency?",
+    "options": [
+      "Vanillin",
+      "Menthol",
+      "Limonene",
+      "Allicin"
+    ],
+    "correctIndex": 3,
+    "funFact": "Crushing garlic brings the enzyme alliinase into contact with alliin—which is why whole roasted garlic tastes mild and sweet.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-207",
+    "category": "food",
+    "prompt": "Which glycoprotein found in the West African \"miracle berry\" temporarily makes sour lemons taste intensely sweet?",
+    "options": [
+      "Miraculin",
+      "Capsaicin",
+      "Piperine",
+      "Theobromine"
+    ],
+    "correctIndex": 0,
+    "funFact": "Miraculin binds to sweet taste receptors on the tongue and activates them whenever acidic foods drop the mouth’s pH.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "food-208",
+    "category": "food",
+    "prompt": "What measurement scale named after a 19th-century German mathematician gauges the dissolved sugar content of grape must and fruit juice?",
+    "options": [
+      "Baumé",
+      "Brix",
+      "Lovibond",
+      "Scoville"
+    ],
+    "correctIndex": 1,
+    "funFact": "One degree Brix equals 1 gram of sucrose per 100 grams of aqueous solution, helping vintners pick the exact harvest day.",
+    "difficulty": "hard"
+  }
+]

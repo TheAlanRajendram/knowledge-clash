@@ -1,0 +1,2914 @@
+[
+  {
+    "id": "tch-1",
+    "category": "tech",
+    "prompt": "Who is credited with inventing the World Wide Web in 1989?",
+    "options": [
+      "Vint Cerf",
+      "Tim Berners-Lee",
+      "Bill Gates",
+      "Steve Jobs"
+    ],
+    "correctIndex": 1,
+    "funFact": "He created the web at CERN in Switzerland to help scientists share documents.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-2",
+    "category": "tech",
+    "prompt": "What does \"HTTP\" stand for in a website address?",
+    "options": [
+      "Hyperlink Text Transmission Path",
+      "Hypertext Transfer Protocol",
+      "Host Terminal Transfer Process",
+      "High-Traffic Transmission Protocol"
+    ],
+    "correctIndex": 1,
+    "funFact": "Adding the “S” in HTTPS wraps traffic in encryption for security.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-3",
+    "category": "tech",
+    "prompt": "Who invented the movable-type printing press in Europe around 1440?",
+    "options": [
+      "Leonardo da Vinci",
+      "Johannes Gutenberg",
+      "Galileo Galilei",
+      "Isaac Newton"
+    ],
+    "correctIndex": 1,
+    "funFact": "Gutenberg’s press dramatically lowered the cost of books and fueled the Renaissance.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-4",
+    "category": "tech",
+    "prompt": "What was the name of the first electronic general-purpose computer completed in 1945?",
+    "options": [
+      "UNIVAC",
+      "ENIAC",
+      "ALTAIR",
+      "COLOSSUS"
+    ],
+    "correctIndex": 1,
+    "funFact": "ENIAC weighed about 30 tons and used more than 17,000 vacuum tubes.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-5",
+    "category": "tech",
+    "prompt": "Which company released the first iPhone in 2007?",
+    "options": [
+      "Nokia",
+      "BlackBerry",
+      "Apple",
+      "Motorola"
+    ],
+    "correctIndex": 2,
+    "funFact": "The original iPhone launched without an App Store or copy-and-paste.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-6",
+    "category": "tech",
+    "prompt": "Bluetooth wireless technology was named after a medieval king from which country?",
+    "options": [
+      "Sweden",
+      "Norway",
+      "Denmark",
+      "Germany"
+    ],
+    "correctIndex": 2,
+    "funFact": "Its logo combines the Nordic runes for Harald Bluetooth’s initials.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-7",
+    "category": "tech",
+    "prompt": "What does \"GPS\" stand for?",
+    "options": [
+      "Global Positioning System",
+      "Geographic Path Scanner",
+      "Guided Planet Satellite",
+      "General Pulse Signal"
+    ],
+    "correctIndex": 0,
+    "funFact": "Your phone pinpoints its location using signals from at least four orbiting satellites.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-8",
+    "category": "tech",
+    "prompt": "Which programming language is named after a British comedy troupe?",
+    "options": [
+      "Ruby",
+      "Perl",
+      "Python",
+      "Swift"
+    ],
+    "correctIndex": 2,
+    "funFact": "Creator Guido van Rossum named it while reading scripts from Monty Python’s Flying Circus.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-9",
+    "category": "tech",
+    "prompt": "What common storage unit equals 1,024 megabytes in binary measurement?",
+    "options": [
+      "Kilobyte",
+      "Gigabyte",
+      "Terabyte",
+      "Petabyte"
+    ],
+    "correctIndex": 1,
+    "funFact": "Early floppy disks held just 1.44 MB—a fraction of a single modern photo.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-10",
+    "category": "tech",
+    "prompt": "Who is often regarded as the world’s first computer programmer?",
+    "options": [
+      "Grace Hopper",
+      "Ada Lovelace",
+      "Margaret Hamilton",
+      "Katherine Johnson"
+    ],
+    "correctIndex": 1,
+    "funFact": "In 1843, Ada Lovelace published an algorithm for Charles Babbage’s Analytical Engine.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-11",
+    "category": "tech",
+    "prompt": "What does \"LED\" stand for in lighting and screens?",
+    "options": [
+      "Light-Emitting Diode",
+      "Low-Energy Display",
+      "Linear Electric Device",
+      "Luminescent Element Disk"
+    ],
+    "correctIndex": 0,
+    "funFact": "Blue LEDs were so difficult to invent that their creators won the 2014 Nobel Prize in Physics.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-12",
+    "category": "tech",
+    "prompt": "Which search engine launched in 1998 from a Menlo Park garage?",
+    "options": [
+      "Yahoo",
+      "Bing",
+      "Google",
+      "AltaVista"
+    ],
+    "correctIndex": 2,
+    "funFact": "The name comes from “googol,” the number 1 followed by 100 zeros.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-13",
+    "category": "tech",
+    "prompt": "In keyboard layouts, what are the first six letter keys on the top row?",
+    "options": [
+      "ASDFGH",
+      "QWERTY",
+      "AZERTY",
+      "ZXCVBN"
+    ],
+    "correctIndex": 1,
+    "funFact": "QWERTY was designed in the 1870s to reduce jamming on mechanical typewriter arms.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-14",
+    "category": "tech",
+    "prompt": "Which British mathematician proposed a famous 1950 test to evaluate whether a machine can exhibit human-like intelligence?",
+    "options": [
+      "Charles Babbage",
+      "Alan Turing",
+      "John von Neumann",
+      "Claude Shannon"
+    ],
+    "correctIndex": 1,
+    "funFact": "Turing originally called it the 'Imitation Game' in his landmark paper 'Computing Machinery and Intelligence'.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-15",
+    "category": "tech",
+    "prompt": "Which tech co-founder personally designed and hand-built the original Apple I circuit board in 1976?",
+    "options": [
+      "Steve Jobs",
+      "Bill Gates",
+      "Steve Wozniak",
+      "Paul Allen"
+    ],
+    "correctIndex": 2,
+    "funFact": "The Apple I sold for $666.66 because Wozniak liked repeating digits and added a one-third markup over its $500 wholesale price.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-16",
+    "category": "tech",
+    "prompt": "Which IBM chess supercomputer defeated reigning world champion Garry Kasparov in a six-game match in 1997?",
+    "options": [
+      "Summit",
+      "Blue Gene",
+      "Deep Blue",
+      "Watson"
+    ],
+    "correctIndex": 2,
+    "funFact": "Deep Blue could evaluate roughly 200 million chess positions per second during the match.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-17",
+    "category": "tech",
+    "prompt": "What handheld pointing device did Douglas Engelbart and Bill English invent in the 1960s with a wooden shell and two metal wheels?",
+    "options": [
+      "Trackball",
+      "Stylus pen",
+      "Computer mouse",
+      "Touchpad"
+    ],
+    "correctIndex": 2,
+    "funFact": "Engelbart's team nicknamed it the 'mouse' because the cord trailing out the back reminded them of a rodent's tail.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-18",
+    "category": "tech",
+    "prompt": "Which 1982 home computer holds the Guinness World Record as the best-selling single personal computer model of all time?",
+    "options": [
+      "Commodore 64",
+      "Atari 800",
+      "ZX Spectrum",
+      "Apple II"
+    ],
+    "correctIndex": 0,
+    "funFact": "Named for its 64 kilobytes of RAM, the Commodore 64 sold an estimated 12.5 to 17 million units worldwide.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-19",
+    "category": "tech",
+    "prompt": "What famous observation by Intel co-founder Gordon Moore states that transistor counts on a microchip roughly double every two years?",
+    "options": [
+      "Amdahl's Law",
+      "Moore's Law",
+      "Murphy's Law",
+      "Metcalfe's Law"
+    ],
+    "correctIndex": 1,
+    "funFact": "Moore originally predicted a doubling every year in 1965 before revising the cadence to every two years in 1975.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-20",
+    "category": "tech",
+    "prompt": "Which U.S. Navy rear admiral pioneered the first compiler and helped shape the COBOL programming language?",
+    "options": [
+      "Hedy Lamarr",
+      "Margaret Hamilton",
+      "Grace Hopper",
+      "Radia Perlman"
+    ],
+    "correctIndex": 2,
+    "funFact": "Hopper famously handed out 11.8-inch pieces of wire to visually demonstrate how far light travels in a single nanosecond.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-21",
+    "category": "tech",
+    "prompt": "Which software engineer led the MIT team that wrote the onboard flight software for NASA's Apollo 11 lunar landing?",
+    "options": [
+      "Katherine Johnson",
+      "Margaret Hamilton",
+      "Dorothy Vaughan",
+      "Mary Jackson"
+    ],
+    "correctIndex": 1,
+    "funFact": "Hamilton's priority-scheduling software prevented an overloaded radar from aborting the Eagle's historic moon landing.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-22",
+    "category": "tech",
+    "prompt": "Which California research center created the first graphical user interface, Ethernet, and the laser printer in the 1970s?",
+    "options": [
+      "Bell Labs",
+      "IBM Almaden",
+      "MIT Lincoln Lab",
+      "Xerox PARC"
+    ],
+    "correctIndex": 3,
+    "funFact": "A famous 1979 tour of Xerox PARC inspired Steve Jobs to build the Apple Lisa and Macintosh around windows, icons, and a mouse.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-23",
+    "category": "tech",
+    "prompt": "In 1947, where was the first working point-contact transistor invented by John Bardeen, Walter Brattain, and William Shockley?",
+    "options": [
+      "Bell Labs",
+      "RCA Laboratories",
+      "Fairchild Semiconductor",
+      "General Electric"
+    ],
+    "correctIndex": 0,
+    "funFact": "The trio won the 1956 Nobel Prize in Physics for the transistor, which replaced bulky vacuum tubes and launched modern electronics.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-24",
+    "category": "tech",
+    "prompt": "Which 19th-century English inventor designed the mechanical Difference Engine and Analytical Engine?",
+    "options": [
+      "Charles Babbage",
+      "Joseph Marie Jacquard",
+      "Herman Hollerith",
+      "George Boole"
+    ],
+    "correctIndex": 0,
+    "funFact": "London's Science Museum finally built a working Difference Engine No. 2 from Babbage's drawings in 1991, and it worked flawlessly.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-25",
+    "category": "tech",
+    "prompt": "What 1804 textile invention used chains of punched cards to automate complex woven patterns and inspired early computing?",
+    "options": [
+      "Power loom",
+      "Spinning jenny",
+      "Jacquard loom",
+      "Flying shuttle"
+    ],
+    "correctIndex": 2,
+    "funFact": "Charles Babbage even owned a silk portrait of Joseph Marie Jacquard woven using 24,000 punched cards.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-26",
+    "category": "tech",
+    "prompt": "Which mathematician's 1948 paper founded information theory and popularized the word 'bit' for a binary digit?",
+    "options": [
+      "Norbert Wiener",
+      "Kurt Gödel",
+      "Alonzo Church",
+      "Claude Shannon"
+    ],
+    "correctIndex": 3,
+    "funFact": "Shannon also built 'Theseus', an electromechanical magnetic mouse that could learn to navigate a maze using telephone relays.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-27",
+    "category": "tech",
+    "prompt": "Which American statistician invented an electromechanical punched-card tabulator for the 1890 U.S. Census and founded a precursor to IBM?",
+    "options": [
+      "Herman Hollerith",
+      "Vannevar Bush",
+      "Thomas J. Watson",
+      "Howard Aiken"
+    ],
+    "correctIndex": 0,
+    "funFact": "Hollerith's machines cut the census processing time from an estimated eight years down to roughly one year.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-28",
+    "category": "tech",
+    "prompt": "Which German civil engineer built the Z3 in 1941, widely considered the world's first working programmable electromechanical computer?",
+    "options": [
+      "John Atanasoff",
+      "Howard Aiken",
+      "Tommy Flowers",
+      "Konrad Zuse"
+    ],
+    "correctIndex": 3,
+    "funFact": "The original Z3 was destroyed in an Allied bombing raid on Berlin in 1943, though Zuse later built a working replica in 1961.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-29",
+    "category": "tech",
+    "prompt": "What 1968 San Francisco presentation by Douglas Engelbart showcased hyperlinks, video conferencing, and collaborative editing decades early?",
+    "options": [
+      "The Dynabook Reveal",
+      "The Mother of All Demos",
+      "The Silicon Showcase",
+      "The Palo Alto Premiere"
+    ],
+    "correctIndex": 1,
+    "funFact": "Audience members gave Engelbart a standing ovation after the 90-minute live demonstration connected remotely to Menlo Park.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-30",
+    "category": "tech",
+    "prompt": "Which two engineers independently invented the integrated circuit in 1958–1959 at Texas Instruments and Fairchild Semiconductor?",
+    "options": [
+      "Jack Kilby and Robert Noyce",
+      "Gordon Moore and Andy Grove",
+      "William Hewlett and David Packard",
+      "Federico Faggin and Ted Hoff"
+    ],
+    "correctIndex": 0,
+    "funFact": "Kilby built his prototype on germanium with flying wires, while Noyce used silicon with printed aluminum paths better suited for mass production.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-31",
+    "category": "tech",
+    "prompt": "What 1971 chip from Intel was the world's first commercially available single-chip microprocessor?",
+    "options": [
+      "Intel 8080",
+      "Intel 4004",
+      "Intel 8008",
+      "Intel 8086"
+    ],
+    "correctIndex": 1,
+    "funFact": "Originally commissioned by Japanese calculator maker Busicom, the 4-bit Intel 4004 packed 2,300 transistors onto a sliver of silicon.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-32",
+    "category": "tech",
+    "prompt": "Which pioneering computer architect designed the Cray-1, famous for its distinctive C-shaped chassis with built-in bench seating?",
+    "options": [
+      "Maurice Wilkes",
+      "Seymour Cray",
+      "Gene Amdahl",
+      "Danny Hillis"
+    ],
+    "correctIndex": 1,
+    "funFact": "The C-shape wasn't just stylish—it kept wire lengths short so electrical signals took less time to cross the supercomputer.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-33",
+    "category": "tech",
+    "prompt": "Which British engineer built the Colossus machines at Bletchley Park during World War II to break German Lorenz ciphers?",
+    "options": [
+      "Tommy Flowers",
+      "Max Newman",
+      "Maurice Wilkes",
+      "Alan Turing"
+    ],
+    "correctIndex": 0,
+    "funFact": "Because Colossus remained classified until the 1970s, Flowers spent decades unable to receive public credit for his pioneering electronic computers.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-34",
+    "category": "tech",
+    "prompt": "What HTTP status code means a web server could not find the requested page?",
+    "options": [
+      "200",
+      "301",
+      "404",
+      "500"
+    ],
+    "correctIndex": 2,
+    "funFact": "In HTTP, 4xx codes represent client-side errors, while 5xx codes indicate something went wrong on the server.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-35",
+    "category": "tech",
+    "prompt": "What does the 'URL' acronym stand for when referring to a web address?",
+    "options": [
+      "Unified Registry Layer",
+      "Uniform Resource Locator",
+      "Universal Routing Link",
+      "User Reference Line"
+    ],
+    "correctIndex": 1,
+    "funFact": "Tim Berners-Lee formalized URLs in 1994 so any document on the internet could be addressed with a single standardized string.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-36",
+    "category": "tech",
+    "prompt": "What internet system acts like a phonebook by translating human-readable domain names into numerical IP addresses?",
+    "options": [
+      "VPN",
+      "DHCP",
+      "DNS",
+      "FTP"
+    ],
+    "correctIndex": 2,
+    "funFact": "Before DNS was invented in 1983, every connected computer had to download a single master text file called HOSTS.TXT.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-37",
+    "category": "tech",
+    "prompt": "Which 19-second clip uploaded in April 2005 by co-founder Jawed Karim was the very first video posted on YouTube?",
+    "options": [
+      "First Day at PayPal",
+      "Evolution of Dance",
+      "Charlie Bit My Finger",
+      "Me at the zoo"
+    ],
+    "correctIndex": 3,
+    "funFact": "Filmed at the San Diego Zoo in front of the elephant enclosure, the video has racked up hundreds of millions of views.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-38",
+    "category": "tech",
+    "prompt": "What symbol did programmer Ray Tomlinson choose in 1971 to separate a user's name from their host machine in an email address?",
+    "options": [
+      "#",
+      "%",
+      "@",
+      "&"
+    ],
+    "correctIndex": 2,
+    "funFact": "Tomlinson picked the '@' key on his Model 33 Teletype because it was rarely used in personal names and naturally read as 'at'.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-39",
+    "category": "tech",
+    "prompt": "Which nonprofit encyclopedia launched in January 2001 after founders Jimmy Wales and Larry Sanger pivoted from Nupedia?",
+    "options": [
+      "Britannica Online",
+      "Encarta",
+      "Wikipedia",
+      "Citizendium"
+    ],
+    "correctIndex": 2,
+    "funFact": "The name blends 'wiki', the Hawaiian word for quick, with 'encyclopedia'.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-40",
+    "category": "tech",
+    "prompt": "What kind of small text file does a website store in your browser to remember login sessions or shopping cart items?",
+    "options": [
+      "Applet",
+      "Cookie",
+      "Socket",
+      "Beacon"
+    ],
+    "correctIndex": 1,
+    "funFact": "Netscape engineer Lou Montulli created web cookies in 1994, borrowing the term from Unix 'magic cookies'.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-41",
+    "category": "tech",
+    "prompt": "What was the first message ever sent over ARPANET between UCLA and Stanford in October 1969 before the system crashed?",
+    "options": [
+      "HELLO",
+      "TEST",
+      "PING",
+      "LO"
+    ],
+    "correctIndex": 3,
+    "funFact": "Student programmer Charley Kline tried to type 'LOGIN', but the remote host crashed immediately after receiving the first two letters.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-42",
+    "category": "tech",
+    "prompt": "Which two computer scientists co-designed the TCP/IP protocol suite that became the backbone of the modern internet?",
+    "options": [
+      "Tim Berners-Lee and Robert Cailliau",
+      "Larry Page and Sergey Brin",
+      "Marc Andreessen and Eric Bina",
+      "Vint Cerf and Bob Kahn"
+    ],
+    "correctIndex": 3,
+    "funFact": "ARPANET officially switched over to TCP/IP on January 1, 1983—a date often celebrated as the birthday of the internet.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-43",
+    "category": "tech",
+    "prompt": "Which 1993 web browser created at the University of Illinois popularized the World Wide Web by displaying inline images alongside text?",
+    "options": [
+      "Internet Explorer",
+      "Mosaic",
+      "Lynx",
+      "Opera"
+    ],
+    "correctIndex": 1,
+    "funFact": "Co-creator Marc Andreessen soon moved to California to co-found Netscape, building Navigator as Mosaic's commercial successor.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-44",
+    "category": "tech",
+    "prompt": "What wired local-area networking standard was invented by Bob Metcalfe at Xerox PARC in 1973?",
+    "options": [
+      "Ethernet",
+      "FireWire",
+      "Token Ring",
+      "InfiniBand"
+    ],
+    "correctIndex": 0,
+    "funFact": "Metcalfe named it after the 'luminiferous aether', the disproven 19th-century medium once thought to carry electromagnetic waves.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-45",
+    "category": "tech",
+    "prompt": "How many bits make up an IPv6 address, introduced to overcome the exhaustion of 32-bit IPv4 addresses?",
+    "options": [
+      "64 bits",
+      "128 bits",
+      "256 bits",
+      "512 bits"
+    ],
+    "correctIndex": 1,
+    "funFact": "IPv6 provides roughly 340 undecillion addresses—enough to assign trillions of unique addresses to every grain of sand on Earth.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-46",
+    "category": "tech",
+    "prompt": "Which Hollywood actress and composer George Antheil patented a 1942 frequency-hopping system considered a conceptual precursor to Wi-Fi and Bluetooth?",
+    "options": [
+      "Bette Davis",
+      "Marlene Dietrich",
+      "Greta Garbo",
+      "Hedy Lamarr"
+    ],
+    "correctIndex": 3,
+    "funFact": "Their torpedo-guidance patent synchronized radio frequency jumps using slotted paper rolls inspired by player pianos.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-47",
+    "category": "tech",
+    "prompt": "Which peer-to-peer file-sharing protocol, created by Bram Cohen in 2001, breaks large files into pieces downloaded simultaneously from many users?",
+    "options": [
+      "BitTorrent",
+      "Gnutella",
+      "Napster",
+      "Kazaa"
+    ],
+    "correctIndex": 0,
+    "funFact": "Legitimate Linux distributions and game patchers widely adopted BitTorrent to distribute massive downloads without melting central servers.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-48",
+    "category": "tech",
+    "prompt": "Which physicist won half of the 2009 Nobel Prize in Physics for showing how ultra-pure glass fibers could transmit light over long distances?",
+    "options": [
+      "Charles K. Kao",
+      "Steven Chu",
+      "John Bardeen",
+      "Arthur Ashkin"
+    ],
+    "correctIndex": 0,
+    "funFact": "Today, undersea fiber-optic cables based on Kao's breakthrough carry more than 95% of all intercontinental internet traffic.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-49",
+    "category": "tech",
+    "prompt": "Which standard internet protocol routes data packets between autonomous networks and serves as the 'postal service' of the global internet?",
+    "options": [
+      "SNMP",
+      "BGP",
+      "OSPF",
+      "ARP"
+    ],
+    "correctIndex": 1,
+    "funFact": "A single misconfigured Border Gateway Protocol (BGP) update can briefly knock major websites or entire countries off the internet.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-50",
+    "category": "tech",
+    "prompt": "In 1998, an April Fools' internet standard defined HTTP status code 418 with what whimsical error message?",
+    "options": [
+      "Payment Required in Coins",
+      "Coffee Filter Missing",
+      "Server Out to Lunch",
+      "I'm a teapot"
+    ],
+    "correctIndex": 3,
+    "funFact": "Defined in RFC 2324 for the Hyper Text Coffee Pot Control Protocol, code 418 remains preserved as an Easter egg in many web frameworks.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-51",
+    "category": "tech",
+    "prompt": "Which computer scientist invented the Spanning Tree Protocol (STP), earning her the unofficial title 'Mother of the Internet'?",
+    "options": [
+      "Sally Floyd",
+      "Barbara Liskov",
+      "Elizabeth Feinler",
+      "Radia Perlman"
+    ],
+    "correctIndex": 3,
+    "funFact": "Perlman even wrote a rhyming poem called 'Algorhyme' to explain how her protocol prevents infinite loops in Ethernet networks.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-52",
+    "category": "tech",
+    "prompt": "What privacy network, originally developed by researchers at the U.S. Naval Research Laboratory, conceals traffic by wrapping it in layers of encryption?",
+    "options": [
+      "Freenet",
+      "I2P",
+      "WireGuard",
+      "Tor"
+    ],
+    "correctIndex": 3,
+    "funFact": "Tor stands for 'The Onion Router' because each relay peels away only a single layer of encryption, like layers of an onion.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-53",
+    "category": "tech",
+    "prompt": "Which pair of standard email protocols are used respectively to SEND outgoing mail and to SYNC mail across multiple devices?",
+    "options": [
+      "FTP and SSH",
+      "SMTP and IMAP",
+      "POP3 and Telnet",
+      "HTTP and ICMP"
+    ],
+    "correctIndex": 1,
+    "funFact": "Unlike older POP3, which downloaded and removed messages to one machine, IMAP keeps folders and read statuses synchronized on the server.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-54",
+    "category": "tech",
+    "prompt": "What is the name of the chubby penguin mascot that represents the Linux operating system kernel?",
+    "options": [
+      "Waddles",
+      "Gnu",
+      "Pingu",
+      "Tux"
+    ],
+    "correctIndex": 3,
+    "funFact": "Linus Torvalds chose a penguin after being playfully nipped by a little penguin at the National Zoo & Aquarium in Canberra.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-55",
+    "category": "tech",
+    "prompt": "Which stylesheet language works alongside HTML to control colors, fonts, and layouts on web pages?",
+    "options": [
+      "CSS",
+      "SQL",
+      "JSON",
+      "XML"
+    ],
+    "correctIndex": 0,
+    "funFact": "Cascading Style Sheets were proposed by Håkon Wium Lie in 1994 while he was working alongside Tim Berners-Lee at CERN.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-56",
+    "category": "tech",
+    "prompt": "Which programming language, created by Brendan Eich at Netscape in just 10 days in 1995, runs natively in virtually every web browser?",
+    "options": [
+      "Java",
+      "JavaScript",
+      "Perl",
+      "PHP"
+    ],
+    "correctIndex": 1,
+    "funFact": "It was briefly called Mocha and LiveScript before being renamed JavaScript to ride the marketing buzz around Sun's Java.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-57",
+    "category": "tech",
+    "prompt": "Which database query language uses commands like SELECT, INSERT, and JOIN to manage relational tables?",
+    "options": [
+      "HTML",
+      "SQL",
+      "YAML",
+      "Bash"
+    ],
+    "correctIndex": 1,
+    "funFact": "Originally called SEQUEL at IBM in the 1970s, the name was shortened to SQL due to a trademark conflict with an aircraft company.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-58",
+    "category": "tech",
+    "prompt": "Which open-source version control system did Linus Torvalds create in 2005 to manage development of the Linux kernel?",
+    "options": [
+      "CVS",
+      "Subversion",
+      "Git",
+      "Mercurial"
+    ],
+    "correctIndex": 2,
+    "funFact": "Torvalds joked that he names all his projects after himself—first Linux, then Git, British slang for an unpleasant person.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-59",
+    "category": "tech",
+    "prompt": "Which programming language did Apple introduce in 2014 to gradually replace Objective-C for iOS and macOS apps?",
+    "options": [
+      "Go",
+      "Kotlin",
+      "Swift",
+      "Dart"
+    ],
+    "correctIndex": 2,
+    "funFact": "Led by Chris Lattner, Swift was developed in secret at Apple for four years before its surprise debut at WWDC.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-60",
+    "category": "tech",
+    "prompt": "Which block-based visual programming language was created by the MIT Media Lab to help children learn coding fundamentals?",
+    "options": [
+      "Scratch",
+      "BASIC",
+      "Alice",
+      "Logo"
+    ],
+    "correctIndex": 0,
+    "funFact": "Scratch takes its name from DJ record-scratching, reflecting how kids can remix and combine each other's shared projects.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-61",
+    "category": "tech",
+    "prompt": "Before being renamed Java after a type of coffee, what tree-inspired name did James Gosling originally give the language at Sun Microsystems?",
+    "options": [
+      "Maple",
+      "Oak",
+      "Cedar",
+      "Birch"
+    ],
+    "correctIndex": 1,
+    "funFact": "Gosling named it Oak after a tree standing outside his office window, only to learn another software company already held the trademark.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-62",
+    "category": "tech",
+    "prompt": "Which Bell Labs computer scientist created the C programming language in the early 1970s and co-created the Unix operating system?",
+    "options": [
+      "Dennis Ritchie",
+      "Brian Kernighan",
+      "Bjarne Stroustrup",
+      "Donald Knuth"
+    ],
+    "correctIndex": 0,
+    "funFact": "C was named simply because it evolved from an earlier language called B, created by Ritchie's Unix collaborator Ken Thompson.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-63",
+    "category": "tech",
+    "prompt": "Which Danish computer scientist extended C with object-oriented classes to create C++ in 1979?",
+    "options": [
+      "Anders Hejlsberg",
+      "Bjarne Stroustrup",
+      "Rasmus Lerdorf",
+      "Niklaus Wirth"
+    ],
+    "correctIndex": 1,
+    "funFact": "The '++' comes from C's increment operator, symbolizing an evolution of C—originally called 'C with Classes'.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-64",
+    "category": "tech",
+    "prompt": "Which programmer launched the GNU Project in 1983 and founded the Free Software Foundation?",
+    "options": [
+      "Eric S. Raymond",
+      "Linus Torvalds",
+      "Bruce Perens",
+      "Richard Stallman"
+    ],
+    "correctIndex": 3,
+    "funFact": "GNU is a playful recursive acronym standing for 'GNU's Not Unix!'.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-65",
+    "category": "tech",
+    "prompt": "Which Japanese software engineer created the Ruby programming language in 1995 with the goal of making programmers happy?",
+    "options": [
+      "Shigeru Miyamoto",
+      "Masahiro Hara",
+      "Ken Sakamura",
+      "Yukihiro Matsumoto"
+    ],
+    "correctIndex": 3,
+    "funFact": "Known affectionately as 'Matz', he chose the gemstone name Ruby partly as a playful nod to the older scripting language Perl.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-66",
+    "category": "tech",
+    "prompt": "What does the name of Google's open-source container orchestration system 'Kubernetes' mean in Greek?",
+    "options": [
+      "Builder",
+      "Architect",
+      "Messenger",
+      "Helmsman"
+    ],
+    "correctIndex": 3,
+    "funFact": "Kubernetes is often abbreviated 'K8s' because there are eight letters between the K and the s, and its logo is a seven-spoked ship's wheel.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-67",
+    "category": "tech",
+    "prompt": "Which systems programming language, originally sponsored by Mozilla, guarantees memory safety without using a garbage collector?",
+    "options": [
+      "Zig",
+      "Go",
+      "Rust",
+      "Scala"
+    ],
+    "correctIndex": 2,
+    "funFact": "Creator Graydon Hoare named Rust after a group of remarkably hardy fungi—and also liked that it sounded tough and close to the metal.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-68",
+    "category": "tech",
+    "prompt": "Which Microsoft-developed superset of JavaScript adds optional static typing and was led by C# creator Anders Hejlsberg?",
+    "options": [
+      "Flow",
+      "CoffeeScript",
+      "TypeScript",
+      "Elm"
+    ],
+    "correctIndex": 2,
+    "funFact": "Every valid JavaScript file is already valid TypeScript, allowing massive codebases to migrate gradually one file at a time.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-69",
+    "category": "tech",
+    "prompt": "Developed at IBM in the 1950s by John Backus's team, what was the first widely used high-level programming language for scientific computing?",
+    "options": [
+      "Fortran",
+      "Lisp",
+      "COBOL",
+      "ALGOL"
+    ],
+    "correctIndex": 0,
+    "funFact": "Short for 'Formula Translation', Fortran is still actively used today in climate modeling, astrophysics, and supercomputing.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-70",
+    "category": "tech",
+    "prompt": "Which IBM computer scientist published the foundational 1970 paper introducing the relational database model?",
+    "options": [
+      "Edgar F. Codd",
+      "Michael Stonebraker",
+      "Jim Gray",
+      "Peter Chen"
+    ],
+    "correctIndex": 0,
+    "funFact": "Codd's mathematical table-based model directly inspired SQL and modern databases from Oracle, PostgreSQL, and MySQL.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-71",
+    "category": "tech",
+    "prompt": "Which pioneering AI researcher created the Lisp programming language at MIT in 1958, famed for its nested parentheses?",
+    "options": [
+      "Herbert Simon",
+      "Marvin Minsky",
+      "Allen Newell",
+      "John McCarthy"
+    ],
+    "correctIndex": 3,
+    "funFact": "McCarthy also coined the term 'artificial intelligence' for the historic 1956 Dartmouth workshop.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-72",
+    "category": "tech",
+    "prompt": "Created by D. Richard Hipp in 2000 for U.S. Navy warship software, what self-contained database engine is the most widely deployed in the world?",
+    "options": [
+      "Redis",
+      "MariaDB",
+      "SQLite",
+      "MongoDB"
+    ],
+    "correctIndex": 2,
+    "funFact": "Billions of active SQLite databases run silently inside smartphones, web browsers, cars, and even commercial aircraft.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-73",
+    "category": "tech",
+    "prompt": "Which Stanford professor wrote the monumental multi-volume treatise 'The Art of Computer Programming' and created the TeX typesetting system?",
+    "options": [
+      "Tony Hoare",
+      "Edsger Dijkstra",
+      "Leslie Lamport",
+      "Donald Knuth"
+    ],
+    "correctIndex": 3,
+    "funFact": "Knuth famously rewarded readers who spotted bugs in his books with checks for one hexadecimal dollar—$2.56.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-74",
+    "category": "tech",
+    "prompt": "What iconic portable cassette player did Sony launch in 1979, forever changing how people listened to music on the go?",
+    "options": [
+      "Boombox",
+      "MiniDisc",
+      "Walkman",
+      "Discman"
+    ],
+    "correctIndex": 2,
+    "funFact": "The first Walkman, the TPS-L2, included two headphone jacks and a 'Hotline' button so two friends could talk over the music.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-75",
+    "category": "tech",
+    "prompt": "What ultra-durable Finnish mobile phone released in 2000 became an internet meme for its indestructibility and preloaded game Snake II?",
+    "options": [
+      "Nokia 3310",
+      "Sony Ericsson K750",
+      "Motorola Razr",
+      "Ericsson T28"
+    ],
+    "correctIndex": 0,
+    "funFact": "The Nokia 3310 sold 126 million units and offered replaceable front and back 'Xpress-on' covers.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-76",
+    "category": "tech",
+    "prompt": "What two-dimensional matrix barcode, now scanned daily by smartphones, was invented in 1994 to track auto parts in Japan?",
+    "options": [
+      "Data Matrix",
+      "QR code",
+      "UPC code",
+      "RFID tag"
+    ],
+    "correctIndex": 1,
+    "funFact": "Engineer Masahiro Hara at Denso Wave was inspired by the black-and-white stones on a Go board when designing the Quick Response code.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-77",
+    "category": "tech",
+    "prompt": "Which e-reader introduced by Amazon in 2007 uses electronic ink to mimic real paper and reduce eye strain?",
+    "options": [
+      "Sony Reader",
+      "Kobo",
+      "Kindle",
+      "Nook"
+    ],
+    "correctIndex": 2,
+    "funFact": "The first Kindle sold out in just five and a half hours despite costing $399 and having a physical mini-keyboard.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-78",
+    "category": "tech",
+    "prompt": "Which Canadian company rose to dominance in the 2000s with push-email smartphones featuring thumb-sized QWERTY keyboards?",
+    "options": [
+      "HTC",
+      "Palm",
+      "BlackBerry",
+      "Siemens"
+    ],
+    "correctIndex": 2,
+    "funFact": "Originally called Research In Motion (RIM), the company chose the name BlackBerry because the tiny keys reminded marketers of berry seeds.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-79",
+    "category": "tech",
+    "prompt": "What reversible oval connector standard debuted in 2014 and can carry power, data, and video through a single cable?",
+    "options": [
+      "USB-C",
+      "Mini-USB",
+      "Lightning",
+      "Thunderbolt 2"
+    ],
+    "correctIndex": 0,
+    "funFact": "The European Union mandated USB-C as the common charging port for new smartphones sold in the bloc starting in late 2024.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-80",
+    "category": "tech",
+    "prompt": "What autonomous disc-shaped vacuum cleaner was first released by iRobot in 2002?",
+    "options": [
+      "Scooba",
+      "Roomba",
+      "Neato",
+      "Dyson 360"
+    ],
+    "correctIndex": 1,
+    "funFact": "Before making household vacuums, iRobot built military bomb-disposal robots and Mars rover prototypes.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-81",
+    "category": "tech",
+    "prompt": "In April 1973, Motorola engineer Martin Cooper made the world's first public handheld cellular phone call—who did he call to gloat?",
+    "options": [
+      "The U.S. President",
+      "His rival at Bell Labs",
+      "His wife in Chicago",
+      "The FCC chairman"
+    ],
+    "correctIndex": 1,
+    "funFact": "Standing on Sixth Avenue in New York with a 2.4-pound prototype, Cooper rang Joel Engel, head of AT&T Bell Labs' competing cellular project.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-82",
+    "category": "tech",
+    "prompt": "From Cupcake in 2009 through Pie in 2018, Google publicly named major releases of which mobile operating system after desserts?",
+    "options": [
+      "iOS",
+      "Android",
+      "Windows Phone",
+      "Symbian"
+    ],
+    "correctIndex": 1,
+    "funFact": "Even after switching to numbers publicly with Android 10, Google engineers kept internal dessert codenames like Upside Down Cake and Vanilla Ice Cream.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-83",
+    "category": "tech",
+    "prompt": "Which toughened chemically strengthened glass made by Corning protects billions of smartphone screens from scratches and drops?",
+    "options": [
+      "Gorilla Glass",
+      "Sapphire Glass",
+      "Quartz Shield",
+      "Pyrex Glass"
+    ],
+    "correctIndex": 0,
+    "funFact": "Corning revived a 1960s experimental formula called 'Project Muscle' after Steve Jobs demanded a scratch-resistant glass screen for the first iPhone.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-84",
+    "category": "tech",
+    "prompt": "Which British inventor spent five years building 5,127 prototypes before launching his bagless cyclonic vacuum cleaner?",
+    "options": [
+      "Jonathan Ive",
+      "Trevor Baylis",
+      "Clive Sinclair",
+      "James Dyson"
+    ],
+    "correctIndex": 3,
+    "funFact": "Dyson got the idea for cyclonic dust separation after visiting a local sawmill that used giant centrifugal towers to clear sawdust.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-85",
+    "category": "tech",
+    "prompt": "Which MIT acoustics professor conceived active noise-canceling headphones during a noisy 1978 flight from Zurich to Boston?",
+    "options": [
+      "Amar Bose",
+      "Paul Klipsch",
+      "James B. Lansing",
+      "Ray Dolby"
+    ],
+    "correctIndex": 0,
+    "funFact": "Bose sketched the initial math for inverted sound-wave cancellation on airline napkins before his plane even landed.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-86",
+    "category": "tech",
+    "prompt": "Which inventor founded Polaroid and unveiled the first instant-developing camera in 1947 after his young daughter asked why she couldn't see her photo right away?",
+    "options": [
+      "Oskar Barnack",
+      "Harold Edgerton",
+      "George Eastman",
+      "Edwin Land"
+    ],
+    "correctIndex": 3,
+    "funFact": "Land held 535 U.S. patents during his lifetime and was a major personal hero to Steve Jobs.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-87",
+    "category": "tech",
+    "prompt": "What short-range wireless technology lets you tap a smartphone or credit card within a few centimeters of a payment terminal?",
+    "options": [
+      "Zigbee",
+      "WiMAX",
+      "NFC",
+      "LoRaWAN"
+    ],
+    "correctIndex": 2,
+    "funFact": "Near Field Communication operates at 13.56 MHz and can even power passive chips in transit cards without any battery inside the card.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-88",
+    "category": "tech",
+    "prompt": "Which three scientists shared the 2019 Nobel Prize in Chemistry for developing the rechargeable lithium-ion battery found in phones and EVs?",
+    "options": [
+      "Bardeen, Brattain, and Shockley",
+      "Goodenough, Whittingham, and Yoshino",
+      "Nakamura, Akasaki, and Amano",
+      "Edison, Tesla, and Volta"
+    ],
+    "correctIndex": 1,
+    "funFact": "At age 97, John B. Goodenough became the oldest Nobel laureate in history when he received the award.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-89",
+    "category": "tech",
+    "prompt": "Which Intel architect led the team that invented the Universal Serial Bus (USB) standard in the mid-1990s?",
+    "options": [
+      "Vinod Dham",
+      "Pat Gelsinger",
+      "Ajay Bhatt",
+      "Bob Colwell"
+    ],
+    "correctIndex": 2,
+    "funFact": "Bhatt never took personal royalties for USB—Intel kept the standard open so rival companies would adopt it everywhere.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-90",
+    "category": "tech",
+    "prompt": "What pioneering 1996 personal digital assistant popularized stylus handwriting recognition using a simplified alphabet called Graffiti?",
+    "options": [
+      "Psion Series 3",
+      "Compaq iPAQ",
+      "Apple Newton",
+      "PalmPilot"
+    ],
+    "correctIndex": 3,
+    "funFact": "Creator Jeff Hawkins carried a hand-carved block of wood in his shirt pocket for weeks to make sure the PalmPilot felt right in a pocket.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-91",
+    "category": "tech",
+    "prompt": "What hardware designer nicknamed the 'Father of the iPod' later co-founded Nest Labs to build smart thermostats?",
+    "options": [
+      "Scott Forstall",
+      "Tony Fadell",
+      "Jony Ive",
+      "Phil Schiller"
+    ],
+    "correctIndex": 1,
+    "funFact": "Fadell originally pitched his hard-drive MP3 player idea to RealNetworks and Philips before Apple hired him to build the iPod.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-92",
+    "category": "tech",
+    "prompt": "What 1983 Motorola handset—nicknamed 'The Brick'—was the first commercially available handheld mobile phone approved by the FCC?",
+    "options": [
+      "DynaTAC 8000X",
+      "MicroTAC 9800X",
+      "StarTAC",
+      "Bag Phone 2900"
+    ],
+    "correctIndex": 0,
+    "funFact": "It cost $3,995 in 1984, took 10 hours to charge, and delivered just 30 minutes of talk time.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-93",
+    "category": "tech",
+    "prompt": "Which 1999 digital video recorder allowed TV viewers to pause live broadcasts and skip commercials using an internal hard drive?",
+    "options": [
+      "Slingbox",
+      "TiVo",
+      "Roku",
+      "WebTV"
+    ],
+    "correctIndex": 1,
+    "funFact": "TiVo's playful thumbs-up and thumbs-down remote buttons helped pioneer early collaborative recommendation algorithms.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-94",
+    "category": "tech",
+    "prompt": "Which Google DeepMind AI program shocked the world in 2016 by defeating 18-time world Go champion Lee Sedol 4–1?",
+    "options": [
+      "Stockfish",
+      "Deep Blue",
+      "AlphaGo",
+      "OpenAI Five"
+    ],
+    "correctIndex": 2,
+    "funFact": "AlphaGo's astonishing 'Move 37' in Game 2 had less than a 1-in-10,000 chance of being played by a human expert.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-95",
+    "category": "tech",
+    "prompt": "Which IBM artificial intelligence system defeated human champions Ken Jennings and Brad Rutter on the TV quiz show 'Jeopardy!' in 2011?",
+    "options": [
+      "Deep Thought",
+      "HAL",
+      "Watson",
+      "SyNAPSE"
+    ],
+    "correctIndex": 2,
+    "funFact": "Watson was named after IBM's first CEO, Thomas J. Watson, and ran offline without an internet connection during the broadcast.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-96",
+    "category": "tech",
+    "prompt": "What ubiquitous online security test asks users to identify traffic lights or distorted letters to prove they are human?",
+    "options": [
+      "Token",
+      "Sandbox",
+      "Firewall",
+      "CAPTCHA"
+    ],
+    "correctIndex": 3,
+    "funFact": "CAPTCHA stands for 'Completely Automated Public Turing test to tell Computers and Humans Apart' and was co-invented by Duolingo founder Luis von Ahn.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-97",
+    "category": "tech",
+    "prompt": "Which robotics company is famous for viral videos of its agile robot dog 'Spot' and backflipping humanoid 'Atlas'?",
+    "options": [
+      "Boston Dynamics",
+      "iRobot",
+      "KUKA",
+      "ABB Robotics"
+    ],
+    "correctIndex": 0,
+    "funFact": "Boston Dynamics began in 1992 as a spin-off from MIT's Leg Laboratory before later being acquired by Hyundai.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-98",
+    "category": "tech",
+    "prompt": "Which Czech playwright coined the word 'robot' in his 1920 science-fiction play 'R.U.R.'?",
+    "options": [
+      "Franz Kafka",
+      "Stanisław Lem",
+      "Jules Verne",
+      "Karel Čapek"
+    ],
+    "correctIndex": 3,
+    "funFact": "Karel actually credited his brother Josef with suggesting the word, derived from the Czech 'robota', meaning forced labor.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-99",
+    "category": "tech",
+    "prompt": "Which automaker built ASIMO, the white, backpack-wearing humanoid robot that walked, climbed stairs, and poured drinks from 2000 to 2018?",
+    "options": [
+      "Honda",
+      "Sony",
+      "Hyundai",
+      "Toyota"
+    ],
+    "correctIndex": 0,
+    "funFact": "ASIMO stood for 'Advanced Step in Innovative Mobility' and stood 4 feet 3 inches tall so it could make eye contact with seated people.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-100",
+    "category": "tech",
+    "prompt": "What laser-based remote sensing technology spins atop many self-driving cars to build real-time 3D maps of their surroundings?",
+    "options": [
+      "Sonar",
+      "LiDAR",
+      "Ultrasound",
+      "Infrared"
+    ],
+    "correctIndex": 1,
+    "funFact": "LiDAR stands for 'Light Detection and Ranging' and fires hundreds of thousands of invisible laser pulses per second.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-101",
+    "category": "tech",
+    "prompt": "What landmark 2017 Google research paper introduced the Transformer architecture behind modern large language models like ChatGPT?",
+    "options": [
+      "Deep Residual Learning",
+      "Attention Is All You Need",
+      "Playing Atari with Deep RL",
+      "Generative Adversarial Nets"
+    ],
+    "correctIndex": 1,
+    "funFact": "The paper's eight co-authors later went on to launch several major AI startups, including Cohere, Character.AI, and Essential AI.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-102",
+    "category": "tech",
+    "prompt": "What 1966 MIT chatbot written by Joseph Weizenbaum mimicked a psychotherapist by rephrasing users' statements as questions?",
+    "options": [
+      "SHRDLU",
+      "ALICE",
+      "ELIZA",
+      "PARRY"
+    ],
+    "correctIndex": 2,
+    "funFact": "Weizenbaum was startled when even people who knew ELIZA was a simple script formed emotional attachments to it.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-103",
+    "category": "tech",
+    "prompt": "Which science-fiction author formulated the famous Three Laws of Robotics in his 1942 short story 'Runaround'?",
+    "options": [
+      "Philip K. Dick",
+      "Isaac Asimov",
+      "Arthur C. Clarke",
+      "Robert A. Heinlein"
+    ],
+    "correctIndex": 1,
+    "funFact": "Asimov also accidentally coined the word 'robotics' in 1941, assuming it was already a standard scientific term.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-104",
+    "category": "tech",
+    "prompt": "What name was given to the world's first industrial robot arm, installed on a General Motors assembly line in New Jersey in 1961?",
+    "options": [
+      "Kuka-1",
+      "Shakey",
+      "Unimate",
+      "Puma"
+    ],
+    "correctIndex": 2,
+    "funFact": "Invented by George Devol and Joseph Engelberger, Unimate handled red-hot die-cast car parts too dangerous for human workers.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-105",
+    "category": "tech",
+    "prompt": "Which trio of researchers—often called the 'Godfathers of AI'—shared the 2018 Turing Award for breakthroughs in deep learning?",
+    "options": [
+      "Hassabis, Altman, and Amodei",
+      "Hinton, LeCun, and Bengio",
+      "Minsky, McCarthy, and Papert",
+      "Ng, Karpathy, and Sutskever"
+    ],
+    "correctIndex": 1,
+    "funFact": "Geoffrey Hinton went on to also win the 2024 Nobel Prize in Physics alongside John Hopfield for foundational work on neural networks.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-106",
+    "category": "tech",
+    "prompt": "Which autonomous driving company grew out of Google's Self-Driving Car Project launched in 2009?",
+    "options": [
+      "Cruise",
+      "Aurora",
+      "Zoox",
+      "Waymo"
+    ],
+    "correctIndex": 3,
+    "funFact": "The name Waymo stands for 'a new way forward in mobility', and it began operating fully driverless robotaxis in Phoenix in 2020.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-107",
+    "category": "tech",
+    "prompt": "What surgical robotic system, approved by the FDA in 2000, lets doctors perform minimally invasive procedures from a console?",
+    "options": [
+      "da Vinci",
+      "Archimedes",
+      "Galileo",
+      "Vesalius"
+    ],
+    "correctIndex": 0,
+    "funFact": "Named after Leonardo da Vinci's anatomical studies, the system translates a surgeon's hand movements into tremor-filtered micro-movements.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-108",
+    "category": "tech",
+    "prompt": "In large language models, what are the common chunks of text—sometimes whole words, sometimes word pieces—into which input is split before processing?",
+    "options": [
+      "Frames",
+      "Nodes",
+      "Tokens",
+      "Shards"
+    ],
+    "correctIndex": 2,
+    "funFact": "In English, one token averages roughly four characters or about three-quarters of a typical word.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-109",
+    "category": "tech",
+    "prompt": "Built at Stanford Research Institute in the late 1960s, what was the first mobile robot able to reason about its own actions and navigate rooms?",
+    "options": [
+      "Stanford Cart",
+      "WABOT-1",
+      "Shakey",
+      "Freddy"
+    ],
+    "correctIndex": 2,
+    "funFact": "Shakey got its nickname from the jittery way its tall antenna-topped chassis wobbled whenever it rolled to a halt.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-110",
+    "category": "tech",
+    "prompt": "Which psychologist invented the Perceptron in 1957 at the Cornell Aeronautical Laboratory, creating an early trainable neural network?",
+    "options": [
+      "Frank Rosenblatt",
+      "Walter Pitts",
+      "Warren McCulloch",
+      "Donald Hebb"
+    ],
+    "correctIndex": 0,
+    "funFact": "The Mark I Perceptron hardware used 400 photocells wired to motor-driven potentiometers that physically turned to adjust weights.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-111",
+    "category": "tech",
+    "prompt": "What 2005 desert race organized by the U.S. defense research agency catalyzed modern self-driving cars when Stanford's 'Stanley' finished first?",
+    "options": [
+      "Baja Autonomy Cup",
+      "Mojave Robotics Run",
+      "NSF Autonomous Trials",
+      "DARPA Grand Challenge"
+    ],
+    "correctIndex": 3,
+    "funFact": "A year earlier in the inaugural 2004 race, not a single autonomous vehicle completed more than 8 miles of the 142-mile Mojave course.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-112",
+    "category": "tech",
+    "prompt": "Which AI researcher introduced Generative Adversarial Networks (GANs) in 2014, pitting a generator and discriminator network against each other?",
+    "options": [
+      "Andrej Karpathy",
+      "Ian Goodfellow",
+      "Ilya Sutskever",
+      "Fei-Fei Li"
+    ],
+    "correctIndex": 1,
+    "funFact": "Goodfellow famously dreamed up the core GAN math while debating with friends at a Montreal pub and coded a working prototype that same night.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-113",
+    "category": "tech",
+    "prompt": "Which computer scientist led the creation of ImageNet, the massive labeled photo dataset that sparked the 2012 deep learning boom?",
+    "options": [
+      "Fei-Fei Li",
+      "Regina Barzilay",
+      "Cynthia Breazeal",
+      "Daphne Koller"
+    ],
+    "correctIndex": 0,
+    "funFact": "Over 14 million images were hand-annotated via crowdsourcing to give computer vision models the visual vocabulary they needed to leap forward.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-114",
+    "category": "tech",
+    "prompt": "What cipher machine did Germany use during World War II to scramble military messages before Allied codebreakers cracked it at Bletchley Park?",
+    "options": [
+      "Enigma",
+      "Lorenz",
+      "Colossus",
+      "Cipher-X"
+    ],
+    "correctIndex": 0,
+    "funFact": "With its plugboard and rotating rotors, a military Enigma machine had over 158 quintillion possible daily settings.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-115",
+    "category": "tech",
+    "prompt": "What type of cyberattack locks a victim's files with encryption and demands payment—often in cryptocurrency—for the decryption key?",
+    "options": [
+      "Adware",
+      "Phishing",
+      "Ransomware",
+      "Spyware"
+    ],
+    "correctIndex": 2,
+    "funFact": "The 2017 WannaCry ransomware attack infected over 200,000 computers across 150 countries in a single weekend.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-116",
+    "category": "tech",
+    "prompt": "Under what pseudonym did the anonymous creator of Bitcoin publish the cryptocurrency's 2008 whitepaper?",
+    "options": [
+      "Vitalik Buterin",
+      "Satoshi Nakamoto",
+      "Hal Finney",
+      "Nick Szabo"
+    ],
+    "correctIndex": 1,
+    "funFact": "Satoshi Nakamoto vanished from public forums in 2011 and never spent the roughly one million bitcoins mined in the earliest days.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-117",
+    "category": "tech",
+    "prompt": "In computer hardware, what does the acronym 'RAM' stand for?",
+    "options": [
+      "Runtime Allocation Matrix",
+      "Read-Only Array Memory",
+      "Random Access Memory",
+      "Rapid Access Module"
+    ],
+    "correctIndex": 2,
+    "funFact": "Unlike SSDs or hard drives, standard RAM is volatile—meaning everything stored in it vanishes the instant power is cut.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-118",
+    "category": "tech",
+    "prompt": "What basic unit of quantum information can exist in a superposition of both 0 and 1 at the same time?",
+    "options": [
+      "Photon",
+      "Qubit",
+      "Nibble",
+      "Byte"
+    ],
+    "correctIndex": 1,
+    "funFact": "Just 300 fully entangled qubits can simultaneously represent more states than there are atoms in the observable universe.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-119",
+    "category": "tech",
+    "prompt": "What classic substitution cipher—used by a Roman general—shifts every letter of the alphabet forward by a fixed number of places?",
+    "options": [
+      "Vigenère cipher",
+      "Rail fence cipher",
+      "Caesar cipher",
+      "Atbash cipher"
+    ],
+    "correctIndex": 2,
+    "funFact": "Julius Caesar reportedly favored a shift of three letters, turning A into D when messaging his generals.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-120",
+    "category": "tech",
+    "prompt": "What security practice requires a second proof of identity—such as a phone code or hardware key—in addition to a password?",
+    "options": [
+      "Single sign-on",
+      "Port forwarding",
+      "Two-factor authentication",
+      "Packet filtering"
+    ],
+    "correctIndex": 2,
+    "funFact": "Adding two-factor authentication blocks the vast majority of automated account-takeover attacks, even if a password leaks.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-121",
+    "category": "tech",
+    "prompt": "What term describes a newly discovered software flaw that hackers can exploit before the vendor has had a single day to release a patch?",
+    "options": [
+      "Zero-day vulnerability",
+      "Man-in-the-middle",
+      "Buffer overflow",
+      "Backdoor bug"
+    ],
+    "correctIndex": 0,
+    "funFact": "Major tech companies run 'bug bounty' programs paying researchers up to millions of dollars to report zero-days responsibly.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-122",
+    "category": "tech",
+    "prompt": "Which graphics chipmaker popularized the term 'GPU' with its GeForce 256 card in 1999 and later powered the modern AI hardware boom?",
+    "options": [
+      "3dfx",
+      "NVIDIA",
+      "Matrox",
+      "ATI"
+    ],
+    "correctIndex": 1,
+    "funFact": "CEO Jensen Huang famously co-founded NVIDIA in 1993 over pancakes at a Denny's diner in San Jose, California.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-123",
+    "category": "tech",
+    "prompt": "The widely used RSA public-key encryption algorithm is named after the initials of Ron Rivest, Adi Shamir, and which third MIT cryptographer?",
+    "options": [
+      "Bruce Schneier",
+      "Leonard Adleman",
+      "Martin Hellman",
+      "Whitfield Diffie"
+    ],
+    "correctIndex": 1,
+    "funFact": "RSA's security relies on the mathematical difficulty of factoring the product of two enormous prime numbers.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-124",
+    "category": "tech",
+    "prompt": "Which low-power processor architecture, originally created by Acorn Computers in Cambridge in the 1980s, powers almost all modern smartphones?",
+    "options": [
+      "MIPS",
+      "SPARC",
+      "x86",
+      "ARM"
+    ],
+    "correctIndex": 3,
+    "funFact": "ARM originally stood for 'Acorn RISC Machine' before becoming 'Advanced RISC Machines'—and over 250 billion ARM chips have shipped.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-125",
+    "category": "tech",
+    "prompt": "What 2010 computer worm—widely considered the first digital cyberweapon—physically damaged uranium centrifuges in Iran?",
+    "options": [
+      "Heartbleed",
+      "Conficker",
+      "ILOVEYOU",
+      "Stuxnet"
+    ],
+    "correctIndex": 3,
+    "funFact": "Stuxnet jumped an air-gapped network via infected USB drives and quietly spun centrifuges out of control while feeding normal readings to monitors.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-126",
+    "category": "tech",
+    "prompt": "Which Japanese engineer invented flash memory at Toshiba in the early 1980s, paving the way for USB drives and modern SSDs?",
+    "options": [
+      "Shuji Nakamura",
+      "Akio Morita",
+      "Fujio Masuoka",
+      "Ken Kutaragi"
+    ],
+    "correctIndex": 2,
+    "funFact": "A colleague suggested the name 'flash' because the memory's block-erasure process reminded him of the flash of a camera.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-127",
+    "category": "tech",
+    "prompt": "What 1976 cryptographic breakthrough allowed two strangers to establish a shared secret key over a completely public, eavesdropped channel?",
+    "options": [
+      "MD5 digest",
+      "Kerberos handshake",
+      "Enigma key swap",
+      "Diffie-Hellman key exchange"
+    ],
+    "correctIndex": 3,
+    "funFact": "Years later, British intelligence revealed that GCHQ cryptographers Malcolm Williamson and Clifford Cocks had quietly discovered the same math earlier.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-128",
+    "category": "tech",
+    "prompt": "Before being adopted as the U.S. government's Advanced Encryption Standard (AES) in 2001, what was the cipher's original Belgian name?",
+    "options": [
+      "Blowfish",
+      "Serpent",
+      "Twofish",
+      "Rijndael"
+    ],
+    "correctIndex": 3,
+    "funFact": "Joan Daemen and Vincent Rijmen blended their surnames to create 'Rijndael', which beat four other finalists in a public NIST competition.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-129",
+    "category": "tech",
+    "prompt": "Released in November 1988 by a Cornell graduate student, what self-replicating program became the first major worm to cripple the early internet?",
+    "options": [
+      "Morris Worm",
+      "Code Red",
+      "Melissa",
+      "Creeper"
+    ],
+    "correctIndex": 0,
+    "funFact": "Robert Tappan Morris intended it merely to gauge the size of the internet, but a coding bug caused it to reinfect machines endlessly.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-130",
+    "category": "tech",
+    "prompt": "What web security attack tricks an application into executing unintended database commands by slipping malicious syntax into an input field?",
+    "options": [
+      "Cross-site scripting",
+      "SQL injection",
+      "ARP poisoning",
+      "DNS spoofing"
+    ],
+    "correctIndex": 1,
+    "funFact": "A famous xkcd comic joked about a mother naming her son 'Robert'); DROP TABLE Students;--' to mock websites vulnerable to SQL injection.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-131",
+    "category": "tech",
+    "prompt": "What mathematical property makes cryptographic hash functions like SHA-256 virtually impossible to reverse back into the original input?",
+    "options": [
+      "Symmetric key parity",
+      "Lossless compression",
+      "Linear reversibility",
+      "Preimage resistance"
+    ],
+    "correctIndex": 3,
+    "funFact": "Changing even a single comma in a million-word document completely scrambles its resulting 64-character SHA-256 hash.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-132",
+    "category": "tech",
+    "prompt": "Which Polish mathematician and his team first broke early military Enigma ciphers in 1932 using mathematical group theory—seven years before Bletchley Park?",
+    "options": [
+      "Marian Rejewski",
+      "Stanisław Ulam",
+      "Stefan Banach",
+      "Wacław Sierpiński"
+    ],
+    "correctIndex": 0,
+    "funFact": "Poland secretly shared its replica Enigma machines and 'bomba' decryption methods with British and French intelligence weeks before Germany invaded.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-133",
+    "category": "tech",
+    "prompt": "On December 17, 1903, near which North Carolina town did Orville and Wilbur Wright make the first powered, controlled airplane flight?",
+    "options": [
+      "Outer Banks City",
+      "Cape Hatteras",
+      "Wilmington",
+      "Kitty Hawk"
+    ],
+    "correctIndex": 3,
+    "funFact": "The Wright brothers' historic first flight lasted just 12 seconds and covered 120 feet—less than the wingspan of a Boeing 747.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-134",
+    "category": "tech",
+    "prompt": "Which Scottish inventor's 1765 separate condenser dramatically improved the efficiency of the steam engine and powered the Industrial Revolution?",
+    "options": [
+      "James Watt",
+      "Isambard Kingdom Brunel",
+      "George Stephenson",
+      "Richard Trevithick"
+    ],
+    "correctIndex": 0,
+    "funFact": "To market his engines to mine owners, Watt coined the unit 'horsepower'—and today the SI unit of power bears his name.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-135",
+    "category": "tech",
+    "prompt": "What sleek British-French supersonic airliner carried passengers across the Atlantic in under three and a half hours from 1976 to 2003?",
+    "options": [
+      "Lockheed TriStar",
+      "Tupolev Tu-144",
+      "Boeing 2707",
+      "Concorde"
+    ],
+    "correctIndex": 3,
+    "funFact": "Frictional heating at Mach 2 made Concorde's aluminum fuselage physically stretch by up to 10 inches during flight.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-136",
+    "category": "tech",
+    "prompt": "What high-speed rail network did Japan open in 1964—just in time for the Tokyo Olympics—creating the world's first modern bullet train?",
+    "options": [
+      "Shinkansen",
+      "TGV",
+      "Eurostar",
+      "Maglev Express"
+    ],
+    "correctIndex": 0,
+    "funFact": "In over 60 years of operation carrying billions of passengers, the Shinkansen has recorded zero passenger fatalities from derailments or collisions.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-137",
+    "category": "tech",
+    "prompt": "Which German engineer patented the 1886 Benz Patent-Motorwagen, widely recognized as the world's first practical gasoline-powered automobile?",
+    "options": [
+      "Ferdinand Porsche",
+      "Karl Benz",
+      "Gottlieb Daimler",
+      "Rudolf Diesel"
+    ],
+    "correctIndex": 1,
+    "funFact": "Karl's wife Bertha Benz proved the car's reliability in 1888 by secretly taking their two sons on a 66-mile road trip, buying fuel at pharmacies along the way.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-138",
+    "category": "tech",
+    "prompt": "Which French brothers launched the first untethered hot-air balloon carrying human passengers over Paris in November 1783?",
+    "options": [
+      "Montgolfier brothers",
+      "Renault brothers",
+      "Lumière brothers",
+      "Wright brothers"
+    ],
+    "correctIndex": 0,
+    "funFact": "Before risking human pilots, Joseph-Michel and Jacques-Étienne sent a sheep, a duck, and a rooster aloft to test survival at altitude.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-139",
+    "category": "tech",
+    "prompt": "What technology allows high-speed trains like Shanghai's airport express to float fractionally above their tracks with no wheel friction?",
+    "options": [
+      "Magnetic levitation",
+      "Hydraulic lift",
+      "Pneumatic suction",
+      "Air-cushion hover"
+    ],
+    "correctIndex": 0,
+    "funFact": "Short for magnetic levitation, maglev trains can exceed 370 mph in test runs, limited mostly by air resistance rather than track wear.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-140",
+    "category": "tech",
+    "prompt": "Although called a 'black box', what bright color are commercial aircraft flight data recorders actually painted to aid recovery after a crash?",
+    "options": [
+      "International orange",
+      "Lime green",
+      "Neon yellow",
+      "Signal white"
+    ],
+    "correctIndex": 0,
+    "funFact": "Australian chemist David Warren invented the modern cockpit voice and flight recorder prototype in the mid-1950s after investigating Comet jet crashes.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-141",
+    "category": "tech",
+    "prompt": "Which Volvo engineer invented the modern three-point seatbelt in 1959, after which Volvo opened the patent for free to every rival automaker?",
+    "options": [
+      "Nils Bohlin",
+      "Assar Gabrielsson",
+      "Bela Barenyi",
+      "Gustaf Larson"
+    ],
+    "correctIndex": 0,
+    "funFact": "Bohlin previously designed fighter-jet ejection seats for Saab, and his three-point belt is estimated to have saved over one million lives.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-142",
+    "category": "tech",
+    "prompt": "Which Scottish veterinarian reinvented the practical pneumatic rubber tire in 1888 to give his son's tricycle a smoother ride over cobblestones?",
+    "options": [
+      "Charles Goodyear",
+      "Édouard Michelin",
+      "John Boyd Dunlop",
+      "Harvey Firestone"
+    ],
+    "correctIndex": 2,
+    "funFact": "Dunlop wrapped canvas and rubber sheets around a wooden disc and inflated them with a football pump before founding his famous tire brand.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-143",
+    "category": "tech",
+    "prompt": "Which Russian-American aviation pioneer flew the VS-300 in 1939, establishing the single main rotor and tail rotor layout used by most helicopters?",
+    "options": [
+      "Frank Piasecki",
+      "Arthur Young",
+      "Juan de la Cierva",
+      "Igor Sikorsky"
+    ],
+    "correctIndex": 3,
+    "funFact": "Sikorsky habitually wore his signature fedora hat during test flights—even while piloting open-cockpit experimental helicopters.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-144",
+    "category": "tech",
+    "prompt": "What exhaust-system device—mandated in U.S. cars starting in 1975—uses platinum-group metals to convert toxic gases into less harmful emissions?",
+    "options": [
+      "Carburetor",
+      "Alternator",
+      "Catalytic converter",
+      "Turbocharger"
+    ],
+    "correctIndex": 2,
+    "funFact": "French mechanical engineer Eugène Houdry patented the catalytic converter in the 1950s after growing alarmed by Los Angeles smog.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-145",
+    "category": "tech",
+    "prompt": "Which two engineers—one British and one German—independently invented the turbojet aircraft engine in the 1930s without knowing of each other's work?",
+    "options": [
+      "Frank Whittle and Hans von Ohain",
+      "Barnes Wallis and Wernher von Braun",
+      "Geoffrey de Havilland and Willy Messerschmitt",
+      "R.J. Mitchell and Kurt Tank"
+    ],
+    "correctIndex": 0,
+    "funFact": "Whittle filed his patent first in 1930, but von Ohain's engine powered the first jet-propelled airplane flight (the Heinkel He 178) in August 1939.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-146",
+    "category": "tech",
+    "prompt": "Which Scottish physicist spearheaded Britain's Chain Home radar network in the 1930s, giving the RAF vital early warning during the Battle of Britain?",
+    "options": [
+      "Ernest Rutherford",
+      "John Randall",
+      "Robert Watson-Watt",
+      "Edward Appleton"
+    ],
+    "correctIndex": 2,
+    "funFact": "When famously stopped for speeding by a Canadian police officer using radar years later, Watson-Watt quipped, 'Had I known what you were going to do with it, I would never have invented it!'",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-147",
+    "category": "tech",
+    "prompt": "Which British engineer invented the hovercraft in the 1950s after testing air-cushion lift using a vacuum cleaner blower and an empty cat-food tin?",
+    "options": [
+      "Barnes Wallis",
+      "Frank Whittle",
+      "Alec Issigonis",
+      "Christopher Cockerell"
+    ],
+    "correctIndex": 3,
+    "funFact": "Cockerell's SR.N1 hovercraft made its first public crossing of the English Channel in 1959 on the 50th anniversary of Louis Blériot's flight.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-148",
+    "category": "tech",
+    "prompt": "Unlike spark-ignited gasoline engines, how does a diesel engine—patented by Rudolf Diesel in 1892—ignite the fuel inside its cylinders?",
+    "options": [
+      "High-pressure compression heat",
+      "Glow-wire arcs",
+      "Catalytic sponges",
+      "Laser pulses"
+    ],
+    "correctIndex": 0,
+    "funFact": "Diesel originally demonstrated his engine at the 1900 Paris World's Fair running purely on peanut oil.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-149",
+    "category": "tech",
+    "prompt": "Which Dutch inventor built the earliest documented navigable submarine in 1620, propelling a leather-covered wooden boat beneath the River Thames?",
+    "options": [
+      "Cornelis Drebbel",
+      "Christiaan Huygens",
+      "Simon Stevin",
+      "Antonie van Leeuwenhoek"
+    ],
+    "correctIndex": 0,
+    "funFact": "King James I reportedly climbed aboard Drebbel's craft for a test dive, making him the first monarch to travel underwater.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-150",
+    "category": "tech",
+    "prompt": "Which American inventor and engineer patented the first practical self-contained automatic car-airbag crash sensor in 1968?",
+    "options": [
+      "John Hetrick",
+      "Charles Kettering",
+      "Preston Tucker",
+      "Allen Breed"
+    ],
+    "correctIndex": 3,
+    "funFact": "Breed's electromechanical ball-in-tube sensor could distinguish a genuine collision from a hard pothole in less than 30 milliseconds.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-151",
+    "category": "tech",
+    "prompt": "Which American industrialist introduced the moving assembly line at Highland Park in 1913, slashing Model T build time from 12 hours to about 93 minutes?",
+    "options": [
+      "Ransom Olds",
+      "Walter Chrysler",
+      "William Durant",
+      "Henry Ford"
+    ],
+    "correctIndex": 3,
+    "funFact": "Ford's team drew inspiration from the overhead trolley chains used in Chicago meatpacking plants—essentially running a 'disassembly line' in reverse.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-152",
+    "category": "tech",
+    "prompt": "Which German physicist accidentally discovered X-rays in 1895 and captured the famous first X-ray image of his wife's hand wearing a ring?",
+    "options": [
+      "Wilhelm Röntgen",
+      "Heinrich Hertz",
+      "Max Planck",
+      "Robert Koch"
+    ],
+    "correctIndex": 0,
+    "funFact": "Röntgen refused to patent X-rays so the entire world could use them freely in medicine, and he won the very first Nobel Prize in Physics in 1901.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-153",
+    "category": "tech",
+    "prompt": "What medical imaging acronym stands for Magnetic Resonance Imaging, which uses strong magnets and radio waves instead of ionizing radiation?",
+    "options": [
+      "EKG",
+      "CT",
+      "MRI",
+      "PET"
+    ],
+    "correctIndex": 2,
+    "funFact": "Originally called NMRI (Nuclear Magnetic Resonance Imaging), hospitals dropped the word 'nuclear' so patients wouldn't worry about radiation.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-154",
+    "category": "tech",
+    "prompt": "Which French physician invented the stethoscope in 1816 by rolling a sheet of paper into a tube to avoid pressing his ear directly to a patient's chest?",
+    "options": [
+      "Louis Pasteur",
+      "Ambroise Paré",
+      "Claude Bernard",
+      "René Laennec"
+    ],
+    "correctIndex": 3,
+    "funFact": "Laennec crafted his first permanent models out of hollow wood, naming the device from the Greek words for 'chest' and 'observe'.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-155",
+    "category": "tech",
+    "prompt": "Which Serbian-American inventor championed alternating current (AC) electricity, winning the 'War of the Currents' against Thomas Edison's DC system?",
+    "options": [
+      "Michael Faraday",
+      "Alexander Graham Bell",
+      "George Westinghouse",
+      "Nikola Tesla"
+    ],
+    "correctIndex": 3,
+    "funFact": "Alternating current could easily be stepped up to high voltage with transformers, allowing electricity to travel hundreds of miles with minimal loss.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-156",
+    "category": "tech",
+    "prompt": "Which Swedish chemist and industrialist invented dynamite in 1867 before leaving his fortune to establish the Nobel Prizes?",
+    "options": [
+      "Carl Wilhelm Scheele",
+      "Alfred Nobel",
+      "Svante Arrhenius",
+      "Jöns Jacob Berzelius"
+    ],
+    "correctIndex": 1,
+    "funFact": "Nobel stabilized volatile nitroglycerin by soaking it into diatomaceous earth, creating a far safer blasting explosive for mining and tunnels.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-157",
+    "category": "tech",
+    "prompt": "Which Italian physicist invented the voltaic pile in 1800—the world's first true electrical battery—whose name lives on in the unit of electric potential?",
+    "options": [
+      "Enrico Fermi",
+      "Guglielmo Marconi",
+      "Luigi Galvani",
+      "Alessandro Volta"
+    ],
+    "correctIndex": 3,
+    "funFact": "Volta built his battery by stacking alternating discs of zinc and copper separated by cardboard soaked in salty brine.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-158",
+    "category": "tech",
+    "prompt": "Which American inventor patented the cotton gin in 1794, a machine that rapidly separated sticky seeds from raw cotton fibers?",
+    "options": [
+      "Cyrus McCormick",
+      "Eli Whitney",
+      "Samuel Slater",
+      "Elias Howe"
+    ],
+    "correctIndex": 1,
+    "funFact": "Whitney later championed interchangeable parts in manufacturing, laying a cornerstone for modern mass production.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-159",
+    "category": "tech",
+    "prompt": "Which DuPont chemist invented Kevlar in 1965, an ultra-strong synthetic fiber used today in bulletproof vests, tires, and spacecraft?",
+    "options": [
+      "Stephanie Kwolek",
+      "Gertrude Elion",
+      "Rosalind Franklin",
+      "Dorothy Hodgkin"
+    ],
+    "correctIndex": 0,
+    "funFact": "Kwolek almost discarded the cloudy, watery polymer solution—nothing like thick nylon—before convincing a technician to spin it into fibers five times stronger than steel.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-160",
+    "category": "tech",
+    "prompt": "Which American engineer invented stereolithography in 1983, founding the modern 3D printing industry and creating the STL file format?",
+    "options": [
+      "Chuck Hull",
+      "Scott Crump",
+      "Adrian Bowyer",
+      "Carl Deckard"
+    ],
+    "correctIndex": 0,
+    "funFact": "The very first object Hull ever 3D-printed using ultraviolet light and liquid photopolymer resin was a tiny eyewash cup.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-161",
+    "category": "tech",
+    "prompt": "In 1839, which self-taught American inventor accidentally discovered rubber vulcanization by dropping a sulfur-rubber mixture onto a hot stove?",
+    "options": [
+      "Charles Goodyear",
+      "Benjamin Franklin Goodrich",
+      "Thomas Hancock",
+      "Harvey Firestone"
+    ],
+    "correctIndex": 0,
+    "funFact": "Despite his name adorning one of the world's largest tire companies, Goodyear died deeply in debt—the company was named in his honor nearly 40 years later.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-162",
+    "category": "tech",
+    "prompt": "Which 19th-century English inventor developed a blast-air process that made mass-producing cheap steel possible for skyscrapers and railways?",
+    "options": [
+      "Abraham Darby",
+      "Henry Bessemer",
+      "John Wilkinson",
+      "Andrew Carnegie"
+    ],
+    "correctIndex": 1,
+    "funFact": "Blowing compressed air through molten pig iron burned away carbon impurities in 20 minutes instead of days, slashing steel costs by over 80%.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-163",
+    "category": "tech",
+    "prompt": "Which self-taught British scientist discovered electromagnetic induction in 1831, building the first electric dynamo generator?",
+    "options": [
+      "Michael Faraday",
+      "James Clerk Maxwell",
+      "Georg Ohm",
+      "André-Marie Ampère"
+    ],
+    "correctIndex": 0,
+    "funFact": "Faraday started as a bookbinder's apprentice who educated himself by reading the science encyclopedias he was hired to bind.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-164",
+    "category": "tech",
+    "prompt": "What 1954 Bell Labs invention by Daryl Chapin, Calvin Fuller, and Gerald Pearson was the first practical silicon device to turn sunlight into useful electricity?",
+    "options": [
+      "Silicon solar cell",
+      "Thermocouple array",
+      "LED panel",
+      "Photomultiplier tube"
+    ],
+    "correctIndex": 0,
+    "funFact": "Initially too expensive for homes, silicon solar cells found their killer application powering the Vanguard I satellite in 1958.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-165",
+    "category": "tech",
+    "prompt": "Which early-20th-century industrial chemical method pulls nitrogen from the air to make ammonia fertilizer, helping feed roughly half the world's population?",
+    "options": [
+      "Solvay process",
+      "Ostwald process",
+      "Hall-Héroult process",
+      "Haber-Bosch process"
+    ],
+    "correctIndex": 3,
+    "funFact": "Fritz Haber won the 1918 Nobel Prize in Chemistry for synthesizing ammonia, while Carl Bosch won in 1931 for scaling it to high-pressure factories.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-166",
+    "category": "tech",
+    "prompt": "In December 1942, beneath the University of Chicago's Stagg Field bleachers, Enrico Fermi's team achieved the first self-sustaining nuclear chain reaction in what reactor?",
+    "options": [
+      "Calder Hall",
+      "Chicago Pile-1",
+      "Oak Ridge X-10",
+      "Hanford B-Reactor"
+    ],
+    "correctIndex": 1,
+    "funFact": "A backup safety team stood above the graphite pile holding buckets of cadmium-salt solution—dubbed the 'liquid-control squad'—in case control rods jammed.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-167",
+    "category": "tech",
+    "prompt": "Which American engineer accidentally invented the implantable cardiac pacemaker circuit in 1956 after grabbing the wrong resistor from his parts box?",
+    "options": [
+      "Paul Zoll",
+      "Wilson Greatbatch",
+      "Earl Bakken",
+      "Willem Kolff"
+    ],
+    "correctIndex": 1,
+    "funFact": "Instead of recording heartbeats, the miswired oscillator emitted a 1.8-millisecond pulse every second—matching a steady human heartbeat.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-168",
+    "category": "tech",
+    "prompt": "Which Dutch physiologist won the 1924 Nobel Prize for building the first practical electrocardiogram (ECG) using a string galvanometer?",
+    "options": [
+      "Alexis Carrel",
+      "Christiaan Barnard",
+      "Karl Landsteiner",
+      "Willem Einthoven"
+    ],
+    "correctIndex": 3,
+    "funFact": "Einthoven's original ECG machine weighed 600 pounds, required five operators, and had patients dunk their hands and left foot into buckets of saltwater.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-169",
+    "category": "tech",
+    "prompt": "Which gene-editing technology—adapted from a bacterial immune defense—earned Jennifer Doudna and Emmanuelle Charpentier the 2020 Nobel Prize in Chemistry?",
+    "options": [
+      "mRNA splicing",
+      "CRISPR-Cas9",
+      "PCR",
+      "RNAi"
+    ],
+    "correctIndex": 1,
+    "funFact": "CRISPR stands for 'Clustered Regularly Interspaced Short Palindromic Repeats', acting like programmable molecular scissors for DNA.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-170",
+    "category": "tech",
+    "prompt": "Which 1886 electrolytic breakthrough independently discovered by an American and a Frenchman turned aluminum from a precious metal into an affordable industrial staple?",
+    "options": [
+      "Frasch process",
+      "Hall-Héroult process",
+      "Siemens-Martin process",
+      "Bessemer-Kelly process"
+    ],
+    "correctIndex": 1,
+    "funFact": "Before Charles Martin Hall and Paul Héroult—both just 22 years old—solved aluminum smelting, aluminum was so rare it capped the top of the Washington Monument.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-171",
+    "category": "tech",
+    "prompt": "Which prolific American inventor demonstrated the phonograph in 1877 by recording and playing back 'Mary Had a Little Lamb' on tinfoil?",
+    "options": [
+      "Nikola Tesla",
+      "Emile Berliner",
+      "Thomas Edison",
+      "Alexander Graham Bell"
+    ],
+    "correctIndex": 2,
+    "funFact": "Edison's staff were so stunned when the brass cylinder spoke his voice back that they called him the 'Wizard of Menlo Park'.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-172",
+    "category": "tech",
+    "prompt": "What famous words did Alexander Graham Bell speak to his assistant over the first successful telephone transmission on March 10, 1876?",
+    "options": [
+      "Hello, can you hear me?",
+      "Testing one, two, three",
+      "What hath God wrought?",
+      "Mr. Watson—come here—I want to see you"
+    ],
+    "correctIndex": 3,
+    "funFact": "Bell was just 29 years old when he received U.S. Patent 174,465—often called the single most valuable patent ever issued.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-173",
+    "category": "tech",
+    "prompt": "Which two consumer electronics giants co-developed the Compact Disc (CD) format that debuted commercially in Japan in 1982?",
+    "options": [
+      "Toshiba and JVC",
+      "Apple and IBM",
+      "Panasonic and Sharp",
+      "Sony and Philips"
+    ],
+    "correctIndex": 3,
+    "funFact": "The very first commercial CD pressed for retail sale was Billy Joel's 1978 album '52nd Street'.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-174",
+    "category": "tech",
+    "prompt": "In the 1980s home-video format war, Sony's Betamax ultimately lost out to which longer-recording tape standard created by JVC?",
+    "options": [
+      "MiniDV",
+      "Video2000",
+      "LaserDisc",
+      "VHS"
+    ],
+    "correctIndex": 3,
+    "funFact": "Although Betamax offered slightly sharper picture quality, VHS won largely because its cassettes could fit an entire two-hour movie on one tape.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-175",
+    "category": "tech",
+    "prompt": "Why is the high-definition optical disc format 'Blu-ray' named after the color blue?",
+    "options": [
+      "Its original packaging was bright blue",
+      "It was named after IBM's 'Big Blue'",
+      "It uses a shorter-wavelength blue-violet laser",
+      "Its plastic discs are dyed cobalt"
+    ],
+    "correctIndex": 2,
+    "funFact": "A 405-nanometer blue-violet laser focuses far more tightly than a DVD's red laser, packing over five times more data onto the same 12-centimeter disc.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-176",
+    "category": "tech",
+    "prompt": "Which American entrepreneur founded Eastman Kodak in 1888 and popularized roll film with the slogan 'You press the button, we do the rest'?",
+    "options": [
+      "Eadweard Muybridge",
+      "Mathew Brady",
+      "George Eastman",
+      "Edwin Land"
+    ],
+    "correctIndex": 2,
+    "funFact": "Eastman invented the word 'Kodak' out of thin air simply because he liked the strong, sharp letter 'K'.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-177",
+    "category": "tech",
+    "prompt": "Which Italian inventor won the 1909 Nobel Prize in Physics for pioneering long-distance wireless radio telegraphy across the Atlantic?",
+    "options": [
+      "Alessandro Volta",
+      "Enrico Fermi",
+      "Antonio Meucci",
+      "Guglielmo Marconi"
+    ],
+    "correctIndex": 3,
+    "funFact": "Marconi's wireless operators saved hundreds of lives in 1912 by transmitting the sinking RMS Titanic's distress calls to the Carpathia.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-178",
+    "category": "tech",
+    "prompt": "Which self-taught Idaho farm boy conceived the all-electronic television in 1921 while plowing straight rows across a potato field?",
+    "options": [
+      "Philo Farnsworth",
+      "John Logie Baird",
+      "Vladimir Zworykin",
+      "David Sarnoff"
+    ],
+    "correctIndex": 0,
+    "funFact": "Farnsworth realized an image could be scanned line by line with an electron beam just like the parallel furrows he was plowing.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-179",
+    "category": "tech",
+    "prompt": "In 1975, Kodak engineer Steven Sasson built the world's first handheld digital camera—what surprising medium did it save photos onto?",
+    "options": [
+      "A 5.25-inch floppy disk",
+      "A Polaroid film pack",
+      "Punched paper tape",
+      "An audio cassette tape"
+    ],
+    "correctIndex": 3,
+    "funFact": "Weighing 8 pounds, the prototype captured black-and-white 0.01-megapixel images that took 23 seconds to record onto a standard cassette.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-180",
+    "category": "tech",
+    "prompt": "What 1983 digital protocol lets electronic keyboards, drum machines, and computers from different manufacturers talk to each other in real time?",
+    "options": [
+      "WAV",
+      "FLAC",
+      "DMX",
+      "MIDI"
+    ],
+    "correctIndex": 3,
+    "funFact": "Musical Instrument Digital Interface doesn't transmit audio at all—it sends tiny performance notes like pitch, velocity, and timing.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-181",
+    "category": "tech",
+    "prompt": "Which American engineer created the iconic modular analog synthesizer in the 1960s whose name rhymes with 'vogue'?",
+    "options": [
+      "Alan Pearlman",
+      "Robert Moog",
+      "Don Buchla",
+      "Raymond Kurzweil"
+    ],
+    "correctIndex": 1,
+    "funFact": "Wendy Carlos's 1968 bestseller 'Switched-On Bach' introduced millions of listeners to the futuristic sounds of the Moog synthesizer.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-182",
+    "category": "tech",
+    "prompt": "Unlike traditional LCD screens that rely on a backlight panel, why can OLED displays achieve true, pitch-black contrast?",
+    "options": [
+      "Matte screen coatings absorb stray room glare",
+      "Liquid crystal shutters block the LED backlight",
+      "Each pixel emits its own light and turns off",
+      "Micro-mirrors reflect backlight away from glass"
+    ],
+    "correctIndex": 2,
+    "funFact": "Organic Light-Emitting Diodes are also thin enough to be printed on flexible plastic substrates, enabling foldable smartphones.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-183",
+    "category": "tech",
+    "prompt": "Which German research organization developed the MP3 audio compression standard in the late 1980s and early 1990s?",
+    "options": [
+      "Siemens AG",
+      "Fraunhofer Institute",
+      "Telefunken Labs",
+      "Max Planck Society"
+    ],
+    "correctIndex": 1,
+    "funFact": "Lead engineer Karlheinz Brandenburg repeatedly used Suzanne Vega's a cappella song 'Tom's Diner' to test and fine-tune MP3 audio quality.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-184",
+    "category": "tech",
+    "prompt": "Which French artist and chemist introduced the daguerreotype in 1839, the first publicly available photographic process using silver-plated copper sheets?",
+    "options": [
+      "Louis Daguerre",
+      "William Henry Fox Talbot",
+      "Nicéphore Niépce",
+      "Auguste Lumière"
+    ],
+    "correctIndex": 0,
+    "funFact": "The French government bought Daguerre's patent in exchange for a lifetime pension and gifted the process free to the world.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-185",
+    "category": "tech",
+    "prompt": "Which Canadian-developed giant-screen film format runs 70mm celluloid horizontally through the projector to achieve nearly ten times the frame area of 35mm?",
+    "options": [
+      "CinemaScope",
+      "VistaVision",
+      "Cinerama",
+      "IMAX"
+    ],
+    "correctIndex": 3,
+    "funFact": "Short for 'Image Maximum', IMAX debuted its first permanent domed theater in 1971 at Ontario Place in Toronto.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-186",
+    "category": "tech",
+    "prompt": "Which Scottish inventor demonstrated the first working mechanical television system in London in January 1926 using a spinning Nipkow disk?",
+    "options": [
+      "Alexander Bain",
+      "Alan Blumlein",
+      "Guglielmo Marconi",
+      "John Logie Baird"
+    ],
+    "correctIndex": 3,
+    "funFact": "Baird's first televised subject was a ventriloquist's dummy named Stooky Bill, because the scorching studio lamps were too hot for live humans.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-187",
+    "category": "tech",
+    "prompt": "Which American audio engineer founded a laboratory in London in 1965 famous for reducing tape hiss and pioneering surround sound in cinemas?",
+    "options": [
+      "Les Paul",
+      "Tomlinson Holman",
+      "Ray Dolby",
+      "Rupert Neve"
+    ],
+    "correctIndex": 2,
+    "funFact": "Before starting his own firm, Dolby was a key member of the Ampex team in 1956 that built the world's first practical videotape recorder.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-188",
+    "category": "tech",
+    "prompt": "Which Hungarian-American engineer led the Columbia Records team that unveiled the 33⅓ RPM vinyl LP record in 1948?",
+    "options": [
+      "Peter Goldmark",
+      "Alan Blumlein",
+      "H.H. Scott",
+      "Emile Berliner"
+    ],
+    "correctIndex": 0,
+    "funFact": "Goldmark's microgroove vinyl disc expanded playback from four minutes per side on shellac 78s to over 22 minutes per side.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-189",
+    "category": "tech",
+    "prompt": "Which French brothers patented the Cinématographe—a combined camera, developer, and projector—and held the first paid public film screening in Paris in 1895?",
+    "options": [
+      "Méliès brothers",
+      "Pathé brothers",
+      "Lumière brothers",
+      "Gaumont brothers"
+    ],
+    "correctIndex": 2,
+    "funFact": "Their portable hand-cranked machine weighed just 11 pounds, letting filmmakers take cinema out onto real city streets.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-190",
+    "category": "tech",
+    "prompt": "Swiss engineer George de Mestral invented Velcro in 1941 after examining which prickly plant burrs stuck to his dog's fur under a microscope?",
+    "options": [
+      "Tumbleweed",
+      "Thistle",
+      "Burdock",
+      "Dandelion"
+    ],
+    "correctIndex": 2,
+    "funFact": "He named his hook-and-loop fastener by combining the French words 'velours' (velvet) and 'crochet' (hook).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-191",
+    "category": "tech",
+    "prompt": "What ubiquitous office stationery item was born at 3M when Art Fry combined a 'failed' low-tack adhesive with his choir hymnal bookmarks?",
+    "options": [
+      "Scotch Tape",
+      "White-Out",
+      "Post-it Notes",
+      "Binder clips"
+    ],
+    "correctIndex": 2,
+    "funFact": "Post-it Notes became canary yellow purely by accident—it was the only scrap paper color available in the lab next door.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-192",
+    "category": "tech",
+    "prompt": "In 1945, Raytheon engineer Percy Spencer invented the microwave oven after noticing what snack had melted inside his pocket near a radar magnetron?",
+    "options": [
+      "A marshmallow",
+      "A stick of butter",
+      "A piece of cheese",
+      "A chocolate bar"
+    ],
+    "correctIndex": 3,
+    "funFact": "The first commercial microwave, the 1947 Radarange, stood nearly 6 feet tall, weighed 750 pounds, and cost about $5,000.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-193",
+    "category": "tech",
+    "prompt": "Which Hungarian-Argentine journalist patented the modern ballpoint pen in 1938 after noticing that newspaper ink dried faster than fountain-pen ink?",
+    "options": [
+      "Marcel Bich",
+      "Lewis Waterman",
+      "George Parker",
+      "László Bíró"
+    ],
+    "correctIndex": 3,
+    "funFact": "That's why ballpoint pens are still widely called 'biros' in the UK, Ireland, Australia, and Argentina.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-194",
+    "category": "tech",
+    "prompt": "What dramatic 1854 stunt did Elisha Otis perform at New York's Crystal Palace to prove his safety elevator brake worked?",
+    "options": [
+      "He stood on a hoisted platform and cut the rope",
+      "He hoisted a steam locomotive three floors high",
+      "He dropped a grand piano down an open shaft",
+      "He rode an elevator up a 20-story clock tower"
+    ],
+    "correctIndex": 0,
+    "funFact": "After the spring-loaded pawl caught the platform inches below, Otis calmly called out, 'All safe, gentlemen, all safe!'—making skyscrapers possible.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-195",
+    "category": "tech",
+    "prompt": "Which American engineer invented modern electric air conditioning in 1902—originally to control humidity at a Brooklyn printing plant?",
+    "options": [
+      "Thomas Midgley",
+      "Clarence Birdseye",
+      "John Gorrie",
+      "Willis Carrier"
+    ],
+    "correctIndex": 3,
+    "funFact": "Movie theaters were among the first public places to install Carrier's cooling systems, creating the tradition of the 'summer blockbuster'.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-196",
+    "category": "tech",
+    "prompt": "What tactile reading and writing system of six raised dots per cell was invented in 1824 by a 15-year-old blind French student?",
+    "options": [
+      "Morse code",
+      "Moon type",
+      "Braille",
+      "Semaphore"
+    ],
+    "correctIndex": 2,
+    "funFact": "Louis Braille adapted his system from 'night writing', a 12-dot military code designed so French soldiers could read messages silently in the dark.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tch-197",
+    "category": "tech",
+    "prompt": "What grocery item became the very first product ever scanned with a UPC barcode at a Troy, Ohio supermarket in June 1974?",
+    "options": [
+      "A bottle of Coca-Cola",
+      "A box of Kellogg's Corn Flakes",
+      "A 10-pack of Wrigley's Juicy Fruit gum",
+      "A can of Campbell's soup"
+    ],
+    "correctIndex": 2,
+    "funFact": "Co-inventor Norman Joseph Woodland originally sketched the concept by dragging four fingers through the sand on Miami Beach like elongated Morse code.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-198",
+    "category": "tech",
+    "prompt": "Which American inventor patented the first mechanical windshield wiper in 1903 after watching streetcar drivers open their windows during a snowy New York ride?",
+    "options": [
+      "Hedy Lamarr",
+      "Margaret Knight",
+      "Mary Anderson",
+      "Josephine Cochrane"
+    ],
+    "correctIndex": 2,
+    "funFact": "Auto firms initially rejected Anderson's lever-operated wiper as a 'distraction'—her patent expired just before wipers became standard on every car.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-199",
+    "category": "tech",
+    "prompt": "Which synthetic polymer was invented by Wallace Carothers's team at DuPont in 1935 and first sold to the public as toothbrush bristles before stockings?",
+    "options": [
+      "Rayon",
+      "Spandex",
+      "Nylon",
+      "Polyester"
+    ],
+    "correctIndex": 2,
+    "funFact": "When nylon stockings finally went on sale in May 1940, shoppers snapped up four million pairs across the United States in just four days.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-200",
+    "category": "tech",
+    "prompt": "Which African-American inventor patented a three-position traffic signal in 1923 after witnessing a harrowing collision between a car and a horse-drawn carriage?",
+    "options": [
+      "Granville Woods",
+      "Lewis Latimer",
+      "Elijah McCoy",
+      "Garrett Morgan"
+    ],
+    "correctIndex": 3,
+    "funFact": "Morgan also invented an early smoke hood respirator, personally wearing it in 1916 to rescue trapped workers after a tunnel explosion beneath Lake Erie.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "tch-201",
+    "category": "tech",
+    "prompt": "In 1938, DuPont chemist Roy Plunkett accidentally discovered what ultra-slippery fluoropolymer when a pressurized gas cylinder froze into a waxy white powder?",
+    "options": [
+      "Teflon",
+      "Silicone",
+      "Bakelite",
+      "Plexiglas"
+    ],
+    "correctIndex": 0,
+    "funFact": "Before coating non-stick frying pans, Teflon (PTFE) was kept secret during World War II to seal corrosive uranium gas pipes for the Manhattan Project.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-202",
+    "category": "tech",
+    "prompt": "What ultra-fast adhesive—originally rejected in 1942 because it stuck to everything—was rediscovered by Kodak chemist Harry Coover in 1951?",
+    "options": [
+      "Rubber cement",
+      "Epoxy resin",
+      "Super Glue",
+      "Gorilla Glue"
+    ],
+    "correctIndex": 2,
+    "funFact": "Cyanoacrylate cures almost instantly on contact with trace moisture, which is why it bonds human skin in seconds and was later adapted for medical stitches.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-203",
+    "category": "tech",
+    "prompt": "Which Sheffield metallurgist discovered rustless stainless steel in 1913 while trying to create longer-lasting rifle barrels with added chromium?",
+    "options": [
+      "Harry Brearley",
+      "Robert Hadfield",
+      "Sidney Gilchrist Thomas",
+      "Henry Bessemer"
+    ],
+    "correctIndex": 0,
+    "funFact": "Brearley noticed that one discarded chromium-alloy sample sitting in the lab scrap heap refused to rust even when splashed with vinegar and lemon juice.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-204",
+    "category": "tech",
+    "prompt": "Which Illinois socialite invented the first commercially successful mechanical dishwasher in 1886—driven by frustration that servants kept chipping her fine china?",
+    "options": [
+      "Marion Donovan",
+      "Sarah Boone",
+      "Josephine Cochrane",
+      "Beulah Louise Henry"
+    ],
+    "correctIndex": 2,
+    "funFact": "Cochrane's machine used pressurized soapy water jets instead of scrubbers, and her company eventually evolved into the KitchenAid brand.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-205",
+    "category": "tech",
+    "prompt": "Which Swedish-American electrical engineer perfected the modern interlocking metal-tooth zipper in 1913, turning an awkward clasp into a global staple?",
+    "options": [
+      "Whitcomb Judson",
+      "Gideon Sundback",
+      "Elias Howe",
+      "Walter Hunt"
+    ],
+    "correctIndex": 1,
+    "funFact": "The B.F. Goodrich Company coined the catchy name 'zipper' in 1923 after installing Sundback's hookless fasteners on rubber galoshes.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-206",
+    "category": "tech",
+    "prompt": "Which American businessman revolutionized shaving in 1901 by pairing a reusable T-shaped razor handle with cheap, thin, disposable steel blades?",
+    "options": [
+      "King Camp Gillette",
+      "Jacob Schick",
+      "William Wrigley",
+      "Henry Wilkinson"
+    ],
+    "correctIndex": 0,
+    "funFact": "Gillette's 'sell the razor cheap, profit on the blades' strategy became one of the most famous business models in history.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-207",
+    "category": "tech",
+    "prompt": "In 1844, Samuel Morse transmitted the first official telegraph message from Washington, D.C., to Baltimore—what four-word biblical quote did he tap out?",
+    "options": [
+      "In the beginning",
+      "What hath God wrought",
+      "Let there be light",
+      "Peace on earth"
+    ],
+    "correctIndex": 1,
+    "funFact": "Morse's collaborator Alfred Vail designed the frequency-based dot-and-dash coding by counting how many letters sat in a local newspaper's type case.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tch-208",
+    "category": "tech",
+    "prompt": "Which Belgian-born chemist created Bakelite in 1907, the world's first fully synthetic plastic used in rotary phones, radios, and billiard balls?",
+    "options": [
+      "John Wesley Hyatt",
+      "Hermann Staudinger",
+      "Alexander Parkes",
+      "Leo Baekeland"
+    ],
+    "correctIndex": 3,
+    "funFact": "Marketed as 'the material of a thousand uses', Bakelite was thermosetting—meaning once molded under heat and pressure, it could never melt again.",
+    "difficulty": "hard"
+  }
+]

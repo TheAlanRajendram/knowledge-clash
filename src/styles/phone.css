@@ -732,3 +732,868 @@
     inset 0 8px 18px rgba(255, 255, 255, 0.42);
 }
 
+
+/* ============================================================================
+ * COLLECTIBLE FOIL-TRIMMED PHONE CARDS, KEYCAPS, DOSSIERS & MATCH STAT CARD
+ * ========================================================================== */
+@keyframes foilShimmer {
+  0% {
+    transform: translateX(-140%) skewX(-22deg);
+  }
+  100% {
+    transform: translateX(260%) skewX(-22deg);
+  }
+}
+
+@keyframes stampPop {
+  0% {
+    transform: scale(1.6) rotate(-8deg);
+    opacity: 0;
+  }
+  70% {
+    transform: scale(0.95) rotate(-4deg);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1) rotate(-4deg);
+    opacity: 1;
+  }
+}
+
+.phone-card-sheen {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    125deg,
+    rgba(255, 255, 255, 0.22) 0%,
+    rgba(255, 255, 255, 0.05) 36%,
+    transparent 52%
+  );
+  border-radius: inherit;
+}
+
+.phone-foil-panel {
+  position: relative;
+  overflow: hidden;
+  border: 1.5px solid rgba(255, 203, 98, 0.42);
+  box-shadow:
+    0 18px 42px rgba(2, 6, 18, 0.62),
+    inset 0 1px 0 rgba(255, 255, 255, 0.18),
+    inset 0 0 24px rgba(255, 203, 98, 0.06);
+}
+
+.phone-studio-eyebrow {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: 0.68rem;
+  font-weight: 900;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #fde68a;
+  margin-bottom: 0.2rem;
+}
+
+.phone-join-head {
+  text-align: center;
+}
+
+.phone-rejoin-note {
+  margin: 0;
+  text-align: center;
+  color: #93c5fd;
+  font-weight: 700;
+  font-size: 0.88rem;
+}
+
+.phone-input-row {
+  display: grid;
+  grid-template-columns: 0.9fr 1.3fr;
+  gap: 0.65rem;
+}
+
+.phone-input.code-input {
+  font-size: 1.25rem;
+  letter-spacing: 0.18em;
+  padding: 0.78rem 0.5rem;
+}
+
+.phone-join-cta {
+  width: 100%;
+  padding: 0.95rem;
+  font-size: 1.08rem;
+}
+
+/* Character Select Trading Cards (2-col collectible foil cards) */
+.phone-trading-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.55rem;
+}
+
+.phone-trading-card {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.55rem 0.6rem;
+  border-radius: 15px;
+  border: 1.5px solid rgba(255, 255, 255, 0.16);
+  color: var(--ivory);
+  text-align: left;
+  cursor: pointer;
+  box-shadow: 0 5px 0 rgba(3, 8, 22, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, border-color 0.12s ease;
+}
+
+.phone-trading-card:active {
+  transform: translateY(2px);
+}
+
+.phone-trading-card.selected {
+  box-shadow:
+    0 0 18px rgba(255, 203, 98, 0.42),
+    0 5px 0 rgba(3, 8, 22, 0.65),
+    inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  transform: translateY(-1px);
+}
+
+.phone-trading-seal {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #fde047, #f59e0b);
+  color: #0b162c;
+  display: grid;
+  place-items: center;
+}
+
+.phone-trading-meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.phone-trading-meta strong {
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-weight: 900;
+  color: var(--ivory);
+  line-height: 1.1;
+}
+
+.phone-trading-meta span {
+  font-size: 0.67rem;
+  font-weight: 700;
+  color: rgba(248, 245, 237, 0.72);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Header Streak & Shard Indicators */
+.phone-streak-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  margin-left: 5px;
+  padding: 0.08rem 0.42rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #f97316, #dc2626);
+  color: #ffffff;
+  font-size: 0.68rem;
+  font-weight: 900;
+  vertical-align: 1px;
+}
+
+.phone-header-shards {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  margin-left: 4px;
+  color: #fde68a;
+}
+
+.phone-phase-head {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.phone-phase-head h2 {
+  font-size: 1.28rem;
+  font-weight: 900;
+  color: var(--ivory);
+  margin: 0;
+}
+
+.phone-phase-head span {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-dim);
+}
+
+/* Foil-Trimmed Illuminated Studio Category Door Cards */
+.phone-door-card {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+  padding: 0.8rem 0.65rem 0.9rem;
+  border-radius: 20px;
+  border: 2px solid rgba(255, 203, 98, 0.42);
+  color: var(--ivory);
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.12s ease, opacity 0.2s ease, box-shadow 0.2s ease;
+}
+
+.phone-door-card:active:not(:disabled) {
+  transform: translateY(3px);
+}
+
+.phone-door-card.picked {
+  transform: scale(1.02);
+}
+
+.phone-door-card.dimmed {
+  opacity: 0.42;
+}
+
+.phone-door-top {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.phone-door-num {
+  font-family: var(--font-display);
+  font-size: 0.64rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  color: rgba(248, 245, 237, 0.68);
+}
+
+.phone-shard-needed {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 0.12rem 0.42rem;
+  border-radius: 999px;
+  background: rgba(255, 203, 98, 0.22);
+  border: 1px solid rgba(255, 203, 98, 0.55);
+  color: #fde68a;
+  font-size: 0.6rem;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+}
+
+.phone-door-medallion {
+  width: 58px;
+  height: 58px;
+  border-radius: 18px;
+  display: grid;
+  place-items: center;
+  color: #ffffff;
+  border: 1.5px solid rgba(255, 255, 255, 0.35);
+}
+
+.phone-door-label {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 900;
+  line-height: 1.18;
+  color: var(--ivory);
+}
+
+.phone-locked-stamp {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  padding: 0.16rem 0.5rem;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #fde047, #f59e0b);
+  color: #0b162c;
+  font-family: var(--font-display);
+  font-size: 0.64rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  animation: stampPop 0.26s ease forwards;
+}
+
+.phone-locked-stamp.inline {
+  position: static;
+  animation: none;
+}
+
+/* The Lineup 1x–4x Multiplier Draft Cards */
+.phone-lineup-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.7rem;
+  flex: 1;
+  min-height: 0;
+}
+
+.phone-lineup-card {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.9rem 0.65rem;
+  border-radius: 20px;
+  border: 2px solid rgba(255, 255, 255, 0.22);
+  color: var(--ivory);
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 7px 0 rgba(3, 8, 22, 0.62);
+  transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease;
+}
+
+.phone-lineup-card.swap-active {
+  transform: scale(1.04);
+  box-shadow: 0 0 24px rgba(255, 255, 255, 0.55), 0 7px 0 rgba(3, 8, 22, 0.65);
+}
+
+.phone-lineup-card.mult-4 {
+  box-shadow: 0 0 22px rgba(245, 166, 35, 0.35), 0 7px 0 rgba(3, 8, 22, 0.65);
+}
+
+.phone-mult-chip {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  padding: 0.22rem 0.55rem;
+  border-radius: 999px;
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 900;
+}
+
+.chip-1 {
+  background: rgba(148, 163, 184, 0.3);
+  color: #e2e8f0;
+  border: 1px solid rgba(226, 232, 240, 0.4);
+}
+.chip-2 {
+  background: rgba(56, 189, 248, 0.3);
+  color: #bae6fd;
+  border: 1px solid rgba(56, 189, 248, 0.6);
+}
+.chip-3 {
+  background: rgba(168, 85, 247, 0.36);
+  color: #e9d5ff;
+  border: 1px solid rgba(192, 132, 252, 0.7);
+}
+.chip-4 {
+  background: linear-gradient(135deg, #fde047, #f59e0b);
+  color: #0b162c;
+  box-shadow: 0 0 12px rgba(253, 224, 71, 0.65);
+}
+
+.phone-q-mult-pill {
+  display: inline-block;
+  margin-right: 0.45rem;
+  padding: 0.14rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 900;
+  vertical-align: 1px;
+}
+
+/* Crown Quest Compass & Foil Stride Risk Cards */
+.phone-compass-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.55rem;
+}
+
+.phone-compass-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.68rem 0.6rem;
+  border-radius: 14px;
+  background: rgba(16, 32, 66, 0.9);
+  border: 1.5px solid rgba(255, 255, 255, 0.18);
+  color: var(--text-dim);
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.phone-compass-btn.active {
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.32), rgba(14, 116, 144, 0.52));
+  border-color: #38bdf8;
+  color: #ffffff;
+  box-shadow: 0 0 16px rgba(56, 189, 248, 0.32);
+}
+
+.phone-stride-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  flex: 1;
+}
+
+.phone-stride-card {
+  position: relative;
+  overflow: hidden;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0.85rem 1rem;
+  border-radius: 18px;
+  border: 2px solid rgba(255, 255, 255, 0.22);
+  color: var(--ivory);
+  text-align: left;
+  cursor: pointer;
+  box-shadow: 0 6px 0 rgba(3, 8, 22, 0.6);
+  transition: transform 0.12s ease, opacity 0.2s ease;
+}
+
+.phone-stride-card.bronze {
+  background: linear-gradient(135deg, rgba(180, 83, 9, 0.42), rgba(13, 25, 52, 0.96));
+  border-color: rgba(251, 146, 60, 0.55);
+}
+
+.phone-stride-card.silver {
+  background: linear-gradient(135deg, rgba(2, 132, 199, 0.45), rgba(13, 25, 52, 0.96));
+  border-color: rgba(56, 189, 248, 0.65);
+}
+
+.phone-stride-card.gold {
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.52), rgba(120, 53, 15, 0.92));
+  border-color: #fde047;
+  box-shadow: 0 0 22px rgba(245, 166, 35, 0.32), 0 6px 0 rgba(3, 8, 22, 0.65);
+}
+
+.phone-stride-card.picked {
+  outline: 3px solid #ffffff;
+}
+
+.phone-stride-card.dimmed {
+  opacity: 0.42;
+}
+
+.phone-stride-left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.phone-stride-step {
+  width: 44px;
+  height: 44px;
+  border-radius: 13px;
+  background: rgba(0, 0, 0, 0.32);
+  border: 1.5px solid rgba(255, 255, 255, 0.3);
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 900;
+  color: #fde68a;
+  flex-shrink: 0;
+}
+
+.phone-stride-title {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+}
+
+.phone-stride-dest {
+  font-size: 0.78rem;
+  color: rgba(248, 245, 237, 0.8);
+  font-weight: 700;
+}
+
+.phone-stride-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.3rem;
+}
+
+/* Sculpted Buzz! Glossy Hardware Answer Keycaps */
+.phone-keycap {
+  position: relative;
+  overflow: hidden;
+  border: 2px solid rgba(255, 255, 255, 0.32) !important;
+  border-radius: 18px !important;
+}
+
+.phone-keycap-gloss {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 44%;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.28), rgba(255, 255, 255, 0.02));
+  pointer-events: none;
+}
+
+.phone-option-label {
+  position: relative;
+  z-index: 1;
+}
+
+/* Metallic High Stakes Vault Plaques + Holographic ALL IN */
+.phone-vault-cat-banner {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.7rem 0.9rem;
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(24, 46, 92, 0.95), rgba(11, 21, 44, 0.98));
+  border: 1.5px solid rgba(255, 203, 98, 0.45);
+}
+
+.phone-vault-cat-banner small {
+  display: block;
+  font-size: 0.66rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  color: #fde68a;
+}
+
+.phone-vault-cat-banner strong {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  color: var(--ivory);
+}
+
+.phone-vault-plaque {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.22rem;
+  padding: 1.1rem 0.7rem;
+  border-radius: 18px;
+  background: linear-gradient(160deg, rgba(30, 52, 98, 0.96), rgba(10, 20, 42, 0.98));
+  border: 2px solid rgba(148, 163, 184, 0.48);
+  color: var(--ivory);
+  box-shadow: 0 7px 0 rgba(3, 8, 22, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  cursor: pointer;
+  transition: transform 0.1s ease, opacity 0.2s ease;
+}
+
+.phone-vault-plaque.all-in {
+  background: linear-gradient(145deg, #fef08a 0%, #f59e0b 52%, #b45309 100%);
+  border-color: #fffbeb;
+  color: #0b162c;
+  box-shadow: 0 0 26px rgba(245, 166, 35, 0.55), 0 7px 0 rgba(120, 53, 15, 0.8);
+}
+
+.phone-vault-plaque.all-in::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 55%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.58), transparent);
+  animation: foilShimmer 2.6s infinite linear;
+  pointer-events: none;
+}
+
+.phone-vault-plaque.picked {
+  outline: 3.5px solid #ffffff;
+  transform: scale(1.03);
+}
+
+.phone-vault-plaque.dimmed {
+  opacity: 0.42;
+}
+
+.phone-vault-tier {
+  font-size: 0.78rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+.phone-vault-amt {
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+  font-weight: 900;
+  line-height: 1.05;
+}
+
+.phone-vault-sub {
+  font-size: 0.64rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  opacity: 0.72;
+}
+
+/* Rival Dossier Cards (Steal / Bomb Pass) */
+.phone-dossier-card {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.75rem 0.85rem;
+  border-radius: 18px;
+  background: linear-gradient(155deg, rgba(20, 38, 76, 0.96), rgba(9, 18, 38, 0.98));
+  border: 1.5px solid rgba(255, 203, 98, 0.42);
+  color: var(--ivory);
+  text-align: left;
+  box-shadow: 0 6px 0 rgba(3, 8, 22, 0.65);
+  cursor: pointer;
+}
+
+.phone-dossier-card:active {
+  transform: translateY(3px);
+}
+
+.phone-dossier-rank {
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 900;
+  color: #fde68a;
+  min-width: 24px;
+}
+
+.phone-dossier-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.22rem;
+}
+
+.phone-dossier-info strong {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 900;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.phone-dossier-info small {
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  font-weight: 700;
+}
+
+.phone-dossier-bar {
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  overflow: hidden;
+}
+
+.phone-dossier-bar span {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #f59e0b, #fde047);
+}
+
+.phone-dossier-seal {
+  padding: 0.35rem 0.68rem;
+  border-radius: 999px;
+  font-family: var(--font-display);
+  font-size: 0.74rem;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  flex-shrink: 0;
+}
+
+.phone-dossier-seal.steal {
+  background: linear-gradient(135deg, #fb7185, #e11d48);
+  color: #ffffff;
+  box-shadow: 0 0 14px rgba(225, 29, 72, 0.45);
+}
+
+.phone-dossier-seal.bomb {
+  background: linear-gradient(135deg, #fb923c, #dc2626);
+  color: #ffffff;
+  box-shadow: 0 0 14px rgba(234, 88, 12, 0.45);
+}
+
+/* Live Emote Soundboard Pad */
+.phone-emote-tray {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding-top: 0.4rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.phone-emote-label {
+  font-size: 0.68rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  color: #fde68a;
+}
+
+.phone-emote-row {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.4rem;
+}
+
+.phone-emote-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+  padding: 0.45rem 0.2rem;
+  border-radius: 13px;
+  background: rgba(255, 253, 247, 0.08);
+  border: 1px solid rgba(255, 203, 98, 0.28);
+  color: var(--ivory);
+  font-size: 0.64rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.1s ease, background 0.12s ease;
+}
+
+.phone-emote-btn:active:not(:disabled) {
+  transform: scale(0.92);
+  background: rgba(255, 203, 98, 0.28);
+}
+
+.phone-emote-btn:disabled {
+  opacity: 0.55;
+}
+
+.phone-emote-emoji {
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+/* Mini Standings Board on Phone */
+.phone-mini-board {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.phone-mini-row {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.45rem 0.7rem;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.07);
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--ivory);
+}
+
+.phone-mini-row.me {
+  background: rgba(245, 166, 35, 0.22);
+  border: 1px solid rgba(255, 203, 98, 0.5);
+}
+
+/* Personal Broadcast Match Stat Card (PODIUM) */
+.phone-stat-card {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  padding: 1.2rem;
+  border-radius: 24px;
+  background: linear-gradient(160deg, rgba(22, 42, 86, 0.98), rgba(8, 16, 36, 0.99));
+  border: 2px solid rgba(255, 203, 98, 0.65);
+  box-shadow: 0 22px 50px rgba(0, 0, 0, 0.65), 0 0 32px rgba(245, 166, 35, 0.22);
+  color: var(--ivory);
+}
+
+.phone-stat-hero {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 0.35rem;
+}
+
+.phone-stat-hero h2 {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 900;
+  color: #fde68a;
+}
+
+.phone-stat-hero p {
+  margin: 0.15rem 0 0;
+  font-size: 0.92rem;
+  color: var(--text-dim);
+}
+
+.phone-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
+.phone-stat-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 0.12rem;
+  padding: 0.7rem 0.75rem;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+}
+
+.phone-stat-cell span {
+  font-size: 0.64rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  color: #93c5fd;
+}
+
+.phone-stat-cell strong {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 900;
+  color: var(--ivory);
+}
+
+.phone-stat-cell small {
+  font-size: 0.72rem;
+  color: var(--text-dim);
+  font-weight: 700;
+}
+
+.phone-superlative-pill {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 0.85rem;
+  border-radius: 14px;
+  background: rgba(245, 166, 35, 0.18);
+  border: 1px solid rgba(255, 203, 98, 0.5);
+  font-size: 0.84rem;
+  color: #fef3c7;
+}

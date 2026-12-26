@@ -1,0 +1,2914 @@
+[
+  {
+    "id": "mov-1",
+    "category": "movies",
+    "prompt": "Which animated film was the first to be nominated for Best Picture at the Oscars?",
+    "options": [
+      "The Lion King",
+      "Toy Story",
+      "Beauty and the Beast",
+      "Shrek"
+    ],
+    "correctIndex": 2,
+    "funFact": "Beauty and the Beast earned the historic nod in 1991, before the Best Animated Feature category existed.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-2",
+    "category": "movies",
+    "prompt": "What is the name of the fictional town where \"Stranger Things\" takes place?",
+    "options": [
+      "Derry",
+      "Hawkins",
+      "Castle Rock",
+      "Riverdale"
+    ],
+    "correctIndex": 1,
+    "funFact": "Hawkins, Indiana was inspired by classic 1980s small-town sci-fi films.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-3",
+    "category": "movies",
+    "prompt": "Who directed the 1993 blockbuster \"Jurassic Park\"?",
+    "options": [
+      "James Cameron",
+      "George Lucas",
+      "Ridley Scott",
+      "Steven Spielberg"
+    ],
+    "correctIndex": 3,
+    "funFact": "There are only about 15 minutes of actual dinosaur screen time in the entire movie.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-4",
+    "category": "movies",
+    "prompt": "In \"The Matrix\", which color pill does Neo swallow to learn the truth?",
+    "options": [
+      "Blue",
+      "Green",
+      "Red",
+      "White"
+    ],
+    "correctIndex": 2,
+    "funFact": "Taking the red pill disconnects Neo from the simulation and wakes him in the real world.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-5",
+    "category": "movies",
+    "prompt": "Which actor voices Woody in the \"Toy Story\" films?",
+    "options": [
+      "Tim Allen",
+      "Tom Hanks",
+      "Billy Crystal",
+      "Robin Williams"
+    ],
+    "correctIndex": 1,
+    "funFact": "Tom Hanks also voiced several lines alongside his brother Jim for Woody’s toy merchandise.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-6",
+    "category": "movies",
+    "prompt": "What is the highest-grossing film at the global box office (unadjusted)?",
+    "options": [
+      "Titanic",
+      "Avengers: Endgame",
+      "Avatar",
+      "Star Wars: The Force Awakens"
+    ],
+    "correctIndex": 2,
+    "funFact": "James Cameron directed three of the top four highest-grossing movies of all time.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-7",
+    "category": "movies",
+    "prompt": "In \"Breaking Bad\", what is Walter White’s drug-kingpin alias?",
+    "options": [
+      "Einstein",
+      "Heisenberg",
+      "Feynman",
+      "Planck"
+    ],
+    "correctIndex": 1,
+    "funFact": "The name honors physicist Werner Heisenberg, famous for the uncertainty principle.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-8",
+    "category": "movies",
+    "prompt": "Which 2019 South Korean film became the first non-English movie to win Best Picture?",
+    "options": [
+      "Oldboy",
+      "Train to Busan",
+      "Parasite",
+      "Memories of Murder"
+    ],
+    "correctIndex": 2,
+    "funFact": "Directed by Bong Joon-ho, Parasite took home four Oscars that night.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-9",
+    "category": "movies",
+    "prompt": "What is the name of the coffee shop frequented by the cast of \"Friends\"?",
+    "options": [
+      "Monk’s Café",
+      "Central Perk",
+      "Luke’s Diner",
+      "MacLaren’s"
+    ],
+    "correctIndex": 1,
+    "funFact": "The iconic orange couch was found in the basement of the Warner Bros. studio lot.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-10",
+    "category": "movies",
+    "prompt": "Which movie features the famous line \"May the Force be with you\"?",
+    "options": [
+      "Star Trek",
+      "Blade Runner",
+      "Star Wars",
+      "Dune"
+    ],
+    "correctIndex": 2,
+    "funFact": "That line inspired fans to celebrate May 4th each year as Star Wars Day.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-11",
+    "category": "movies",
+    "prompt": "In \"The Lord of the Rings\", what is the name of the volcano where the One Ring must be destroyed?",
+    "options": [
+      "Mount Erebor",
+      "Mount Doom",
+      "Caradhras",
+      "Mount Gundabad"
+    ],
+    "correctIndex": 1,
+    "funFact": "Mount Doom lies in the heart of Mordor; its real-life stand-in was Mount Ngauruhoe in New Zealand.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-12",
+    "category": "movies",
+    "prompt": "Which sitcom is set at the Scranton branch of the Dunder Mifflin Paper Company?",
+    "options": [
+      "Parks and Recreation",
+      "Brooklyn Nine-Nine",
+      "The Office",
+      "Scrubs"
+    ],
+    "correctIndex": 2,
+    "funFact": "The U.S. version ran for nine seasons and 201 episodes from 2005 to 2013.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-13",
+    "category": "movies",
+    "prompt": "Which Studio Ghibli film follows Chihiro into a spirit world bathhouse?",
+    "options": [
+      "My Neighbor Totoro",
+      "Princess Mononoke",
+      "Spirited Away",
+      "Kiki’s Delivery Service"
+    ],
+    "correctIndex": 2,
+    "funFact": "Spirited Away won the 2003 Academy Award for Best Animated Feature.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-14",
+    "category": "movies",
+    "prompt": "In \"The Wizard of Oz\", what color are the magical slippers Dorothy wears to return home?",
+    "options": [
+      "Silver",
+      "Emerald green",
+      "Golden yellow",
+      "Ruby red"
+    ],
+    "correctIndex": 3,
+    "funFact": "In L. Frank Baum’s original 1900 novel they were silver, but MGM changed them to ruby to showcase Technicolor.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-15",
+    "category": "movies",
+    "prompt": "Which ship sinks in James Cameron’s 1997 romantic disaster epic starring Leonardo DiCaprio and Kate Winslet?",
+    "options": [
+      "HMHS Britannic",
+      "SS Poseidon",
+      "RMS Lusitania",
+      "RMS Titanic"
+    ],
+    "correctIndex": 3,
+    "funFact": "Titanic became the first movie in history to cross the $1 billion mark at the worldwide box office.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-16",
+    "category": "movies",
+    "prompt": "What is the name of the friendly clownfish searching for his missing son in Pixar’s 2003 animated hit?",
+    "options": [
+      "Marlin",
+      "Gill",
+      "Crush",
+      "Bloat"
+    ],
+    "correctIndex": 0,
+    "funFact": "Marlin’s journey across the ocean to Sydney made Finding Nemo Pixar’s first winner of the Best Animated Feature Oscar.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-17",
+    "category": "movies",
+    "prompt": "Which superhero’s secret identity is billionaire inventor Tony Stark in the Marvel Cinematic Universe?",
+    "options": [
+      "Ant-Man",
+      "Iron Man",
+      "Doctor Strange",
+      "Batman"
+    ],
+    "correctIndex": 1,
+    "funFact": "Released in 2008, Iron Man launched the Marvel Cinematic Universe and revitalized Robert Downey Jr.’s career.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-18",
+    "category": "movies",
+    "prompt": "What kind of car does Doc Brown convert into a time machine in \"Back to the Future\"?",
+    "options": [
+      "Ford Mustang",
+      "Chevrolet Corvette",
+      "DeLorean DMC-12",
+      "Pontiac Firebird"
+    ],
+    "correctIndex": 2,
+    "funFact": "Earlier drafts of the script actually used a lead-lined refrigerator before writers worried kids might lock themselves inside one.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-19",
+    "category": "movies",
+    "prompt": "In the \"Harry Potter\" film series, from which platform at King’s Cross Station does the Hogwarts Express depart?",
+    "options": [
+      "Platform 9¾",
+      "Platform 10¼",
+      "Platform 7½",
+      "Platform 11¾"
+    ],
+    "correctIndex": 0,
+    "funFact": "London’s real King’s Cross Station now features a permanent luggage trolley embedded in the wall for fans to photograph.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-20",
+    "category": "movies",
+    "prompt": "Which fictional British secret agent is famous for ordering his martini \"shaken, not stirred\"?",
+    "options": [
+      "James Bond",
+      "Ethan Hunt",
+      "Jason Bourne",
+      "Austin Powers"
+    ],
+    "correctIndex": 0,
+    "funFact": "Sean Connery first spoke the signature drink order on screen in 1964’s Goldfinger.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-21",
+    "category": "movies",
+    "prompt": "In Disney’s \"The Lion King\", what is the name of Simba’s villainous uncle?",
+    "options": [
+      "Jafar",
+      "Hades",
+      "Scar",
+      "Gaston"
+    ],
+    "correctIndex": 2,
+    "funFact": "Jeremy Irons voiced Scar and performed the song \"Be Prepared,\" though Jim Cummings stepped in for the final verses when Irons strained his voice.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-22",
+    "category": "movies",
+    "prompt": "What is the name of the green ogre voiced by Mike Myers in a 2001 DreamWorks animated comedy?",
+    "options": [
+      "Hulk",
+      "Grinch",
+      "Sully",
+      "Shrek"
+    ],
+    "correctIndex": 3,
+    "funFact": "Shrek won the very first Academy Award ever presented for Best Animated Feature in 2002.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-23",
+    "category": "movies",
+    "prompt": "Which 1975 Steven Spielberg thriller terrified beachgoers with a giant great white shark?",
+    "options": [
+      "Deep Blue Sea",
+      "Orca",
+      "The Meg",
+      "Jaws"
+    ],
+    "correctIndex": 3,
+    "funFact": "Because the mechanical shark nicknamed \"Bruce\" kept malfunctioning, Spielberg kept it hidden longer, accidentally heightening the suspense.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-24",
+    "category": "movies",
+    "prompt": "In \"Star Wars\", what is the name of Han Solo’s famously fast spaceship?",
+    "options": [
+      "Serenity",
+      "Starship Enterprise",
+      "Millennium Falcon",
+      "Nostromo"
+    ],
+    "correctIndex": 2,
+    "funFact": "Production designer Joe Johnston modeled the ship’s saucer shape after a hamburger with an olive on the side.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-25",
+    "category": "movies",
+    "prompt": "Which animated Disney movie features the snow queen Elsa singing \"Let It Go\"?",
+    "options": [
+      "Frozen",
+      "Tangled",
+      "Brave",
+      "Moana"
+    ],
+    "correctIndex": 0,
+    "funFact": "Idina Menzel’s recording of \"Let It Go\" won the Academy Award for Best Original Song in 2014.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-26",
+    "category": "movies",
+    "prompt": "What yellow-skinned cartoon family lives at 742 Evergreen Terrace in Springfield?",
+    "options": [
+      "The Flintstones",
+      "The Griffins",
+      "The Simpsons",
+      "The Belchers"
+    ],
+    "correctIndex": 2,
+    "funFact": "Debuting as a standalone series in 1989, The Simpsons holds the record as the longest-running American animated sitcom.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-27",
+    "category": "movies",
+    "prompt": "In \"Toy Story\", what is the name of the space ranger action figure who initially believes he can truly fly?",
+    "options": [
+      "Mr. Potato Head",
+      "Slinky Dog",
+      "Buzz Lightyear",
+      "Rex"
+    ],
+    "correctIndex": 2,
+    "funFact": "Buzz Lightyear was named in tribute to Apollo 11 astronaut Buzz Aldrin.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-28",
+    "category": "movies",
+    "prompt": "Which iconic movie monster scales the Empire State Building in a 1933 adventure classic?",
+    "options": [
+      "Mothra",
+      "Godzilla",
+      "King Kong",
+      "Frankenstein’s monster"
+    ],
+    "correctIndex": 2,
+    "funFact": "Animator Willis O’Brien brought Kong to life using an 18-inch articulated model photographed frame by frame.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-29",
+    "category": "movies",
+    "prompt": "In the sitcom \"Friends\", which character famously shouts \"We were on a break!\"?",
+    "options": [
+      "Ross Geller",
+      "Chandler Bing",
+      "Gunther",
+      "Joey Tribbiani"
+    ],
+    "correctIndex": 0,
+    "funFact": "The heated catchphrase became a running gag from Season 3 all the way through the 2004 series finale.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-30",
+    "category": "movies",
+    "prompt": "Which 1994 film stars Tom Hanks as a kind-hearted Alabama man who witnesses decades of American history?",
+    "options": [
+      "Cast Away",
+      "Apollo 13",
+      "Big",
+      "Forrest Gump"
+    ],
+    "correctIndex": 3,
+    "funFact": "Forrest Gump won six Oscars, including Best Picture, Best Director, and Tom Hanks’s second consecutive Best Actor trophy.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-31",
+    "category": "movies",
+    "prompt": "What kind of animal is Remy, the aspiring French chef in Pixar’s \"Ratatouille\"?",
+    "options": [
+      "Squirrel",
+      "Mouse",
+      "Rat",
+      "Raccoon"
+    ],
+    "correctIndex": 2,
+    "funFact": "Pixar animators consulted Michelin-starred chef Thomas Keller to make the kitchen techniques and dishes look authentic.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-32",
+    "category": "movies",
+    "prompt": "In \"Game of Thrones\", what metallic seat do the noble houses of Westeros fight to claim?",
+    "options": [
+      "The Iron Throne",
+      "The Dragon Seat",
+      "The Golden Chair",
+      "The Obsidian Crown"
+    ],
+    "correctIndex": 0,
+    "funFact": "In the show’s lore, the Iron Throne was forged from the surrendered swords of Aegon the Conqueror’s defeated enemies.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-33",
+    "category": "movies",
+    "prompt": "Which actor famously played archaeologist Indiana Jones in \"Raiders of the Lost Ark\"?",
+    "options": [
+      "Kurt Russell",
+      "Tom Selleck",
+      "Mel Gibson",
+      "Harrison Ford"
+    ],
+    "correctIndex": 3,
+    "funFact": "Tom Selleck was originally offered the role of Indiana Jones, but his contract on Magnum, P.I. forced him to turn it down.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-34",
+    "category": "movies",
+    "prompt": "What is the name of the alien who phones home in Steven Spielberg’s 1982 sci-fi family classic?",
+    "options": [
+      "Alf",
+      "E.T.",
+      "Yoda",
+      "Stitch"
+    ],
+    "correctIndex": 1,
+    "funFact": "The movie’s candy trail originally called for M&M’s, but Mars declined, leading to a massive sales boom for Reese’s Pieces.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-35",
+    "category": "movies",
+    "prompt": "In Pixar’s \"Up\", how does elderly widower Carl Fredricksen lift his house off the ground to fly to South America?",
+    "options": [
+      "A magical windstorm",
+      "Thousands of helium balloons",
+      "A wooden zeppelin",
+      "A giant jet engine"
+    ],
+    "correctIndex": 1,
+    "funFact": "Pixar’s technical artists animated over 10,000 individual balloons for the house’s liftoff sequence.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-36",
+    "category": "movies",
+    "prompt": "Which actor portrayed the iconic boxing underdog Rocky Balboa in the 1976 film \"Rocky\"?",
+    "options": [
+      "Robert De Niro",
+      "Al Pacino",
+      "Sylvester Stallone",
+      "Arnold Schwarzenegger"
+    ],
+    "correctIndex": 2,
+    "funFact": "Stallone wrote the screenplay in just over three days and insisted on starring in it himself despite being nearly broke.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-37",
+    "category": "movies",
+    "prompt": "In \"Stranger Things\", what is the favorite frozen breakfast food of the telekinetic girl Eleven?",
+    "options": [
+      "Eggo waffles",
+      "Pop-Tarts",
+      "Pancake bites",
+      "Hash browns"
+    ],
+    "correctIndex": 0,
+    "funFact": "Sales of Eggo waffles surged noticeably after the Netflix series premiered in 2016.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-38",
+    "category": "movies",
+    "prompt": "Which superhero’s arch-nemesis is the Joker in Christopher Nolan’s \"The Dark Knight\"?",
+    "options": [
+      "Spider-Man",
+      "Batman",
+      "Daredevil",
+      "Superman"
+    ],
+    "correctIndex": 1,
+    "funFact": "Heath Ledger won a posthumous Academy Award for Best Supporting Actor for his haunting portrayal of the Joker.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-39",
+    "category": "movies",
+    "prompt": "What is the name of the giant fictional continent in \"The Lord of the Rings\" where hobbits, elves, and dwarves live?",
+    "options": [
+      "Narnia",
+      "Middle-earth",
+      "Westeros",
+      "Tamriel"
+    ],
+    "correctIndex": 1,
+    "funFact": "Peter Jackson filmed the entire trilogy back-to-back across more than 150 locations in New Zealand.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-40",
+    "category": "movies",
+    "prompt": "Which 1937 Disney release was the first full-length hand-drawn animated feature film in American cinema?",
+    "options": [
+      "Pinocchio",
+      "Snow White and the Seven Dwarfs",
+      "Fantasia",
+      "Bambi"
+    ],
+    "correctIndex": 1,
+    "funFact": "At the 1939 Oscars, Shirley Temple presented Walt Disney with one full-sized statuette alongside seven miniature ones.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-41",
+    "category": "movies",
+    "prompt": "In \"The Office\" (U.S.), who is the eccentric beet farmer and Assistant to the Regional Manager?",
+    "options": [
+      "Toby Flenderson",
+      "Jim Halpert",
+      "Kevin Malone",
+      "Dwight Schrute"
+    ],
+    "correctIndex": 3,
+    "funFact": "Rainn Wilson originally auditioned to play Michael Scott before landing the career-defining part of Dwight.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-42",
+    "category": "movies",
+    "prompt": "Which actor says the famous catchphrase \"I’ll be back\" in the 1984 sci-fi action film \"The Terminator\"?",
+    "options": [
+      "Chuck Norris",
+      "Arnold Schwarzenegger",
+      "Bruce Willis",
+      "Jean-Claude Van Damme"
+    ],
+    "correctIndex": 1,
+    "funFact": "Schwarzenegger originally wanted to say \"I will be back\" because he found the contraction awkward to pronounce.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-43",
+    "category": "movies",
+    "prompt": "In Disney’s \"Aladdin\", what comedian provided the hyperactive, shape-shifting voice of the Genie?",
+    "options": [
+      "Robin Williams",
+      "Steve Martin",
+      "Jim Carrey",
+      "Eddie Murphy"
+    ],
+    "correctIndex": 0,
+    "funFact": "Williams improvised so much hilarious material that the Academy reportedly disqualified the script from Best Adapted Screenplay.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-44",
+    "category": "movies",
+    "prompt": "Which South Korean Netflix survival drama features cash-strapped contestants playing deadly childhood games like \"Red Light, Green Light\"?",
+    "options": [
+      "All of Us Are Dead",
+      "Alice in Borderland",
+      "Sweet Home",
+      "Squid Game"
+    ],
+    "correctIndex": 3,
+    "funFact": "Creator Hwang Dong-hyuk spent over a decade pitching the concept before Netflix greenlit it into a global phenomenon.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-45",
+    "category": "movies",
+    "prompt": "In \"Star Wars\", what glowing weapon is wielded by Jedi Knights and Sith Lords?",
+    "options": [
+      "Lightsaber",
+      "Phaser",
+      "Sonic screwdriver",
+      "Plasma axe"
+    ],
+    "correctIndex": 0,
+    "funFact": "Sound designer Ben Burtt created the iconic hum by combining an old film projector motor with television tube feedback.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-46",
+    "category": "movies",
+    "prompt": "What is the name of the lovable snowman who dreams of experiencing summer in Disney’s \"Frozen\"?",
+    "options": [
+      "Marshmallow",
+      "Sven",
+      "Kristoff",
+      "Olaf"
+    ],
+    "correctIndex": 3,
+    "funFact": "Voice actor Josh Gad improvised many of Olaf’s funniest lines during recording sessions.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-47",
+    "category": "movies",
+    "prompt": "Which 1990 holiday comedy stars Macaulay Culkin as a boy accidentally left behind by his vacationing family?",
+    "options": [
+      "Home Alone",
+      "Elf",
+      "The Santa Clause",
+      "Jingle All the Way"
+    ],
+    "correctIndex": 0,
+    "funFact": "Home Alone remained the highest-grossing live-action comedy in the United States for over two decades.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-48",
+    "category": "movies",
+    "prompt": "In the Pixar movie \"Inside Out\", which blue-colored emotion initially feels sidelined inside Riley’s mind?",
+    "options": [
+      "Sadness",
+      "Disgust",
+      "Anger",
+      "Fear"
+    ],
+    "correctIndex": 0,
+    "funFact": "Director Pete Docter consulted psychologists Paul Ekman and Dacher Keltner to ground the story in real emotion science.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-49",
+    "category": "movies",
+    "prompt": "Which classic 1965 musical stars Julie Andrews as a spirited governess caring for the von Trapp children in Austria?",
+    "options": [
+      "My Fair Lady",
+      "Mary Poppins",
+      "West Side Story",
+      "The Sound of Music"
+    ],
+    "correctIndex": 3,
+    "funFact": "Adjusted for inflation, The Sound of Music still ranks among the top five highest-grossing films in North American history.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-50",
+    "category": "movies",
+    "prompt": "What fictional African nation is the home of the superhero Black Panther in Marvel movies?",
+    "options": [
+      "Genosha",
+      "Wakanda",
+      "Sokovia",
+      "Latveria"
+    ],
+    "correctIndex": 1,
+    "funFact": "Production designer Hannah Beachler became the first African American to win the Best Production Design Oscar for creating Wakanda.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-51",
+    "category": "movies",
+    "prompt": "In \"Breaking Bad\", what high school subject does Walter White teach before entering the criminal underworld?",
+    "options": [
+      "Biology",
+      "Chemistry",
+      "History",
+      "Physics"
+    ],
+    "correctIndex": 1,
+    "funFact": "Even the show’s opening title highlights the chemical symbols Br (bromine) and Ba (barium) from the periodic table.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-52",
+    "category": "movies",
+    "prompt": "Which comedy-drama TV series follows an optimistic American college football coach hired to manage an English soccer club?",
+    "options": [
+      "Welcome to Wrexham",
+      "Shrinking",
+      "Friday Night Lights",
+      "Ted Lasso"
+    ],
+    "correctIndex": 3,
+    "funFact": "The character of Ted Lasso originally began in 2013 as a series of NBC Sports promotional commercials for the Premier League.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-53",
+    "category": "movies",
+    "prompt": "In \"The Matrix\", who plays the leather-clad computer hacker Neo?",
+    "options": [
+      "Brad Pitt",
+      "Keanu Reeves",
+      "Johnny Depp",
+      "Will Smith"
+    ],
+    "correctIndex": 1,
+    "funFact": "Will Smith famously turned down the role of Neo to star in Wild Wild West, a decision he later joked about publicly.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-54",
+    "category": "movies",
+    "prompt": "What is the name of the towering green-furred creature who tries to steal Christmas from Whoville?",
+    "options": [
+      "Krampus",
+      "The Grinch",
+      "Bumble",
+      "Scrooge"
+    ],
+    "correctIndex": 1,
+    "funFact": "Jim Carrey endured up to eight hours in the makeup chair during early shoots for the 2000 live-action adaptation.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-55",
+    "category": "movies",
+    "prompt": "Which Pixar film celebrates the Mexican holiday Día de los Muertos through a young guitarist named Miguel?",
+    "options": [
+      "Coco",
+      "Soul",
+      "Encanto",
+      "Luca"
+    ],
+    "correctIndex": 0,
+    "funFact": "Coco became the highest-grossing film of all time in Mexico shortly after its 2017 release.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-56",
+    "category": "movies",
+    "prompt": "In the British sci-fi series \"Doctor Who\", what ordinary blue street object does the Doctor’s time machine resemble?",
+    "options": [
+      "A police box",
+      "A bus shelter",
+      "A telephone booth",
+      "A post box"
+    ],
+    "correctIndex": 0,
+    "funFact": "The TARDIS’s chameleon circuit broke during the very first 1963 serial, leaving it permanently stuck as a 1960s London police box.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-57",
+    "category": "movies",
+    "prompt": "Which 2023 Greta Gerwig blockbuster painted theaters pink and featured Margot Robbie as an iconic Mattel doll?",
+    "options": [
+      "Clueless",
+      "Mean Girls",
+      "Legally Blonde",
+      "Barbie"
+    ],
+    "correctIndex": 3,
+    "funFact": "Set designers used so much fluorescent pink paint for Barbieland that it reportedly caused an international shortage of that Rosco shade.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-58",
+    "category": "movies",
+    "prompt": "What is the name of the golden-hearted trash-compacting robot left alone on an abandoned Earth in a 2008 Pixar movie?",
+    "options": [
+      "Baymax",
+      "R2-D2",
+      "WALL-E",
+      "Bender"
+    ],
+    "correctIndex": 2,
+    "funFact": "There is almost no human dialogue for the first 39 minutes of WALL-E, relying instead on silent-film physical comedy and sound design.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-59",
+    "category": "movies",
+    "prompt": "In \"Ghostbusters\" (1984), what giant corporate mascot materializes as the destructor in New York City?",
+    "options": [
+      "Jolly Green Giant",
+      "Michelin Man",
+      "Stay Puft Marshmallow Man",
+      "Pillsbury Doughboy"
+    ],
+    "correctIndex": 2,
+    "funFact": "Three foam-rubber suits costing roughly $20,000 each were built for actor Bill Bryan to stomp across miniature city sets.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-60",
+    "category": "movies",
+    "prompt": "Which actor starred as Captain Jack Sparrow in Disney’s \"Pirates of the Caribbean\" films?",
+    "options": [
+      "Orlando Bloom",
+      "Geoffrey Rush",
+      "Hugh Jackman",
+      "Johnny Depp"
+    ],
+    "correctIndex": 3,
+    "funFact": "Depp based Jack Sparrow’s swaying swagger partly on Rolling Stones guitarist Keith Richards, who later cameoed as Jack’s father.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-61",
+    "category": "movies",
+    "prompt": "In the sitcom \"Seinfeld\", what is the surname of the eccentrically bursting-through-the-door next-door neighbor?",
+    "options": [
+      "Costanza",
+      "Benes",
+      "Kramer",
+      "Newman"
+    ],
+    "correctIndex": 2,
+    "funFact": "Michael Richards won three Primetime Emmy Awards for Best Supporting Actor for his physical comedy as Cosmo Kramer.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-62",
+    "category": "movies",
+    "prompt": "Which 1994 Quentin Tarantino crime film features John Travolta and Uma Thurman dancing at Jack Rabbit Slim’s?",
+    "options": [
+      "Jackie Brown",
+      "Goodfellas",
+      "Reservoir Dogs",
+      "Pulp Fiction"
+    ],
+    "correctIndex": 3,
+    "funFact": "Pulp Fiction won the Palme d’Or at Cannes and grossed over $200 million on an $8 million budget.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-63",
+    "category": "movies",
+    "prompt": "What kind of animal is King Julien in DreamWorks’ \"Madagascar\" animated franchise?",
+    "options": [
+      "Ring-tailed lemur",
+      "Chimpanzee",
+      "Meerkat",
+      "Red panda"
+    ],
+    "correctIndex": 0,
+    "funFact": "Sacha Baron Cohen’s improvised voice test for King Julien was so funny that writers expanded a tiny bit part into a starring role.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-64",
+    "category": "movies",
+    "prompt": "Which 1985 John Hughes coming-of-age classic follows five high school students spending Saturday together in detention?",
+    "options": [
+      "Sixteen Candles",
+      "The Breakfast Club",
+      "Ferris Bueller’s Day Off",
+      "Pretty in Pink"
+    ],
+    "correctIndex": 1,
+    "funFact": "The movie was filmed mostly inside the library of a closed Illinois high school in sequential order to build cast chemistry.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-65",
+    "category": "movies",
+    "prompt": "In \"The Godfather\", who plays Mafia patriarch Don Vito Corleone?",
+    "options": [
+      "Robert De Niro",
+      "Al Pacino",
+      "James Caan",
+      "Marlon Brando"
+    ],
+    "correctIndex": 3,
+    "funFact": "Brando wore a dentist-fitted mouthpiece to create Vito Corleone’s distinctive bulldog jowl look and raspy voice.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-66",
+    "category": "movies",
+    "prompt": "Which animated TV comedy centers on the eccentric Belcher family running a struggling hamburger restaurant?",
+    "options": [
+      "Futurama",
+      "Family Guy",
+      "King of the Hill",
+      "Bob’s Burgers"
+    ],
+    "correctIndex": 3,
+    "funFact": "In creator Loren Bouchard’s earliest pitch, the Belcher family were actually cannibals before Fox asked for a warmer premise.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-67",
+    "category": "movies",
+    "prompt": "In \"The Hunger Games\", what is the name of the skilled archer from District 12 played by Jennifer Lawrence?",
+    "options": [
+      "Hermione Granger",
+      "Tris Prior",
+      "Katniss Everdeen",
+      "Lyra Belacqua"
+    ],
+    "correctIndex": 2,
+    "funFact": "Jennifer Lawrence trained with four-time Olympic archer Khatuna Lorig so her bow form would look genuine on camera.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-68",
+    "category": "movies",
+    "prompt": "Which 2001 fantasy film begins with a boy discovering he is a wizard on his eleventh birthday?",
+    "options": [
+      "Percy Jackson & the Olympians",
+      "Harry Potter and the Sorcerer’s Stone",
+      "The Chronicles of Narnia",
+      "Eragon"
+    ],
+    "correctIndex": 1,
+    "funFact": "Outside the United States, the movie was released under J.K. Rowling’s original title, Harry Potter and the Philosopher’s Stone.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-69",
+    "category": "movies",
+    "prompt": "What is the name of the mischievous one-eyed green monster voiced by Billy Crystal in \"Monsters, Inc.\"?",
+    "options": [
+      "Mike Wazowski",
+      "Randall Boggs",
+      "James P. Sullivan",
+      "Henry Waternoose"
+    ],
+    "correctIndex": 0,
+    "funFact": "Billy Crystal had famously turned down the voice of Buzz Lightyear years earlier and vowed never to say no to Pixar again.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-70",
+    "category": "movies",
+    "prompt": "Which iconic horror film features Jack Nicholson chopping through a bathroom door and shouting \"Here’s Johnny!\"?",
+    "options": [
+      "The Shining",
+      "The Exorcist",
+      "Psycho",
+      "Halloween"
+    ],
+    "correctIndex": 0,
+    "funFact": "Nicholson improvised the line as a nod to Johnny Carson’s late-night talk show, and had to use a real door after tearing through prop doors too fast.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-71",
+    "category": "movies",
+    "prompt": "In \"Avatar\", what is the lush alien moon inhabited by the tall, blue-skinned Na’vi?",
+    "options": [
+      "Tatooine",
+      "Endor",
+      "Arrakis",
+      "Pandora"
+    ],
+    "correctIndex": 3,
+    "funFact": "Linguist Paul Frommer invented a complete 1,000-word Na’vi language with its own grammar specifically for the film.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-72",
+    "category": "movies",
+    "prompt": "Which long-running comedy series is set in the fictional town of Pawnee, Indiana, and stars Amy Poehler as Leslie Knope?",
+    "options": [
+      "30 Rock",
+      "Parks and Recreation",
+      "Community",
+      "Superstore"
+    ],
+    "correctIndex": 1,
+    "funFact": "The show was originally conceived as a direct spin-off of The Office before evolving into its own independent mockumentary.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-73",
+    "category": "movies",
+    "prompt": "What magical object does Luke Skywalker’s mentor Obi-Wan Kenobi say binds the galaxy together?",
+    "options": [
+      "The Matrix",
+      "The Warp",
+      "The Aether",
+      "The Force"
+    ],
+    "correctIndex": 3,
+    "funFact": "Alec Guinness initially dismissed the Star Wars dialogue as \"fairy-tale rubbish,\" yet negotiated a 2.25% profit share that made him wealthy.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-74",
+    "category": "movies",
+    "prompt": "In Disney’s \"Mulan\", what miniature red dragon serves as Mulan’s fast-talking guardian spirit?",
+    "options": [
+      "Falkor",
+      "Mushu",
+      "Toothless",
+      "Sisu"
+    ],
+    "correctIndex": 1,
+    "funFact": "Eddie Murphy recorded all of Mushu’s lines from a home studio in New Jersey rather than traveling to Burbank.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-75",
+    "category": "movies",
+    "prompt": "Which 1999 sci-fi comedy parodies \"Star Trek\" by having washed-up TV actors recruited by real aliens who think their show was a documentary?",
+    "options": [
+      "Men in Black",
+      "Spaceballs",
+      "Mars Attacks!",
+      "Galaxy Quest"
+    ],
+    "correctIndex": 3,
+    "funFact": "At a 2013 Star Trek convention, fans playfully voted Galaxy Quest one of the greatest Star Trek movies of all time.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-76",
+    "category": "movies",
+    "prompt": "What is the name of the wise-cracking donkey voiced by Eddie Murphy in the \"Shrek\" films?",
+    "options": [
+      "Eeyore",
+      "Donkey",
+      "Puss",
+      "Bullseye"
+    ],
+    "correctIndex": 1,
+    "funFact": "Animators studied a real miniature donkey named Pericles in Palo Alto, California to model Donkey’s walk and expressions.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-77",
+    "category": "movies",
+    "prompt": "Which classic 1942 wartime romance starring Humphrey Bogart and Ingrid Bergman is set in a Moroccan nightclub?",
+    "options": [
+      "Notorious",
+      "The Third Man",
+      "Casablanca",
+      "Gone with the Wind"
+    ],
+    "correctIndex": 2,
+    "funFact": "Contrary to pop-culture memory, nobody in Casablanca ever actually says the exact line \"Play it again, Sam.\"",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-78",
+    "category": "movies",
+    "prompt": "In \"The Sopranos\", what is the first name of the New Jersey mob boss played by James Gandolfini?",
+    "options": [
+      "Paulie",
+      "Silvio",
+      "Tony",
+      "Carmine"
+    ],
+    "correctIndex": 2,
+    "funFact": "James Gandolfini won three Primetime Emmy Awards for Best Lead Actor in a Drama Series for bringing Tony Soprano to life.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-79",
+    "category": "movies",
+    "prompt": "Which 1993 Bill Murray comedy traps a cynical TV weatherman in a time loop on February 2nd?",
+    "options": [
+      "Groundhog Day",
+      "Scrooged",
+      "Caddyshack",
+      "Ghostbusters"
+    ],
+    "correctIndex": 0,
+    "funFact": "Although set in Punxsutawney, Pennsylvania, the movie was actually filmed in Woodstock, Illinois.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-80",
+    "category": "movies",
+    "prompt": "In Studio Ghibli’s \"My Neighbor Totoro\", what whimsical vehicle shaped like a grinning animal carries passengers through the night?",
+    "options": [
+      "Owlship",
+      "Catbus",
+      "Bearboat",
+      "Dogtrain"
+    ],
+    "correctIndex": 1,
+    "funFact": "The Catbus has twelve legs, glowing eyes for headlights, and destination signs on its forehead that spin like a real Japanese bus.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-81",
+    "category": "movies",
+    "prompt": "Which 2018 superhero animated film introduced audiences on the big screen to Brooklyn teenager Miles Morales?",
+    "options": [
+      "Teen Titans Go! To the Movies",
+      "Spider-Man: Into the Spider-Verse",
+      "The Incredibles 2",
+      "Big Hero 6"
+    ],
+    "correctIndex": 1,
+    "funFact": "Animators deliberately rendered Miles at 12 frames per second until he masters his powers, then switched him to a smooth 24 frames per second.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-82",
+    "category": "movies",
+    "prompt": "In \"Die Hard\" (1988), what is the name of the Los Angeles skyscraper where John McClane battles terrorists on Christmas Eve?",
+    "options": [
+      "Tyrell Building",
+      "Nakatomi Plaza",
+      "Wayne Tower",
+      "Stark Tower"
+    ],
+    "correctIndex": 1,
+    "funFact": "The building used for filming was Fox Plaza in Century City, the real-life headquarters of 20th Century Fox at the time.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-83",
+    "category": "movies",
+    "prompt": "Which 2003 holiday comedy stars Will Ferrell as Buddy, a human raised by Santa’s elves at the North Pole?",
+    "options": [
+      "Elf",
+      "Arthur Christmas",
+      "Klaus",
+      "The Polar Express"
+    ],
+    "correctIndex": 0,
+    "funFact": "Director Jon Favreau used forced-perspective camera tricks—rather than heavy CGI—to make Ferrell tower over the other elves.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mov-84",
+    "category": "movies",
+    "prompt": "Which three films are tied for the all-time Academy Award record with 11 Oscar wins apiece?",
+    "options": [
+      "Gone with the Wind, Titanic, and Avatar",
+      "The Godfather, Titanic, and La La Land",
+      "Ben-Hur, West Side Story, and Schindler’s List",
+      "Ben-Hur, Titanic, and The Return of the King"
+    ],
+    "correctIndex": 3,
+    "funFact": "Of the three 11-time winners, The Lord of the Rings: The Return of the King is the only one that swept every single category it was nominated in.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-85",
+    "category": "movies",
+    "prompt": "Who composed the iconic two-note shark theme for \"Jaws\" as well as the main themes for \"Star Wars\" and \"Indiana Jones\"?",
+    "options": [
+      "John Williams",
+      "Ennio Morricone",
+      "Alan Silvestri",
+      "Hans Zimmer"
+    ],
+    "correctIndex": 0,
+    "funFact": "With 54 Academy Award nominations, John Williams is the most Oscar-nominated living person in history.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-86",
+    "category": "movies",
+    "prompt": "In Alfred Hitchcock’s \"Psycho\", what instrument family creates the piercing shrieks during the famous shower scene?",
+    "options": [
+      "Strings",
+      "Brass",
+      "Woodwinds",
+      "Synthesizers"
+    ],
+    "correctIndex": 0,
+    "funFact": "Hitchcock originally wanted the shower sequence to play completely without music until composer Bernard Herrmann convinced him to hear the violins.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-87",
+    "category": "movies",
+    "prompt": "What is the name of the ominous red-eyed artificial intelligence aboard the Discovery One in \"2001: A Space Odyssey\"?",
+    "options": [
+      "Mother",
+      "VIKI",
+      "HAL 9000",
+      "Skynet"
+    ],
+    "correctIndex": 2,
+    "funFact": "Although fans noticed each letter of HAL precedes I, B, and M in the alphabet, Arthur C. Clarke insisted it stood for Heuristic Algorithmic Computer.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-88",
+    "category": "movies",
+    "prompt": "Which actress holds the all-time record for the most competitive Acting Oscar wins, with four Best Actress trophies?",
+    "options": [
+      "Frances McDormand",
+      "Meryl Streep",
+      "Katharine Hepburn",
+      "Bette Davis"
+    ],
+    "correctIndex": 2,
+    "funFact": "Despite winning four Oscars across a 48-year span, Katharine Hepburn never attended a single ceremony to accept one in person.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-89",
+    "category": "movies",
+    "prompt": "In \"Breaking Bad\", what is the name of Gustavo Fring’s immaculate fast-food chicken chain?",
+    "options": [
+      "El Pollo Loco",
+      "Los Pollos Hermanos",
+      "Cluckin’ Bell",
+      "Pollo Dorado"
+    ],
+    "correctIndex": 1,
+    "funFact": "The real-life Albuquerque restaurant used for filming is a Twisters Burgers and Burritos that still displays a Los Pollos Hermanos mural.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-90",
+    "category": "movies",
+    "prompt": "Which director is famous for making a brief cameo appearance in nearly 40 of his own suspense films?",
+    "options": [
+      "Billy Wilder",
+      "Stanley Kubrick",
+      "Alfred Hitchcock",
+      "Orson Welles"
+    ],
+    "correctIndex": 2,
+    "funFact": "Hitchcock eventually placed his cameos near the beginning of his movies so audiences would stop looking for him and focus on the plot.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-91",
+    "category": "movies",
+    "prompt": "In Ridley Scott’s 1979 sci-fi horror classic \"Alien\", what is the name of the commercial towing spaceship crewed by Ellen Ripley?",
+    "options": [
+      "Icarus II",
+      "USS Sulaco",
+      "USCSS Nostromo",
+      "Event Horizon"
+    ],
+    "correctIndex": 2,
+    "funFact": "The ship’s name pays literary tribute to Joseph Conrad’s 1904 novel Nostromo.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-92",
+    "category": "movies",
+    "prompt": "Which film studio co-founded by Hayao Miyazaki and Isao Takahata derives its name from an Italian nickname for a hot desert wind?",
+    "options": [
+      "Studio Ghibli",
+      "Kyoto Animation",
+      "Toei Animation",
+      "Madhouse"
+    ],
+    "correctIndex": 0,
+    "funFact": "Miyazaki chose the name hoping the studio would \"blow a new wind through the anime industry.\"",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-93",
+    "category": "movies",
+    "prompt": "In \"Citizen Kane\", what is the mysterious final word whispered by dying newspaper magnate Charles Foster Kane?",
+    "options": [
+      "Inquirer",
+      "Rosebud",
+      "Thatcher",
+      "Xanadu"
+    ],
+    "correctIndex": 1,
+    "funFact": "Orson Welles co-wrote, directed, produced, and starred in Citizen Kane when he was just 25 years old.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-94",
+    "category": "movies",
+    "prompt": "Which 1991 thriller became only the third movie in history to sweep the Oscars’ \"Big Five\" categories?",
+    "options": [
+      "Goodfellas",
+      "Dances with Wolves",
+      "The Silence of the Lambs",
+      "Unforgiven"
+    ],
+    "correctIndex": 2,
+    "funFact": "Anthony Hopkins won Best Actor for Hannibal Lecter despite appearing on screen for roughly 16 minutes of the entire film.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-95",
+    "category": "movies",
+    "prompt": "In \"The Lord of the Rings\", which actor provided both the voice and pioneering motion-capture performance for Gollum?",
+    "options": [
+      "Doug Jones",
+      "Alan Tudyk",
+      "Andy Serkis",
+      "Hugo Weaving"
+    ],
+    "correctIndex": 2,
+    "funFact": "Serkis initially signed on for just three weeks of voice work before his physical acting convinced Peter Jackson to capture his movements too.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-96",
+    "category": "movies",
+    "prompt": "Which acclaimed HBO drama series examined the drug trade, schools, docks, and politics of Baltimore across five seasons?",
+    "options": [
+      "Boardwalk Empire",
+      "True Detective",
+      "The Shield",
+      "The Wire"
+    ],
+    "correctIndex": 3,
+    "funFact": "Creator David Simon drew directly on his years as a Baltimore Sun police reporter and co-writer Ed Burns’s career as a homicide detective.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-97",
+    "category": "movies",
+    "prompt": "What is the name of the desert planet that is the sole source of the valuable spice melange in \"Dune\"?",
+    "options": [
+      "Arrakis",
+      "Caladan",
+      "Coruscant",
+      "Giedi Prime"
+    ],
+    "correctIndex": 0,
+    "funFact": "Frank Herbert’s 1965 novel and Denis Villeneuve’s adaptations use Arrakis as a stark allegory for resource geopolitics and ecology.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-98",
+    "category": "movies",
+    "prompt": "In \"Inception\", what spinning metal object does Dom Cobb use as his personal totem to test whether he is dreaming?",
+    "options": [
+      "A weighted die",
+      "A chess bishop",
+      "A silver coin",
+      "A spinning top"
+    ],
+    "correctIndex": 3,
+    "funFact": "Christopher Nolan intentionally cut to black right as the top wobbles slightly, sparking over a decade of fan debates.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-99",
+    "category": "movies",
+    "prompt": "Which 2010 Kathryn Bigelow war drama made her the first woman ever to win the Academy Award for Best Director?",
+    "options": [
+      "The Hurt Locker",
+      "Point Break",
+      "Detroit",
+      "Zero Dark Thirty"
+    ],
+    "correctIndex": 0,
+    "funFact": "The Hurt Locker also won Best Picture, triumphing over Avatar, which was directed by Bigelow’s former husband James Cameron.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-100",
+    "category": "movies",
+    "prompt": "What iconic 1951 sound effect, originally recorded for the Western \"Distant Drums\", has been hidden as an inside joke in hundreds of movies?",
+    "options": [
+      "The Hitchcock sting",
+      "The Wilhelm scream",
+      "The Foley crack",
+      "The Tarzan yell"
+    ],
+    "correctIndex": 1,
+    "funFact": "Sound designer Ben Burtt revived the scream for Star Wars in 1977 and named it after Private Wilhelm, a character who utters it in a 1953 Western.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-101",
+    "category": "movies",
+    "prompt": "In the 1960s advertising drama \"Mad Men\", what is the real birth name of creative director Don Draper?",
+    "options": [
+      "Roger Pryce",
+      "Dick Whitman",
+      "Pete Sterling",
+      "Adam Campbell"
+    ],
+    "correctIndex": 1,
+    "funFact": "He assumed his dead commanding officer’s identity during the Korean War after an accidental explosion.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-102",
+    "category": "movies",
+    "prompt": "Which Japanese director’s 1954 epic \"Seven Samurai\" inspired the Hollywood Western \"The Magnificent Seven\"?",
+    "options": [
+      "Kenji Mizoguchi",
+      "Masaki Kobayashi",
+      "Akira Kurosawa",
+      "Yasujirō Ozu"
+    ],
+    "correctIndex": 2,
+    "funFact": "Seven Samurai pioneered the \"assembling the team\" movie trope that action and heist films still rely on today.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-103",
+    "category": "movies",
+    "prompt": "What prestigious golden trophy is the highest prize awarded at the Cannes Film Festival?",
+    "options": [
+      "Golden Lion",
+      "Palme d’Or",
+      "Crystal Globe",
+      "Golden Bear"
+    ],
+    "correctIndex": 1,
+    "funFact": "Introduced in 1955, the Palme d’Or trophy features a 24-carat gold palm frond mounted on a crystal cushion.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-104",
+    "category": "movies",
+    "prompt": "In \"Blade Runner\" (1982), what term is used for the bioengineered androids hunted by Rick Deckard?",
+    "options": [
+      "Synths",
+      "Cylons",
+      "Replicants",
+      "Hosts"
+    ],
+    "correctIndex": 2,
+    "funFact": "Philip K. Dick’s source novel Do Androids Dream of Electric Sheep? called them \"andys,\" while screenwriter David Peoples coined \"replicant.\"",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-105",
+    "category": "movies",
+    "prompt": "Which 2022 multiverse sci-fi comedy-drama swept seven Oscars, including Best Picture and three of the four acting awards?",
+    "options": [
+      "Poor Things",
+      "Everything Everywhere All at Once",
+      "Oppenheimer",
+      "CODA"
+    ],
+    "correctIndex": 1,
+    "funFact": "Michelle Yeoh made history that night as the first Asian woman to win the Academy Award for Best Actress.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-106",
+    "category": "movies",
+    "prompt": "In the sitcom \"Arrested Development\", where does George Bluth Sr. repeatedly tell Michael \"there’s always money\"?",
+    "options": [
+      "In the model home",
+      "In the attic safe",
+      "Under the yacht deck",
+      "In the banana stand"
+    ],
+    "correctIndex": 3,
+    "funFact": "The family famously burns down the frozen banana stand before realizing he literally lined its walls with $250,000 in cash.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-107",
+    "category": "movies",
+    "prompt": "Which actor famously voiced Darth Vader in the original \"Star Wars\" trilogy while David Prowse wore the suit on set?",
+    "options": [
+      "James Earl Jones",
+      "Frank Oz",
+      "Orson Welles",
+      "Christopher Lee"
+    ],
+    "correctIndex": 0,
+    "funFact": "James Earl Jones was paid $7,000 for his work on the 1977 original and initially asked to go uncredited out of respect for Prowse.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-108",
+    "category": "movies",
+    "prompt": "In \"The Big Lebowski\", what prized household item gets ruined in the opening act, setting the Dude’s quest in motion?",
+    "options": [
+      "His bowling ball",
+      "His rug",
+      "His stereo",
+      "His bathrobe"
+    ],
+    "correctIndex": 1,
+    "funFact": "As Jeffrey \"The Dude\" Lebowski insists throughout the Coen brothers’ cult classic, \"that rug really tied the room together.\"",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-109",
+    "category": "movies",
+    "prompt": "Which surreal 1990 TV mystery created by David Lynch and Mark Frost revolves around the murder of homecoming queen Laura Palmer?",
+    "options": [
+      "Twin Peaks",
+      "Lost",
+      "The X-Files",
+      "Fargo"
+    ],
+    "correctIndex": 0,
+    "funFact": "Kyle MacLachlan’s FBI Agent Dale Cooper became famous for his love of cherry pie and \"damn fine\" black coffee.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-110",
+    "category": "movies",
+    "prompt": "What is the name of the fictional media conglomerate fought over by the Roy siblings in HBO’s \"Succession\"?",
+    "options": [
+      "Waystar Royco",
+      "Lumon Industries",
+      "Vought International",
+      "Pierce Global"
+    ],
+    "correctIndex": 0,
+    "funFact": "Succession swept the Primetime Emmy for Outstanding Drama Series three times across its four-season run.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-111",
+    "category": "movies",
+    "prompt": "Which 1998 Italian tragicomedy won Roberto Benigni the Best Actor Oscar for playing a father shielding his son from the horrors of a concentration camp?",
+    "options": [
+      "Cinema Paradiso",
+      "Il Postino",
+      "The Great Beauty",
+      "Life Is Beautiful"
+    ],
+    "correctIndex": 3,
+    "funFact": "Benigni famously climbed over the backs of auditorium seats when Sophia Loren called his name to accept Best Foreign Language Film.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-112",
+    "category": "movies",
+    "prompt": "In \"Back to the Future\", how fast must the DeLorean travel to trigger its flux capacitor and jump through time?",
+    "options": [
+      "66 miles per hour",
+      "88 miles per hour",
+      "75 miles per hour",
+      "100 miles per hour"
+    ],
+    "correctIndex": 1,
+    "funFact": "Filmmakers chose 88 mph because the repeating digits looked striking on the glowing digital speedometer.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-113",
+    "category": "movies",
+    "prompt": "Which acclaimed British animation studio created the claymation duo Wallace and Gromit?",
+    "options": [
+      "Aardman Animations",
+      "Laika",
+      "Cartoon Saloon",
+      "Illumination"
+    ],
+    "correctIndex": 0,
+    "funFact": "Because stop-motion clay animation is so painstaking, animators typically produce only two to three seconds of finished footage per day.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-114",
+    "category": "movies",
+    "prompt": "In \"Game of Thrones\", what rare forged metal is capable of shattering White Walkers alongside dragonglass?",
+    "options": [
+      "Valyrian steel",
+      "Beskar",
+      "Vibranium",
+      "Mithril"
+    ],
+    "correctIndex": 0,
+    "funFact": "The secret of forging Valyrian steel was lost in the Doom of Valyria, making existing blades priceless heirlooms.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-115",
+    "category": "movies",
+    "prompt": "Which 1957 courtroom drama directed by Sidney Lumet takes place almost entirely inside a single sweltering jury room?",
+    "options": [
+      "Anatomy of a Murder",
+      "12 Angry Men",
+      "Witness for the Prosecution",
+      "To Kill a Mockingbird"
+    ],
+    "correctIndex": 1,
+    "funFact": "Lumet gradually switched to longer camera lenses and lowered camera angles throughout the film to make the walls feel like they were closing in.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-116",
+    "category": "movies",
+    "prompt": "What is the title of the 2022 Indian Telugu-language action epic whose song \"Naatu Naatu\" won Best Original Song at the Oscars?",
+    "options": [
+      "Baahubali",
+      "RRR",
+      "Slumdog Millionaire",
+      "Lagaan"
+    ],
+    "correctIndex": 1,
+    "funFact": "Filmed outside the Presidential Palace in Kyiv, Ukraine, the \"Naatu Naatu\" sequence required weeks of synchronized dance rehearsals.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-117",
+    "category": "movies",
+    "prompt": "Which Italian composer created the unforgettable whistling main theme for Sergio Leone’s \"The Good, the Bad and the Ugly\"?",
+    "options": [
+      "Nino Rota",
+      "Ennio Morricone",
+      "Vangelis",
+      "Max Steiner"
+    ],
+    "correctIndex": 1,
+    "funFact": "Morricone modeled the haunting two-note motif after the howl of a coyote and recorded it using an ocarina, human voices, and an electric guitar.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-118",
+    "category": "movies",
+    "prompt": "In \"The Princess Bride\", what word does Vizzini keep misusing until Inigo Montoya remarks, \"I do not think it means what you think it means\"?",
+    "options": [
+      "Unfathomable",
+      "Impossible",
+      "Inconceivable",
+      "Preposterous"
+    ],
+    "correctIndex": 2,
+    "funFact": "Wallace Shawn later joked that fans shout \"Inconceivable!\" at him on the street nearly every day of his life.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-119",
+    "category": "movies",
+    "prompt": "Which 2017 horror-satire written and directed by Jordan Peele won him the Academy Award for Best Original Screenplay?",
+    "options": [
+      "Us",
+      "Midsommar",
+      "Hereditary",
+      "Get Out"
+    ],
+    "correctIndex": 3,
+    "funFact": "Peele became the first African American writer to win the Oscar for Best Original Screenplay.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-120",
+    "category": "movies",
+    "prompt": "What is the name of the airline whose Flight 815 crashes onto a mysterious island in the TV series \"Lost\"?",
+    "options": [
+      "Pacific Air",
+      "Pan Am",
+      "Oceanic Airlines",
+      "Ajira Airways"
+    ],
+    "correctIndex": 2,
+    "funFact": "The fictional Oceanic Airlines name had already been used in earlier movies like Executive Decision, making it a Hollywood stock airline.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-121",
+    "category": "movies",
+    "prompt": "Which silent-film pioneer directed the 1902 sci-fi short \"A Trip to the Moon\", famous for the rocket landing in the Man in the Moon’s eye?",
+    "options": [
+      "Buster Keaton",
+      "D. W. Griffith",
+      "Charlie Chaplin",
+      "Georges Méliès"
+    ],
+    "correctIndex": 3,
+    "funFact": "A former stage magician, Méliès invented early double-exposure and stop-trick special effects after his camera jammed on a Paris street.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-122",
+    "category": "movies",
+    "prompt": "In \"Interstellar\", which massive church instrument anchors Hans Zimmer’s soaring, hypnotic musical score?",
+    "options": [
+      "Theremin",
+      "Pipe organ",
+      "Harpsichord",
+      "Glass harmonica"
+    ],
+    "correctIndex": 1,
+    "funFact": "Zimmer recorded the score on the historic 1926 Harrison & Harrison organ inside London’s Temple Church.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-123",
+    "category": "movies",
+    "prompt": "Which 1983 TV series finale drew over 105 million U.S. viewers, standing for decades as the most-watched scripted television broadcast in American history?",
+    "options": [
+      "Cheers",
+      "M*A*S*H",
+      "Friends",
+      "Seinfeld"
+    ],
+    "correctIndex": 1,
+    "funFact": "The two-and-a-half-hour finale \"Goodbye, Farewell and Amen\" captured a staggering 77% of all American televisions turned on that night.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-124",
+    "category": "movies",
+    "prompt": "In \"Goodfellas\", which actor won Best Supporting Actor for playing volatile mobster Tommy DeVito?",
+    "options": [
+      "Paul Sorvino",
+      "Robert De Niro",
+      "Joe Pesci",
+      "Ray Liotta"
+    ],
+    "correctIndex": 2,
+    "funFact": "Pesci’s famously tense \"Funny how?\" scene was based on a real-life encounter he had while waiting tables as a young man.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-125",
+    "category": "movies",
+    "prompt": "Which whimsical 2001 French romantic comedy stars Audrey Tautou as a shy Montmartre waitress who secretly improves strangers’ lives?",
+    "options": [
+      "La Vie en Rose",
+      "The Intouchables",
+      "Chocolat",
+      "Amélie"
+    ],
+    "correctIndex": 3,
+    "funFact": "Café des 2 Moulins in Paris, where Amélie works in the film, remains a hugely popular tourist stop.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-126",
+    "category": "movies",
+    "prompt": "What special-effects company did George Lucas found in 1975 to create the groundbreaking visuals for \"Star Wars\"?",
+    "options": [
+      "Digital Domain",
+      "Pixar",
+      "Industrial Light & Magic",
+      "Weta Digital"
+    ],
+    "correctIndex": 2,
+    "funFact": "When Lucas started ILM in a Van Nuys warehouse, Fox’s own visual effects department had been shut down years earlier.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-127",
+    "category": "movies",
+    "prompt": "In \"The Shawshank Redemption\", what object does Andy Dufresne use to carve a tunnel behind his cell wall poster over 19 years?",
+    "options": [
+      "A metal spoon",
+      "A chisel",
+      "A sharpened file",
+      "A rock hammer"
+    ],
+    "correctIndex": 3,
+    "funFact": "Although Shawshank disappointed at the 1994 box office, cable reruns and VHS rentals turned it into one of cinema’s most beloved classics.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-128",
+    "category": "movies",
+    "prompt": "Which 1952 MGM musical stars Gene Kelly performing the joyous title dance number soaked in rain?",
+    "options": [
+      "An American in Paris",
+      "Top Hat",
+      "West Side Story",
+      "Singin’ in the Rain"
+    ],
+    "correctIndex": 3,
+    "funFact": "Gene Kelly filmed the iconic rain sequence while running a 103-degree fever, and crews mixed milk into the water so the raindrops would show up on film.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-129",
+    "category": "movies",
+    "prompt": "What is the name of the whimsical hotel directed by Wes Anderson in his 2014 Oscar-winning comedy-drama?",
+    "options": [
+      "The Grand Budapest Hotel",
+      "Hotel Chevalier",
+      "The Royal Tenenbaum",
+      "The Overlook Hotel"
+    ],
+    "correctIndex": 0,
+    "funFact": "Wes Anderson used three different aspect ratios throughout the movie to signal which historical decade each scene takes place in.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-130",
+    "category": "movies",
+    "prompt": "In \"Jurassic Park\", from what fossilized substance do scientists extract dinosaur DNA?",
+    "options": [
+      "Shale",
+      "Amber",
+      "Obsidian",
+      "Limestone"
+    ],
+    "correctIndex": 1,
+    "funFact": "In reality, DNA has a half-life of roughly 521 years, meaning genetic material cannot survive intact for 65 million years.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-131",
+    "category": "movies",
+    "prompt": "Which actor starred as Walter White’s sleazy yet resourceful defense attorney Saul Goodman in \"Breaking Bad\" and its prequel?",
+    "options": [
+      "Aaron Paul",
+      "Jonathan Banks",
+      "Giancarlo Esposito",
+      "Bob Odenkirk"
+    ],
+    "correctIndex": 3,
+    "funFact": "Saul Goodman’s name is a playful pun on the reassuring phrase \"It’s all good, man.\"",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-132",
+    "category": "movies",
+    "prompt": "Which 2000 martial arts epic directed by Ang Lee became the first non-English film to cross $100 million at the U.S. box office?",
+    "options": [
+      "House of Flying Daggers",
+      "Hero",
+      "Ip Man",
+      "Crouching Tiger, Hidden Dragon"
+    ],
+    "correctIndex": 3,
+    "funFact": "It earned ten Academy Award nominations and won four, including Best Foreign Language Film and Best Cinematography.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-133",
+    "category": "movies",
+    "prompt": "What term describes the specialized sound artists who recreate everyday movie noises like footsteps, rustling clothes, and breaking glass in a studio?",
+    "options": [
+      "Gaffers",
+      "Best boys",
+      "Foley artists",
+      "Key grips"
+    ],
+    "correctIndex": 2,
+    "funFact": "The craft is named after Jack Foley, a Universal Studios sound editor who pioneered live synchronized sound effects in the late 1920s.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-134",
+    "category": "movies",
+    "prompt": "Which acclaimed 2006 dark fantasy set in post-Civil War Spain was written and directed by Guillermo del Toro?",
+    "options": [
+      "Pan’s Labyrinth",
+      "The Shape of Water",
+      "The Devil’s Backbone",
+      "Crimson Peak"
+    ],
+    "correctIndex": 0,
+    "funFact": "Del Toro personally turned down studio offers that would have doubled the budget in exchange for filming in English instead of Spanish.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-135",
+    "category": "movies",
+    "prompt": "In the sitcom \"Cheers\", in which American city is the basement bar \"where everybody knows your name\" located?",
+    "options": [
+      "New York City",
+      "Chicago",
+      "Philadelphia",
+      "Boston"
+    ],
+    "correctIndex": 3,
+    "funFact": "The exterior shots featured Boston’s Bull & Finch Pub on Beacon Street, which later officially renamed itself Cheers Beacon Hill.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-136",
+    "category": "movies",
+    "prompt": "Which sci-fi anthology series created and hosted by Rod Serling premiered in 1959 with eerie twist endings?",
+    "options": [
+      "The Twilight Zone",
+      "The Outer Limits",
+      "Alfred Hitchcock Presents",
+      "Black Mirror"
+    ],
+    "correctIndex": 0,
+    "funFact": "Serling wrote or co-wrote 92 of the original series’ 156 episodes, often sneaking sharp social commentary past network censors through sci-fi.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-137",
+    "category": "movies",
+    "prompt": "In \"The Matrix\", what revolutionary visual effect used a ring of still cameras to freeze time while sweeping around dodging bullets?",
+    "options": [
+      "Rotoscoping",
+      "Bullet time",
+      "Dolly zoom",
+      "Forced perspective"
+    ],
+    "correctIndex": 1,
+    "funFact": "Visual effects supervisor John Gaeta arranged over 120 still cameras along a laser-guided path and interpolated the frames digitally.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-138",
+    "category": "movies",
+    "prompt": "Which playful desk lamp from a pioneering 1986 Pixar short film hops across the screen to squash the letter \"I\" in the studio’s logo?",
+    "options": [
+      "Luxo Jr.",
+      "Tinny",
+      "Red",
+      "Knick"
+    ],
+    "correctIndex": 0,
+    "funFact": "Directed by John Lasseter, Luxo Jr. became the first computer-animated film ever nominated for an Academy Award.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-139",
+    "category": "movies",
+    "prompt": "Which actor famously played the terrifying shark hunter Quint in \"Jaws\" and delivered the haunting USS Indianapolis monologue?",
+    "options": [
+      "Robert Shaw",
+      "Richard Dreyfuss",
+      "Roy Scheider",
+      "Gene Hackman"
+    ],
+    "correctIndex": 0,
+    "funFact": "Screenwriter John Milius drafted the famous speech, and Shaw—himself an accomplished playwright—polished it into its final form.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-140",
+    "category": "movies",
+    "prompt": "In \"The Sixth Sense\" (1999), what color subtly appears throughout the movie to signal the presence of the supernatural?",
+    "options": [
+      "Red",
+      "Emerald",
+      "Yellow",
+      "Violet"
+    ],
+    "correctIndex": 0,
+    "funFact": "Director M. Night Shyamalan used red on doorknobs, balloons, sweaters, and tents as a visual clue to the film’s iconic twist.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-141",
+    "category": "movies",
+    "prompt": "Which Hollywood actor co-founded the Sundance Institute in Utah, home to the premier American independent film festival?",
+    "options": [
+      "Robert Redford",
+      "Clint Eastwood",
+      "Martin Scorsese",
+      "Paul Newman"
+    ],
+    "correctIndex": 0,
+    "funFact": "Redford named the ski resort and institute after his own outlaw character, the Sundance Kid.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-142",
+    "category": "movies",
+    "prompt": "In \"Schindler’s List\", what tiny splash of color stands out in an otherwise stark black-and-white depiction of the Kraków ghetto?",
+    "options": [
+      "A blue butterfly",
+      "A yellow rose",
+      "A little girl’s red coat",
+      "A green scarf"
+    ],
+    "correctIndex": 2,
+    "funFact": "Steven Spielberg chose black-and-white cinematography to echo historical documentary footage, using the red coat to symbolize innocence ignored.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-143",
+    "category": "movies",
+    "prompt": "Which 1979 Francis Ford Coppola Vietnam War epic was loosely adapted from Joseph Conrad’s novella \"Heart of Darkness\"?",
+    "options": [
+      "Platoon",
+      "The Deer Hunter",
+      "Full Metal Jacket",
+      "Apocalypse Now"
+    ],
+    "correctIndex": 3,
+    "funFact": "Plagued by typhoons, budget overruns, and Martin Sheen’s heart attack, filming stretched to over 200 days in the Philippines.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-144",
+    "category": "movies",
+    "prompt": "In \"A League of Their Own\", what famous line does Tom Hanks’s manager Jimmy Dugan shout at a weeping baseball player?",
+    "options": [
+      "\"Show me the money!\"",
+      "\"There’s no crying in baseball!\"",
+      "\"Keep your eye on the ball!\"",
+      "\"You can’t handle the truth!\""
+    ],
+    "correctIndex": 1,
+    "funFact": "The movie dramatizes the real-life All-American Girls Professional Baseball League formed during World War II.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-145",
+    "category": "movies",
+    "prompt": "Which actor portrayed both eccentric chocolatier Willy Wonka in 1971 and Dr. Frederick Frankenstein in \"Young Frankenstein\"?",
+    "options": [
+      "Gene Wilder",
+      "Mel Brooks",
+      "Steve Martin",
+      "Peter Sellers"
+    ],
+    "correctIndex": 0,
+    "funFact": "Wilder insisted on entering Wonka’s factory with a limp and then doing a sudden somersault so audiences would never know when he was telling the truth.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-146",
+    "category": "movies",
+    "prompt": "What is the name of the fictional company in Apple TV+’s sci-fi thriller \"Severance\" that surgically divides employees’ work and home memories?",
+    "options": [
+      "Tyrell Corporation",
+      "InGen",
+      "Lumon Industries",
+      "Cyberdyne Systems"
+    ],
+    "correctIndex": 2,
+    "funFact": "The exterior of Lumon’s headquarters is the real Bell Labs Holmdel Complex in New Jersey, designed by modernist architect Eero Saarinen.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-147",
+    "category": "movies",
+    "prompt": "Which 1995 Pixar feature became the very first entirely computer-animated full-length movie in cinema history?",
+    "options": [
+      "A Bug’s Life",
+      "Antz",
+      "Toy Story",
+      "Monsters, Inc."
+    ],
+    "correctIndex": 2,
+    "funFact": "Rendering Toy Story required a farm of 117 Sun workstations running around the clock for roughly 800,000 machine hours.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-148",
+    "category": "movies",
+    "prompt": "In \"Fargo\" (1996), which actress won her first Best Actress Oscar for playing polite, heavily pregnant Minnesota police chief Marge Gunderson?",
+    "options": [
+      "Frances McDormand",
+      "Holly Hunter",
+      "Kathy Bates",
+      "Laura Dern"
+    ],
+    "correctIndex": 0,
+    "funFact": "McDormand is married to co-director Joel Coen and went on to win two more Best Actress Oscars for Three Billboards and Nomadland.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mov-149",
+    "category": "movies",
+    "prompt": "Which 1927 silent aviation drama directed by William A. Wellman won the very first Academy Award for Best Picture (then called Outstanding Picture)?",
+    "options": [
+      "Wings",
+      "The Jazz Singer",
+      "Sunrise",
+      "All Quiet on the Western Front"
+    ],
+    "correctIndex": 0,
+    "funFact": "Wings remained the only silent film to win Best Picture until The Artist joined it 83 years later.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-150",
+    "category": "movies",
+    "prompt": "Who became the first African American performer to win an Academy Award for her supporting role in 1939’s \"Gone with the Wind\"?",
+    "options": [
+      "Butterfly McQueen",
+      "Dorothy Dandridge",
+      "Hattie McDaniel",
+      "Sidney Poitier"
+    ],
+    "correctIndex": 2,
+    "funFact": "Due to segregation laws at the Cocoanut Grove nightclub in Los Angeles, McDaniel had to sit at a separate table at the back of the room.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-151",
+    "category": "movies",
+    "prompt": "In Ingmar Bergman’s 1957 Swedish masterpiece \"The Seventh Seal\", what board game does a medieval knight play against Death?",
+    "options": [
+      "Backgammon",
+      "Checkers",
+      "Go",
+      "Chess"
+    ],
+    "correctIndex": 3,
+    "funFact": "Bergman was inspired by a 15th-century mural of Death playing chess painted inside Täby Church north of Stockholm.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-152",
+    "category": "movies",
+    "prompt": "Which pioneering cinematographer collaborated with Orson Welles on \"Citizen Kane\" to perfect deep-focus photography?",
+    "options": [
+      "Gregg Toland",
+      "Roger Deakins",
+      "Gordon Willis",
+      "Vittorio Storaro"
+    ],
+    "correctIndex": 0,
+    "funFact": "Out of respect for Toland’s enormous creative contribution, Welles shared his own final title card with the cinematographer.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-153",
+    "category": "movies",
+    "prompt": "What camera technique—combining a forward zoom with a backward dolly movement—was pioneered by Irmin Roberts in Alfred Hitchcock’s \"Vertigo\"?",
+    "options": [
+      "Dutch angle",
+      "SnorriCam",
+      "Dolly zoom",
+      "Whip pan"
+    ],
+    "correctIndex": 2,
+    "funFact": "Also called a \"zolly\" or \"Vertigo effect,\" it warps background perspective while keeping the foreground subject the same size.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-154",
+    "category": "movies",
+    "prompt": "Which 1948 Vittorio De Sica drama about a desperate father searching Rome for his stolen transportation is a cornerstone of Italian Neorealism?",
+    "options": [
+      "Nights of Cabiria",
+      "Bicycle Thieves",
+      "La Strada",
+      "Rome, Open City"
+    ],
+    "correctIndex": 1,
+    "funFact": "De Sica cast non-professional actors—including factory worker Lamberto Maggiorani as the lead—to heighten the film’s raw realism.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-155",
+    "category": "movies",
+    "prompt": "Who is the youngest competitive Academy Award winner in history, having won Best Supporting Actress at age 10 for \"Paper Moon\"?",
+    "options": [
+      "Shirley Temple",
+      "Justin Henry",
+      "Anna Paquin",
+      "Tatum O’Neal"
+    ],
+    "correctIndex": 3,
+    "funFact": "Shirley Temple received a special Juvenile Oscar at age six in 1935, making Tatum O’Neal the youngest winner of a regular competitive award.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-156",
+    "category": "movies",
+    "prompt": "Which French New Wave landmark directed by Jean-Luc Godard in 1960 shocked audiences with its abrupt, rule-breaking jump cuts?",
+    "options": [
+      "Cléo from 5 to 7",
+      "Breathless",
+      "The 400 Blows",
+      "Jules and Jim"
+    ],
+    "correctIndex": 1,
+    "funFact": "Godard originally made the jump cuts because his first rough cut ran too long and he decided to trim dull pauses right out of the middle of shots.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-157",
+    "category": "movies",
+    "prompt": "What is the highest prize awarded at the Venice International Film Festival, the oldest film festival in the world?",
+    "options": [
+      "Golden Bear",
+      "Golden Leopard",
+      "Palme d’Or",
+      "Golden Lion"
+    ],
+    "correctIndex": 3,
+    "funFact": "Founded in 1932, the festival takes its lion symbol from the winged Lion of Saint Mark on Venice’s historic flag.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-158",
+    "category": "movies",
+    "prompt": "Which master of stop-motion special effects invented \"Dynamation\" and animated the famous fighting skeletons in 1963’s \"Jason and the Argonauts\"?",
+    "options": [
+      "Phil Tippett",
+      "Ray Harryhausen",
+      "Willis O’Brien",
+      "Stan Winston"
+    ],
+    "correctIndex": 1,
+    "funFact": "The three-minute skeleton sword fight took Harryhausen more than four months of painstaking solo animation to complete.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-159",
+    "category": "movies",
+    "prompt": "In Akira Kurosawa’s 1950 drama \"Rashomon\", how many contradictory eyewitness accounts of the same samurai’s death are told?",
+    "options": [
+      "Four",
+      "Six",
+      "Seven",
+      "Two"
+    ],
+    "correctIndex": 0,
+    "funFact": "The movie gave psychology and law the \"Rashomon effect,\" describing how honest witnesses remember the same event in conflicting ways.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-160",
+    "category": "movies",
+    "prompt": "Which 1927 German Expressionist silent epic directed by Fritz Lang envisioned a towering futuristic city divided between thinkers and underground workers?",
+    "options": [
+      "Nosferatu",
+      "M",
+      "The Cabinet of Dr. Caligari",
+      "Metropolis"
+    ],
+    "correctIndex": 3,
+    "funFact": "Its gleaming female robot Maria directly inspired Ralph McQuarrie’s iconic design for C-3PO in Star Wars.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-161",
+    "category": "movies",
+    "prompt": "Who composed the haunting, melancholy violin-and-cello score for Wong Kar-wai’s 2000 Hong Kong romance \"In the Mood for Love\"?",
+    "options": [
+      "Shigeru Umebayashi",
+      "Tan Dun",
+      "Ryuichi Sakamoto",
+      "Joe Hisaishi"
+    ],
+    "correctIndex": 0,
+    "funFact": "Umebayashi’s waltz \"Yumeji’s Theme\" had originally been written for a 1991 Japanese film before becoming synonymous with Wong Kar-wai’s masterpiece.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-162",
+    "category": "movies",
+    "prompt": "Which Indian director’s 1955 debut \"Pather Panchali\" launched the celebrated Apu Trilogy and brought Indian cinema to global festival acclaim?",
+    "options": [
+      "Raj Kapoor",
+      "Satyajit Ray",
+      "Mira Nair",
+      "Guru Dutt"
+    ],
+    "correctIndex": 1,
+    "funFact": "Ray funded much of the film by pawning his wife’s jewelry and selling his own collection of classical vinyl records.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-163",
+    "category": "movies",
+    "prompt": "In Stanley Kubrick’s 1975 period drama \"Barry Lyndon\", what extraordinary lenses did cinematographer John Alcott borrow from NASA to film scenes lit solely by candlelight?",
+    "options": [
+      "Carl Zeiss Planar f/0.7 lenses",
+      "Cooke Speed Panchro lenses",
+      "Panavision Anamorphic 70mm lenses",
+      "Leica Noctilux f/1.2 lenses"
+    ],
+    "correctIndex": 0,
+    "funFact": "Only ten of those ultra-fast lenses were ever manufactured, originally commissioned by NASA for photographing the dark side of the Moon.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-164",
+    "category": "movies",
+    "prompt": "Which classic 1934 Frank Capra romantic comedy was the very first film to sweep the Oscars’ \"Big Five\" awards?",
+    "options": [
+      "It Happened One Night",
+      "Gone with the Wind",
+      "You Can’t Take It with You",
+      "All About Eve"
+    ],
+    "correctIndex": 0,
+    "funFact": "Clark Gable’s bare chest in a motel scene reportedly caused a nationwide drop in men’s undershirt sales.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-165",
+    "category": "movies",
+    "prompt": "What is the name of the real-life Mexican cinematographer who became the first person to win three consecutive Best Cinematography Oscars (2014–2016)?",
+    "options": [
+      "Emmanuel Lubezki",
+      "Janusz Kamiński",
+      "Rodrigo Prieto",
+      "Guillermo Navarro"
+    ],
+    "correctIndex": 0,
+    "funFact": "Nicknamed \"Chivo,\" Lubezki won back-to-back-to-back for Gravity, Birdman, and The Revenant.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-166",
+    "category": "movies",
+    "prompt": "In Billy Wilder’s 1950 film noir \"Sunset Boulevard\", what silent-screen star utters the line \"All right, Mr. DeMille, I’m ready for my close-up\"?",
+    "options": [
+      "Margo Channing",
+      "Norma Desmond",
+      "Phyllis Dietrichson",
+      "Gilda Mundson"
+    ],
+    "correctIndex": 1,
+    "funFact": "Gloria Swanson, who played fading star Norma Desmond, had genuinely been one of real-life director Cecil B. DeMille’s biggest silent-era stars.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-167",
+    "category": "movies",
+    "prompt": "Which 1964 Stanley Kubrick nuclear satire carries the absurd subtitle \"Or: How I Learned to Stop Worrying and Love the Bomb\"?",
+    "options": [
+      "A Clockwork Orange",
+      "Dr. Strangelove",
+      "Paths of Glory",
+      "Fail Safe"
+    ],
+    "correctIndex": 1,
+    "funFact": "Peter Sellers played three distinct roles in the film—Group Captain Mandrake, President Muffley, and Dr. Strangelove—and was nearly cast in a fourth.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-168",
+    "category": "movies",
+    "prompt": "Which celebrated 2002 Brazilian crime drama directed by Fernando Meirelles and Kátia Lund chronicles decades of gang life in a Rio de Janeiro favela?",
+    "options": [
+      "Pixote",
+      "Central Station",
+      "City of God",
+      "Elite Squad"
+    ],
+    "correctIndex": 2,
+    "funFact": "Almost the entire young cast was recruited directly from Rio’s real favelas and trained in an intensive acting workshop before shooting began.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-169",
+    "category": "movies",
+    "prompt": "What technical film term did Alfred Hitchcock popularize for a plot device that motivates characters—like secret microfilms or a glowing briefcase—but whose exact nature barely matters to the audience?",
+    "options": [
+      "Chekhov’s gun",
+      "MacGuffin",
+      "Deus ex machina",
+      "Red herring"
+    ],
+    "correctIndex": 1,
+    "funFact": "Screenwriter Angus MacPhail originally coined the term from an old Scottish joke about an imaginary lion-catching contraption on a train.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-170",
+    "category": "movies",
+    "prompt": "Which individual holds the all-time record for the most Academy Award wins in history, with 26 Oscars (22 competitive and 4 honorary)?",
+    "options": [
+      "Cedric Gibbons",
+      "Walt Disney",
+      "John Ford",
+      "Edith Head"
+    ],
+    "correctIndex": 1,
+    "funFact": "Disney also won four competitive Oscars in a single night in 1954, setting a record that stood alone for 66 years.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-171",
+    "category": "movies",
+    "prompt": "In Federico Fellini’s semi-autobiographical 1963 masterpiece \"8½\", what does the unusual numerical title refer to?",
+    "options": [
+      "The age of the protagonist in flashbacks",
+      "The hour the movie shoot begins",
+      "The number of films Fellini had directed up to that point",
+      "The hero’s room number at the spa"
+    ],
+    "correctIndex": 2,
+    "funFact": "Fellini counted six full features, two short anthology segments as half-films each, and one co-directed debut to arrive at 7½, making this his 8½th work.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-172",
+    "category": "movies",
+    "prompt": "Which legendary Hollywood costume designer won a record eight Academy Awards, designing iconic wardrobes for \"Roman Holiday\" and \"Rear Window\"?",
+    "options": [
+      "Sandy Powell",
+      "Colleen Atwood",
+      "Adrian",
+      "Edith Head"
+    ],
+    "correctIndex": 3,
+    "funFact": "Edith Head’s trademark round glasses and blunt bangs directly inspired the animated fashion designer Edna Mode in Pixar’s The Incredibles.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-173",
+    "category": "movies",
+    "prompt": "Which 1974 Roman Polanski neo-noir starring Jack Nicholson revolves around a conspiracy to control the Los Angeles water supply?",
+    "options": [
+      "Chinatown",
+      "L.A. Confidential",
+      "The Long Goodbye",
+      "The Conversation"
+    ],
+    "correctIndex": 0,
+    "funFact": "Robert Towne’s screenplay for Chinatown is widely taught in film schools as one of the most tightly structured scripts ever written.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-174",
+    "category": "movies",
+    "prompt": "Who became the oldest person ever to win a competitive acting Oscar when he won Best Actor at age 83 for \"The Father\"?",
+    "options": [
+      "Christopher Plummer",
+      "Jessica Tandy",
+      "Henry Fonda",
+      "Anthony Hopkins"
+    ],
+    "correctIndex": 3,
+    "funFact": "Hopkins was asleep at home in Wales during the 2021 ceremony and recorded a heartfelt video message the next morning.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-175",
+    "category": "movies",
+    "prompt": "Which 1988 Japanese cyberpunk anime film directed by Katsuhiro Otomo is set in a devastated, neon-drenched \"Neo-Tokyo\" in the year 2019?",
+    "options": [
+      "Ghost in the Shell",
+      "Perfect Blue",
+      "Akira",
+      "Paprika"
+    ],
+    "correctIndex": 2,
+    "funFact": "Akira’s iconic motorcycle slide shot has been homaged in dozens of Western movies and cartoons, from Jordan Peele’s Nope to Batman: The Animated Series.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-176",
+    "category": "movies",
+    "prompt": "What was the title of the 1949 British film noir directed by Carol Reed, famed for its zither score and Vienna sewer chase?",
+    "options": [
+      "Brief Encounter",
+      "Peeping Tom",
+      "The Third Man",
+      "The 39 Steps"
+    ],
+    "correctIndex": 2,
+    "funFact": "Orson Welles improvised the film’s famous speech comparing peaceful Switzerland’s cuckoo clock with Renaissance Italy’s bloody brilliance.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-177",
+    "category": "movies",
+    "prompt": "Which director won a record four Academy Awards for Best Director, including trophies for \"The Grapes of Wrath\" and \"The Quiet Man\"?",
+    "options": [
+      "William Wyler",
+      "Frank Capra",
+      "Steven Spielberg",
+      "John Ford"
+    ],
+    "correctIndex": 3,
+    "funFact": "Remarkably, none of John Ford’s four Best Director wins came for a Western, the genre most closely associated with his name.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-178",
+    "category": "movies",
+    "prompt": "In Park Chan-wook’s 2003 South Korean thriller \"Oldboy\", for how many years is Oh Dae-su mysteriously imprisoned in a private hotel-like cell?",
+    "options": [
+      "15 years",
+      "20 years",
+      "7 years",
+      "10 years"
+    ],
+    "correctIndex": 0,
+    "funFact": "The movie’s brutal single-take corridor hammer fight took three days and 17 takes to film with no digital cuts.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-179",
+    "category": "movies",
+    "prompt": "Which landmark 1925 Soviet silent film by Sergei Eisenstein pioneered rapid montage editing during its harrowing Odessa Steps sequence?",
+    "options": [
+      "Strike",
+      "Man with a Movie Camera",
+      "October",
+      "Battleship Potemkin"
+    ],
+    "correctIndex": 3,
+    "funFact": "Brian De Palma directly homaged the Odessa Steps baby-carriage sequence in the train-station shootout of 1987’s The Untouchables.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-180",
+    "category": "movies",
+    "prompt": "Which legendary Studio Ghibli composer scored nearly all of Hayao Miyazaki’s features, including \"Spirited Away\" and \"Princess Mononoke\"?",
+    "options": [
+      "Ryuichi Sakamoto",
+      "Toru Takemitsu",
+      "Yoko Kanno",
+      "Joe Hisaishi"
+    ],
+    "correctIndex": 3,
+    "funFact": "Born Mamoru Fujisawa, he adopted the stage name Joe Hisaishi as a playful Japanese phonetic nod to American producer Quincy Jones.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-181",
+    "category": "movies",
+    "prompt": "Which 1975 Miloš Forman drama adapted from Ken Kesey’s novel was the second film ever to sweep the Oscars’ \"Big Five\" awards?",
+    "options": [
+      "Chinatown",
+      "One Flew Over the Cuckoo’s Nest",
+      "Network",
+      "The Godfather Part II"
+    ],
+    "correctIndex": 1,
+    "funFact": "Real Oregon State Hospital superintendent Dr. Dean Brooks not only allowed filming on site, he also played Dr. John Spivey in the movie.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-182",
+    "category": "movies",
+    "prompt": "Which celebrated British cinematographer finally won his first Oscar on his 14th nomination for \"Blade Runner 2049\" before winning again for \"1917\"?",
+    "options": [
+      "Wally Pfister",
+      "Hoyte van Hoytema",
+      "Roger Deakins",
+      "Robert Richardson"
+    ],
+    "correctIndex": 2,
+    "funFact": "Deakins collaborated with Joel and Ethan Coen on twelve films, including Fargo, O Brother, Where Art Thou?, and No Country for Old Men.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-183",
+    "category": "movies",
+    "prompt": "In \"Lawrence of Arabia\" (1962), which legendary match cut transitions straight from a blown-out match flame to what sweeping desert sight?",
+    "options": [
+      "A shimmering mirage",
+      "A rising desert sun",
+      "A galloping camel caravan",
+      "A burning campfire"
+    ],
+    "correctIndex": 1,
+    "funFact": "Film editor Anne V. Coates initially felt nervous about the bold cut, which went on to become one of the most celebrated edits in cinema history.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-184",
+    "category": "movies",
+    "prompt": "Which 1998 German kinetic thriller directed by Tom Tykwer replays the same frantic 20-minute sprint through Berlin three times with altered outcomes?",
+    "options": [
+      "Run Lola Run",
+      "Das Boot",
+      "The Lives of Others",
+      "Good Bye, Lenin!"
+    ],
+    "correctIndex": 0,
+    "funFact": "To keep each timeline visually distinct, Tykwer shot the main sprint on 35mm film, flashbacks on grainy video, and transitions in animation.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-185",
+    "category": "movies",
+    "prompt": "What is the highest prize awarded at the Berlin International Film Festival (Berlinale)?",
+    "options": [
+      "Golden Shell",
+      "Palme d’Or",
+      "Golden Lion",
+      "Golden Bear"
+    ],
+    "correctIndex": 3,
+    "funFact": "Designed by sculptor Renée Sintenis, the trophy honors the heraldic bear featured on Berlin’s coat of arms.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-186",
+    "category": "movies",
+    "prompt": "Which acclaimed 1988 Studio Ghibli war drama directed by Isao Takahata follows two orphaned siblings struggling to survive the firebombing of Kobe?",
+    "options": [
+      "The Wind Rises",
+      "Barefoot Gen",
+      "Nausicaä of the Valley of the Wind",
+      "Grave of the Fireflies"
+    ],
+    "correctIndex": 3,
+    "funFact": "In an unusual double feature, Grave of the Fireflies originally opened in Japanese theaters on the exact same bill as My Neighbor Totoro.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-187",
+    "category": "movies",
+    "prompt": "Which 1959 French New Wave classic by François Truffaut follows rebellious Parisian schoolboy Antoine Doinel and ends with an iconic freeze-frame on a beach?",
+    "options": [
+      "Stolen Kisses",
+      "Day for Night",
+      "The 400 Blows",
+      "Shoot the Piano Player"
+    ],
+    "correctIndex": 2,
+    "funFact": "The French idiom \"faire les quatre cents coups\" literally means \"to raise hell\" or \"to sow one’s wild oats,\" rather than referring to physical blows.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-188",
+    "category": "movies",
+    "prompt": "In Charles Laughton’s haunting 1955 thriller \"The Night of the Hunter\", which actor plays a sinister preacher with \"LOVE\" and \"HATE\" tattooed across his knuckles?",
+    "options": [
+      "Robert Mitchum",
+      "Humphrey Bogart",
+      "Burt Lancaster",
+      "Kirk Douglas"
+    ],
+    "correctIndex": 0,
+    "funFact": "Poorly received upon release, The Night of the Hunter was Laughton’s only directorial effort yet is now hailed as a landmark of American cinema.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-189",
+    "category": "movies",
+    "prompt": "Which creature-effects visionary designed the life-sized animatronic Tyrannosaurus rex for \"Jurassic Park\" and the alien queen for \"Aliens\"?",
+    "options": [
+      "Rob Bottin",
+      "Rick Baker",
+      "Stan Winston",
+      "Tom Savini"
+    ],
+    "correctIndex": 2,
+    "funFact": "Winston’s full-scale T. rex weighed roughly 9,000 pounds and occasionally shivered uncontrollably when rain soaked its foam-latex skin.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-190",
+    "category": "movies",
+    "prompt": "Which 1953 Japanese domestic drama by Yasujirō Ozu—often cited in Sight & Sound’s critics’ polls—chronicles an elderly couple visiting their busy grown children in the capital?",
+    "options": [
+      "Late Spring",
+      "Ikiru",
+      "Tokyo Story",
+      "Ugetsu"
+    ],
+    "correctIndex": 2,
+    "funFact": "Ozu famously placed his camera low to the floor at the eye level of someone seated on a traditional tatami mat.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-191",
+    "category": "movies",
+    "prompt": "Who became the first composer to win an Academy Award for an original score written primarily on synthesizers, for 1981’s \"Chariots of Fire\"?",
+    "options": [
+      "Tangerine Dream",
+      "Giorgio Moroder",
+      "Wendy Carlos",
+      "Vangelis"
+    ],
+    "correctIndex": 3,
+    "funFact": "Vangelis performed virtually every instrument on the iconic theme himself inside his London studio, Nemo Studios.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-192",
+    "category": "movies",
+    "prompt": "Which Swiss surrealist artist designed the biomechanical xenomorph creature and derelict alien spacecraft for Ridley Scott’s \"Alien\"?",
+    "options": [
+      "Moebius",
+      "Syd Mead",
+      "Chris Foss",
+      "H. R. Giger"
+    ],
+    "correctIndex": 3,
+    "funFact": "Giger’s 1976 painting Necronom IV directly convinced Ridley Scott to hire him, earning Giger a shared Oscar for Best Visual Effects.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-193",
+    "category": "movies",
+    "prompt": "Which 1999 Spanish melodrama directed by Pedro Almodóvar won the Best Foreign Language Film Oscar and was dedicated to Bette Davis, Gena Rowlands, and Romy Schneider?",
+    "options": [
+      "Volver",
+      "Talk to Her",
+      "Women on the Verge of a Nervous Breakdown",
+      "All About My Mother"
+    ],
+    "correctIndex": 3,
+    "funFact": "Almodóvar later won Best Original Screenplay for 2002’s Talk to Her, becoming one of the rare non-English winners in that writing category.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-194",
+    "category": "movies",
+    "prompt": "In Fritz Lang’s landmark 1931 German thriller \"M\", what classical melody does Peter Lorre’s serial killer nervously whistle as a musical clue?",
+    "options": [
+      "In the Hall of the Mountain King",
+      "The Blue Danube",
+      "Für Elise",
+      "Ride of the Valkyries"
+    ],
+    "correctIndex": 0,
+    "funFact": "M was one of the earliest sound films to use a musical leitmotif—borrowed from Edvard Grieg’s Peer Gynt—to identify a character off-screen.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-195",
+    "category": "movies",
+    "prompt": "Which 2016 Barry Jenkins coming-of-age drama made Oscars history as the first film with an all-Black cast—and the first LGBTQ+-themed film—to win Best Picture?",
+    "options": [
+      "If Beale Street Could Talk",
+      "12 Years a Slave",
+      "Green Book",
+      "Moonlight"
+    ],
+    "correctIndex": 3,
+    "funFact": "Its win followed the famous envelope mix-up in which presenters Warren Beatty and Faye Dunaway accidentally read La La Land first.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-196",
+    "category": "movies",
+    "prompt": "In \"Apocalypse Now\", what famous Wagnerian opera piece blasts from helicopters during Lieutenant Colonel Kilgore’s beach assault?",
+    "options": [
+      "Bridal Chorus",
+      "Ride of the Valkyries",
+      "O Fortuna",
+      "Tannhäuser Overture"
+    ],
+    "correctIndex": 1,
+    "funFact": "Robert Duvall’s Kilgore became immortalized for declaring he loved \"the smell of napalm in the morning\" amid the chaos.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-197",
+    "category": "movies",
+    "prompt": "Which 1988 Italian coming-of-age classic directed by Giuseppe Tornatore centers on a young boy’s lifelong friendship with a small-town Sicilian projectionist?",
+    "options": [
+      "Malèna",
+      "Il Postino",
+      "Cinema Paradiso",
+      "Amarcord"
+    ],
+    "correctIndex": 2,
+    "funFact": "The movie’s emotional final montage splices together all the movie kisses that the local parish priest had ordered cut out years earlier.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-198",
+    "category": "movies",
+    "prompt": "Which pioneering silent-film comedian performed the death-defying falling-house-facade stunt without a trick double in 1928’s \"Steamboat Bill, Jr.\"?",
+    "options": [
+      "Stan Laurel",
+      "Harold Lloyd",
+      "Buster Keaton",
+      "Charlie Chaplin"
+    ],
+    "correctIndex": 2,
+    "funFact": "The two-ton real timber facade fell around Keaton with only a couple of inches of clearance around the open attic window frame.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-199",
+    "category": "movies",
+    "prompt": "What is the name of the famous British film-preservation and critics’ magazine that conducts an influential decennial poll of the greatest films of all time?",
+    "options": [
+      "Film Comment",
+      "Empire",
+      "Sight and Sound",
+      "Cahiers du Cinéma"
+    ],
+    "correctIndex": 2,
+    "funFact": "In its 2022 poll, Chantal Akerman’s 1975 Belgian drama Jeanne Dielman topped the critics’ list, unseating Hitchcock’s Vertigo.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-200",
+    "category": "movies",
+    "prompt": "Which acclaimed 2006 German thriller directed by Florian Henckel von Donnersmarck portrays a Stasi officer secretly eavesdropping on an East Berlin playwright?",
+    "options": [
+      "The White Ribbon",
+      "Barbara",
+      "Downfall",
+      "The Lives of Others"
+    ],
+    "correctIndex": 3,
+    "funFact": "Authentic vintage Stasi listening devices were borrowed from museums and private collectors to furnish the surveillance attic.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-201",
+    "category": "movies",
+    "prompt": "In \"Some Like It Hot\" (1959), what famous closing line does millionaire Osgood Fielding III deliver after learning his fiancée is actually a man?",
+    "options": [
+      "\"Love conquers all.\"",
+      "\"Frankly, I don’t mind.\"",
+      "\"That’s show business!\"",
+      "\"Well, nobody’s perfect.\""
+    ],
+    "correctIndex": 3,
+    "funFact": "Screenwriters Billy Wilder and I. A. L. Diamond wrote the line as a temporary placeholder until they realized nothing could ever top it.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-202",
+    "category": "movies",
+    "prompt": "Which 2011 Iranian drama directed by Asghar Farhadi became the first Iranian film to win the Academy Award for Best Foreign Language Film?",
+    "options": [
+      "The Salesman",
+      "Taste of Cherry",
+      "A Separation",
+      "Children of Heaven"
+    ],
+    "correctIndex": 2,
+    "funFact": "Farhadi went on to win a second Best Foreign Language Film Oscar five years later for The Salesman.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-203",
+    "category": "movies",
+    "prompt": "Which 1966 Czech New Wave surrealist comedy by Věra Chytilová was banned by communist authorities partly for its chaotic food-fight finale?",
+    "options": [
+      "Daisies",
+      "Closely Watched Trains",
+      "Loves of a Blonde",
+      "The Firemen’s Ball"
+    ],
+    "correctIndex": 0,
+    "funFact": "Authorities famously scolded Chytilová for \"wasting food,\" even though the banquet props were reportedly already spoiled leftovers.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-204",
+    "category": "movies",
+    "prompt": "Who directed the 1979 sci-fi philosophical classic \"Stalker\" and the 1972 space drama \"Solaris\"?",
+    "options": [
+      "Sergei Eisenstein",
+      "Elem Klimov",
+      "Andrei Tarkovsky",
+      "Krzysztof Kieślowski"
+    ],
+    "correctIndex": 2,
+    "funFact": "Because a lab mishap destroyed nearly all of Stalker’s original outdoor footage, Tarkovsky had to reshoot the film from scratch on a tiny remaining budget.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-205",
+    "category": "movies",
+    "prompt": "Which 1950 Joseph L. Mankiewicz backstage drama starring Bette Davis holds a share of the record for most Oscar nominations (14) and spawned the line \"Fasten your seatbelts\"?",
+    "options": [
+      "Sunset Boulevard",
+      "All About Eve",
+      "A Streetcar Named Desire",
+      "Rebecca"
+    ],
+    "correctIndex": 1,
+    "funFact": "All About Eve remains the only film in Oscar history to receive four female acting nominations—two for Best Actress and two for Best Supporting Actress.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-206",
+    "category": "movies",
+    "prompt": "In \"The Good, the Bad and the Ugly\", what is the full name of the fictional Civil War cemetery where the climactic three-way standoff unfolds?",
+    "options": [
+      "Sad Hill Cemetery",
+      "Red Rock Cemetery",
+      "Ghost Creek Cemetery",
+      "Boot Hill Cemetery"
+    ],
+    "correctIndex": 0,
+    "funFact": "Spanish military conscripts built over 5,000 fake graves in Burgos, Spain for the set, which fans restored as a real landmark in 2015.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-207",
+    "category": "movies",
+    "prompt": "Which pioneering 1950s sitcom starring Lucille Ball and Desi Arnaz popularized the three-camera studio filming system on 35mm film, making TV reruns possible?",
+    "options": [
+      "I Love Lucy",
+      "The Honeymooners",
+      "The Dick Van Dyke Show",
+      "Leave It to Beaver"
+    ],
+    "correctIndex": 0,
+    "funFact": "Desilu Productions insisted on filming in Los Angeles on high-quality film instead of live East Coast kinescopes, inventing modern television syndication.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mov-208",
+    "category": "movies",
+    "prompt": "Which 2019 Céline Sciamma French period drama about a painter commissioned to secretly sketch a reluctant bride won Best Screenplay at Cannes?",
+    "options": [
+      "Amour",
+      "Anatomy of a Fall",
+      "Blue Is the Warmest Colour",
+      "Portrait of a Lady on Fire"
+    ],
+    "correctIndex": 3,
+    "funFact": "Sciamma deliberately omitted a traditional musical score, leaving only two brief musical moments in the entire movie for maximum emotional impact.",
+    "difficulty": "hard"
+  }
+]

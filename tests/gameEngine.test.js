@@ -7,21 +7,26 @@ function wait(ms) {
 }
 
 describe('question bank', () => {
-  it('contains 120+ unique general knowledge questions across 10 categories', () => {
-    expect(CATEGORIES.length).toBe(10);
-    expect(QUESTIONS.length).toBeGreaterThanOrEqual(120);
+  it('contains 2,400+ unique curated prewritten questions across 12 categories', () => {
+    expect(CATEGORIES.length).toBe(12);
+    expect(QUESTIONS.length).toBeGreaterThanOrEqual(2400);
     const ids = new Set();
+    const prompts = new Set();
     for (const q of QUESTIONS) {
       expect(ids.has(q.id)).toBe(false);
       ids.add(q.id);
+      const norm = q.prompt.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+      expect(prompts.has(norm)).toBe(false);
+      prompts.add(norm);
       expect(q.options.length).toBe(4);
       expect(q.correctIndex).toBeGreaterThanOrEqual(0);
       expect(q.correctIndex).toBeLessThanOrEqual(3);
       expect(q.prompt.length).toBeGreaterThan(10);
+      expect(['easy', 'medium', 'hard']).toContain(q.difficulty);
     }
     for (const c of CATEGORIES) {
       const count = QUESTIONS.filter((q) => q.category === c.id).length;
-      expect(count).toBeGreaterThanOrEqual(12);
+      expect(count).toBeGreaterThanOrEqual(200);
     }
   });
 });
@@ -289,10 +294,10 @@ describe('GameManager (Classic + Buzz x Knowledge is Power Game Show)', () => {
     const pyIntro = manager.getTvState(roomCode);
     expect(pyIntro.phase).toBe('PYRAMID_INTRO');
     expect(pyIntro.act).toBe(5);
-    // Starting steps seeded between 1 and 5
+    // Starting steps seeded between 1 and summit - 2 (including earned Knowledge Crown Shard bonus steps!)
     for (const p of pyIntro.players) {
       expect(p.pyramidStep).toBeGreaterThanOrEqual(1);
-      expect(p.pyramidStep).toBeLessThanOrEqual(5);
+      expect(p.pyramidStep).toBeLessThanOrEqual(PYRAMID_SUMMIT - 2);
     }
 
     manager.nextPhase(roomCode); // -> PYRAMID_QUESTION 1
@@ -322,5 +327,112 @@ describe('GameManager (Classic + Buzz x Knowledge is Power Game Show)', () => {
     expect(podium.phase).toBe('PODIUM');
     expect(podium.players[0].pyramidStep).toBe(PYRAMID_SUMMIT);
     expect(podium.superlatives.length).toBeGreaterThanOrEqual(1);
+  });
+
+  it('honors selectable categories, runs The Lineup 1x-4x draft, and plays Crown Quest ring board', async () => {
+    manager = new GameManager(() => {}, {
+      introMs: 5000,
+      lineupDraftMs: 5000,
+      crownStrideMs: 5000,
+      crownMoveMs: 5000,
+      revealMs: 5000,
+      standingsMs: 5000,
+      earlyAdvanceMs: 25,
+    });
+
+    // 1. Test Selectable Categories + Quick Show (starts with The Lineup!)
+    const { roomCode } = manager.createRoom('tv-lineup');
+    const p1 = manager.joinRoom({ roomCode, name: 'Nova', avatarId: 'nova', socketId: 'l1' });
+    const p2 = manager.joinRoom({ roomCode, name: 'Rusty', avatarId: 'fox', socketId: 'l2' });
+
+    const allowed = ['space', 'videogames', 'science', 'movies'];
+    expect(
+      manager.updateSettings(roomCode, {
+        mode: 'gameshow',
+        showLength: 'quick',
+        enabledCategories: allowed,
+        difficulty: 'mix',
+      }).ok,
+    ).toBe(true);
+
+    expect(manager.startGame(roomCode).ok).toBe(true);
+    manager.nextPhase(roomCode); // -> LINEUP_DRAFT
+    const draftTv = manager.getTvState(roomCode);
+    expect(draftTv.phase).toBe('LINEUP_DRAFT');
+    expect(draftTv.lineup.categories.length).toBe(4);
+    for (const c of draftTv.lineup.categories) {
+      expect(allowed).toContain(c.id);
+    }
+
+    const cats = draftTv.lineup.categories.map((c) => c.id);
+    expect(
+      manager.submitLineup(roomCode, p1.playerId, {
+        [cats[0]]: 4,
+        [cats[1]]: 3,
+        [cats[2]]: 2,
+        [cats[3]]: 1,
+      }).ok,
+    ).toBe(true);
+    expect(
+      manager.submitLineup(roomCode, p2.playerId, {
+        [cats[0]]: 1,
+        [cats[1]]: 2,
+        [cats[2]]: 3,
+        [cats[3]]: 4,
+      }).ok,
+    ).toBe(true);
+
+    await wait(60);
+    const room = manager.rooms.get(roomCode);
+    expect(manager.getTvState(roomCode).phase).toBe('QUESTION_ACTIVE');
+    expect(manager.getTvState(roomCode).isLineup).toBe(true);
+    const correct = room.currentQuestion.correctIndex;
+    manager.submitAnswer(roomCode, p1.playerId, correct);
+    manager.submitAnswer(roomCode, p2.playerId, correct);
+    await wait(60);
+
+    const rev = manager.getTvState(roomCode);
+    expect(rev.phase).toBe('ANSWER_REVEAL');
+    expect(rev.reveal.results[p1.playerId].multiplier).toBe(4);
+    expect(rev.reveal.results[p1.playerId].pointsEarned).toBeGreaterThan(
+      rev.reveal.results[p2.playerId].pointsEarned,
+    );
+    expect(rev.storyEvent?.type).toBe('lineup4xHit');
+
+    // 2. Test Crown Quest Mode (Simultaneous 18-Space Ring Board!)
+    const { roomCode: crownCode } = manager.createRoom('tv-crown');
+    const c1 = manager.joinRoom({ roomCode: crownCode, name: 'Hoot', avatarId: 'owl', socketId: 'c1' });
+    const c2 = manager.joinRoom({ roomCode: crownCode, name: 'Pip', avatarId: 'panda', socketId: 'c2' });
+    expect(
+      manager.updateSettings(crownCode, {
+        mode: 'crown',
+        crownTargetShards: 4,
+        enabledCategories: ['space', 'geography', 'history', 'science', 'movies', 'videogames'],
+      }).ok,
+    ).toBe(true);
+    expect(manager.startGame(crownCode).ok).toBe(true);
+    manager.nextPhase(crownCode); // -> CROWN_STRIDE
+    const strideTv = manager.getTvState(crownCode);
+    expect(strideTv.phase).toBe('CROWN_STRIDE');
+    expect(strideTv.crown.boardSpaces.length).toBe(18);
+
+    // c1 picks Vault Leap +3 CW (forges a Shard if right!), c2 picks Steady +1 CCW
+    expect(manager.submitCrownStride(crownCode, c1.playerId, { direction: 'cw', strideRisk: 3 }).ok).toBe(true);
+    expect(manager.submitCrownStride(crownCode, c2.playerId, { direction: 'ccw', strideRisk: 1 }).ok).toBe(true);
+    await wait(60);
+
+    const crownRoom = manager.rooms.get(crownCode);
+    expect(manager.getTvState(crownCode).phase).toBe('CROWN_QUESTION');
+    const qCorrect = crownRoom.currentQuestion.correctIndex;
+    manager.submitAnswer(crownCode, c1.playerId, qCorrect);
+    manager.submitAnswer(crownCode, c2.playerId, (qCorrect + 1) % 4);
+    await wait(60);
+
+    const moveTv = manager.getTvState(crownCode);
+    expect(moveTv.phase).toBe('CROWN_MOVE');
+    expect(moveTv.crown.moveReveal.results[c1.playerId].stepsMoved).toBe(3);
+    expect(moveTv.crown.moveReveal.results[c1.playerId].shardForged).toBeTruthy();
+    expect(moveTv.crown.moveReveal.results[c2.playerId].stepsMoved).toBe(0);
+    expect(moveTv.players.find((p) => p.id === c1.playerId)?.crownShards.length).toBe(1);
   });
 });

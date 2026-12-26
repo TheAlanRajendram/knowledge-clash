@@ -1,23 +1,13 @@
+import { BroadcastMusicEngine, type BombIntensity, type MusicBedMode } from './musicEngine';
 import { voiceDirector } from './voiceDirector';
 
-export type MusicBedMode =
-  | 'off'
-  | 'lobby'
-  | 'tension'
-  | 'stealer'
-  | 'bomb'
-  | 'wager'
-  | 'pyramid'
-  | 'podium';
+export type { MusicBedMode };
 
 class SoundEngine {
   private ctx: AudioContext | null = null;
   private masterGain: GainNode | null = null;
-  private musicGain: GainNode | null = null;
   private muted = false;
-  private musicMode: MusicBedMode = 'off';
-  private musicTimer: number | null = null;
-  private musicStep = 0;
+  private music = new BroadcastMusicEngine();
 
   constructor() {
     voiceDirector.subscribeDuck((ducked) => {
@@ -35,16 +25,14 @@ class SoundEngine {
         this.masterGain = this.ctx.createGain();
         this.masterGain.gain.value = this.muted ? 0 : 1.0;
         this.masterGain.connect(this.ctx.destination);
-
-        this.musicGain = this.ctx.createGain();
-        this.musicGain.gain.value = 0.22;
-        this.musicGain.connect(this.masterGain);
+        this.music.attach(this.ctx, this.masterGain);
       }
     }
     if (this.ctx && this.ctx.state === 'suspended') {
       this.ctx.resume().catch(() => {});
     }
-    if (this.ctx) {
+    if (this.ctx && this.masterGain) {
+      this.music.attach(this.ctx, this.masterGain);
       voiceDirector.unlock(this.ctx);
     }
   }
@@ -52,6 +40,7 @@ class SoundEngine {
   setMuted(muted: boolean) {
     this.muted = muted;
     voiceDirector.setMuted(muted);
+    this.music.setMuted(muted);
     if (this.masterGain && this.ctx) {
       this.masterGain.gain.setTargetAtTime(muted ? 0 : 1.0, this.ctx.currentTime, 0.04);
     }
@@ -61,120 +50,28 @@ class SoundEngine {
     return this.muted;
   }
 
+  setMusicEnabled(enabled: boolean) {
+    this.music.setEnabled(enabled);
+  }
+
+  isMusicEnabled(): boolean {
+    return this.music.isEnabled();
+  }
+
   setMusicDuck(ducked: boolean) {
-    if (this.musicGain && this.ctx) {
-      const target = ducked ? 0.075 : 0.22;
-      this.musicGain.gain.setTargetAtTime(target, this.ctx.currentTime, 0.12);
-    }
+    this.music.setDucked(ducked);
   }
 
   setMusicMode(mode: MusicBedMode) {
-    if (this.musicMode === mode) return;
-    this.musicMode = mode;
-    this.musicStep = 0;
-
-    if (this.musicTimer) {
-      window.clearInterval(this.musicTimer);
-      this.musicTimer = null;
-    }
-    if (mode === 'off') return;
-
-    const tempoMs =
-      mode === 'bomb'
-        ? 190
-        : mode === 'stealer' || mode === 'pyramid'
-          ? 240
-          : mode === 'tension'
-            ? 290
-            : mode === 'podium'
-              ? 260
-              : 310;
-
-    this.musicTimer = window.setInterval(() => {
-      this.playMusicBeat();
-    }, tempoMs);
+    this.music.setMode(mode);
   }
 
-  private playMusicBeat() {
-    if (this.muted || !this.ctx || !this.musicGain || this.ctx.state !== 'running') return;
-    const step = this.musicStep % 16;
-    this.musicStep += 1;
-
-    if (this.musicMode === 'lobby') {
-      // Funky upbeat game show studio groove
-      const bassLine = [130.81, 0, 146.83, 0, 164.81, 0, 196.0, 164.81, 130.81, 0, 174.61, 0, 196.0, 0, 220.0, 196.0];
-      const f = bassLine[step];
-      if (f > 0) this.musicNote(f, 0.2, 'triangle', 0.22);
-      if (step % 4 === 0) this.musicNote(523.25, 0.12, 'sine', 0.08);
-      if (step % 4 === 2) this.musicHiHat(0.04, 0.05);
-    } else if (this.musicMode === 'tension' || this.musicMode === 'wager') {
-      // Classic TV quiz show tension heartbeat + subtle synth arpeggio
-      const pulse = this.musicMode === 'wager' ? [98, 0, 98, 0, 110, 0, 110, 0] : [110, 0, 0, 110, 123.47, 0, 0, 110];
-      const f = pulse[step % 8];
-      if (f > 0) this.musicNote(f, 0.18, 'sine', 0.26);
-      const arp = [440, 523.25, 659.25, 587.33];
-      if (step % 2 === 0) this.musicNote(arp[(step / 2) % 4], 0.1, 'triangle', 0.06);
-      this.musicHiHat(0.025, step % 2 === 0 ? 0.045 : 0.02);
-    } else if (this.musicMode === 'stealer') {
-      // Punchy high-energy Buzz! buzzer synth bass
-      const notes = [146.83, 146.83, 0, 174.61, 196.0, 0, 220.0, 196.0];
-      const f = notes[step % 8];
-      if (f > 0) this.musicNote(f, 0.14, 'sawtooth', 0.11);
-      if (step % 2 === 0) this.musicHiHat(0.03, 0.06);
-    } else if (this.musicMode === 'bomb') {
-      // Urgent ticking percussion pulse
-      const f = step % 4 === 0 ? 130.81 : step % 2 === 0 ? 196.0 : 0;
-      if (f > 0) this.musicNote(f, 0.09, 'square', 0.09);
-      this.musicHiHat(0.02, 0.065);
-    } else if (this.musicMode === 'pyramid') {
-      // Heroic ascending synth pulse
-      const arp = [261.63, 329.63, 392.0, 523.25, 392.0, 440.0, 523.25, 659.25];
-      this.musicNote(arp[step % 8], 0.15, 'triangle', 0.12);
-      if (step % 4 === 0) this.musicNote(130.81, 0.25, 'sine', 0.22);
-    } else if (this.musicMode === 'podium') {
-      // Celebratory major broadcast victory groove
-      const chords = [523.25, 659.25, 783.99, 1046.5, 880.0, 783.99, 659.25, 783.99];
-      this.musicNote(chords[step % 8], 0.22, 'triangle', 0.12);
-      if (step % 4 === 0) this.musicNote(130.81, 0.24, 'sine', 0.2);
-    }
+  setMusicUrgent(urgent: boolean) {
+    this.music.setUrgent(urgent);
   }
 
-  private musicNote(freq: number, duration: number, type: OscillatorType, volume: number) {
-    if (!this.ctx || !this.musicGain) return;
-    const now = this.ctx.currentTime;
-    const osc = this.ctx.createOscillator();
-    const g = this.ctx.createGain();
-    osc.type = type;
-    osc.frequency.setValueAtTime(freq, now);
-    g.gain.setValueAtTime(0.0001, now);
-    g.gain.exponentialRampToValueAtTime(volume, now + 0.015);
-    g.gain.exponentialRampToValueAtTime(0.0001, now + duration);
-    osc.connect(g);
-    g.connect(this.musicGain);
-    osc.start(now);
-    osc.stop(now + duration + 0.02);
-  }
-
-  private musicHiHat(duration: number, volume: number) {
-    if (!this.ctx || !this.musicGain) return;
-    const sampleRate = this.ctx.sampleRate;
-    const length = Math.max(128, Math.floor(sampleRate * duration));
-    const buffer = this.ctx.createBuffer(1, length, sampleRate);
-    const data = buffer.getChannelData(0);
-    for (let i = 0; i < length; i += 1) {
-      data[i] = (Math.random() * 2 - 1) * Math.exp(-i / (length * 0.25));
-    }
-    const src = this.ctx.createBufferSource();
-    src.buffer = buffer;
-    const hp = this.ctx.createBiquadFilter();
-    hp.type = 'highpass';
-    hp.frequency.value = 6500;
-    const g = this.ctx.createGain();
-    g.gain.value = volume;
-    src.connect(hp);
-    hp.connect(g);
-    g.connect(this.musicGain);
-    src.start();
+  setBombIntensity(intensity: BombIntensity) {
+    this.music.setBombIntensity(intensity);
   }
 
   private tone(
@@ -204,7 +101,7 @@ class SoundEngine {
   }
 
   /**
-   * Realistic studio audience applause burst!
+   * Realistic studio audience applause burst.
    */
   playApplause(durationSec = 1.6, intensity = 0.18) {
     if (this.muted || !this.ctx || !this.masterGain || this.ctx.state !== 'running') return;
@@ -232,6 +129,117 @@ class SoundEngine {
     bp.connect(gain);
     gain.connect(this.masterGain);
     src.start();
+  }
+
+  /**
+   * Studio audience collective "Ooooh!" gasp on steals, 4x stakes, or near-misses.
+   */
+  playCrowdGasp() {
+    if (this.muted || !this.ctx || !this.masterGain || this.ctx.state !== 'running') return;
+    const freqs = [290, 345, 415, 510];
+    freqs.forEach((f, idx) => {
+      this.tone(f, 0.52, 'sine', 0.045, idx * 0.015, f * 0.78);
+    });
+    const sampleRate = this.ctx.sampleRate;
+    const len = Math.floor(sampleRate * 0.55);
+    const buf = this.ctx.createBuffer(1, len, sampleRate);
+    const d = buf.getChannelData(0);
+    for (let i = 0; i < len; i += 1) {
+      const t = i / len;
+      d[i] = (Math.random() * 2 - 1) * Math.sin(t * Math.PI) * 0.35;
+    }
+    const src = this.ctx.createBufferSource();
+    src.buffer = buf;
+    const bp = this.ctx.createBiquadFilter();
+    bp.type = 'bandpass';
+    bp.frequency.setValueAtTime(700, this.ctx.currentTime);
+    bp.frequency.exponentialRampToValueAtTime(420, this.ctx.currentTime + 0.5);
+    bp.Q.value = 2.4;
+    const g = this.ctx.createGain();
+    g.gain.value = 0.14;
+    src.connect(bp);
+    bp.connect(g);
+    g.connect(this.masterGain);
+    src.start();
+  }
+
+  /**
+   * Playful studio crowd groan on total wipeout or missed 4x draft.
+   */
+  playCrowdGroan() {
+    this.tone(240, 0.55, 'sawtooth', 0.055, 0, 175);
+    this.tone(295, 0.55, 'triangle', 0.06, 0.03, 215);
+    this.tone(185, 0.6, 'sine', 0.08, 0.05, 138);
+  }
+
+  /**
+   * Crystal harp + triumphant brass chime when forging a Knowledge Crown Shard!
+   */
+  playShardForge() {
+    const notes = [523.25, 659.25, 783.99, 1046.5, 1318.5, 1567.98];
+    notes.forEach((n, i) => {
+      this.tone(n, 0.32, i < 3 ? 'triangle' : 'sine', 0.12, i * 0.06);
+    });
+    this.tone(261.63, 0.55, 'sawtooth', 0.075, 0.12);
+    this.playApplause(1.8, 0.16);
+  }
+
+  playAirhorn() {
+    const blast = (delay: number, dur: number) => {
+      this.tone(466.16, dur, 'sawtooth', 0.11, delay, 472);
+      this.tone(587.33, dur, 'sawtooth', 0.1, delay, 594);
+      this.tone(698.46, dur, 'square', 0.07, delay, 704);
+    };
+    blast(0, 0.14);
+    blast(0.17, 0.14);
+    blast(0.34, 0.42);
+  }
+
+  playChipSlot() {
+    this.tone(680, 0.065, 'triangle', 0.11, 0, 960);
+    this.tone(1180, 0.09, 'sine', 0.08, 0.04);
+  }
+
+  playCardFlip() {
+    this.tone(360, 0.08, 'sine', 0.09, 0, 620);
+  }
+
+  playStrideHop(steps = 1) {
+    for (let i = 0; i < Math.min(3, steps); i += 1) {
+      this.tone(420 + i * 140, 0.1, 'triangle', 0.12, i * 0.13, 560 + i * 160);
+    }
+  }
+
+  playRankUp() {
+    this.tone(523.25, 0.1, 'triangle', 0.11, 0);
+    this.tone(659.25, 0.12, 'triangle', 0.12, 0.08);
+    this.tone(880.0, 0.22, 'sine', 0.13, 0.16);
+  }
+
+  playEmote(emoteId: string) {
+    switch (emoteId) {
+      case 'airhorn':
+        this.playAirhorn();
+        break;
+      case 'applause':
+        this.playApplause(1.4, 0.18);
+        break;
+      case 'laugh':
+        this.tone(520, 0.09, 'triangle', 0.1, 0, 620);
+        this.tone(490, 0.09, 'triangle', 0.1, 0.11, 580);
+        this.tone(460, 0.11, 'triangle', 0.1, 0.22, 540);
+        break;
+      case 'flex':
+        this.tone(220, 0.14, 'sawtooth', 0.09, 0, 440);
+        this.tone(554.37, 0.28, 'triangle', 0.12, 0.12);
+        break;
+      default:
+        // cheer
+        this.tone(587.33, 0.12, 'triangle', 0.11, 0);
+        this.tone(880.0, 0.24, 'sine', 0.12, 0.09);
+        this.playApplause(0.9, 0.12);
+        break;
+    }
   }
 
   playStinger() {
@@ -262,7 +270,7 @@ class SoundEngine {
   }
 
   playBuzzer() {
-    // Iconic Buzz! metallic game show slam buzzer!
+    // Iconic Buzz! metallic game show slam buzzer
     this.tone(220, 0.2, 'sawtooth', 0.16, 0, 330);
     this.tone(440, 0.22, 'square', 0.12, 0.04, 659.25);
     this.tone(880, 0.28, 'triangle', 0.14, 0.09);
@@ -272,10 +280,11 @@ class SoundEngine {
     this.tone(784, 0.12, 'sawtooth', 0.12, 0, 523);
     this.tone(587, 0.14, 'triangle', 0.14, 0.1, 880);
     this.tone(1046.5, 0.32, 'sine', 0.16, 0.22);
+    this.playCrowdGasp();
     this.playApplause(1.2, 0.12);
   }
 
-  playBombTick(intensity: 'calm' | 'warm' | 'frantic') {
+  playBombTick(intensity: BombIntensity) {
     const freq = intensity === 'frantic' ? 1020 : intensity === 'warm' ? 780 : 540;
     const vol = intensity === 'frantic' ? 0.12 : 0.075;
     this.tone(freq, 0.055, 'square', vol);
@@ -329,10 +338,11 @@ class SoundEngine {
       this.tone(1046.5, 0.45, 'sine', 0.15, 0.27);
       this.playApplause(1.35, 0.14);
     } else {
-      // Classic Buzz! comedic sad trombone wah-wah-waaaah!
+      // Classic Buzz! comedic sad trombone wah-wah-waaaah + crowd groan
       this.tone(311.13, 0.24, 'sawtooth', 0.09, 0, 293.66);
       this.tone(277.18, 0.26, 'sawtooth', 0.09, 0.24, 261.63);
       this.tone(246.94, 0.55, 'sawtooth', 0.1, 0.48, 215);
+      this.playCrowdGroan();
     }
   }
 

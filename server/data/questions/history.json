@@ -1,0 +1,2914 @@
+[
+  {
+    "id": "his-1",
+    "category": "history",
+    "prompt": "In what year did the Berlin Wall fall?",
+    "options": [
+      "1985",
+      "1987",
+      "1989",
+      "1991"
+    ],
+    "correctIndex": 2,
+    "funFact": "It opened on November 9, 1989, paving the way for German reunification the following year.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-2",
+    "category": "history",
+    "prompt": "Who was the first woman to win a Nobel Prize?",
+    "options": [
+      "Rosalind Franklin",
+      "Marie Curie",
+      "Florence Nightingale",
+      "Ada Lovelace"
+    ],
+    "correctIndex": 1,
+    "funFact": "Marie Curie remains the only person to win Nobel Prizes in two different sciences.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-3",
+    "category": "history",
+    "prompt": "Which ancient civilization built Machu Picchu?",
+    "options": [
+      "Maya",
+      "Aztec",
+      "Inca",
+      "Olmec"
+    ],
+    "correctIndex": 2,
+    "funFact": "Built in the 15th century, its dry-stone walls fit so tightly they resist earthquakes.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-4",
+    "category": "history",
+    "prompt": "In Greek mythology, who flew too close to the sun with wax wings?",
+    "options": [
+      "Perseus",
+      "Orpheus",
+      "Icarus",
+      "Theseus"
+    ],
+    "correctIndex": 2,
+    "funFact": "His father Daedalus crafted the wings so they could escape the island of Crete.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-5",
+    "category": "history",
+    "prompt": "Which famous ship sank on its maiden voyage in April 1912?",
+    "options": [
+      "Lusitania",
+      "Britannic",
+      "Titanic",
+      "Olympic"
+    ],
+    "correctIndex": 2,
+    "funFact": "The wreck of the Titanic wasn’t discovered on the Atlantic seabed until 1985.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-6",
+    "category": "history",
+    "prompt": "What stone slab allowed scholars to decipher Egyptian hieroglyphs?",
+    "options": [
+      "Behistun Inscription",
+      "Rosetta Stone",
+      "Emerald Tablet",
+      "Cyrus Cylinder"
+    ],
+    "correctIndex": 1,
+    "funFact": "The Rosetta Stone displays the same royal decree in three scripts, including Ancient Greek.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-7",
+    "category": "history",
+    "prompt": "Who was the Norse god of thunder?",
+    "options": [
+      "Odin",
+      "Loki",
+      "Thor",
+      "Freyr"
+    ],
+    "correctIndex": 2,
+    "funFact": "Thursday literally gets its name from “Thor’s day.”",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-8",
+    "category": "history",
+    "prompt": "Which empire ruled from the city of Constantinople for over a thousand years?",
+    "options": [
+      "Roman Republic",
+      "Byzantine Empire",
+      "Mongol Empire",
+      "Persian Empire"
+    ],
+    "correctIndex": 1,
+    "funFact": "Modern-day Istanbul was called Constantinople until 1930.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-9",
+    "category": "history",
+    "prompt": "In 1969, which mission landed the first humans on the Moon?",
+    "options": [
+      "Apollo 8",
+      "Apollo 11",
+      "Apollo 13",
+      "Gemini 12"
+    ],
+    "correctIndex": 1,
+    "funFact": "Neil Armstrong and Buzz Aldrin spent about 21 hours on the lunar surface.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-10",
+    "category": "history",
+    "prompt": "Which country gifted the Statue of Liberty to the United States?",
+    "options": [
+      "United Kingdom",
+      "Italy",
+      "France",
+      "Netherlands"
+    ],
+    "correctIndex": 2,
+    "funFact": "The statue was shipped across the Atlantic in 350 pieces inside 214 wooden crates.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-11",
+    "category": "history",
+    "prompt": "The ancient Library of Alexandria was located in which country?",
+    "options": [
+      "Greece",
+      "Turkey",
+      "Egypt",
+      "Tunisia"
+    ],
+    "correctIndex": 2,
+    "funFact": "It once housed hundreds of thousands of papyrus scrolls from across the ancient world.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-12",
+    "category": "history",
+    "prompt": "Which famous Viking explorer is credited with reaching North America around 1000 AD?",
+    "options": [
+      "Erik the Red",
+      "Leif Erikson",
+      "Ragnar Lothbrok",
+      "Harald Hardrada"
+    ],
+    "correctIndex": 1,
+    "funFact": "Archaeological ruins of a Norse settlement were found at L’Anse aux Meadows in Canada.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-13",
+    "category": "history",
+    "prompt": "What 1215 English charter limited the power of King John?",
+    "options": [
+      "Domesday Book",
+      "Magna Carta",
+      "Bill of Rights",
+      "Treaty of York"
+    ],
+    "correctIndex": 1,
+    "funFact": "Magna Carta means “Great Charter” in medieval Latin.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-14",
+    "category": "history",
+    "prompt": "Which boy pharaoh's nearly intact tomb was uncovered in the Valley of the Kings in 1922?",
+    "options": [
+      "Tutankhamun",
+      "Ramesses II",
+      "Akhenaten",
+      "Khufu"
+    ],
+    "correctIndex": 0,
+    "funFact": "British archaeologist Howard Carter famously replied 'Yes, wonderful things!' when asked what he could see inside.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-15",
+    "category": "history",
+    "prompt": "Which two rivers framed the fertile cradle of civilization known as Mesopotamia?",
+    "options": [
+      "Nile and Jordan",
+      "Danube and Rhine",
+      "Indus and Ganges",
+      "Tigris and Euphrates"
+    ],
+    "correctIndex": 3,
+    "funFact": "The Greek word Mesopotamia literally translates to 'between rivers.'",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-16",
+    "category": "history",
+    "prompt": "Who was the last active ruler of the Ptolemaic Kingdom of Egypt?",
+    "options": [
+      "Cleopatra VII",
+      "Hatshepsut",
+      "Nefertiti",
+      "Berenice IV"
+    ],
+    "correctIndex": 0,
+    "funFact": "Cleopatra was the first Ptolemaic ruler to learn the Egyptian language rather than speaking only Greek.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-17",
+    "category": "history",
+    "prompt": "Which ancient Babylonian king is famed for an early written code of laws carved onto a stone stele?",
+    "options": [
+      "Nebuchadnezzar II",
+      "Sargon of Akkad",
+      "Ashurbanipal",
+      "Hammurabi"
+    ],
+    "correctIndex": 3,
+    "funFact": "Hammurabi's stele contains 282 laws and stands over two meters tall in the Louvre today.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-18",
+    "category": "history",
+    "prompt": "What wedge-shaped writing system was invented by the ancient Sumerians on clay tablets?",
+    "options": [
+      "Cuneiform",
+      "Linear B",
+      "Demotic",
+      "Runic"
+    ],
+    "correctIndex": 0,
+    "funFact": "Early cuneiform began around 3200 BCE primarily to record grain rations, livestock, and trade accounts.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-19",
+    "category": "history",
+    "prompt": "Which of the Seven Wonders of the Ancient World is the only one still standing today?",
+    "options": [
+      "Colossus of Rhodes",
+      "Lighthouse of Alexandria",
+      "Hanging Gardens of Babylon",
+      "Great Pyramid of Giza"
+    ],
+    "correctIndex": 3,
+    "funFact": "For roughly 3,800 years, the Great Pyramid of Giza was the tallest human-made structure on Earth.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-20",
+    "category": "history",
+    "prompt": "Which female pharaoh of Egypt's Eighteenth Dynasty presided over a famous trading expedition to the Land of Punt?",
+    "options": [
+      "Hatshepsut",
+      "Sobekneferu",
+      "Nefertari",
+      "Twosret"
+    ],
+    "correctIndex": 0,
+    "funFact": "Reliefs at her Deir el-Bahari mortuary temple depict ships returning from Punt loaded with myrrh trees and gold.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-21",
+    "category": "history",
+    "prompt": "Which Persian founder of the Achaemenid Empire allowed exiled Jews to return to Jerusalem in 539 BCE?",
+    "options": [
+      "Darius the Great",
+      "Xerxes I",
+      "Cambyses II",
+      "Cyrus the Great"
+    ],
+    "correctIndex": 3,
+    "funFact": "The clay Cyrus Cylinder records his conquest of Babylon and restoration of local temples.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-22",
+    "category": "history",
+    "prompt": "Ancient Carthage, Rome's great Mediterranean rival, was originally founded as a colony by which seafaring people?",
+    "options": [
+      "Phoenicians",
+      "Etruscans",
+      "Minoans",
+      "Hittites"
+    ],
+    "correctIndex": 0,
+    "funFact": "Carthage comes from the Phoenician Qart-hadasht, meaning 'New City.'",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-23",
+    "category": "history",
+    "prompt": "Which Egyptian pharaoh briefly replaced traditional polytheism with the worship of the solar disk Aten?",
+    "options": [
+      "Thutmose III",
+      "Akhenaten",
+      "Amenhotep II",
+      "Seti I"
+    ],
+    "correctIndex": 1,
+    "funFact": "He moved Egypt's royal capital to a brand-new desert city called Akhetaten, modern-day Amarna.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-24",
+    "category": "history",
+    "prompt": "Which ancient Indus Valley metropolis is famous for its grid street plan and Great Bath?",
+    "options": [
+      "Taxila",
+      "Pataliputra",
+      "Lothal",
+      "Mohenjo-daro"
+    ],
+    "correctIndex": 3,
+    "funFact": "Built around 2500 BCE, Mohenjo-daro featured covered brick drainage systems connected to private homes.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-25",
+    "category": "history",
+    "prompt": "Which massive glazed-brick portal once served as the ceremonial northern entrance to ancient Babylon?",
+    "options": [
+      "Lion Gate",
+      "Gate of All Nations",
+      "Brandenburg Gate",
+      "Ishtar Gate"
+    ],
+    "correctIndex": 3,
+    "funFact": "Its vivid blue bricks were decorated with alternating rows of dragons and bulls honoring Babylonian deities.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-26",
+    "category": "history",
+    "prompt": "What 1259 BCE agreement between Ramesses II and Hattusili III is the oldest surviving peace treaty?",
+    "options": [
+      "Treaty of Kadesh",
+      "Treaty of Apamea",
+      "Peace of Callias",
+      "Treaty of Nisibis"
+    ],
+    "correctIndex": 0,
+    "funFact": "A bronze replica of the Egyptian-Hittite treaty hangs outside the Security Council chamber at the UN.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-27",
+    "category": "history",
+    "prompt": "Which Assyrian king assembled one of the ancient world's earliest systematically cataloged libraries at Nineveh?",
+    "options": [
+      "Tiglath-Pileser III",
+      "Ashurbanipal",
+      "Sennacherib",
+      "Shalmaneser III"
+    ],
+    "correctIndex": 1,
+    "funFact": "Over 30,000 clay tablets from Ashurbanipal's library survived, including the standard version of the Epic of Gilgamesh.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-28",
+    "category": "history",
+    "prompt": "Which ancient Anatolian empire pioneered large-scale ironworking and fought Egypt to a stalemate at Kadesh?",
+    "options": [
+      "Lydians",
+      "Phrygians",
+      "Hittites",
+      "Urartians"
+    ],
+    "correctIndex": 2,
+    "funFact": "Hittite is the oldest attested Indo-European language, deciphered in the early twentieth century.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-29",
+    "category": "history",
+    "prompt": "Which western Anatolian kingdom is credited with minting the world's earliest standardized electrum coins around 600 BCE?",
+    "options": [
+      "Bactria",
+      "Cilicia",
+      "Caria",
+      "Lydia"
+    ],
+    "correctIndex": 3,
+    "funFact": "Lydia's wealth under King Croesus inspired the lasting phrase 'as rich as Croesus.'",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-30",
+    "category": "history",
+    "prompt": "Which trilingual cliff inscription in western Iran enabled Henry Rawlinson to unlock Mesopotamian cuneiform?",
+    "options": [
+      "Behistun Inscription",
+      "Palermo Stone",
+      "Merneptah Stele",
+      "Mesha Stele"
+    ],
+    "correctIndex": 0,
+    "funFact": "Commissioned by Darius the Great, it is carved 100 meters up a sheer limestone cliff face.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-31",
+    "category": "history",
+    "prompt": "Which Bronze Age palace complex on Crete is closely linked to the Minoan civilization and the Minotaur legend?",
+    "options": [
+      "Mycenae",
+      "Knossos",
+      "Pylos",
+      "Tiryns"
+    ],
+    "correctIndex": 1,
+    "funFact": "Knossos featured elaborate multi-story courtyards, indoor plumbing, and vivid frescoes of bull-leapers.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-32",
+    "category": "history",
+    "prompt": "Which ancient desert kingdom carved the rose-red city of Petra directly into sandstone cliffs?",
+    "options": [
+      "Sabaeans",
+      "Palmyrenes",
+      "Nabataeans",
+      "Edomites"
+    ],
+    "correctIndex": 2,
+    "funFact": "Nabataean engineers built ingenious flash-flood dams and cisterns to sustain tens of thousands of residents.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-33",
+    "category": "history",
+    "prompt": "Which Nubian dynasty conquered and ruled all of Egypt as the Twenty-Fifth Dynasty in the 8th century BCE?",
+    "options": [
+      "Axumite Dynasty",
+      "Sabaic Dynasty",
+      "Garamantian Dynasty",
+      "Kushite Dynasty"
+    ],
+    "correctIndex": 3,
+    "funFact": "Kushite rulers built more pyramids in Sudan's Meroë and Nuri regions than exist in all of Egypt.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-34",
+    "category": "history",
+    "prompt": "Which Macedonian king tutored by Aristotle built an empire stretching from Greece to northwestern India?",
+    "options": [
+      "Alexander the Great",
+      "Philip II",
+      "Pyrrhus of Epirus",
+      "Seleucus I"
+    ],
+    "correctIndex": 0,
+    "funFact": "Alexander founded more than twenty cities bearing his name, most famously Alexandria in Egypt.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-35",
+    "category": "history",
+    "prompt": "In 79 CE, the eruption of Mount Vesuvius buried which Roman city beneath meters of volcanic ash?",
+    "options": [
+      "Ostia",
+      "Pompeii",
+      "Ravenna",
+      "Syracuse"
+    ],
+    "correctIndex": 1,
+    "funFact": "Pliny the Younger watched the eruption from across the Bay of Naples and wrote the earliest detailed eyewitness account.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-36",
+    "category": "history",
+    "prompt": "Who crossed the Rubicon River in 49 BCE, sparking the civil war that ended the Roman Republic?",
+    "options": [
+      "Pompey the Great",
+      "Mark Antony",
+      "Julius Caesar",
+      "Marcus Crassus"
+    ],
+    "correctIndex": 2,
+    "funFact": "Crossing the shallow stream with a standing legion violated Roman law and inspired 'the die is cast.'",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-37",
+    "category": "history",
+    "prompt": "Which Carthaginian general famously marched war elephants over the Alps to invade Italy in 218 BCE?",
+    "options": [
+      "Hamilcar Barca",
+      "Hasdrubal",
+      "Scipio Africanus",
+      "Hannibal Barca"
+    ],
+    "correctIndex": 3,
+    "funFact": "Of roughly three dozen elephants that began the Alpine crossing, most survived the trek into northern Italy.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-38",
+    "category": "history",
+    "prompt": "Which Greek city-state was renowned for its austere military training system known as the agoge?",
+    "options": [
+      "Sparta",
+      "Corinth",
+      "Thebes",
+      "Argos"
+    ],
+    "correctIndex": 0,
+    "funFact": "Spartan boys entered the state-run agoge at age seven and lived in communal barracks until age thirty.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-39",
+    "category": "history",
+    "prompt": "Which iconic temple dedicated to the goddess Athena crowns the Acropolis of Athens?",
+    "options": [
+      "Pantheon",
+      "Parthenon",
+      "Erechtheion",
+      "Temple of Hephaestus"
+    ],
+    "correctIndex": 1,
+    "funFact": "Its columns bulge subtly in the middle—a trick called entasis—to make them look perfectly straight from afar.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-40",
+    "category": "history",
+    "prompt": "Who became the first emperor of Rome in 27 BCE, ushering in the Pax Romana?",
+    "options": [
+      "Tiberius",
+      "Nero",
+      "Augustus",
+      "Trajan"
+    ],
+    "correctIndex": 2,
+    "funFact": "Born Gaius Octavius, he boasted that he found Rome a city of brick and left it a city of marble.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-41",
+    "category": "history",
+    "prompt": "Built across northern Britain starting in 122 CE, which 73-mile Roman fortification stretched from coast to coast?",
+    "options": [
+      "Antonine Wall",
+      "Offa's Dyke",
+      "Aurelian Wall",
+      "Hadrian's Wall"
+    ],
+    "correctIndex": 3,
+    "funFact": "Commissioned by Emperor Hadrian, it featured fortified milecastles spaced roughly every Roman mile.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-42",
+    "category": "history",
+    "prompt": "At which narrow mountain pass did King Leonidas and 300 Spartans make their legendary stand in 480 BCE?",
+    "options": [
+      "Thermopylae",
+      "Marathon",
+      "Salamis",
+      "Plataea"
+    ],
+    "correctIndex": 0,
+    "funFact": "Several thousand allied Greek soldiers fought alongside the 300 Spartans during the first two days of battle.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-43",
+    "category": "history",
+    "prompt": "Which enslaved Thracian gladiator led a major two-year uprising against the Roman Republic starting in 73 BCE?",
+    "options": [
+      "Crixus",
+      "Spartacus",
+      "Vercingetorix",
+      "Boudica"
+    ],
+    "correctIndex": 1,
+    "funFact": "Spartacus escaped from a gladiator school in Capua using kitchen knives before gathering tens of thousands of followers.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-44",
+    "category": "history",
+    "prompt": "Which Athenian statesman championed the building of the Parthenon during Athens's Golden Age?",
+    "options": [
+      "Themistocles",
+      "Solon",
+      "Pericles",
+      "Alcibiades"
+    ],
+    "correctIndex": 2,
+    "funFact": "Pericles delivered his celebrated Funeral Oration praising Athenian democracy during the Peloponnesian War.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-45",
+    "category": "history",
+    "prompt": "Which Roman emperor converted to Christianity and issued the Edict of Milan in 313 CE?",
+    "options": [
+      "Diocletian",
+      "Theodosius I",
+      "Marcus Aurelius",
+      "Constantine the Great"
+    ],
+    "correctIndex": 3,
+    "funFact": "Constantine refounded the Greek port of Byzantium as his new eastern capital, Constantinople, in 330 CE.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-46",
+    "category": "history",
+    "prompt": "Which Stoic Roman emperor wrote the philosophical reflections known as 'Meditations' while campaigning on the frontier?",
+    "options": [
+      "Marcus Aurelius",
+      "Hadrian",
+      "Antoninus Pius",
+      "Vespasian"
+    ],
+    "correctIndex": 0,
+    "funFact": "Written in Greek purely as private notes to himself, Meditations was never intended for publication.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-47",
+    "category": "history",
+    "prompt": "Which decisive 480 BCE naval battle saw smaller Greek triremes outmaneuver the Persian fleet near Athens?",
+    "options": [
+      "Battle of Actium",
+      "Battle of Salamis",
+      "Battle of Chaeronea",
+      "Battle of Mycale"
+    ],
+    "correctIndex": 1,
+    "funFact": "Persian King Xerxes reportedly watched the disaster unfold from a golden throne set on a nearby hillside.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-48",
+    "category": "history",
+    "prompt": "Which Celtic warrior queen of the Iceni led a fierce rebellion that burned Roman London in 60–61 CE?",
+    "options": [
+      "Cartimandua",
+      "Zenobia",
+      "Boudica",
+      "Tomyris"
+    ],
+    "correctIndex": 2,
+    "funFact": "Archaeologists can still spot a distinct red layer of ash beneath central London from Boudica's raid.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-49",
+    "category": "history",
+    "prompt": "Which Roman general decisively defeated Hannibal at the Battle of Zama in 202 BCE?",
+    "options": [
+      "Fabius Maximus",
+      "Sulla",
+      "Gaius Marius",
+      "Scipio Africanus"
+    ],
+    "correctIndex": 3,
+    "funFact": "Scipio neutralized Hannibal's war elephants by opening wide lanes in his infantry formations so the beasts ran harmlessly through.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-50",
+    "category": "history",
+    "prompt": "Which ancient Greek historian earned the nickname 'the Father of History' for chronicling the Greco-Persian Wars?",
+    "options": [
+      "Herodotus",
+      "Thucydides",
+      "Xenophon",
+      "Polybius"
+    ],
+    "correctIndex": 0,
+    "funFact": "Herodotus traveled across Egypt, Mesopotamia, and the Black Sea, blending eyewitness reports with local folklore.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-51",
+    "category": "history",
+    "prompt": "At which 216 BCE battle did Hannibal execute a classic double envelopment that annihilated a vastly larger Roman army?",
+    "options": [
+      "Battle of Trebia",
+      "Battle of Cannae",
+      "Battle of Trasimene",
+      "Battle of Metaurus"
+    ],
+    "correctIndex": 1,
+    "funFact": "Military academies worldwide still study Cannae as the textbook blueprint for tactical encirclement.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-52",
+    "category": "history",
+    "prompt": "Which Roman emperor divided the empire into the four-ruler Tetrarchy in 293 CE to stabilize administration?",
+    "options": [
+      "Aurelian",
+      "Gallienus",
+      "Diocletian",
+      "Maxentius"
+    ],
+    "correctIndex": 2,
+    "funFact": "Diocletian became the only Roman emperor to voluntarily abdicate, retiring to grow cabbages in his palace at Split.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-53",
+    "category": "history",
+    "prompt": "Which 52 BCE siege in Gaul saw Julius Caesar build two concentric rings of fortifications to defeat Vercingetorix?",
+    "options": [
+      "Siege of Gergovia",
+      "Siege of Masada",
+      "Siege of Syracuse",
+      "Siege of Alesia"
+    ],
+    "correctIndex": 3,
+    "funFact": "Caesar's outer wall spanned roughly 13 miles to fend off a massive Gallic relief army while keeping Alesia sealed.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-54",
+    "category": "history",
+    "prompt": "Which Roman emperor's reign in 117 CE marked the Roman Empire's greatest territorial extent?",
+    "options": [
+      "Trajan",
+      "Claudius",
+      "Septimius Severus",
+      "Domitian"
+    ],
+    "correctIndex": 0,
+    "funFact": "Trajan's Column in Rome still stands intact, displaying a spiral relief of his conquest of Dacia.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-55",
+    "category": "history",
+    "prompt": "In 9 CE, Germanic tribes under Arminius ambushed and destroyed three Roman legions in which forest?",
+    "options": [
+      "Black Forest",
+      "Teutoburg Forest",
+      "Ardennes Forest",
+      "Hercynian Forest"
+    ],
+    "correctIndex": 1,
+    "funFact": "Emperor Augustus was reportedly so shaken that he cried out, 'Quintilius Varus, give me back my legions!'",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-56",
+    "category": "history",
+    "prompt": "Which Norman duke won the Battle of Hastings in 1066 to become King of England?",
+    "options": [
+      "Henry II",
+      "Richard the Lionheart",
+      "William the Conqueror",
+      "Edward the Confessor"
+    ],
+    "correctIndex": 2,
+    "funFact": "The embroidered Bayeux Tapestry narrates the 1066 invasion across nearly 70 meters of linen cloth.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-57",
+    "category": "history",
+    "prompt": "Which French peasant teenager helped lift the Siege of Orléans in 1429 during the Hundred Years' War?",
+    "options": [
+      "Eleanor of Aquitaine",
+      "Christine de Pizan",
+      "Blanche of Castile",
+      "Joan of Arc"
+    ],
+    "correctIndex": 3,
+    "funFact": "Joan of Arc was only around 17 years old when she rode into battle carrying her white banner.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-58",
+    "category": "history",
+    "prompt": "What devastating 14th-century pandemic killed an estimated one-third to one-half of Europe's population?",
+    "options": [
+      "The Black Death",
+      "The Sweating Sickness",
+      "The Antonine Plague",
+      "The Justinian Plague"
+    ],
+    "correctIndex": 0,
+    "funFact": "The word 'quarantine' comes from Venetian quaranta giorni, the 40 days arriving ships had to anchor offshore.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-59",
+    "category": "history",
+    "prompt": "Which Frankish king was crowned Emperor of the Romans by Pope Leo III on Christmas Day in 800 CE?",
+    "options": [
+      "Clovis I",
+      "Charlemagne",
+      "Charles Martel",
+      "Otto the Great"
+    ],
+    "correctIndex": 1,
+    "funFact": "Charlemagne championed the Carolingian minuscule script, which directly inspired modern lowercase letters.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-60",
+    "category": "history",
+    "prompt": "Which iconic sixth-century domed cathedral in Constantinople was built under Byzantine Emperor Justinian I?",
+    "options": [
+      "St. Mark's Basilica",
+      "Chartres Cathedral",
+      "Hagia Sophia",
+      "Sainte-Chapelle"
+    ],
+    "correctIndex": 2,
+    "funFact": "Upon entering the completed Hagia Sophia, Justinian allegedly exclaimed, 'Solomon, I have outdone thee!'",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-61",
+    "category": "history",
+    "prompt": "Which 1086 royal survey cataloged landholdings and livestock across England for William the Conqueror?",
+    "options": [
+      "Book of Kells",
+      "Anglo-Saxon Chronicle",
+      "Magna Carta",
+      "Domesday Book"
+    ],
+    "correctIndex": 3,
+    "funFact": "Locals nicknamed it 'Domesday' because its tax valuations were as final and inescapable as Judgment Day.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-62",
+    "category": "history",
+    "prompt": "Which 793 CE Viking raid on a coastal monastery in northern England is often cited as the start of the Viking Age?",
+    "options": [
+      "Lindisfarne",
+      "Iona",
+      "Whitby",
+      "Canterbury"
+    ],
+    "correctIndex": 0,
+    "funFact": "Chroniclers wrote that fierce dragons and whirlwinds appeared in the sky before the Norse longships landed.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-63",
+    "category": "history",
+    "prompt": "Which medieval Islamic sultan recaptured Jerusalem in 1187 and negotiated a truce with Richard the Lionheart?",
+    "options": [
+      "Baybars",
+      "Saladin",
+      "Suleiman the Magnificent",
+      "Harun al-Rashid"
+    ],
+    "correctIndex": 1,
+    "funFact": "Saladin earned admiration even among European chroniclers for his chivalry during the Third Crusade.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-64",
+    "category": "history",
+    "prompt": "Which English king earned the nickname 'the Great' for defending Wessex against Viking armies and promoting literacy?",
+    "options": [
+      "Æthelstan",
+      "Edward the Elder",
+      "Alfred",
+      "Cnut"
+    ],
+    "correctIndex": 2,
+    "funFact": "Alfred translated Latin works into Old English himself so nobles and clergy could study in their native tongue.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-65",
+    "category": "history",
+    "prompt": "Which 1415 battle saw Henry V's outnumbered English longbowmen rout French knights in deep mud?",
+    "options": [
+      "Battle of Crécy",
+      "Battle of Poitiers",
+      "Battle of Bosworth",
+      "Battle of Agincourt"
+    ],
+    "correctIndex": 3,
+    "funFact": "Heavy rain turned the newly plowed fields of Agincourt into thick mire that bogged down armored cavalry.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-66",
+    "category": "history",
+    "prompt": "Which Ottoman sultan conquered Constantinople in 1453, bringing the Byzantine Empire to an end?",
+    "options": [
+      "Mehmed II",
+      "Selim I",
+      "Osman I",
+      "Bayezid II"
+    ],
+    "correctIndex": 0,
+    "funFact": "Only 21 years old at the time, Mehmed II dragged warships overland on greased logs to bypass the Golden Horn chain.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-67",
+    "category": "history",
+    "prompt": "Which legendary outlaw-era civil war pitted the English houses of Lancaster and York against one another?",
+    "options": [
+      "The Anarchy",
+      "Wars of the Roses",
+      "Peasants' Revolt",
+      "Barons' War"
+    ],
+    "correctIndex": 1,
+    "funFact": "The conflict ended at the 1485 Battle of Bosworth Field, launching the Tudor dynasty under Henry VII.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-68",
+    "category": "history",
+    "prompt": "Which powerful northern European merchant guild dominated Baltic and North Sea trade during the late Middle Ages?",
+    "options": [
+      "Medici Bank",
+      "Knights Hospitaller",
+      "Hanseatic League",
+      "Lombard League"
+    ],
+    "correctIndex": 2,
+    "funFact": "At its peak, the Hanseatic League linked nearly 200 cities from London to Novgorod with its own trade laws.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-69",
+    "category": "history",
+    "prompt": "Which medieval Scandinavian parliament, founded in Iceland in 930 CE, is among the oldest surviving legislatures?",
+    "options": [
+      "Riksdag",
+      "Storting",
+      "Folketing",
+      "Althing"
+    ],
+    "correctIndex": 3,
+    "funFact": "Early Icelandic chieftains met outdoors at Thingvellir beside a dramatic rift cliff that amplified speakers' voices.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-70",
+    "category": "history",
+    "prompt": "Which Byzantine incendiary weapon shot from naval siphons could continue burning even on the surface of water?",
+    "options": [
+      "Greek fire",
+      "Roman pitch",
+      "Persian naphtha",
+      "Alexandrian sulfur"
+    ],
+    "correctIndex": 0,
+    "funFact": "The exact chemical recipe for Greek fire was such a closely guarded state secret that it remains lost to history.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-71",
+    "category": "history",
+    "prompt": "At which 732 CE battle did Frankish leader Charles Martel halt an Umayyad advance into western Europe?",
+    "options": [
+      "Battle of Roncevaux Pass",
+      "Battle of Tours",
+      "Battle of Lechfeld",
+      "Battle of Las Navas de Tolosa"
+    ],
+    "correctIndex": 1,
+    "funFact": "Charles earned the surname 'Martel'—meaning 'the Hammer'—for relentlessly pounding enemy lines.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-72",
+    "category": "history",
+    "prompt": "Which 1071 battle saw Seljuk Turks defeat the Byzantine army, opening Anatolia to Turkic settlement?",
+    "options": [
+      "Battle of Adrianople",
+      "Battle of Yarmouk",
+      "Battle of Manzikert",
+      "Battle of Nicopolis"
+    ],
+    "correctIndex": 2,
+    "funFact": "Byzantine Emperor Romanos IV was captured during the battle but was treated honorably and later ransomed by Alp Arslan.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-73",
+    "category": "history",
+    "prompt": "Which 11th-century Norse king ruled England, Denmark, and Norway simultaneously in the 'North Sea Empire'?",
+    "options": [
+      "Olaf Tryggvason",
+      "Sweyn Forkbeard",
+      "Harald Bluetooth",
+      "Cnut the Great"
+    ],
+    "correctIndex": 3,
+    "funFact": "According to legend, Cnut set his throne on the beach to show flattering courtiers that even a king cannot command the tide.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-74",
+    "category": "history",
+    "prompt": "Founded around 1088 in northern Italy, which institution is recognized as the oldest continuously operating university in Europe?",
+    "options": [
+      "University of Bologna",
+      "University of Salamanca",
+      "University of Padua",
+      "University of Montpellier"
+    ],
+    "correctIndex": 0,
+    "funFact": "In its early centuries, student guilds actually hired, fined, and set strict lecture schedules for their professors.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-75",
+    "category": "history",
+    "prompt": "Which 1204 crusade infamously diverted from Egypt to sack and loot Christian Constantinople instead?",
+    "options": [
+      "Second Crusade",
+      "Fourth Crusade",
+      "Fifth Crusade",
+      "Children's Crusade"
+    ],
+    "correctIndex": 1,
+    "funFact": "The four gilded bronze horses stolen from Constantinople's Hippodrome were mounted on St. Mark's Basilica in Venice.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-76",
+    "category": "history",
+    "prompt": "Which Mongol leader united the steppe tribes in 1206 to forge the largest contiguous land empire in history?",
+    "options": [
+      "Kublai Khan",
+      "Tamerlane",
+      "Genghis Khan",
+      "Attila"
+    ],
+    "correctIndex": 2,
+    "funFact": "Born Temüjin, he established a rapid horse-relay postal system called the Yam across Eurasia.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-77",
+    "category": "history",
+    "prompt": "Thousands of life-sized Terracotta Warriors were buried to guard the tomb of which first Emperor of China?",
+    "options": [
+      "Emperor Wu of Han",
+      "Emperor Taizong",
+      "Yongle Emperor",
+      "Qin Shi Huang"
+    ],
+    "correctIndex": 3,
+    "funFact": "Local farmers accidentally uncovered the clay army in 1974 while digging a water well near Xi'an.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-78",
+    "category": "history",
+    "prompt": "Which Venetian merchant's 13th-century travels along the Silk Road to Kublai Khan's court captivated medieval Europe?",
+    "options": [
+      "Marco Polo",
+      "Ibn Battuta",
+      "Zheng He",
+      "Amerigo Vespucci"
+    ],
+    "correctIndex": 0,
+    "funFact": "Marco Polo dictated his book while imprisoned in Genoa after being captured in a naval skirmish.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-79",
+    "category": "history",
+    "prompt": "Which Mughal emperor commissioned the white marble Taj Mahal in memory of his wife Mumtaz Mahal?",
+    "options": [
+      "Akbar",
+      "Shah Jahan",
+      "Aurangzeb",
+      "Babur"
+    ],
+    "correctIndex": 1,
+    "funFact": "Over 20,000 artisans and roughly 1,000 elephants helped build and transport marble for the monument.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-80",
+    "category": "history",
+    "prompt": "What warrior class served feudal Japanese daimyo under the ethical code known as bushido?",
+    "options": [
+      "Ronin",
+      "Shinobi",
+      "Samurai",
+      "Ashigaru"
+    ],
+    "correctIndex": 2,
+    "funFact": "Samurai were legally entitled to carry two swords—the longer katana and shorter wakizashi—known together as daisho.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-81",
+    "category": "history",
+    "prompt": "Which ancient network of overland and maritime routes connected Han China with the Mediterranean world?",
+    "options": [
+      "Amber Road",
+      "Royal Road",
+      "Incense Route",
+      "Silk Road"
+    ],
+    "correctIndex": 3,
+    "funFact": "The term 'Silk Road' was actually coined much later, in 1877, by German geographer Ferdinand von Richthofen.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-82",
+    "category": "history",
+    "prompt": "Which early 15th-century Ming Dynasty admiral commanded colossal treasure fleets reaching East Africa?",
+    "options": [
+      "Zheng He",
+      "Yue Fei",
+      "Sun Tzu",
+      "Koxinga"
+    ],
+    "correctIndex": 0,
+    "funFact": "Zheng He's largest treasure ships were reportedly several times longer than Columbus's Santa María.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-83",
+    "category": "history",
+    "prompt": "Which Japanese shogunate unified Japan in 1603 and enforced over two centuries of national isolation?",
+    "options": [
+      "Kamakura Shogunate",
+      "Tokugawa Shogunate",
+      "Ashikaga Shogunate",
+      "Minamoto Shogunate"
+    ],
+    "correctIndex": 1,
+    "funFact": "Under Tokugawa rule, Dutch traders were restricted to a tiny fan-shaped artificial island called Dejima in Nagasaki Bay.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-84",
+    "category": "history",
+    "prompt": "Which sprawling 12th-century Cambodian temple complex was built by Khmer King Suryavarman II?",
+    "options": [
+      "Borobudur",
+      "Bagan",
+      "Angkor Wat",
+      "Prambanan"
+    ],
+    "correctIndex": 2,
+    "funFact": "Originally dedicated to the Hindu god Vishnu, Angkor Wat gradually transformed into a Buddhist temple.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-85",
+    "category": "history",
+    "prompt": "Which 1868 political transformation restored imperial rule in Japan and launched rapid industrialization?",
+    "options": [
+      "Taika Reforms",
+      "Boxer Rebellion",
+      "Satsuma Rebellion",
+      "Meiji Restoration"
+    ],
+    "correctIndex": 3,
+    "funFact": "Within a single generation, Japan transitioned from feudal sword-bearing clans to railroads, telegraphs, and modern shipyards.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-86",
+    "category": "history",
+    "prompt": "Which ancient Indian Mauryan emperor embraced Buddhism and nonviolence after the bloody Kalinga War?",
+    "options": [
+      "Ashoka",
+      "Chandragupta Maurya",
+      "Harsha",
+      "Samudragupta"
+    ],
+    "correctIndex": 0,
+    "funFact": "Ashoka's Lion Capital atop his pillar at Sarnath now serves as the official national emblem of India.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-87",
+    "category": "history",
+    "prompt": "During which Chinese dynasty were paper currency, magnetic navigation compasses, and movable-type printing pioneered?",
+    "options": [
+      "Tang Dynasty",
+      "Song Dynasty",
+      "Yuan Dynasty",
+      "Qing Dynasty"
+    ],
+    "correctIndex": 1,
+    "funFact": "Inventor Bi Sheng created ceramic movable type around 1040 CE, roughly 400 years before Gutenberg's press.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-88",
+    "category": "history",
+    "prompt": "Which 15th-century Korean monarch commissioned the creation of the phonetic alphabet Hangul?",
+    "options": [
+      "King Taejo",
+      "King Gojong",
+      "King Sejong the Great",
+      "King Yeongjo"
+    ],
+    "correctIndex": 2,
+    "funFact": "Hangul's consonant shapes were scientifically designed to mimic the position of the speaker's tongue and lips.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-89",
+    "category": "history",
+    "prompt": "Which Moroccan scholar journeyed roughly 73,000 miles across Africa, Asia, and Europe in the 14th century?",
+    "options": [
+      "Al-Idrisi",
+      "Ibn Khaldun",
+      "Al-Biruni",
+      "Ibn Battuta"
+    ],
+    "correctIndex": 3,
+    "funFact": "Ibn Battuta traveled nearly three times the distance covered by Marco Polo over 29 years on the road.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-90",
+    "category": "history",
+    "prompt": "Which 1600 battle secured Tokugawa Ieyasu's supremacy over rival feudal lords in Japan?",
+    "options": [
+      "Battle of Sekigahara",
+      "Battle of Nagashino",
+      "Battle of Okehazama",
+      "Battle of Dan-no-ura"
+    ],
+    "correctIndex": 0,
+    "funFact": "More than 160,000 warriors clashed in thick morning fog at Sekigahara, deciding Japan's fate in six hours.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-91",
+    "category": "history",
+    "prompt": "Which 16th-century Korean admiral used iron-roofed 'turtle ships' to repel Japanese naval invasions?",
+    "options": [
+      "Gwanggaeto",
+      "Yi Sun-sin",
+      "Eulji Mundeok",
+      "Jang Bogo"
+    ],
+    "correctIndex": 1,
+    "funFact": "Yi Sun-sin fought 23 naval engagements without ever losing a single battle or ship under his direct command.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-92",
+    "category": "history",
+    "prompt": "Which Central Asian conqueror made Samarkand the glittering capital of his vast empire in the late 1300s?",
+    "options": [
+      "Babur",
+      "Nader Shah",
+      "Timur (Tamerlane)",
+      "Mahmud of Ghazni"
+    ],
+    "correctIndex": 2,
+    "funFact": "Timur spared skilled architects, tilemakers, and scholars from conquered cities to beautify Samarkand.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-93",
+    "category": "history",
+    "prompt": "Which 751 CE clash in Central Asia between Tang China and the Abbasid Caliphate helped spread papermaking westward?",
+    "options": [
+      "Battle of Red Cliffs",
+      "Battle of Fei River",
+      "Battle of Panipat",
+      "Battle of Talas"
+    ],
+    "correctIndex": 3,
+    "funFact": "Captured Chinese artisans reportedly set up paper mills in Samarkand, soon fueling the Islamic Golden Age's book culture.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-94",
+    "category": "history",
+    "prompt": "Which massive 9th-century stepped Buddhist monument in Central Java was built by the Sailendra Dynasty?",
+    "options": [
+      "Borobudur",
+      "Sukhothai",
+      "Ayutthaya",
+      "My Son"
+    ],
+    "correctIndex": 0,
+    "funFact": "Borobudur contains 2,672 relief panels and 504 Buddha statues assembled entirely without mortar.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-95",
+    "category": "history",
+    "prompt": "Which 19th-century civil war in Qing China led by Hong Xiuquan became the deadliest conflict of the 1800s?",
+    "options": [
+      "White Lotus Rebellion",
+      "Taiping Rebellion",
+      "Nian Rebellion",
+      "Dungan Revolt"
+    ],
+    "correctIndex": 1,
+    "funFact": "Lasting from 1850 to 1864, the Taiping Rebellion claimed an estimated 20 to 30 million lives.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-96",
+    "category": "history",
+    "prompt": "What island capital of the Aztec Empire stood in Lake Texcoco where Mexico City rises today?",
+    "options": [
+      "Teotihuacan",
+      "Tikal",
+      "Tenochtitlan",
+      "Palenque"
+    ],
+    "correctIndex": 2,
+    "funFact": "Aztec farmers fed the city using chinampas—fertile artificial garden islands anchored by willow trees.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-97",
+    "category": "history",
+    "prompt": "Which 14th-century ruler of the Mali Empire is famed for his legendary 1324 pilgrimage to Mecca laden with gold?",
+    "options": [
+      "Sundiata Keita",
+      "Askia Muhammad",
+      "Shaka Zulu",
+      "Mansa Musa"
+    ],
+    "correctIndex": 3,
+    "funFact": "Mansa Musa gave away so much gold in Cairo that its value reportedly remained depressed for a decade.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-98",
+    "category": "history",
+    "prompt": "Which Spanish conquistador led the expedition that toppled the Aztec Empire in 1521?",
+    "options": [
+      "Hernán Cortés",
+      "Francisco Pizarro",
+      "Vasco Núñez de Balboa",
+      "Juan Ponce de León"
+    ],
+    "correctIndex": 0,
+    "funFact": "Cortés relied heavily on tens of thousands of Indigenous Tlaxcalan allies who opposed Aztec tribute demands.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-99",
+    "category": "history",
+    "prompt": "Which ancient Saharan trading city in Mali became a celebrated medieval center of Islamic scholarship?",
+    "options": [
+      "Gao",
+      "Timbuktu",
+      "Kano",
+      "Djenné"
+    ],
+    "correctIndex": 1,
+    "funFact": "Timbuktu's Sankore libraries preserved hundreds of thousands of manuscripts on astronomy, law, and medicine.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-100",
+    "category": "history",
+    "prompt": "Which Spanish conquistador captured Inca Emperor Atahualpa at Cajamarca in 1532?",
+    "options": [
+      "Hernando de Soto",
+      "Diego de Almagro",
+      "Francisco Pizarro",
+      "Pedro de Alvarado"
+    ],
+    "correctIndex": 2,
+    "funFact": "Atahualpa famously filled a large room with gold and two more with silver as ransom before Pizarro executed him anyway.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-101",
+    "category": "history",
+    "prompt": "What system of knotted, color-coded cords did the Inca Empire use to keep census and tribute records?",
+    "options": [
+      "Codices",
+      "Chasqui",
+      "Wampum",
+      "Quipu"
+    ],
+    "correctIndex": 3,
+    "funFact": "Inca accountants called quipucamayocs used decimal knot positions to track grain stores across thousands of miles.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-102",
+    "category": "history",
+    "prompt": "Which towering stepped pyramid at Chichén Itzá casts a serpent-shaped shadow on the equinoxes?",
+    "options": [
+      "El Castillo",
+      "Pyramid of the Sun",
+      "Temple of the Inscriptions",
+      "Templo Mayor"
+    ],
+    "correctIndex": 0,
+    "funFact": "Also called the Temple of Kukulcán, each of its four staircases has 91 steps—plus the top platform equals 365.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-103",
+    "category": "history",
+    "prompt": "Which medieval southern African stone citadel gave its name to a modern nation?",
+    "options": [
+      "Kilwa Kisiwani",
+      "Great Zimbabwe",
+      "Mapungubwe",
+      "Meroë"
+    ],
+    "correctIndex": 1,
+    "funFact": "Great Zimbabwe's curving granite walls stand up to 11 meters high and were fitted completely without mortar.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-104",
+    "category": "history",
+    "prompt": "Which early Mesoamerican civilization carved colossal basalt heads along Mexico's Gulf Coast around 1200 BCE?",
+    "options": [
+      "Zapotec",
+      "Toltec",
+      "Olmec",
+      "Mixtec"
+    ],
+    "correctIndex": 2,
+    "funFact": "Some Olmec stone heads weigh over 20 tons and were hauled dozens of miles from volcanic quarries without draft animals.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-105",
+    "category": "history",
+    "prompt": "Which ancient East African trading empire in modern Ethiopia and Eritrea adopted Christianity in the 4th century CE?",
+    "options": [
+      "Kingdom of Kongo",
+      "Bornu Empire",
+      "Benin Empire",
+      "Kingdom of Aksum"
+    ],
+    "correctIndex": 3,
+    "funFact": "Aksum erected towering carved stone obelisks and minted its own gold coins for Red Sea commerce.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-106",
+    "category": "history",
+    "prompt": "Which West African empire succeeded Mali in the 15th century under Sunni Ali to become Africa's largest precolonial state?",
+    "options": [
+      "Songhai Empire",
+      "Ghana Empire",
+      "Ashanti Empire",
+      "Oyo Empire"
+    ],
+    "correctIndex": 0,
+    "funFact": "Songhai controlled the Niger River bend with a professional standing army and a fleet of war canoes.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-107",
+    "category": "history",
+    "prompt": "Which early 19th-century Zulu king revolutionized southern African warfare with the short stabbing spear and 'bull horns' formation?",
+    "options": [
+      "Cetshwayo",
+      "Shaka Zulu",
+      "Moshoeshoe I",
+      "Lobengula"
+    ],
+    "correctIndex": 1,
+    "funFact": "Shaka replaced long throwing assegais with the short iklwa spear designed for close-quarters discipline.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-108",
+    "category": "history",
+    "prompt": "Which West African kingdom in present-day Nigeria was renowned for its intricate brass plaques and royal palace walls?",
+    "options": [
+      "Dahomey",
+      "Mali",
+      "Kingdom of Benin",
+      "Kanem-Bornu"
+    ],
+    "correctIndex": 2,
+    "funFact": "Sixteenth-century Dutch visitors compared Benin City's wide, lantern-lit streets favorably with Amsterdam.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-109",
+    "category": "history",
+    "prompt": "Which 15th-century Inca ruler transformed Cusco from a small regional kingdom into the vast Tawantinsuyu empire?",
+    "options": [
+      "Huayna Capac",
+      "Manco Capac",
+      "Túpac Amaru",
+      "Pachacuti"
+    ],
+    "correctIndex": 3,
+    "funFact": "Pachacuti means 'Earth Shaker' in Quechua, and historians credit him with commissioning Machu Picchu.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-110",
+    "category": "history",
+    "prompt": "Which massive pre-Columbian earthen-mound metropolis thrived near modern St. Louis around 1100 CE?",
+    "options": [
+      "Cahokia",
+      "Mesa Verde",
+      "Poverty Point",
+      "Chaco Canyon"
+    ],
+    "correctIndex": 0,
+    "funFact": "At its height, Cahokia's population rivaled medieval London's, centered around the huge Monks Mound.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-111",
+    "category": "history",
+    "prompt": "Which 17th-century ruler of Ndongo and Matamba skillfully resisted Portuguese colonial expansion in Angola for decades?",
+    "options": [
+      "Yaa Asantewaa",
+      "Nzinga Mbande",
+      "Amina of Zazzau",
+      "Ranavalona I"
+    ],
+    "correctIndex": 1,
+    "funFact": "When a Portuguese governor refused her a chair at talks in 1622, Queen Nzinga famously sat on a kneeling attendant to meet him eye to eye.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-112",
+    "category": "history",
+    "prompt": "At which 1896 battle did Ethiopian Emperor Menelik II defeat an invading Italian army, safeguarding Ethiopia's sovereignty?",
+    "options": [
+      "Battle of Isandlwana",
+      "Battle of Omdurman",
+      "Battle of Adwa",
+      "Battle of Magdala"
+    ],
+    "correctIndex": 2,
+    "funFact": "Empress Taytu Betul personally led an elite cavalry division and helped plan the siege tactics at Adwa.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-113",
+    "category": "history",
+    "prompt": "Which Maya city in Guatemala's Petén rainforest was ruled by the mighty Mutul dynasty and rivaled Calakmul for centuries?",
+    "options": [
+      "Copán",
+      "Uxmal",
+      "Bonampak",
+      "Tikal"
+    ],
+    "correctIndex": 3,
+    "funFact": "Tikal's Temple IV rises nearly 70 meters above the jungle floor and even appeared as Yavin 4 in Star Wars.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-114",
+    "category": "history",
+    "prompt": "Which German goldsmith invented the European movable-type printing press around 1440?",
+    "options": [
+      "Johannes Gutenberg",
+      "Albrecht Dürer",
+      "Martin Luther",
+      "Galileo Galilei"
+    ],
+    "correctIndex": 0,
+    "funFact": "Gutenberg adapted an existing wooden wine-and-olive screw press to print his famous 42-line Bible.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-115",
+    "category": "history",
+    "prompt": "Which Portuguese explorer's 1519 expedition completed the first circumnavigation of the Earth?",
+    "options": [
+      "Vasco da Gama",
+      "Ferdinand Magellan",
+      "Bartolomeu Dias",
+      "Pedro Álvares Cabral"
+    ],
+    "correctIndex": 1,
+    "funFact": "After Magellan was killed in the Philippines, Spanish navigator Juan Sebastián Elcano guided the lone surviving ship Victoria home.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-116",
+    "category": "history",
+    "prompt": "Which wealthy Florentine banking family became the foremost patrons of Renaissance art and architecture?",
+    "options": [
+      "Borgia",
+      "Sforza",
+      "Medici",
+      "Habsburg"
+    ],
+    "correctIndex": 2,
+    "funFact": "The Medici family produced four Catholic popes and two Queens of France alongside generations of art patrons.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-117",
+    "category": "history",
+    "prompt": "In 1517, which German monk sparked the Protestant Reformation by challenging the sale of indulgences?",
+    "options": [
+      "John Calvin",
+      "Huldrych Zwingli",
+      "Desiderius Erasmus",
+      "Martin Luther"
+    ],
+    "correctIndex": 3,
+    "funFact": "Thanks to the newly invented printing press, Luther's Ninety-five Theses spread across Germany within weeks.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-118",
+    "category": "history",
+    "prompt": "Which English king broke with the Catholic Church in the 1530s and married six different wives?",
+    "options": [
+      "Henry VIII",
+      "Edward VI",
+      "James I",
+      "Charles I"
+    ],
+    "correctIndex": 0,
+    "funFact": "A classic schoolroom rhyme remembers his wives' fates as 'divorced, beheaded, died; divorced, beheaded, survived.'",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-119",
+    "category": "history",
+    "prompt": "Which Portuguese navigator became the first European to reach India by sailing around Africa in 1498?",
+    "options": [
+      "Henry the Navigator",
+      "Vasco da Gama",
+      "Afonso de Albuquerque",
+      "Diogo Cão"
+    ],
+    "correctIndex": 1,
+    "funFact": "Da Gama's spice-laden return cargo from Calicut sold in Lisbon for dozens of times the voyage's cost.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-120",
+    "category": "history",
+    "prompt": "Which 1588 English naval victory thwarted King Philip II of Spain's planned invasion of Britain?",
+    "options": [
+      "Battle of Trafalgar",
+      "Battle of Lepanto",
+      "Defeat of the Spanish Armada",
+      "Battle of Jutland"
+    ],
+    "correctIndex": 2,
+    "funFact": "Fierce North Atlantic storms sank far more Armada galleons on their retreat around Scotland and Ireland than English cannons did.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-121",
+    "category": "history",
+    "prompt": "Which Italian political theorist authored the Renaissance handbook on statecraft 'The Prince' in 1513?",
+    "options": [
+      "Baldassare Castiglione",
+      "Francesco Petrarch",
+      "Giovanni Boccaccio",
+      "Niccolò Machiavelli"
+    ],
+    "correctIndex": 3,
+    "funFact": "Machiavelli actually preferred republican government and wrote The Prince hoping to regain a job in Florence.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-122",
+    "category": "history",
+    "prompt": "Which 1494 treaty drew a north-south line dividing newly explored non-European lands between Spain and Portugal?",
+    "options": [
+      "Treaty of Tordesillas",
+      "Treaty of Utrecht",
+      "Treaty of Zaragoza",
+      "Peace of Augsburg"
+    ],
+    "correctIndex": 0,
+    "funFact": "Because the line clipped the eastern bulge of South America, Portugal later claimed Brazil while Spain claimed most of the Americas.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-123",
+    "category": "history",
+    "prompt": "Which Spanish explorer became the first European to cross the Isthmus of Panama and sight the Pacific Ocean in 1513?",
+    "options": [
+      "Álvar Núñez Cabeza de Vaca",
+      "Vasco Núñez de Balboa",
+      "Francisco Vásquez de Coronado",
+      "Juan Rodríguez Cabrillo"
+    ],
+    "correctIndex": 1,
+    "funFact": "Balboa waded into the surf in full armor and named the body of water the 'South Sea.'",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-124",
+    "category": "history",
+    "prompt": "Which Polish astronomer published his sun-centered model of the solar system shortly before his death in 1543?",
+    "options": [
+      "Tycho Brahe",
+      "Johannes Kepler",
+      "Nicolaus Copernicus",
+      "Giordano Bruno"
+    ],
+    "correctIndex": 2,
+    "funFact": "Copernicus delayed publishing De revolutionibus for decades, reportedly holding a printed copy only on his deathbed.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-125",
+    "category": "history",
+    "prompt": "Which Ottoman sultan, known in the West as 'the Magnificent,' presided over the empire's 16th-century zenith?",
+    "options": [
+      "Murad IV",
+      "Selim II",
+      "Bayezid I",
+      "Suleiman I"
+    ],
+    "correctIndex": 3,
+    "funFact": "In the Ottoman Empire he was known as Kanuni—'the Lawgiver'—for harmonizing imperial and religious legal codes.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-126",
+    "category": "history",
+    "prompt": "Which 1571 naval clash in the Gulf of Patras was the last major battle fought primarily by oared galleys?",
+    "options": [
+      "Battle of Lepanto",
+      "Battle of Preveza",
+      "Battle of Diu",
+      "Battle of Gravelines"
+    ],
+    "correctIndex": 0,
+    "funFact": "Spanish novelist Miguel de Cervantes fought at Lepanto and permanently lost the use of his left hand from gunshot wounds.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-127",
+    "category": "history",
+    "prompt": "Which Portuguese mariner first rounded Africa's Cape of Good Hope in 1488, originally calling it the Cape of Storms?",
+    "options": [
+      "Gil Eanes",
+      "Bartolomeu Dias",
+      "João Gonçalves Zarco",
+      "Nuno Tristão"
+    ],
+    "correctIndex": 1,
+    "funFact": "King John II renamed it the Cape of Good Hope to keep optimism high for reaching Indian spice markets.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-128",
+    "category": "history",
+    "prompt": "Which 1492 surrender ended nearly eight centuries of Muslim rule on the Iberian Peninsula?",
+    "options": [
+      "Siege of Toledo",
+      "Fall of Córdoba",
+      "Fall of Granada",
+      "Siege of Seville"
+    ],
+    "correctIndex": 2,
+    "funFact": "Granada's last Nasrid ruler, Boabdil, surrendered the Alhambra palace to Ferdinand and Isabella in January 1492.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-129",
+    "category": "history",
+    "prompt": "Which Dutch cartographer introduced the cylindrical map projection still widely used for sea navigation in 1569?",
+    "options": [
+      "Abraham Ortelius",
+      "Willem Blaeu",
+      "Martin Waldseemüller",
+      "Gerardus Mercator"
+    ],
+    "correctIndex": 3,
+    "funFact": "Mercator also coined the word 'atlas' for a bound book of maps, honoring the mythological Titan Atlas.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-130",
+    "category": "history",
+    "prompt": "Which 1555 settlement established the principle that each German prince could choose Catholicism or Lutheranism for his realm?",
+    "options": [
+      "Peace of Augsburg",
+      "Edict of Worms",
+      "Council of Trent",
+      "Peace of Cateau-Cambrésis"
+    ],
+    "correctIndex": 0,
+    "funFact": "The Latin formula summarizing the agreement was cuius regio, eius religio—'whose realm, his religion.'",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-131",
+    "category": "history",
+    "prompt": "Which 16th-century English privateer became the first captain to lead a single expedition all the way around the globe?",
+    "options": [
+      "Walter Raleigh",
+      "Francis Drake",
+      "John Hawkins",
+      "Martin Frobisher"
+    ],
+    "correctIndex": 1,
+    "funFact": "Queen Elizabeth I knighted Drake aboard his flagship Golden Hind in 1581, infuriating King Philip II of Spain.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-132",
+    "category": "history",
+    "prompt": "The storming of which Parisian fortress-prison on July 14, 1789, ignited the French Revolution?",
+    "options": [
+      "Conciergerie",
+      "Versailles",
+      "Bastille",
+      "Tuileries"
+    ],
+    "correctIndex": 2,
+    "funFact": "Although revolutionaries sought gunpowder, only seven prisoners were actually held inside the Bastille that day.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-133",
+    "category": "history",
+    "prompt": "At which 1815 Belgian battle was Napoleon Bonaparte finally defeated by Allied forces?",
+    "options": [
+      "Battle of Austerlitz",
+      "Battle of Leipzig",
+      "Battle of Borodino",
+      "Battle of Waterloo"
+    ],
+    "correctIndex": 3,
+    "funFact": "Arthur Wellesley, Duke of Wellington, later called Waterloo 'the nearest-run thing you ever saw in your life.'",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-134",
+    "category": "history",
+    "prompt": "Which 1773 protest in Massachusetts saw colonists dump 342 chests of British East India Company cargo into the harbor?",
+    "options": [
+      "Boston Tea Party",
+      "Stamp Act Congress",
+      "Shays' Rebellion",
+      "Whiskey Rebellion"
+    ],
+    "correctIndex": 0,
+    "funFact": "The destroyed tea weighed over 92,000 pounds—enough to brew roughly 18 million cups.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-135",
+    "category": "history",
+    "prompt": "Which French monarch built the opulent Palace of Versailles and was celebrated as the 'Sun King'?",
+    "options": [
+      "Louis XIII",
+      "Louis XIV",
+      "Louis XV",
+      "Louis XVI"
+    ],
+    "correctIndex": 1,
+    "funFact": "Reigning for 72 years and 110 days, Louis XIV holds the record for the longest verified rule of any sovereign state.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-136",
+    "category": "history",
+    "prompt": "Which South American liberator led independence campaigns across Venezuela, Colombia, Ecuador, Peru, and Bolivia?",
+    "options": [
+      "José de San Martín",
+      "Bernardo O'Higgins",
+      "Simón Bolívar",
+      "Miguel Hidalgo"
+    ],
+    "correctIndex": 2,
+    "funFact": "The nation of Bolivia and Venezuela's currency, the bolívar, are both named in his honor.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-137",
+    "category": "history",
+    "prompt": "In 1803, the United States doubled its territory by purchasing the vast Louisiana Territory from which European power?",
+    "options": [
+      "Spain",
+      "Great Britain",
+      "Netherlands",
+      "France"
+    ],
+    "correctIndex": 3,
+    "funFact": "Napoleon sold roughly 828,000 square miles for $15 million—about three cents per acre—to fund his European wars.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-138",
+    "category": "history",
+    "prompt": "Which 1620 ship carried the Pilgrims from Plymouth, England, to Cape Cod in North America?",
+    "options": [
+      "Mayflower",
+      "Santa María",
+      "Endeavour",
+      "Golden Hind"
+    ],
+    "correctIndex": 0,
+    "funFact": "Before stepping ashore, the passengers drafted the Mayflower Compact, an early framework for colonial self-government.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-139",
+    "category": "history",
+    "prompt": "Which 18th-century Scottish engineer's improvements to the steam engine helped power the Industrial Revolution?",
+    "options": [
+      "Richard Arkwright",
+      "James Watt",
+      "George Stephenson",
+      "Isambard Kingdom Brunel"
+    ],
+    "correctIndex": 1,
+    "funFact": "Watt introduced the term 'horsepower' so factory buyers could compare his steam engine's output with draft horses.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-140",
+    "category": "history",
+    "prompt": "Which 1648 set of treaties ended Europe's devastating Thirty Years' War and helped define modern state sovereignty?",
+    "options": [
+      "Treaty of Paris",
+      "Congress of Vienna",
+      "Peace of Westphalia",
+      "Treaty of Ghent"
+    ],
+    "correctIndex": 2,
+    "funFact": "Negotiations were split between two nearby German cities, Münster and Osnabrück, to separate Catholic and Protestant delegations.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-141",
+    "category": "history",
+    "prompt": "Which former enslaved general led the Haitian Revolution, creating the world's first independent Black republic in 1804?",
+    "options": [
+      "Henri Christophe",
+      "Alexandre Pétion",
+      "Dutty Boukman",
+      "Toussaint Louverture"
+    ],
+    "correctIndex": 3,
+    "funFact": "Although Louverture died in a French prison in 1803, his lieutenant Jean-Jacques Dessalines completed Haiti's independence.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-142",
+    "category": "history",
+    "prompt": "Which Russian tsar founded St. Petersburg in 1703 as his 'window to the West'?",
+    "options": [
+      "Peter the Great",
+      "Ivan the Terrible",
+      "Alexander I",
+      "Nicholas I"
+    ],
+    "correctIndex": 0,
+    "funFact": "Peter even imposed a famous beard tax on Russian noblemen to encourage Western European fashion.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-143",
+    "category": "history",
+    "prompt": "Which 1605 Catholic conspiracy led by Robert Catesby and Guy Fawkes aimed to blow up England's House of Lords?",
+    "options": [
+      "Rye House Plot",
+      "Gunpowder Plot",
+      "Babington Plot",
+      "Popish Plot"
+    ],
+    "correctIndex": 1,
+    "funFact": "Guards caught Fawkes in the cellar beneath Parliament beside 36 barrels of gunpowder on November 5.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-144",
+    "category": "history",
+    "prompt": "Which 1781 siege in Virginia forced British General Cornwallis to surrender, effectively ending the American Revolutionary War?",
+    "options": [
+      "Battle of Saratoga",
+      "Battle of Bunker Hill",
+      "Siege of Yorktown",
+      "Battle of Trenton"
+    ],
+    "correctIndex": 2,
+    "funFact": "French Admiral de Grasse's fleet sealed off Chesapeake Bay so British warships could not evacuate Cornwallis.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-145",
+    "category": "history",
+    "prompt": "Which 1814–1815 diplomatic conference redrew Europe's political map after Napoleon's downfall?",
+    "options": [
+      "Berlin Conference",
+      "Treaty of Versailles",
+      "Peace of Utrecht",
+      "Congress of Vienna"
+    ],
+    "correctIndex": 3,
+    "funFact": "Hosted by Austrian diplomat Klemens von Metternich, it kept Europe free of a continent-wide war for nearly a century.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-146",
+    "category": "history",
+    "prompt": "Which 1688 bloodless English revolution replaced Catholic King James II with William of Orange and Mary II?",
+    "options": [
+      "Glorious Revolution",
+      "English Civil War",
+      "Jacobite Rising",
+      "Putney Debates"
+    ],
+    "correctIndex": 0,
+    "funFact": "The revolution led directly to the 1689 English Bill of Rights, establishing Parliament's supremacy over the crown.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-147",
+    "category": "history",
+    "prompt": "Which radical Jacobin leader dominated France's Committee of Public Safety during the Reign of Terror?",
+    "options": [
+      "Georges Danton",
+      "Maximilien Robespierre",
+      "Jean-Paul Marat",
+      "Louis Antoine de Saint-Just"
+    ],
+    "correctIndex": 1,
+    "funFact": "Known as 'The Incorruptible,' Robespierre was himself sent to the guillotine during the Thermidorian Reaction in July 1794.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-148",
+    "category": "history",
+    "prompt": "Which 1842 treaty ended the First Opium War and ceded Hong Kong Island to Great Britain?",
+    "options": [
+      "Treaty of Shimonoseki",
+      "Treaty of Tientsin",
+      "Treaty of Nanking",
+      "Treaty of Kanagawa"
+    ],
+    "correctIndex": 2,
+    "funFact": "Signed aboard the warship HMS Cornwallis, it was the first of what Chinese historians call the 'unequal treaties.'",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-149",
+    "category": "history",
+    "prompt": "Which 1805 naval clash off Spain secured British maritime dominance for a century, though Admiral Horatio Nelson was mortally wounded?",
+    "options": [
+      "Battle of the Nile",
+      "Battle of Copenhagen",
+      "Battle of Camperdown",
+      "Battle of Trafalgar"
+    ],
+    "correctIndex": 3,
+    "funFact": "Before engaging, Nelson hoisted his iconic signal: 'England expects that every man will do his duty.'",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-150",
+    "category": "history",
+    "prompt": "Which 1840 pact between the British Crown and Māori chiefs is regarded as New Zealand's founding document?",
+    "options": [
+      "Treaty of Waitangi",
+      "Treaty of Fort Stanwix",
+      "Treaty of Breda",
+      "Treaty of Amiens"
+    ],
+    "correctIndex": 0,
+    "funFact": "Subtle translation differences between the English and Māori texts of the treaty remain central to New Zealand law today.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-151",
+    "category": "history",
+    "prompt": "Which 1757 victory by Robert Clive over Nawab Siraj ud-Daulah established British East India Company rule in Bengal?",
+    "options": [
+      "Battle of Buxar",
+      "Battle of Plassey",
+      "Battle of Panipat",
+      "Battle of Seringapatam"
+    ],
+    "correctIndex": 1,
+    "funFact": "A sudden monsoon downpour soaked Bengali gunpowder while Clive's troops kept theirs dry under tarpaulins.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-152",
+    "category": "history",
+    "prompt": "The 1914 assassination of which Austro-Hungarian heir in Sarajevo triggered World War I?",
+    "options": [
+      "Emperor Franz Joseph",
+      "Kaiser Wilhelm II",
+      "Archduke Franz Ferdinand",
+      "Otto von Bismarck"
+    ],
+    "correctIndex": 2,
+    "funFact": "His driver accidentally turned onto a side street and stalled directly in front of assassin Gavrilo Princip.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-153",
+    "category": "history",
+    "prompt": "Which 1944 Allied amphibious assault onto the beaches of Normandy is famously known as D-Day?",
+    "options": [
+      "Operation Market Garden",
+      "Operation Torch",
+      "Operation Barbarossa",
+      "Operation Overlord"
+    ],
+    "correctIndex": 3,
+    "funFact": "More than 156,000 Allied troops landed across five Normandy beaches—Utah, Omaha, Gold, Juno, and Sword—on June 6.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-154",
+    "category": "history",
+    "prompt": "Which South African anti-apartheid leader spent 27 years in prison before becoming president in 1994?",
+    "options": [
+      "Nelson Mandela",
+      "Desmond Tutu",
+      "Steve Biko",
+      "Oliver Tambo"
+    ],
+    "correctIndex": 0,
+    "funFact": "Mandela spent 18 of his 27 prison years in a tiny cell on Robben Island off the coast of Cape Town.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-155",
+    "category": "history",
+    "prompt": "Which Indian independence leader championed nonviolent civil disobedience, including the 1930 Salt March?",
+    "options": [
+      "Jawaharlal Nehru",
+      "Mahatma Gandhi",
+      "Subhas Chandra Bose",
+      "B. R. Ambedkar"
+    ],
+    "correctIndex": 1,
+    "funFact": "Gandhi walked roughly 240 miles to the Arabian Sea coast at Dandi to scoop up natural salt in defiance of British taxes.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-156",
+    "category": "history",
+    "prompt": "In 1962, the placement of Soviet nuclear weapons in which island nation sparked a tense 13-day Cold War standoff?",
+    "options": [
+      "Grenada",
+      "Cyprus",
+      "Cuba",
+      "Iceland"
+    ],
+    "correctIndex": 2,
+    "funFact": "The Cuban Missile Crisis prompted Washington and Moscow to install a direct emergency communication hotline.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-157",
+    "category": "history",
+    "prompt": "Which U.S. president issued the Emancipation Proclamation in 1863 during the American Civil War?",
+    "options": [
+      "Ulysses S. Grant",
+      "Andrew Johnson",
+      "James Buchanan",
+      "Abraham Lincoln"
+    ],
+    "correctIndex": 3,
+    "funFact": "Lincoln waited for a Union military boost—the Battle of Antietam—before announcing his preliminary proclamation.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-158",
+    "category": "history",
+    "prompt": "Which 1869 artificial waterway in Egypt dramatically shortened the sea voyage between Europe and Asia?",
+    "options": [
+      "Suez Canal",
+      "Panama Canal",
+      "Kiel Canal",
+      "Corinth Canal"
+    ],
+    "correctIndex": 0,
+    "funFact": "Unlike the Panama Canal, the Suez Canal is built at sea level and requires no water locks.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-159",
+    "category": "history",
+    "prompt": "Which American civil rights leader delivered the iconic 'I Have a Dream' speech in Washington, D.C., in 1963?",
+    "options": [
+      "Malcolm X",
+      "Martin Luther King Jr.",
+      "John Lewis",
+      "Medgar Evers"
+    ],
+    "correctIndex": 1,
+    "funFact": "Gospel singer Mahalia Jackson called out 'Tell them about the dream, Martin!' prompting King to improvise the speech's climax.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-160",
+    "category": "history",
+    "prompt": "Which country became the first in the world to grant women the right to vote in national elections in 1893?",
+    "options": [
+      "Finland",
+      "Norway",
+      "New Zealand",
+      "Australia"
+    ],
+    "correctIndex": 2,
+    "funFact": "Suffragist Kate Sheppard led a petition signed by nearly a quarter of New Zealand's adult female population.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-161",
+    "category": "history",
+    "prompt": "Which 1919 peace treaty formally ended World War I between Germany and the Allied Powers?",
+    "options": [
+      "Treaty of Brest-Litovsk",
+      "Treaty of Trianon",
+      "Treaty of Lausanne",
+      "Treaty of Versailles"
+    ],
+    "correctIndex": 3,
+    "funFact": "The treaty was signed in the Palace of Versailles's Hall of Mirrors—the exact room where the German Empire was proclaimed in 1871.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-162",
+    "category": "history",
+    "prompt": "Which British prime minister rallied his nation during the Blitz with his 'We shall fight on the beaches' speech?",
+    "options": [
+      "Winston Churchill",
+      "Neville Chamberlain",
+      "Clement Attlee",
+      "David Lloyd George"
+    ],
+    "correctIndex": 0,
+    "funFact": "Churchill later won the 1953 Nobel Prize in Literature for his historical writings and wartime oratory.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-163",
+    "category": "history",
+    "prompt": "Which 1947 U.S. economic recovery program poured over $13 billion into rebuilding Western Europe after World War II?",
+    "options": [
+      "Truman Doctrine",
+      "Marshall Plan",
+      "Lend-Lease Act",
+      "Bretton Woods Accord"
+    ],
+    "correctIndex": 1,
+    "funFact": "Officially titled the European Recovery Program, it earned Secretary of State George Marshall the 1953 Nobel Peace Prize.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-164",
+    "category": "history",
+    "prompt": "Which Prussian 'Iron Chancellor' orchestrated the wars and diplomacy that unified Germany in 1871?",
+    "options": [
+      "Helmuth von Moltke",
+      "Klemens von Metternich",
+      "Otto von Bismarck",
+      "Frederick the Great"
+    ],
+    "correctIndex": 2,
+    "funFact": "Bismarck also introduced the world's first modern national old-age pension and health insurance programs in the 1880s.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-165",
+    "category": "history",
+    "prompt": "Which massive 1942–1943 urban battle on the Volga River marked the decisive turning point on WWII's Eastern Front?",
+    "options": [
+      "Battle of Kursk",
+      "Siege of Leningrad",
+      "Battle of Moscow",
+      "Battle of Stalingrad"
+    ],
+    "correctIndex": 3,
+    "funFact": "Fighting was so fierce that soldiers battled room-by-room for a single four-story apartment building dubbed Pavlov's House.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-166",
+    "category": "history",
+    "prompt": "In which Alabama city did a 381-day bus boycott begin in December 1955 after Rosa Parks refused to give up her seat?",
+    "options": [
+      "Montgomery",
+      "Birmingham",
+      "Selma",
+      "Mobile"
+    ],
+    "correctIndex": 0,
+    "funFact": "Black residents organized an intricate carpool network until the U.S. Supreme Court struck down bus segregation.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-167",
+    "category": "history",
+    "prompt": "Which Soviet leader introduced the 1980s reform policies of glasnost (openness) and perestroika (restructuring)?",
+    "options": [
+      "Nikita Khrushchev",
+      "Mikhail Gorbachev",
+      "Leonid Brezhnev",
+      "Boris Yeltsin"
+    ],
+    "correctIndex": 1,
+    "funFact": "Gorbachev received the 1990 Nobel Peace Prize for helping wind down the Cold War without military intervention in Eastern Europe.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-168",
+    "category": "history",
+    "prompt": "Which 1884–1885 conference in Germany established European ground rules for partitioning Africa?",
+    "options": [
+      "Yalta Conference",
+      "Potsdam Conference",
+      "Berlin Conference",
+      "Geneva Conference"
+    ],
+    "correctIndex": 2,
+    "funFact": "Not a single African leader or representative was invited to the conference that drew borders across their continent.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-169",
+    "category": "history",
+    "prompt": "Which 1948–1949 Allied relief mission flew over two million tons of food and coal into blockaded West Berlin?",
+    "options": [
+      "Dunkirk Evacuation",
+      "Channel Dash",
+      "Arctic Convoys",
+      "Berlin Airlift"
+    ],
+    "correctIndex": 3,
+    "funFact": "Codenamed Operation Vittles by the U.S., cargo planes landed at Tempelhof Airport roughly every 45 seconds at its peak.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-170",
+    "category": "history",
+    "prompt": "Which 1956 diplomatic crisis saw Egypt's Gamal Abdel Nasser nationalize a vital canal, prompting a joint British-French-Israeli intervention?",
+    "options": [
+      "Suez Crisis",
+      "Six-Day War",
+      "Yom Kippur War",
+      "Lebanese Civil War"
+    ],
+    "correctIndex": 0,
+    "funFact": "Strong diplomatic and financial pressure from the United States and the UN forced Britain and France to withdraw, marking the twilight of their empires.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-171",
+    "category": "history",
+    "prompt": "Which 1955 gathering of 29 Asian and African nations in Indonesia laid the groundwork for the Non-Aligned Movement?",
+    "options": [
+      "Belgrade Summit",
+      "Bandung Conference",
+      "Cairo Conference",
+      "San Francisco Conference"
+    ],
+    "correctIndex": 1,
+    "funFact": "Hosted by President Sukarno, the conference promoted decolonization and peaceful coexistence outside Cold War blocs.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-172",
+    "category": "history",
+    "prompt": "Which 1916 secret Anglo-French agreement mapped out post-WWI spheres of influence in the Ottoman Middle East?",
+    "options": [
+      "Balfour Declaration",
+      "Treaty of Sèvres",
+      "Sykes-Picot Agreement",
+      "McMahon-Hussein Correspondence"
+    ],
+    "correctIndex": 2,
+    "funFact": "Negotiated by Mark Sykes and François Georges-Picot, the pact became public when Russia's new Bolshevik government leaked it in 1917.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-173",
+    "category": "history",
+    "prompt": "Which Polish shipyard electrician co-founded the Solidarity trade union in 1980 and later became president of Poland?",
+    "options": [
+      "Václav Havel",
+      "Imre Nagy",
+      "Alexander Dubček",
+      "Lech Wałęsa"
+    ],
+    "correctIndex": 3,
+    "funFact": "Solidarity grew to nearly 10 million members—roughly a third of Poland's working-age population—before winning landmark 1989 elections.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-174",
+    "category": "history",
+    "prompt": "In Greek mythology, which winged messenger god wears sandals equipped with golden wings?",
+    "options": [
+      "Hermes",
+      "Apollo",
+      "Ares",
+      "Hephaestus"
+    ],
+    "correctIndex": 0,
+    "funFact": "Hermes also carried the caduceus staff and guided newly departed souls down to the Underworld.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-175",
+    "category": "history",
+    "prompt": "In Egyptian mythology, which jackal-headed deity presides over mummification and weighs the hearts of the dead?",
+    "options": [
+      "Horus",
+      "Anubis",
+      "Osiris",
+      "Set"
+    ],
+    "correctIndex": 1,
+    "funFact": "Anubis weighed each person's heart against the feather of Ma'at, goddess of truth and cosmic balance.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-176",
+    "category": "history",
+    "prompt": "In Norse mythology, what is the name of the immense ash tree that connects the Nine Worlds?",
+    "options": [
+      "Bifröst",
+      "Valhalla",
+      "Yggdrasil",
+      "Asgard"
+    ],
+    "correctIndex": 2,
+    "funFact": "A mischievous squirrel named Ratatoskr constantly scurries up and down Yggdrasil's trunk carrying insults between an eagle and a dragon.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-177",
+    "category": "history",
+    "prompt": "Which three-headed hound guards the gates of the Underworld in Greek mythology?",
+    "options": [
+      "Orthrus",
+      "Chimera",
+      "Hydra",
+      "Cerberus"
+    ],
+    "correctIndex": 3,
+    "funFact": "Orpheus famously lulled Cerberus to sleep with his lyre, while Heracles subdued the beast bare-handed for his twelfth labor.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-178",
+    "category": "history",
+    "prompt": "In Greek myth, which hero used a mirrored bronze shield to slay the snake-haired Gorgon Medusa?",
+    "options": [
+      "Perseus",
+      "Jason",
+      "Odysseus",
+      "Achilles"
+    ],
+    "correctIndex": 0,
+    "funFact": "When Perseus struck Medusa, the winged horse Pegasus sprang forth from her blood.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-179",
+    "category": "history",
+    "prompt": "In Hindu mythology, which elephant-headed deity is widely revered as the remover of obstacles and patron of new beginnings?",
+    "options": [
+      "Hanuman",
+      "Ganesha",
+      "Indra",
+      "Kartikeya"
+    ],
+    "correctIndex": 1,
+    "funFact": "Tradition holds that Ganesha broke off one of his own tusks to use as a pen while transcribing the Mahabharata epic.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-180",
+    "category": "history",
+    "prompt": "In Greek legend, what curious woman opened a forbidden jar, unleashing all evils into the world while leaving Hope inside?",
+    "options": [
+      "Psyche",
+      "Eurydice",
+      "Pandora",
+      "Ariadne"
+    ],
+    "correctIndex": 2,
+    "funFact": "The famous 'box' began as a mistranslation by Erasmus in 1508; the original Greek word pithos meant a large storage jar.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-181",
+    "category": "history",
+    "prompt": "In Norse mythology, what is the name of the great hall where Odin welcomes warriors fallen bravely in battle?",
+    "options": [
+      "Helheim",
+      "Fólkvangr",
+      "Jötunheimr",
+      "Valhalla"
+    ],
+    "correctIndex": 3,
+    "funFact": "Valhalla's rafters were said to be built of spears and roofed with gleaming golden shields.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-182",
+    "category": "history",
+    "prompt": "In Japanese Shinto mythology, who is the radiant goddess of the sun and traditional ancestor of the imperial line?",
+    "options": [
+      "Amaterasu",
+      "Izanami",
+      "Inari",
+      "Benzaiten"
+    ],
+    "correctIndex": 0,
+    "funFact": "When Amaterasu once hid inside a heavenly cave, the other gods lured her back out with a sacred mirror and a joyous dance.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-183",
+    "category": "history",
+    "prompt": "In Aztec and Mesoamerican mythology, which feathered serpent deity is associated with wind, learning, and dawn?",
+    "options": [
+      "Huitzilopochtli",
+      "Quetzalcoatl",
+      "Tezcatlipoca",
+      "Tlaloc"
+    ],
+    "correctIndex": 1,
+    "funFact": "His Nahuatl name combines quetzalli (brilliant green tail feather) and coatl (serpent).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-184",
+    "category": "history",
+    "prompt": "In Greek mythology, which Titan stole fire from Mount Olympus to aid humanity and was chained to a rock in punishment?",
+    "options": [
+      "Atlas",
+      "Cronus",
+      "Prometheus",
+      "Hyperion"
+    ],
+    "correctIndex": 2,
+    "funFact": "Prometheus hid the stolen embers inside a hollow giant fennel stalk before carrying fire down to humankind.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-185",
+    "category": "history",
+    "prompt": "In Norse mythology, what is the prophesied twilight battle that destroys and then renews the cosmos?",
+    "options": [
+      "Fimbulwinter",
+      "Ginnungagap",
+      "Midgard",
+      "Ragnarök"
+    ],
+    "correctIndex": 3,
+    "funFact": "Ragnarök opens with three consecutive winters without summer, followed by the wolf Fenrir breaking free of his magical chain.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-186",
+    "category": "history",
+    "prompt": "In West African and Caribbean folklore, which clever spider trickster outwits larger animals to win all the world's stories?",
+    "options": [
+      "Anansi",
+      "Eshu",
+      "Shango",
+      "Ogun"
+    ],
+    "correctIndex": 0,
+    "funFact": "Originated by the Akan people of Ghana, Anansi tales crossed the Atlantic and became symbols of wit and resilience.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-187",
+    "category": "history",
+    "prompt": "In Egyptian mythology, which ibis-headed god served as the patron of scribes, wisdom, and the moon?",
+    "options": [
+      "Ptah",
+      "Thoth",
+      "Sobek",
+      "Khnum"
+    ],
+    "correctIndex": 1,
+    "funFact": "Ancient Egyptians credited Thoth with inventing hieroglyphic writing, mathematics, and the 365-day calendar.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-188",
+    "category": "history",
+    "prompt": "In Irish Celtic mythology, which legendary warrior of Ulster earned his name after slaying a ferocious guard hound as a boy?",
+    "options": [
+      "Fionn mac Cumhaill",
+      "Lugh",
+      "Cú Chulainn",
+      "Nuada"
+    ],
+    "correctIndex": 2,
+    "funFact": "Cú Chulainn literally means 'Hound of Culann' because he offered to guard the blacksmith Culann's estate until a new pup grew up.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-189",
+    "category": "history",
+    "prompt": "In Polynesian and Māori mythology, which demigod slowed the sun with a flax rope and fished up islands with a magic jawbone hook?",
+    "options": [
+      "Tāne",
+      "Tangaroa",
+      "Rongo",
+      "Māui"
+    ],
+    "correctIndex": 3,
+    "funFact": "Māori tradition calls New Zealand's North Island Te Ika-a-Māui—literally 'the Fish of Māui.'",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-190",
+    "category": "history",
+    "prompt": "In Norse mythology, what is the name of Odin's swift eight-legged steed, capable of galloping across land, sea, and sky?",
+    "options": [
+      "Sleipnir",
+      "Gullinbursti",
+      "Fenrir",
+      "Huginn"
+    ],
+    "correctIndex": 0,
+    "funFact": "According to the Prose Edda, the shape-shifting trickster Loki actually gave birth to Sleipnir while disguised as a mare.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-191",
+    "category": "history",
+    "prompt": "In Mesopotamian mythology, which goddess of love and war famously descended through seven gates into the underworld of Kur?",
+    "options": [
+      "Tiamat",
+      "Inanna",
+      "Ninhursag",
+      "Ereshkigal"
+    ],
+    "correctIndex": 1,
+    "funFact": "At each of the seven underworld gates, Inanna had to surrender one piece of her royal regalia until she stood completely bare.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-192",
+    "category": "history",
+    "prompt": "In Greek mythology, which crafty king of Corinth was condemned to roll a boulder uphill forever for cheating Death twice?",
+    "options": [
+      "Tantalus",
+      "Ixion",
+      "Sisyphus",
+      "Oedipus"
+    ],
+    "correctIndex": 2,
+    "funFact": "Sisyphus even managed to chain up Thanatos, the personification of death, temporarily preventing anyone on Earth from dying.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-193",
+    "category": "history",
+    "prompt": "In Chinese mythology, which archer shot down nine of ten scorching suns to save the Earth from burning?",
+    "options": [
+      "Sun Wukong",
+      "Yu the Great",
+      "Nezha",
+      "Hou Yi"
+    ],
+    "correctIndex": 3,
+    "funFact": "His wife Chang'e later consumed an elixir of immortality and ascended to live on the Moon, celebrated during the Mid-Autumn Festival.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-194",
+    "category": "history",
+    "prompt": "Which Norwegian polar explorer led the first expedition to reach the Geographic South Pole in December 1911?",
+    "options": [
+      "Roald Amundsen",
+      "Robert Falcon Scott",
+      "Ernest Shackleton",
+      "Fridtjof Nansen"
+    ],
+    "correctIndex": 0,
+    "funFact": "Amundsen's team relied on Greenland sled dogs and Inuit-style fur clothing, arriving 34 days ahead of Scott's party.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-195",
+    "category": "history",
+    "prompt": "Which ancient biblical manuscripts were discovered by Bedouin shepherds in Qumran caves near the Jordan Valley in 1947?",
+    "options": [
+      "Nag Hammadi Library",
+      "Dead Sea Scrolls",
+      "Codex Sinaiticus",
+      "Vindolanda Tablets"
+    ],
+    "correctIndex": 1,
+    "funFact": "Sealed inside tall clay jars in arid desert caves, the parchment scrolls survived intact for roughly two thousand years.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-196",
+    "category": "history",
+    "prompt": "Which American aviation pioneer became the first woman to fly solo nonstop across the Atlantic Ocean in 1932?",
+    "options": [
+      "Bessie Coleman",
+      "Harriet Quimby",
+      "Amelia Earhart",
+      "Jacqueline Cochran"
+    ],
+    "correctIndex": 2,
+    "funFact": "Earhart landed her bright red Lockheed Vega in a cow pasture in Northern Ireland after nearly 15 hours aloft.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-197",
+    "category": "history",
+    "prompt": "Which prehistoric ring of towering standing stones on England's Salisbury Plain aligns with the solstices?",
+    "options": [
+      "Avebury",
+      "Skara Brae",
+      "Newgrange",
+      "Stonehenge"
+    ],
+    "correctIndex": 3,
+    "funFact": "Its smaller bluestones were hauled over 140 miles from the Preseli Hills of Wales roughly 5,000 years ago.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-198",
+    "category": "history",
+    "prompt": "Which British nurse pioneered modern hospital sanitation and statistical graphics during the Crimean War?",
+    "options": [
+      "Florence Nightingale",
+      "Clara Barton",
+      "Mary Seacole",
+      "Edith Cavell"
+    ],
+    "correctIndex": 0,
+    "funFact": "Nicknamed 'the Lady with the Lamp,' Nightingale invented the polar area 'coxcomb' diagram to persuade Parliament to reform army hospitals.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-199",
+    "category": "history",
+    "prompt": "In 1953, Sir Edmund Hillary and which Sherpa mountaineer made the first confirmed ascent of Mount Everest?",
+    "options": [
+      "Apa Sherpa",
+      "Tenzing Norgay",
+      "George Mallory",
+      "Reinhold Messner"
+    ],
+    "correctIndex": 1,
+    "funFact": "Hillary snapped the iconic summit photo of Tenzing holding his ice axe aloft, leaving no summit photograph of Hillary himself.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-200",
+    "category": "history",
+    "prompt": "Which 1940 accidental discovery by four French teenagers revealed 17,000-year-old Paleolithic cave paintings of bulls and horses?",
+    "options": [
+      "Altamira Cave",
+      "Chauvet Cave",
+      "Lascaux Cave",
+      "Cueva de las Manos"
+    ],
+    "correctIndex": 2,
+    "funFact": "The teens crawled into the opening after their dog Robot chased a rabbit into a hole left by an uprooted tree.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "his-201",
+    "category": "history",
+    "prompt": "Which 3.2-million-year-old Australopithecus fossil skeleton discovered in Ethiopia in 1974 was nicknamed after a Beatles song?",
+    "options": [
+      "Turkana Boy",
+      "Taung Child",
+      "Ardi",
+      "Lucy"
+    ],
+    "correctIndex": 3,
+    "funFact": "Field researchers played 'Lucy in the Sky with Diamonds' on a tape deck at camp the night they celebrated the find.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-202",
+    "category": "history",
+    "prompt": "Which Antarctic explorer rescued his entire 27-man crew after their ship Endurance was crushed by Weddell Sea pack ice in 1915?",
+    "options": [
+      "Ernest Shackleton",
+      "Douglas Mawson",
+      "Richard E. Byrd",
+      "Robert Peary"
+    ],
+    "correctIndex": 0,
+    "funFact": "Shackleton sailed a 22-foot open lifeboat 800 miles across freezing hurricane-force seas to reach South Georgia Island for help.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "his-203",
+    "category": "history",
+    "prompt": "Which 2,000-year-old geared bronze astronomical calculator was pulled from a Greek shipwreck in 1901?",
+    "options": [
+      "Nebra Sky Disc",
+      "Antikythera mechanism",
+      "Phaistos Disc",
+      "Baghdad Battery"
+    ],
+    "correctIndex": 1,
+    "funFact": "Containing at least 30 precision bronze gears, it predicted lunar phases, solar eclipses, and even the four-year Olympic cycle.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-204",
+    "category": "history",
+    "prompt": "Which 11,500-year-old hilltop sanctuary of T-shaped carved stone pillars in southeastern Turkey predates pottery and agriculture?",
+    "options": [
+      "Çatalhöyük",
+      "Jericho",
+      "Göbekli Tepe",
+      "Ur"
+    ],
+    "correctIndex": 2,
+    "funFact": "Excavations at Göbekli Tepe overturned the old assumption that monumental temples only emerged after farming villages settled down.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-205",
+    "category": "history",
+    "prompt": "Which 5,300-year-old naturally mummified Copper Age man was discovered melting out of an Alpine glacier in 1991?",
+    "options": [
+      "Tollund Man",
+      "Lindow Man",
+      "Cheddar Man",
+      "Ötzi the Iceman"
+    ],
+    "correctIndex": 3,
+    "funFact": "CT scans eventually revealed a flint arrowhead lodged in Ötzi's left shoulder, proving he was murdered rather than merely frozen.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-206",
+    "category": "history",
+    "prompt": "Which 1939 archaeological excavation in Suffolk uncovered a lavish 7th-century Anglo-Saxon ship burial and iconic iron helmet?",
+    "options": [
+      "Sutton Hoo",
+      "Vindolanda",
+      "Staffordshire Hoard",
+      "Jorvik"
+    ],
+    "correctIndex": 0,
+    "funFact": "Amateur excavator Basil Brown worked under landowner Edith Pretty's sponsorship to unearth the 27-meter ship impression.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-207",
+    "category": "history",
+    "prompt": "Which German-born archaeologist excavated Hisarlik in the 1870s, locating the multi-layered ruins of ancient Troy?",
+    "options": [
+      "Arthur Evans",
+      "Heinrich Schliemann",
+      "Flinders Petrie",
+      "Leonard Woolley"
+    ],
+    "correctIndex": 1,
+    "funFact": "Schliemann also excavated Bronze Age Mycenae, famously mistaking an earlier gold funerary artifact for the 'Mask of Agamemnon.'",
+    "difficulty": "hard"
+  },
+  {
+    "id": "his-208",
+    "category": "history",
+    "prompt": "Which British explorer mapped the eastern coast of Australia and charted New Zealand during his 1768–1771 voyage aboard HMS Endeavour?",
+    "options": [
+      "Abel Tasman",
+      "Matthew Flinders",
+      "James Cook",
+      "George Vancouver"
+    ],
+    "correctIndex": 2,
+    "funFact": "Cook carried sauerkraut and citrus-rich provisions on his voyages, virtually eliminating deadly scurvy among his sailors.",
+    "difficulty": "hard"
+  }
+]

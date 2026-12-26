@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import type { TvState } from '../types/game';
+import type { EmoteEvent, TvState } from '../types/game';
 import type { HostMood } from '../data/voiceManifest';
 import { StudioScene } from '../three/StudioScene';
 
@@ -8,6 +8,7 @@ interface StudioStage3DProps {
   attractMode?: boolean;
   hostMood: HostMood;
   getVoiceLevel: () => number;
+  activeEmote?: EmoteEvent | null;
   className?: string;
 }
 
@@ -16,6 +17,7 @@ export function StudioStage3D({
   attractMode = false,
   hostMood,
   getVoiceLevel,
+  activeEmote = null,
   className = '',
 }: StudioStage3DProps) {
   const containerRef = useRef<HTMLDivElement | null>(null);
@@ -56,6 +58,12 @@ export function StudioStage3D({
       getVoiceLevel,
     });
   }, [tvState, attractMode, hostMood, getVoiceLevel]);
+
+  useEffect(() => {
+    if (activeEmote) {
+      sceneRef.current?.triggerEmote(activeEmote.playerId, activeEmote.emoteId);
+    }
+  }, [activeEmote]);
 
   return (
     <div

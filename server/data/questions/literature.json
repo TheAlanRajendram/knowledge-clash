@@ -1,0 +1,2914 @@
+[
+  {
+    "id": "art-1",
+    "category": "literature",
+    "prompt": "Who painted the Mona Lisa?",
+    "options": [
+      "Michelangelo",
+      "Raphael",
+      "Leonardo da Vinci",
+      "Donatello"
+    ],
+    "correctIndex": 2,
+    "funFact": "The painting hangs behind bulletproof glass at the Louvre Museum in Paris.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-2",
+    "category": "literature",
+    "prompt": "Who wrote the classic novel \"Pride and Prejudice\"?",
+    "options": [
+      "Emily Brontë",
+      "Jane Austen",
+      "Mary Shelley",
+      "Virginia Woolf"
+    ],
+    "correctIndex": 1,
+    "funFact": "Jane Austen originally titled her draft “First Impressions” before publishing it in 1813.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-3",
+    "category": "literature",
+    "prompt": "Which Dutch artist painted \"The Starry Night\" in 1889?",
+    "options": [
+      "Rembrandt",
+      "Johannes Vermeer",
+      "Vincent van Gogh",
+      "Piet Mondrian"
+    ],
+    "correctIndex": 2,
+    "funFact": "Van Gogh painted the swirling night sky from his window in Saint-Rémy-de-Provence.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-4",
+    "category": "literature",
+    "prompt": "In Shakespeare’s plays, who famously says \"To be, or not to be\"?",
+    "options": [
+      "Macbeth",
+      "Othello",
+      "Hamlet",
+      "Romeo"
+    ],
+    "correctIndex": 2,
+    "funFact": "Hamlet is Shakespeare’s longest play, with over 4,000 lines.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-5",
+    "category": "literature",
+    "prompt": "Who is the author of the \"Harry Potter\" book series?",
+    "options": [
+      "Suzanne Collins",
+      "J.K. Rowling",
+      "Philip Pullman",
+      "Roald Dahl"
+    ],
+    "correctIndex": 1,
+    "funFact": "The series has sold more than 600 million copies in over 80 languages.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-6",
+    "category": "literature",
+    "prompt": "Which iconic painting shows melting pocket watches in a dreamlike desert?",
+    "options": [
+      "The Scream",
+      "The Persistence of Memory",
+      "Guernica",
+      "American Gothic"
+    ],
+    "correctIndex": 1,
+    "funFact": "Salvador Dalí painted it in 1931; the canvas is surprisingly small—about the size of a sheet of paper.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-7",
+    "category": "literature",
+    "prompt": "What is the name of the white whale in Herman Melville’s famous novel?",
+    "options": [
+      "Leviathan",
+      "Moby-Dick",
+      "Ahab",
+      "Nautilus"
+    ],
+    "correctIndex": 1,
+    "funFact": "Its famous opening line is simply: “Call me Ishmael.”",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-8",
+    "category": "literature",
+    "prompt": "Which dystopian novel by George Orwell introduced \"Big Brother\"?",
+    "options": [
+      "Brave New World",
+      "Fahrenheit 451",
+      "1984",
+      "Animal Farm"
+    ],
+    "correctIndex": 2,
+    "funFact": "Orwell wrote 1984 in 1948, flipping the last two digits of the year.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-9",
+    "category": "literature",
+    "prompt": "Which sculptor carved the towering marble statue of David in Florence?",
+    "options": [
+      "Bernini",
+      "Rodin",
+      "Michelangelo",
+      "Canova"
+    ],
+    "correctIndex": 2,
+    "funFact": "Michelangelo began carving the 5-meter statue when he was just 26 years old.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-10",
+    "category": "literature",
+    "prompt": "Who painted the ceiling of the Sistine Chapel?",
+    "options": [
+      "Titian",
+      "Michelangelo",
+      "Caravaggio",
+      "Botticelli"
+    ],
+    "correctIndex": 1,
+    "funFact": "It took four years (1508–1512) standing on specially built wooden scaffolding.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-11",
+    "category": "literature",
+    "prompt": "Which author wrote the 1818 gothic novel \"Frankenstein\"?",
+    "options": [
+      "Bram Stoker",
+      "Mary Shelley",
+      "Edgar Allan Poe",
+      "Oscar Wilde"
+    ],
+    "correctIndex": 1,
+    "funFact": "Mary Shelley began writing Frankenstein during a rainy summer by Lake Geneva at age 18.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-12",
+    "category": "literature",
+    "prompt": "Which artist created the famous print \"The Great Wave off Kanagawa\"?",
+    "options": [
+      "Hiroshige",
+      "Hokusai",
+      "Utamaro",
+      "Kuniyoshi"
+    ],
+    "correctIndex": 1,
+    "funFact": "It is a woodblock print created in the early 1830s as part of Thirty-Six Views of Mount Fuji.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-13",
+    "category": "literature",
+    "prompt": "Who wrote \"The Hobbit\" and \"The Lord of the Rings\"?",
+    "options": [
+      "C.S. Lewis",
+      "J.R.R. Tolkien",
+      "George R.R. Martin",
+      "Ursula K. Le Guin"
+    ],
+    "correctIndex": 1,
+    "funFact": "Tolkien began The Hobbit by jotting “In a hole in the ground there lived a hobbit” on an exam paper.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-14",
+    "category": "literature",
+    "prompt": "Which Spanish novelist created the delusional knight-errant Don Quixote and his squire Sancho Panza?",
+    "options": [
+      "Miguel de Cervantes",
+      "Lope de Vega",
+      "Federico García Lorca",
+      "Gabriel García Márquez"
+    ],
+    "correctIndex": 0,
+    "funFact": "Published in 1605 and 1615, Don Quixote is widely hailed as the first modern European novel.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-15",
+    "category": "literature",
+    "prompt": "Which Charles Dickens novel opens with the famous line 'It was the best of times, it was the worst of times'?",
+    "options": [
+      "Great Expectations",
+      "David Copperfield",
+      "Oliver Twist",
+      "A Tale of Two Cities"
+    ],
+    "correctIndex": 3,
+    "funFact": "Set between London and Paris during the French Revolution, it remains one of the best-selling novels ever published.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-16",
+    "category": "literature",
+    "prompt": "Which Irish author gave the world the Transylvanian vampire Count Dracula in 1897?",
+    "options": [
+      "Oscar Wilde",
+      "Sheridan Le Fanu",
+      "James Joyce",
+      "Bram Stoker"
+    ],
+    "correctIndex": 3,
+    "funFact": "Stoker never visited Romania; he researched Transylvania largely through travel books at the British Museum.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-17",
+    "category": "literature",
+    "prompt": "Who wrote the sweeping French epic 'Les Misérables,' following ex-convict Jean Valjean?",
+    "options": [
+      "Alexandre Dumas",
+      "Honoré de Balzac",
+      "Gustave Flaubert",
+      "Victor Hugo"
+    ],
+    "correctIndex": 3,
+    "funFact": "When Hugo telegraphed his publisher simply '?' to ask how sales were going, the publisher famously replied '!'.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-18",
+    "category": "literature",
+    "prompt": "Which American humorist penned 'The Adventures of Huckleberry Finn' and 'The Adventures of Tom Sawyer'?",
+    "options": [
+      "Mark Twain",
+      "Jack London",
+      "Nathaniel Hawthorne",
+      "Washington Irving"
+    ],
+    "correctIndex": 0,
+    "funFact": "Samuel Clemens took his pen name 'Mark Twain' from a Mississippi riverboat call meaning two fathoms of safe water.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-19",
+    "category": "literature",
+    "prompt": "Which Brontë sister wrote the brooding Yorkshire moorland romance 'Wuthering Heights'?",
+    "options": [
+      "Emily Brontë",
+      "Charlotte Brontë",
+      "Anne Brontë",
+      "Elizabeth Gaskell"
+    ],
+    "correctIndex": 0,
+    "funFact": "Emily Brontë originally published her only novel in 1847 under the masculine pseudonym Ellis Bell.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-20",
+    "category": "literature",
+    "prompt": "In Louisa May Alcott's 'Little Women,' which ambitious March sister dreams of becoming a published author?",
+    "options": [
+      "Meg March",
+      "Beth March",
+      "Amy March",
+      "Jo March"
+    ],
+    "correctIndex": 3,
+    "funFact": "Alcott modeled Jo closely on herself and wrote the first volume in just ten weeks during the summer of 1868.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-21",
+    "category": "literature",
+    "prompt": "Which Russian literary giant wrote both 'War and Peace' and 'Anna Karenina'?",
+    "options": [
+      "Fyodor Dostoevsky",
+      "Ivan Turgenev",
+      "Nikolai Gogol",
+      "Leo Tolstoy"
+    ],
+    "correctIndex": 3,
+    "funFact": "Tolstoy's wife Sophia copied the massive handwritten manuscript of War and Peace by hand at least seven times.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-22",
+    "category": "literature",
+    "prompt": "Who wrote the classic pirate adventure 'Treasure Island' and the Gothic novella 'Strange Case of Dr Jekyll and Mr Hyde'?",
+    "options": [
+      "Robert Louis Stevenson",
+      "Daniel Defoe",
+      "Jules Verne",
+      "Rudyard Kipling"
+    ],
+    "correctIndex": 0,
+    "funFact": "Stevenson invented Treasure Island after drawing an imaginary pirate map to entertain his stepson on a rainy Scottish afternoon.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-23",
+    "category": "literature",
+    "prompt": "Which 1844 swashbuckling revenge novel by Alexandre Dumas follows wrongly imprisoned sailor Edmond Dantès?",
+    "options": [
+      "The Count of Monte Cristo",
+      "The Three Musketeers",
+      "The Man in the Iron Mask",
+      "The Scarlet Pimpernel"
+    ],
+    "correctIndex": 0,
+    "funFact": "Dumas drew inspiration from a real Parisian shoemaker named Pierre Picaud who was framed and imprisoned for seven years.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-24",
+    "category": "literature",
+    "prompt": "Which Oscar Wilde novel centers on a handsome young Englishman whose hidden portrait ages and corrupts in his stead?",
+    "options": [
+      "The Importance of Being Earnest",
+      "The Canterville Ghost",
+      "The Picture of Dorian Gray",
+      "De Profundis"
+    ],
+    "correctIndex": 2,
+    "funFact": "Wilde originally wrote it as a shorter magazine novella for Lippincott's Monthly Magazine in 1890 before expanding it.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-25",
+    "category": "literature",
+    "prompt": "Which psychological novel by Fyodor Dostoevsky explores ex-student Rodion Raskolnikov's guilt after murdering a pawnbroker?",
+    "options": [
+      "The Idiot",
+      "Notes from Underground",
+      "The Brothers Karamazov",
+      "Crime and Punishment"
+    ],
+    "correctIndex": 3,
+    "funFact": "Dostoevsky wrote the novel under crushing debt, serializing chapters in a Russian monthly journal throughout 1866.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-26",
+    "category": "literature",
+    "prompt": "In Nathaniel Hawthorne's 'The Scarlet Letter,' what crimson letter must Hester Prynne wear on her dress?",
+    "options": [
+      "A",
+      "S",
+      "H",
+      "P"
+    ],
+    "correctIndex": 0,
+    "funFact": "Hawthorne's great-great-grandfather John Hathorne was one of the judges at the 1692 Salem witch trials.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-27",
+    "category": "literature",
+    "prompt": "Which 1726 satire by Jonathan Swift sends a ship's surgeon to lands of tiny Lilliputians and talking horses?",
+    "options": [
+      "Robinson Crusoe",
+      "Tristram Shandy",
+      "Candide",
+      "Gulliver's Travels"
+    ],
+    "correctIndex": 3,
+    "funFact": "Swift's fictional flying island of Laputa even imagined Mars having two moons—151 years before astronomers discovered them.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-28",
+    "category": "literature",
+    "prompt": "Which 1856 French realist masterpiece by Gustave Flaubert scandalized readers with its portrait of bored provincial wife Emma?",
+    "options": [
+      "Germinal",
+      "Nana",
+      "Madame Bovary",
+      "Bel-Ami"
+    ],
+    "correctIndex": 2,
+    "funFact": "French prosecutors put Flaubert on trial for 'offenses against public morals,' though the publicity boosted sales after his acquittal.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-29",
+    "category": "literature",
+    "prompt": "Which Charlotte Brontë heroine works as a governess at Thornfield Hall and falls for brooding employer Mr. Rochester?",
+    "options": [
+      "Catherine Earnshaw",
+      "Tess Durbeyfield",
+      "Dorothea Brooke",
+      "Jane Eyre"
+    ],
+    "correctIndex": 3,
+    "funFact": "Jane Eyre's bold closing chapter famously begins with the direct address: 'Reader, I married him.'",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-30",
+    "category": "literature",
+    "prompt": "Which 1877 novel by Anna Sewell is narrated entirely from the perspective of a gentle English horse?",
+    "options": [
+      "Black Beauty",
+      "War Horse",
+      "The Red Pony",
+      "National Velvet"
+    ],
+    "correctIndex": 0,
+    "funFact": "Sewell wrote the book to protest cruel bearing reins, directly inspiring stronger animal welfare laws in Britain.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-31",
+    "category": "literature",
+    "prompt": "Written around the year 1008 by noblewoman Murasaki Shikibu, which Japanese court epic is often called the world's first novel?",
+    "options": [
+      "The Pillow Book",
+      "The Tale of Genji",
+      "The Tale of the Heike",
+      "Essays in Idleness"
+    ],
+    "correctIndex": 1,
+    "funFact": "Spanning 54 chapters and over 400 characters, it captures the refined aesthetics of Japan's Heian imperial court.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-32",
+    "category": "literature",
+    "prompt": "Which monumental 1871–1872 novel of English provincial life was published by Mary Ann Evans under the pen name George Eliot?",
+    "options": [
+      "Silas Marner",
+      "The Mill on the Floss",
+      "Middlemarch",
+      "Daniel Deronda"
+    ],
+    "correctIndex": 2,
+    "funFact": "Virginia Woolf famously praised Middlemarch as 'one of the few English novels written for grown-up people.'",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-33",
+    "category": "literature",
+    "prompt": "Which 18th-century Chinese Qing Dynasty masterpiece by Cao Xueqin chronicles the decline of the aristocratic Jia family?",
+    "options": [
+      "Journey to the West",
+      "Water Margin",
+      "Romance of the Three Kingdoms",
+      "Dream of the Red Chamber"
+    ],
+    "correctIndex": 3,
+    "funFact": "Its study is so vast in China that an entire scholarly discipline called 'Redology' is devoted to the book.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-34",
+    "category": "literature",
+    "prompt": "Which 1759 Enlightenment novella by Voltaire mocks naive optimism through the disasters befalling a young man and Dr. Pangloss?",
+    "options": [
+      "Candide",
+      "Zadig",
+      "Rameau's Nephew",
+      "Julie"
+    ],
+    "correctIndex": 0,
+    "funFact": "Voltaire wrote Candide in part as a biting response to the catastrophic 1755 Lisbon earthquake.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-35",
+    "category": "literature",
+    "prompt": "Which Thomas Hardy novel follows an ill-fated rural milkmaid in Wessex whose family claims ancient Norman ancestry?",
+    "options": [
+      "Far from the Madding Crowd",
+      "Tess of the d'Urbervilles",
+      "Jude the Obscure",
+      "The Mayor of Casterbridge"
+    ],
+    "correctIndex": 1,
+    "funFact": "Hardy's vivid fictional county of Wessex revived an old Anglo-Saxon name for southwestern England.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-36",
+    "category": "literature",
+    "prompt": "Which 1862 Ivan Turgenev novel popularized the term 'nihilist' through the rebellious medical student Bazarov?",
+    "options": [
+      "Dead Souls",
+      "Oblomov",
+      "Fathers and Sons",
+      "A Hero of Our Time"
+    ],
+    "correctIndex": 2,
+    "funFact": "Turgenev's balanced portrait angered both conservative aristocrats and radical Russian youths at the same time.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-37",
+    "category": "literature",
+    "prompt": "Which Brazilian realist classic by Machado de Assis is narrated playfully from beyond the grave by its deceased protagonist?",
+    "options": [
+      "Dom Casmurro",
+      "The Guarani",
+      "O Cortiço",
+      "The Posthumous Memoirs of Brás Cubas"
+    ],
+    "correctIndex": 3,
+    "funFact": "Published in 1881, the novel opens with a cheeky dedication 'to the worm that first gnawed the cold flesh of my corpse.'",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-38",
+    "category": "literature",
+    "prompt": "Which F. Scott Fitzgerald novel captures Jazz Age excess through a mysterious Long Island millionaire obsessed with a green light?",
+    "options": [
+      "The Great Gatsby",
+      "Tender Is the Night",
+      "This Side of Paradise",
+      "The Sun Also Rises"
+    ],
+    "correctIndex": 0,
+    "funFact": "The novel sold modestly during Fitzgerald's lifetime, becoming a classic only after 155,000 paperback copies were shipped to WWII soldiers.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-39",
+    "category": "literature",
+    "prompt": "Which Harper Lee novel tells of small-town Alabama lawyer Atticus Finch defending an innocent Black man?",
+    "options": [
+      "The Grapes of Wrath",
+      "To Kill a Mockingbird",
+      "The Color Purple",
+      "Their Eyes Were Watching God"
+    ],
+    "correctIndex": 1,
+    "funFact": "Lee modeled the childhood friend Dill Harris directly on her real-life next-door neighbor and fellow author Truman Capote.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-40",
+    "category": "literature",
+    "prompt": "In J. D. Salinger's 'The Catcher in the Rye,' what is the name of the disaffected teenage narrator wandering New York?",
+    "options": [
+      "Nick Carraway",
+      "Scout Finch",
+      "Holden Caulfield",
+      "Ponyboy Curtis"
+    ],
+    "correctIndex": 2,
+    "funFact": "The title comes from Holden mishearing a Robert Burns poem as 'If a body catch a body coming through the rye.'",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-41",
+    "category": "literature",
+    "prompt": "Which Ernest Hemingway novella follows aging Cuban fisherman Santiago battling a giant marlin far out in the Gulf Stream?",
+    "options": [
+      "For Whom the Bell Tolls",
+      "A Farewell to Arms",
+      "Islands in the Stream",
+      "The Old Man and the Sea"
+    ],
+    "correctIndex": 3,
+    "funFact": "Life magazine printed the entire novella in a single September 1952 issue that sold over five million copies in two days.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-42",
+    "category": "literature",
+    "prompt": "Which William Golding novel strands a group of British schoolboys on an uninhabited Pacific island where civilization unravels?",
+    "options": [
+      "Lord of the Flies",
+      "Animal Farm",
+      "A Clockwork Orange",
+      "The Outsiders"
+    ],
+    "correctIndex": 0,
+    "funFact": "Over twenty publishers rejected Golding's manuscript before an editor at Faber and Faber rescued it from the slush pile.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-43",
+    "category": "literature",
+    "prompt": "Which John Steinbeck novel follows the displaced Joad family migrating from Oklahoma to California during the Dust Bowl?",
+    "options": [
+      "Of Mice and Men",
+      "The Grapes of Wrath",
+      "East of Eden",
+      "Cannery Row"
+    ],
+    "correctIndex": 1,
+    "funFact": "Steinbeck wrote the Pulitzer-winning novel in roughly 100 working days while keeping a daily journal of his self-doubts.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-44",
+    "category": "literature",
+    "prompt": "Which Margaret Atwood dystopia depicts the totalitarian Republic of Gilead through the eyes of Offred?",
+    "options": [
+      "Oryx and Crake",
+      "The Giver",
+      "The Handmaid's Tale",
+      "Station Eleven"
+    ],
+    "correctIndex": 2,
+    "funFact": "Atwood famously kept a clipping file so she included no oppressive rule that hadn't already occurred somewhere in real history.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-45",
+    "category": "literature",
+    "prompt": "Which Khaled Hosseini bestseller follows childhood friends Amir and Hassan growing up in 1970s Kabul?",
+    "options": [
+      "A Thousand Splendid Suns",
+      "Life of Pi",
+      "The God of Small Things",
+      "The Kite Runner"
+    ],
+    "correctIndex": 3,
+    "funFact": "Hosseini wrote The Kite Runner in the early mornings before working full-time shifts as an internist physician in California.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-46",
+    "category": "literature",
+    "prompt": "Which Colombian master of magical realism chronicled seven generations of the Buendía family in 'One Hundred Years of Solitude'?",
+    "options": [
+      "Gabriel García Márquez",
+      "Jorge Luis Borges",
+      "Isabel Allende",
+      "Mario Vargas Llosa"
+    ],
+    "correctIndex": 0,
+    "funFact": "García Márquez was inspired by his grandmother, who told outrageous supernatural family tales with a completely straight face.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-47",
+    "category": "literature",
+    "prompt": "Which groundbreaking 1958 Nigerian novel by Chinua Achebe portrays Igbo warrior Okonkwo during British colonial arrival?",
+    "options": [
+      "Half of a Yellow Sun",
+      "Things Fall Apart",
+      "Cry, the Beloved Country",
+      "The Famished Road"
+    ],
+    "correctIndex": 1,
+    "funFact": "Achebe borrowed the novel's title from W. B. Yeats's haunting 1919 poem 'The Second Coming.'",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-48",
+    "category": "literature",
+    "prompt": "Which Toni Morrison Pulitzer Prize winner revolves around Sethe, a formerly enslaved woman haunted by her lost daughter in Ohio?",
+    "options": [
+      "Song of Solomon",
+      "The Bluest Eye",
+      "Beloved",
+      "Sula"
+    ],
+    "correctIndex": 2,
+    "funFact": "Morrison drew inspiration from the true 1856 case of Margaret Garner, who fled enslavement across the frozen Ohio River.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-49",
+    "category": "literature",
+    "prompt": "Which 1922 modernist landmark by James Joyce maps a single day—June 16, 1904—in the streets of Dublin?",
+    "options": [
+      "Dubliners",
+      "Finnegans Wake",
+      "A Portrait of the Artist as a Young Man",
+      "Ulysses"
+    ],
+    "correctIndex": 3,
+    "funFact": "Fans around the world still celebrate June 16 every year as 'Bloomsday,' named for protagonist Leopold Bloom.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-50",
+    "category": "literature",
+    "prompt": "Which Franz Kafka novella opens with traveling salesman Gregor Samsa waking up transformed into a giant insect?",
+    "options": [
+      "The Metamorphosis",
+      "The Trial",
+      "The Castle",
+      "In the Penal Colony"
+    ],
+    "correctIndex": 0,
+    "funFact": "Kafka insisted to his publisher that no insect should ever be drawn on the book's cover, wanting the creature left unsettlingly vague.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-51",
+    "category": "literature",
+    "prompt": "Which Joseph Heller WWII satire coined a famous phrase for a no-win bureaucratic paradox?",
+    "options": [
+      "Slaughterhouse-Five",
+      "Catch-22",
+      "All Quiet on the Western Front",
+      "Gravity's Rainbow"
+    ],
+    "correctIndex": 1,
+    "funFact": "Heller originally titled the book Catch-18, changing the number to avoid confusion with Leon Uris's Mila 18.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-52",
+    "category": "literature",
+    "prompt": "Which Japanese author blends jazz, cats, and surreal parallel worlds in novels like 'Kafka on the Shore' and 'Norwegian Wood'?",
+    "options": [
+      "Kazuo Ishiguro",
+      "Yukio Mishima",
+      "Haruki Murakami",
+      "Kenzaburō Ōe"
+    ],
+    "correctIndex": 2,
+    "funFact": "Before becoming a novelist, Murakami ran a cozy Tokyo jazz bar called Peter Cat for seven years.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-53",
+    "category": "literature",
+    "prompt": "Which 1942 existentialist French novel by Albert Camus begins with the stark sentence 'Maman died today'?",
+    "options": [
+      "The Plague",
+      "Nausea",
+      "The Fall",
+      "The Stranger"
+    ],
+    "correctIndex": 3,
+    "funFact": "Set in French Algeria, the short novel made Camus a literary icon and helped earn him the 1957 Nobel Prize at age 43.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-54",
+    "category": "literature",
+    "prompt": "Which 1952 Ralph Ellison novel follows an unnamed Black narrator reflecting on race and identity from a basement lit by 1,369 bulbs?",
+    "options": [
+      "Invisible Man",
+      "Native Son",
+      "Go Tell It on the Mountain",
+      "Cane"
+    ],
+    "correctIndex": 0,
+    "funFact": "Ellison's Invisible Man won the 1953 U.S. National Book Award for Fiction and should never be confused with H. G. Wells's sci-fi novel.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-55",
+    "category": "literature",
+    "prompt": "Which 1981 Salman Rushdie novel begins at the exact stroke of midnight when India gained independence in 1947?",
+    "options": [
+      "The Satanic Verses",
+      "Midnight's Children",
+      "Shame",
+      "The Moor's Last Sigh"
+    ],
+    "correctIndex": 1,
+    "funFact": "Midnight's Children not only won the Booker Prize in 1981, it was later voted the 'Best of the Booker' for the prize's 25th and 40th anniversaries.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-56",
+    "category": "literature",
+    "prompt": "Which Virginia Woolf novel unfolds over a single June day in London as a high-society hostess prepares for an evening party?",
+    "options": [
+      "To the Lighthouse",
+      "Orlando",
+      "Mrs Dalloway",
+      "The Waves"
+    ],
+    "correctIndex": 2,
+    "funFact": "Woolf's working title for the book was 'The Hours,' which Michael Cunningham later used for his Pulitzer-winning homage.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-57",
+    "category": "literature",
+    "prompt": "Which 1967 Soviet-era satirical masterpiece by Mikhail Bulgakov features the devil visiting Moscow alongside a giant talking black cat?",
+    "options": [
+      "Doctor Zhivago",
+      "We",
+      "One Day in the Life of Ivan Denisovich",
+      "The Master and Margarita"
+    ],
+    "correctIndex": 3,
+    "funFact": "Bulgakov burned an early draft in despair before his widow kept the manuscript hidden for 26 years until its publication.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-58",
+    "category": "literature",
+    "prompt": "Which Italian medieval murder mystery by Umberto Eco unfolds inside a labyrinthine 14th-century Benedictine monastery library?",
+    "options": [
+      "The Name of the Rose",
+      "Foucault's Pendulum",
+      "If on a winter's night a traveler",
+      "The Leopard"
+    ],
+    "correctIndex": 0,
+    "funFact": "The Franciscan sleuth William of Baskerville is an affectionate nod to Sherlock Holmes's creator Arthur Conan Doyle.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-59",
+    "category": "literature",
+    "prompt": "Which seven-volume French modernist sequence by Marcel Proust begins with a tea-soaked madeleine unleashing childhood memories?",
+    "options": [
+      "The Human Comedy",
+      "In Search of Lost Time",
+      "Les Rougon-Macquart",
+      "The Counterfeiters"
+    ],
+    "correctIndex": 1,
+    "funFact": "Containing roughly 1.2 million words, it holds the Guinness World Record as the longest mainstream literary novel.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-60",
+    "category": "literature",
+    "prompt": "In which Italian city are the feuding Montague and Capulet families set in 'Romeo and Juliet'?",
+    "options": [
+      "Venice",
+      "Florence",
+      "Verona",
+      "Milan"
+    ],
+    "correctIndex": 2,
+    "funFact": "Verona still hosts a famous stone balcony where thousands of tourists leave love letters each year, though it was added in the 1930s.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-61",
+    "category": "literature",
+    "prompt": "Which ambitious Scottish general is spurred by three witches' prophecy to murder King Duncan?",
+    "options": [
+      "Othello",
+      "King Lear",
+      "Coriolanus",
+      "Macbeth"
+    ],
+    "correctIndex": 3,
+    "funFact": "Superstitious stage actors traditionally avoid saying the play's name inside a theater, calling it 'The Scottish Play' instead.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-62",
+    "category": "literature",
+    "prompt": "What was the name of the open-air London theater on the Thames built by Shakespeare's acting company in 1599?",
+    "options": [
+      "The Globe",
+      "The Rose",
+      "The Swan",
+      "The Curtain"
+    ],
+    "correctIndex": 0,
+    "funFact": "The original Globe burned down in 1613 when a theatrical cannon fired during Henry VIII ignited its thatched roof.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-63",
+    "category": "literature",
+    "prompt": "In 'A Midsummer Night's Dream,' which mischievous fairy sprite accidentally anoints the wrong lovers' eyes with a love potion?",
+    "options": [
+      "Ariel",
+      "Puck",
+      "Oberon",
+      "Caliban"
+    ],
+    "correctIndex": 1,
+    "funFact": "Puck's real folkloric name, Robin Goodfellow, was already well known to Elizabethan theatergoers from English fairy tales.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-64",
+    "category": "literature",
+    "prompt": "Which jealous Moorish general in Venice is manipulated by his scheming ensign Iago?",
+    "options": [
+      "Julius Caesar",
+      "Mark Antony",
+      "Othello",
+      "Titus Andronicus"
+    ],
+    "correctIndex": 2,
+    "funFact": "Iago actually speaks more lines in the play than Othello himself, weaving his deception directly into soliloquies with the audience.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-65",
+    "category": "literature",
+    "prompt": "Which Arthur Miller tragedy centers on disillusioned traveling salesman Willy Loman chasing the American Dream?",
+    "options": [
+      "The Crucible",
+      "A View from the Bridge",
+      "All My Sons",
+      "Death of a Salesman"
+    ],
+    "correctIndex": 3,
+    "funFact": "Miller wrote the entire first act of Death of a Salesman in a single intense day inside a small Connecticut studio he built himself.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-66",
+    "category": "literature",
+    "prompt": "Which ancient Greek tragedian wrote 'Oedipus Rex' and 'Antigone'?",
+    "options": [
+      "Sophocles",
+      "Euripides",
+      "Aeschylus",
+      "Aristophanes"
+    ],
+    "correctIndex": 0,
+    "funFact": "Sophocles won first place roughly 24 times at Athens's Dionysia drama festival and never finished lower than second.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-67",
+    "category": "literature",
+    "prompt": "Which Norwegian playwright sparked 19th-century outrage when Nora Helmer walked out on her husband in 'A Doll's House'?",
+    "options": [
+      "August Strindberg",
+      "Henrik Ibsen",
+      "Anton Chekhov",
+      "Bertolt Brecht"
+    ],
+    "correctIndex": 1,
+    "funFact": "Nora's final door slam became known across Europe as 'the door slam heard round the world.'",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-68",
+    "category": "literature",
+    "prompt": "In Shakespeare's 'The Tempest,' what is the name of the exiled sorcerer-duke who commands spirits on a remote island?",
+    "options": [
+      "Malvolio",
+      "Shylock",
+      "Prospero",
+      "Falstaff"
+    ],
+    "correctIndex": 2,
+    "funFact": "Many scholars read Prospero's final speech breaking his magic staff as Shakespeare's own farewell to the stage.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-69",
+    "category": "literature",
+    "prompt": "Which Samuel Beckett absurdist landmark depicts Vladimir and Estragon passing time beside a bare tree for someone who never arrives?",
+    "options": [
+      "Endgame",
+      "No Exit",
+      "The Bald Soprano",
+      "Waiting for Godot"
+    ],
+    "correctIndex": 3,
+    "funFact": "Beckett originally wrote the play in French as En attendant Godot before translating it into English himself.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-70",
+    "category": "literature",
+    "prompt": "Which Tennessee Williams drama follows fragile Southern belle Blanche DuBois moving into her sister's New Orleans apartment?",
+    "options": [
+      "A Streetcar Named Desire",
+      "The Glass Menagerie",
+      "Cat on a Hot Tin Roof",
+      "Suddenly Last Summer"
+    ],
+    "correctIndex": 0,
+    "funFact": "An actual New Orleans streetcar line named 'Desire' ran through the French Quarter until 1948, the year after the play opened.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-71",
+    "category": "literature",
+    "prompt": "Which Russian playwright and physician wrote 'The Seagull,' 'Uncle Vanya,' and 'The Cherry Orchard'?",
+    "options": [
+      "Maxim Gorky",
+      "Anton Chekhov",
+      "Alexander Pushkin",
+      "Nikolai Gogol"
+    ],
+    "correctIndex": 1,
+    "funFact": "Chekhov's storytelling principle—if a rifle hangs on the wall in act one, it must fire later—is still called 'Chekhov's gun.'",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-72",
+    "category": "literature",
+    "prompt": "Which Lorraine Hansberry play became the first drama written by a Black woman to be staged on Broadway in 1959?",
+    "options": [
+      "Fences",
+      "Ma Rainey's Black Bottom",
+      "A Raisin in the Sun",
+      "For Colored Girls"
+    ],
+    "correctIndex": 2,
+    "funFact": "Hansberry took the title from Langston Hughes's poem 'Harlem,' which asks what happens to a dream deferred.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-73",
+    "category": "literature",
+    "prompt": "Which Elizabethan rival of Shakespeare wrote 'Doctor Faustus' before dying in a mysterious 1593 tavern brawl at age 29?",
+    "options": [
+      "Ben Jonson",
+      "John Webster",
+      "Thomas Kyd",
+      "Christopher Marlowe"
+    ],
+    "correctIndex": 3,
+    "funFact": "Marlowe pioneered powerful blank verse in English tragedy, famously launching 'the face that launched a thousand ships.'",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-74",
+    "category": "literature",
+    "prompt": "Which classical form of Japanese musical dance-drama features wooden masks, slow stylized movement, and a bare cypress stage?",
+    "options": [
+      "Noh",
+      "Kabuki",
+      "Bunraku",
+      "Kyōgen"
+    ],
+    "correctIndex": 0,
+    "funFact": "Perfected in the 14th century by Kan'ami and Zeami, Noh is the oldest major theater art still regularly performed today.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-75",
+    "category": "literature",
+    "prompt": "Which 17th-century French comic playwright collapsed shortly after acting the lead role in his final satire 'The Imaginary Invalid'?",
+    "options": [
+      "Jean Racine",
+      "Molière",
+      "Pierre Corneille",
+      "Beaumarchais"
+    ],
+    "correctIndex": 1,
+    "funFact": "Molière died hours after the fourth performance in 1673, cementing an old French superstition against wearing green onstage.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-76",
+    "category": "literature",
+    "prompt": "Which ancient Sanskrit playwright authored the beloved classical Indian romance 'Shakuntala'?",
+    "options": [
+      "Valmiki",
+      "Vyasa",
+      "Kālidāsa",
+      "Bhāsa"
+    ],
+    "correctIndex": 2,
+    "funFact": "When translated into English in 1789, Shakuntala amazed European Romantic poets including Johann Wolfgang von Goethe.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-77",
+    "category": "literature",
+    "prompt": "Which ancient Greek comedic playwright wrote 'Lysistrata,' in which women withhold affection to force men to end the Peloponnesian War?",
+    "options": [
+      "Menander",
+      "Plautus",
+      "Terence",
+      "Aristophanes"
+    ],
+    "correctIndex": 3,
+    "funFact": "Aristophanes also lampooned Socrates directly in his comedy The Clouds while the philosopher sat in the Athenian audience.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-78",
+    "category": "literature",
+    "prompt": "Which ancient Greek blind poet is traditionally credited with composing both 'The Iliad' and 'The Odyssey'?",
+    "options": [
+      "Homer",
+      "Hesiod",
+      "Virgil",
+      "Ovid"
+    ],
+    "correctIndex": 0,
+    "funFact": "Both epics were composed to be sung aloud by bards centuries before they were written down on papyrus.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-79",
+    "category": "literature",
+    "prompt": "What traditional Japanese poetic form consists of three lines following a 5-7-5 syllable structure?",
+    "options": [
+      "Tanka",
+      "Haiku",
+      "Sonnet",
+      "Limerick"
+    ],
+    "correctIndex": 1,
+    "funFact": "Classical haiku traditionally includes a kigo—a subtle seasonal word like 'cherry blossoms' or 'autumn moon.'",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-80",
+    "category": "literature",
+    "prompt": "Which macabre Edgar Allan Poe poem features a talking black bird that repeats the haunting word 'Nevermore'?",
+    "options": [
+      "Annabel Lee",
+      "The Bells",
+      "The Raven",
+      "Lenore"
+    ],
+    "correctIndex": 2,
+    "funFact": "Poe originally considered using a parrot before deciding a raven better suited the poem's dark, funereal mood.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-81",
+    "category": "literature",
+    "prompt": "How many lines make up a traditional Shakespearean or Petrarchan sonnet?",
+    "options": [
+      "10",
+      "12",
+      "14",
+      "16"
+    ],
+    "correctIndex": 2,
+    "funFact": "Shakespeare published 154 sonnets in 1609, typically ending each with a punchy rhyming couplet.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-82",
+    "category": "literature",
+    "prompt": "Which literary device gives human qualities or emotions to inanimate objects or abstract ideas, as in 'the wind whispered'?",
+    "options": [
+      "Personification",
+      "Alliteration",
+      "Onomatopoeia",
+      "Hyperbole"
+    ],
+    "correctIndex": 0,
+    "funFact": "Classical rhetoricians called this technique prosopopoeia, from the Greek words for 'face' and 'to make.'",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-83",
+    "category": "literature",
+    "prompt": "Which Italian poet guided readers through Inferno, Purgatorio, and Paradiso in 'The Divine Comedy'?",
+    "options": [
+      "Petrarch",
+      "Dante Alighieri",
+      "Giovanni Boccaccio",
+      "Ludovico Ariosto"
+    ],
+    "correctIndex": 1,
+    "funFact": "Dante chose to write in everyday Tuscan Italian rather than scholarly Latin, helping shape the modern Italian language.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-84",
+    "category": "literature",
+    "prompt": "Which New England poet wrote 'The Road Not Taken' and 'Stopping by Woods on a Snowy Evening'?",
+    "options": [
+      "Walt Whitman",
+      "Emily Dickinson",
+      "Robert Frost",
+      "Carl Sandburg"
+    ],
+    "correctIndex": 2,
+    "funFact": "Frost won four Pulitzer Prizes for Poetry—more than any other poet in the award's history.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-85",
+    "category": "literature",
+    "prompt": "Which reclusive 19th-century poet from Amherst, Massachusetts, left nearly 1,800 poems mostly unpublished until after her death?",
+    "options": [
+      "Christina Rossetti",
+      "Elizabeth Barrett Browning",
+      "Sylvia Plath",
+      "Emily Dickinson"
+    ],
+    "correctIndex": 3,
+    "funFact": "Dickinson hand-stitched hundreds of her poems into tiny homemade booklets called fascicles stored in her bedroom dresser.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-86",
+    "category": "literature",
+    "prompt": "Which Roman poet authored the national epic 'The Aeneid,' tracing Rome's legendary origins back to Trojan hero Aeneas?",
+    "options": [
+      "Virgil",
+      "Horace",
+      "Catullus",
+      "Juvenal"
+    ],
+    "correctIndex": 0,
+    "funFact": "On his deathbed, Virgil asked his executors to burn the unfinished manuscript, but Emperor Augustus overruled him.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-87",
+    "category": "literature",
+    "prompt": "Which blind 17th-century English poet dictated the blank-verse epic 'Paradise Lost' to his daughters?",
+    "options": [
+      "John Donne",
+      "John Milton",
+      "Andrew Marvell",
+      "Alexander Pope"
+    ],
+    "correctIndex": 1,
+    "funFact": "Milton's epic introduced the word 'pandemonium' to English as the name of Satan's capital city in Hell.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-88",
+    "category": "literature",
+    "prompt": "Which ancient Mesopotamian poem carved on clay tablets is the oldest surviving major work of literature?",
+    "options": [
+      "Enuma Elish",
+      "Beowulf",
+      "Epic of Gilgamesh",
+      "The Mahabharata"
+    ],
+    "correctIndex": 2,
+    "funFact": "Its eleventh tablet contains a vivid Great Flood narrative featuring a boat-builder named Utnapishtim.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-89",
+    "category": "literature",
+    "prompt": "Which 13th-century Persian mystic poet composed the spiritual masterpiece 'Masnavi' and inspired the Whirling Dervishes?",
+    "options": [
+      "Hafez",
+      "Omar Khayyam",
+      "Ferdowsi",
+      "Rumi"
+    ],
+    "correctIndex": 3,
+    "funFact": "Born in Balkh and settled in Konya, Rumi remains one of the best-selling poets in the English-speaking world centuries later.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-90",
+    "category": "literature",
+    "prompt": "What poetic device uses words like 'buzz,' 'clang,' and 'sizzle' that phonetically imitate the sounds they describe?",
+    "options": [
+      "Onomatopoeia",
+      "Assonance",
+      "Metonymy",
+      "Synecdoche"
+    ],
+    "correctIndex": 0,
+    "funFact": "Different languages hear animal sounds differently—a French rooster crows 'cocorico' while a Japanese rooster says 'kokekokko.'",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-91",
+    "category": "literature",
+    "prompt": "Which 1922 modernist poem by T. S. Eliot begins with the famous declaration 'April is the cruellest month'?",
+    "options": [
+      "The Hollow Men",
+      "The Waste Land",
+      "Four Quartets",
+      "Prufrock"
+    ],
+    "correctIndex": 1,
+    "funFact": "Fellow poet Ezra Pound slashed nearly half of Eliot's original draft, earning Eliot's dedication as 'the better craftsman.'",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-92",
+    "category": "literature",
+    "prompt": "In Old English poetry like 'Beowulf,' what is a poetic two-word compound metaphor such as 'whale-road' for the sea?",
+    "options": [
+      "Caesura",
+      "Enjambment",
+      "Kenning",
+      "Zeugma"
+    ],
+    "correctIndex": 2,
+    "funFact": "Old Norse and Anglo-Saxon poets delighted in kennings like 'bone-house' for the human body and 'sky-candle' for the sun.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-93",
+    "category": "literature",
+    "prompt": "Which figure of speech substitutes a part for the whole, as when a sailor yells 'all hands on deck'?",
+    "options": [
+      "Litotes",
+      "Chiasmus",
+      "Anaphora",
+      "Synecdoche"
+    ],
+    "correctIndex": 3,
+    "funFact": "Synecdoche comes from a Greek term meaning 'simultaneous understanding' and is a specialized cousin of metonymy.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-94",
+    "category": "literature",
+    "prompt": "Which lyric poet from the Greek island of Lesbos was hailed by Plato as the 'Tenth Muse'?",
+    "options": [
+      "Sappho",
+      "Pindar",
+      "Alcaeus",
+      "Theocritus"
+    ],
+    "correctIndex": 0,
+    "funFact": "Only one complete poem of Sappho survives intact today; the rest survive as tantalizing papyrus fragments.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-95",
+    "category": "literature",
+    "prompt": "Which Tang Dynasty poet nicknamed the 'Immortal Poet' wrote celebratory verses to wine and the moon?",
+    "options": [
+      "Du Fu",
+      "Li Bai",
+      "Wang Wei",
+      "Bai Juyi"
+    ],
+    "correctIndex": 1,
+    "funFact": "Folk legend claims Li Bai drowned while leaning out of a boat to embrace the moon's reflection on the Yangtze River.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-96",
+    "category": "literature",
+    "prompt": "Which British crime writer created both Belgian detective Hercule Poirot and amateur sleuth Miss Marple?",
+    "options": [
+      "Dorothy L. Sayers",
+      "P. D. James",
+      "Agatha Christie",
+      "Patricia Highsmith"
+    ],
+    "correctIndex": 2,
+    "funFact": "Agatha Christie is the best-selling fiction author of all time, with more than two billion copies sold worldwide.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-97",
+    "category": "literature",
+    "prompt": "Which Scottish physician created consulting detective Sherlock Holmes and his biographer Dr. John Watson?",
+    "options": [
+      "Wilkie Collins",
+      "G. K. Chesterton",
+      "Edgar Wallace",
+      "Arthur Conan Doyle"
+    ],
+    "correctIndex": 3,
+    "funFact": "Conan Doyle actually grew tired of Holmes and killed him off at Reichenbach Falls, only to resurrect him after public outcry.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-98",
+    "category": "literature",
+    "prompt": "Which desert-planet saga by Frank Herbert follows Paul Atreides amid the spice trade on Arrakis?",
+    "options": [
+      "Dune",
+      "Foundation",
+      "Hyperion",
+      "Ender's Game"
+    ],
+    "correctIndex": 0,
+    "funFact": "Herbert was originally inspired to write Dune while researching a magazine article about shifting coastal sand dunes in Oregon.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-99",
+    "category": "literature",
+    "prompt": "Which English author created the magical wardrobe leading into the wintery realm of Narnia?",
+    "options": [
+      "Roald Dahl",
+      "C. S. Lewis",
+      "Lloyd Alexander",
+      "Lewis Carroll"
+    ],
+    "correctIndex": 1,
+    "funFact": "C. S. Lewis and J. R. R. Tolkien belonged to the same Oxford literary circle, the Inklings, and read drafts to each other at pubs.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-100",
+    "category": "literature",
+    "prompt": "Which Ray Bradbury dystopian novel depicts 'fireman' Guy Montag whose job is to burn banned books?",
+    "options": [
+      "Brave New World",
+      "The Martian Chronicles",
+      "Fahrenheit 451",
+      "Logan's Run"
+    ],
+    "correctIndex": 2,
+    "funFact": "Bradbury typed the entire first draft in nine days on a coin-operated rental typewriter in the basement of UCLA's library.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-101",
+    "category": "literature",
+    "prompt": "Which French visionary wrote 'Twenty Thousand Leagues Under the Seas' and 'Around the World in Eighty Days'?",
+    "options": [
+      "H. G. Wells",
+      "Alexandre Dumas",
+      "Victor Hugo",
+      "Jules Verne"
+    ],
+    "correctIndex": 3,
+    "funFact": "In 1889, American journalist Nellie Bly actually beat Phileas Fogg's fictional record by circling the globe in 72 days.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-102",
+    "category": "literature",
+    "prompt": "Which biochemist and prolific sci-fi author formulated the Three Laws of Robotics and wrote the 'Foundation' series?",
+    "options": [
+      "Isaac Asimov",
+      "Arthur C. Clarke",
+      "Robert A. Heinlein",
+      "Philip K. Dick"
+    ],
+    "correctIndex": 0,
+    "funFact": "Asimov also coined the word 'robotics' in a 1941 short story without realizing it had never existed in English before.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-103",
+    "category": "literature",
+    "prompt": "Which American sci-fi and fantasy trailblazer created the archipelago world of 'Earthsea' and 'The Left Hand of Darkness'?",
+    "options": [
+      "Octavia E. Butler",
+      "Ursula K. Le Guin",
+      "Anne McCaffrey",
+      "Madeleine L'Engle"
+    ],
+    "correctIndex": 1,
+    "funFact": "Le Guin's 1968 novel A Wizard of Earthsea introduced the concept of a formal wizard school nearly three decades before Hogwarts.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-104",
+    "category": "literature",
+    "prompt": "Which English satirist built the sprawling flat fantasy world of 'Discworld' resting atop four elephants and a giant space turtle?",
+    "options": [
+      "Douglas Adams",
+      "Neil Gaiman",
+      "Terry Pratchett",
+      "Brandon Sanderson"
+    ],
+    "correctIndex": 2,
+    "funFact": "After being knighted in 2009, Pratchett forged his own ceremonial sword using iron ore he dug up and smelted with meteorite fragments.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-105",
+    "category": "literature",
+    "prompt": "Which comic science-fiction novel by Douglas Adams reveals that the answer to life, the universe, and everything is 42?",
+    "options": [
+      "Good Omens",
+      "Red Dwarf",
+      "Dirk Gently",
+      "The Hitchhiker's Guide to the Galaxy"
+    ],
+    "correctIndex": 3,
+    "funFact": "It started life in 1978 as a BBC Radio 4 comedy serial before expanding into a five-book 'trilogy.'",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-106",
+    "category": "literature",
+    "prompt": "Which hard-boiled American detective novelist created Los Angeles private eye Philip Marlowe in 'The Big Sleep'?",
+    "options": [
+      "Raymond Chandler",
+      "Dashiell Hammett",
+      "Mickey Spillane",
+      "Ross Macdonald"
+    ],
+    "correctIndex": 0,
+    "funFact": "Chandler began writing pulp detective fiction at age 44 after losing his executive job at an oil company during the Great Depression.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-107",
+    "category": "literature",
+    "prompt": "Which English novelist wrote the 1932 dystopia 'Brave New World,' imagining a society pacified by the drug soma?",
+    "options": [
+      "H. G. Wells",
+      "Aldous Huxley",
+      "Anthony Burgess",
+      "Yevgeny Zamyatin"
+    ],
+    "correctIndex": 1,
+    "funFact": "Huxley actually taught French to a teenage Eric Blair—better known as George Orwell—at Eton College.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-108",
+    "category": "literature",
+    "prompt": "Which Chinese science-fiction author won the Hugo Award for 'The Three-Body Problem'?",
+    "options": [
+      "Ken Liu",
+      "Ted Chiang",
+      "Liu Cixin",
+      "Hao Jingfang"
+    ],
+    "correctIndex": 2,
+    "funFact": "It became the first Asian novel in history to win the prestigious Hugo Award for Best Novel in 2015.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-109",
+    "category": "literature",
+    "prompt": "Which groundbreaking Black sci-fi writer authored the time-travel classic 'Kindred' and 'Parable of the Sower'?",
+    "options": [
+      "N. K. Jemisin",
+      "Nnedi Okorafor",
+      "Samuel R. Delany",
+      "Octavia E. Butler"
+    ],
+    "correctIndex": 3,
+    "funFact": "In 1995, Butler became the first science-fiction writer ever awarded a MacArthur 'Genius Grant' fellowship.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-110",
+    "category": "literature",
+    "prompt": "Which 1984 William Gibson novel popularized the term 'cyberspace' and helped launch the cyberpunk subgenre?",
+    "options": [
+      "Neuromancer",
+      "Snow Crash",
+      "Altered Carbon",
+      "Do Androids Dream of Electric Sheep?"
+    ],
+    "correctIndex": 0,
+    "funFact": "Gibson famously typed the entire cyberpunk manifesto on a 1927 Hermes manual typewriter without owning a computer.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-111",
+    "category": "literature",
+    "prompt": "Which 1868 Victorian mystery by Wilkie Collins about a stolen Indian diamond is often called the first full-length English detective novel?",
+    "options": [
+      "The Woman in White",
+      "The Moonstone",
+      "Bleak House",
+      "The Murders in the Rue Morgue"
+    ],
+    "correctIndex": 1,
+    "funFact": "T. S. Eliot praised The Moonstone as 'the first, the longest, and the best of modern English detective novels.'",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-112",
+    "category": "literature",
+    "prompt": "Which 1938 gothic suspense novel by Daphne du Maurier opens with the haunting dream 'Last night I dreamt I went to Manderley again'?",
+    "options": [
+      "Jamaica Inn",
+      "My Cousin Rachel",
+      "Rebecca",
+      "The Turn of the Screw"
+    ],
+    "correctIndex": 2,
+    "funFact": "Remarkably, the novel's young female narrator is never given a first name anywhere in the entire book.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-113",
+    "category": "literature",
+    "prompt": "Which Polish sci-fi author wrote 'Solaris,' depicting scientists trying to communicate with a sentient ocean planet?",
+    "options": [
+      "Karel Čapek",
+      "Arkady Strugatsky",
+      "Andrzej Sapkowski",
+      "Stanisław Lem"
+    ],
+    "correctIndex": 3,
+    "funFact": "Lem's works have been translated into over 40 languages and adapted for cinema by both Andrei Tarkovsky and Steven Soderbergh.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-114",
+    "category": "literature",
+    "prompt": "Which Italian Renaissance master painted 'The Birth of Venus,' showing the goddess emerging from the sea on a scallop shell?",
+    "options": [
+      "Sandro Botticelli",
+      "Raphael",
+      "Titian",
+      "Giotto"
+    ],
+    "correctIndex": 0,
+    "funFact": "Botticelli painted it on canvas rather than the heavier wood panels typically used in 15th-century Florence.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-115",
+    "category": "literature",
+    "prompt": "Which Dutch Golden Age painter created 'Girl with a Pearl Earring' around 1665?",
+    "options": [
+      "Rembrandt",
+      "Johannes Vermeer",
+      "Frans Hals",
+      "Jan Steen"
+    ],
+    "correctIndex": 1,
+    "funFact": "Art historians classify it not as a commissioned portrait, but as a tronie—a Dutch character study in exotic dress.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-116",
+    "category": "literature",
+    "prompt": "In which Italian city can Leonardo da Vinci's mural 'The Last Supper' be viewed inside the Santa Maria delle Grazie convent?",
+    "options": [
+      "Florence",
+      "Rome",
+      "Milan",
+      "Venice"
+    ],
+    "correctIndex": 2,
+    "funFact": "Leonardo experimented by painting on dry plaster rather than wet fresco, causing the paint to begin flaking within his own lifetime.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-117",
+    "category": "literature",
+    "prompt": "Which Dutch Baroque giant painted the monumental militia group portrait commonly known as 'The Night Watch'?",
+    "options": [
+      "Peter Paul Rubens",
+      "Anthony van Dyck",
+      "Pieter Bruegel",
+      "Rembrandt van Rijn"
+    ],
+    "correctIndex": 3,
+    "funFact": "The scene actually takes place in daylight; centuries of darkened varnish misled later viewers into thinking it was set at night.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-118",
+    "category": "literature",
+    "prompt": "Which High Renaissance artist painted 'The School of Athens' inside the Vatican's Apostolic Palace?",
+    "options": [
+      "Raphael",
+      "Caravaggio",
+      "Leonardo da Vinci",
+      "Donatello"
+    ],
+    "correctIndex": 0,
+    "funFact": "Raphael modeled Plato after Leonardo da Vinci and painted his own face peeking quietly from the far right edge.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-119",
+    "category": "literature",
+    "prompt": "Which Spanish court painter created 'Las Meninas,' playfully including himself painting King Philip IV's young daughter?",
+    "options": [
+      "Francisco Goya",
+      "Diego Velázquez",
+      "El Greco",
+      "Bartolomé Esteban Murillo"
+    ],
+    "correctIndex": 1,
+    "funFact": "The royal king and queen appear only as a faint reflection in a wall mirror at the very back of the room.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-120",
+    "category": "literature",
+    "prompt": "Which fiery Italian Baroque pioneer popularized dramatic light-and-shadow contrast known as chiaroscuro in paintings like 'Judith Beheading Holofernes'?",
+    "options": [
+      "Gian Lorenzo Bernini",
+      "Annibale Carracci",
+      "Caravaggio",
+      "Tintoretto"
+    ],
+    "correctIndex": 2,
+    "funFact": "Caravaggio frequently painted everyday street workers and tavern companions as biblical saints, shocking conservative patrons.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-121",
+    "category": "literature",
+    "prompt": "Which Italian Baroque trailblazer was the first woman admitted to Florence's prestigious Academy of the Arts of Drawing?",
+    "options": [
+      "Sofonisba Anguissola",
+      "Lavinia Fontana",
+      "Élisabeth Vigée Le Brun",
+      "Artemisia Gentileschi"
+    ],
+    "correctIndex": 3,
+    "funFact": "Gentileschi built an international career across Florence, Rome, Naples, and London, famed for her fierce biblical heroines.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-122",
+    "category": "literature",
+    "prompt": "Which early Netherlandish painter filled 'The Garden of Earthly Delights' with fantastical birds, giant fruit, and surreal dreamscapes?",
+    "options": [
+      "Hieronymus Bosch",
+      "Jan van Eyck",
+      "Rogier van der Weyden",
+      "Hans Memling"
+    ],
+    "correctIndex": 0,
+    "funFact": "Created around 1500, Bosch's wild triptych hangs in Madrid's Prado Museum and directly inspired 20th-century Surrealists.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-123",
+    "category": "literature",
+    "prompt": "Which 1434 painting by Jan van Eyck features a Flemish merchant, his richly robed companion, and a tiny convex mirror showing the artist?",
+    "options": [
+      "The Ghent Altarpiece",
+      "The Arnolfini Portrait",
+      "The Ambassadors",
+      "The Night Watch"
+    ],
+    "correctIndex": 1,
+    "funFact": "Above the mirror, van Eyck signed in Latin 'Jan van Eyck was here 1434' as though acting as an eyewitness.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-124",
+    "category": "literature",
+    "prompt": "Which German Northern Renaissance master was celebrated for intricate copper engravings such as 'Melencolia I' and 'Knight, Death and the Devil'?",
+    "options": [
+      "Lucas Cranach",
+      "Hans Holbein the Younger",
+      "Albrecht Dürer",
+      "Matthias Grünewald"
+    ],
+    "correctIndex": 2,
+    "funFact": "Dürer was so protective of his distinctive 'AD' monogram that he won an early intellectual-property dispute in Venice against copycats.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-125",
+    "category": "literature",
+    "prompt": "Which 1533 Hans Holbein the Younger double portrait conceals a distorted, stretched-out human skull floating across the foreground?",
+    "options": [
+      "Portrait of Thomas More",
+      "The Merchant Georg Gisze",
+      "Christina of Denmark",
+      "The Ambassadors"
+    ],
+    "correctIndex": 3,
+    "funFact": "The optical illusion—called anamorphosis—snaps into a crisp skull only when a viewer stands sharply to the side of the canvas.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-126",
+    "category": "literature",
+    "prompt": "Which 18th-century French Rococo painter created 'The Swing,' depicting a pink-gowned aristocrat kicking off her slipper in midair?",
+    "options": [
+      "Jean-Honoré Fragonard",
+      "François Boucher",
+      "Antoine Watteau",
+      "Jacques-Louis David"
+    ],
+    "correctIndex": 0,
+    "funFact": "After the French Revolution, Fragonard's playful aristocratic style fell completely out of favor and he died largely forgotten in Paris.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-127",
+    "category": "literature",
+    "prompt": "Which Cretan-born painter working in Toledo, Spain, became famed for elongated figures and luminous, electric colors?",
+    "options": [
+      "Francisco de Zurbarán",
+      "El Greco",
+      "Jusepe de Ribera",
+      "Alonso Sánchez Coello"
+    ],
+    "correctIndex": 1,
+    "funFact": "Born Doménikos Theotokópoulos, he signed his masterpieces in Greek script even after spending nearly forty years in Spain.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-128",
+    "category": "literature",
+    "prompt": "Which French Neoclassical painter immortalized 'The Death of Marat' and Napoleon's coronation on huge canvases?",
+    "options": [
+      "Jean-Auguste-Dominique Ingres",
+      "Théodore Géricault",
+      "Jacques-Louis David",
+      "Eugène Delacroix"
+    ],
+    "correctIndex": 2,
+    "funFact": "David was himself an active revolutionary politician who voted in the National Convention for King Louis XVI's execution.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-129",
+    "category": "literature",
+    "prompt": "Which Flemish Renaissance painter chronicled joyful peasant weddings and snowy winter villages in works like 'The Hunters in the Snow'?",
+    "options": [
+      "Joachim Patinir",
+      "Quentin Matsys",
+      "Anthony van Dyck",
+      "Pieter Bruegel the Elder"
+    ],
+    "correctIndex": 3,
+    "funFact": "The Hunters in the Snow was painted during Europe's Little Ice Age, when unusually harsh winters froze Dutch rivers solid.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-130",
+    "category": "literature",
+    "prompt": "Which Spanish Romantic artist painted the haunting 'Saturn Devouring His Son' directly onto the plaster walls of his own home?",
+    "options": [
+      "Francisco Goya",
+      "Joaquín Sorolla",
+      "Bartolomé Esteban Murillo",
+      "Ignacio Zuloaga"
+    ],
+    "correctIndex": 0,
+    "funFact": "Now called the Black Paintings, Goya's fourteen murals were transferred onto canvas after his death and were never titled by the artist.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-131",
+    "category": "literature",
+    "prompt": "Which 1818–1819 French Romantic masterpiece by Théodore Géricault depicts desperate shipwreck survivors signaling a distant vessel?",
+    "options": [
+      "Liberty Leading the People",
+      "The Raft of the Medusa",
+      "The Fighting Temeraire",
+      "The Slave Ship"
+    ],
+    "correctIndex": 1,
+    "funFact": "To prepare for the painting, Géricault interviewed real survivors and had a carpenter build a scale wooden model of the doomed raft.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-132",
+    "category": "literature",
+    "prompt": "Which French founder of Impressionism painted roughly 250 oil canvases of his water-lily pond in Giverny?",
+    "options": [
+      "Pierre-Auguste Renoir",
+      "Edgar Degas",
+      "Claude Monet",
+      "Camille Pissarro"
+    ],
+    "correctIndex": 2,
+    "funFact": "Monet's 1872 harbor painting 'Impression, Sunrise' accidentally gave the entire Impressionist movement its name after a critic mocked it.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-133",
+    "category": "literature",
+    "prompt": "Which Spanish co-founder of Cubism painted the towering anti-war mural 'Guernica' in 1937?",
+    "options": [
+      "Joan Miró",
+      "Juan Gris",
+      "Salvador Dalí",
+      "Pablo Picasso"
+    ],
+    "correctIndex": 3,
+    "funFact": "Picasso refused to let Guernica return to Spain until democracy was restored; it finally arrived in Madrid in 1981.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-134",
+    "category": "literature",
+    "prompt": "Which Norwegian Expressionist created 'The Scream,' depicting an agonized figure beneath a blood-red fjord sky?",
+    "options": [
+      "Edvard Munch",
+      "Egon Schiele",
+      "Ernst Ludwig Kirchner",
+      "Oskar Kokoschka"
+    ],
+    "correctIndex": 0,
+    "funFact": "Munch actually made four different versions of The Scream between 1893 and 1910 using paint and pastels.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-135",
+    "category": "literature",
+    "prompt": "Which Mexican artist is celebrated for vibrant, deeply personal self-portraits rich with folk imagery and her distinctive unibrow?",
+    "options": [
+      "Remedios Varo",
+      "Frida Kahlo",
+      "Leonora Carrington",
+      "María Izquierdo"
+    ],
+    "correctIndex": 1,
+    "funFact": "Kahlo began painting while immobilized after a severe bus accident at age 18, using a mirror mounted to her bed canopy.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-136",
+    "category": "literature",
+    "prompt": "Which American Pop Art icon turned Campbell's Soup cans and brightly colored Marilyn Monroe silkscreens into fine art?",
+    "options": [
+      "Roy Lichtenstein",
+      "Keith Haring",
+      "Andy Warhol",
+      "Jasper Johns"
+    ],
+    "correctIndex": 2,
+    "funFact": "Warhol's silver-foil-lined Manhattan studio, The Factory, served as a legendary hangout for artists, filmmakers, and musicians.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-137",
+    "category": "literature",
+    "prompt": "Which American painter created the iconic 1930 portrait 'American Gothic,' showing a stern Midwestern farmer holding a pitchfork?",
+    "options": [
+      "Edward Hopper",
+      "Norman Rockwell",
+      "Andrew Wyeth",
+      "Grant Wood"
+    ],
+    "correctIndex": 3,
+    "funFact": "The two stern models were actually Wood's sister Nan and his local Iowa dentist, Dr. Byron McKeeby.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-138",
+    "category": "literature",
+    "prompt": "Which Austrian Symbolist painter used real gold leaf to create his shimmering 1907–1908 masterpiece 'The Kiss'?",
+    "options": [
+      "Gustav Klimt",
+      "Alphonse Mucha",
+      "Egon Schiele",
+      "Koloman Moser"
+    ],
+    "correctIndex": 0,
+    "funFact": "Klimt's father was a skilled gold engraver, inspiring the luminous metallic patterns of the artist's famous 'Golden Phase.'",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-139",
+    "category": "literature",
+    "prompt": "Which French Impressionist was best known for capturing behind-the-scenes rehearsals of Parisian ballet dancers?",
+    "options": [
+      "Édouard Manet",
+      "Edgar Degas",
+      "Paul Cézanne",
+      "Henri de Toulouse-Lautrec"
+    ],
+    "correctIndex": 1,
+    "funFact": "Despite painting hundreds of ballerinas, Degas preferred to call himself a Realist rather than an Impressionist.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-140",
+    "category": "literature",
+    "prompt": "Which American modernist pioneer became famous for monumental close-up paintings of desert flowers and bleached animal skulls?",
+    "options": [
+      "Mary Cassatt",
+      "Helen Frankenthaler",
+      "Georgia O'Keeffe",
+      "Lee Krasner"
+    ],
+    "correctIndex": 2,
+    "funFact": "O'Keeffe lived and painted in northern New Mexico until age 98, designing her Ghost Ranch studio around views of Pedernal mesa.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-141",
+    "category": "literature",
+    "prompt": "Which American Abstract Expressionist earned the nickname 'Jack the Dripper' for flinging enamel paint onto floor-laid canvases?",
+    "options": [
+      "Mark Rothko",
+      "Willem de Kooning",
+      "Franz Kline",
+      "Jackson Pollock"
+    ],
+    "correctIndex": 3,
+    "funFact": "Pollock ditched easels and traditional brushes in his Long Island barn, pouring house paint using hardened sticks and turkey basters.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-142",
+    "category": "literature",
+    "prompt": "Which Belgian Surrealist painted a photorealistic tobacco pipe captioned in French 'This is not a pipe'?",
+    "options": [
+      "René Magritte",
+      "Max Ernst",
+      "Yves Tanguy",
+      "Paul Delvaux"
+    ],
+    "correctIndex": 0,
+    "funFact": "Magritte's playful puzzle reminds viewers that a painted image of a pipe cannot actually be stuffed and smoked.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-143",
+    "category": "literature",
+    "prompt": "Which French Post-Impressionist used millions of tiny unmixed color dots—pointillism—to paint 'A Sunday Afternoon on the Island of La Grande Jatte'?",
+    "options": [
+      "Paul Signac",
+      "Georges Seurat",
+      "Paul Gauguin",
+      "Henri Rousseau"
+    ],
+    "correctIndex": 1,
+    "funFact": "Seurat spent two full years completing the massive three-meter canvas, mixing colors purely in the viewer's eye.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-144",
+    "category": "literature",
+    "prompt": "Which American realist painted the atmospheric 1942 diner scene 'Nighthawks' glowing in an empty downtown street?",
+    "options": [
+      "Thomas Hart Benton",
+      "Charles Sheeler",
+      "Edward Hopper",
+      "George Bellows"
+    ],
+    "correctIndex": 2,
+    "funFact": "Keen viewers often notice that Hopper's wraparound glass diner has no visible door leading out to the sidewalk.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-145",
+    "category": "literature",
+    "prompt": "Which Dutch abstract painter reduced visual art to black grid lines and rectangles of red, yellow, and blue?",
+    "options": [
+      "Theo van Doesburg",
+      "Wassily Kandinsky",
+      "Kazimir Malevich",
+      "Piet Mondrian"
+    ],
+    "correctIndex": 3,
+    "funFact": "After moving to New York City in 1940, Mondrian fell in love with jazz, inspiring his vibrant final work 'Broadway Boogie Woogie.'",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-146",
+    "category": "literature",
+    "prompt": "Which French Fauvist master created vibrant paper 'cut-outs' late in life when illness left him confined to a wheelchair?",
+    "options": [
+      "Henri Matisse",
+      "André Derain",
+      "Georges Braque",
+      "Raoul Dufy"
+    ],
+    "correctIndex": 0,
+    "funFact": "Matisse called cutting painted gouache sheets with giant shears 'drawing with scissors.'",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-147",
+    "category": "literature",
+    "prompt": "Which New York street artist rose from graffiti tag 'SAMO' to become a towering Neo-Expressionist figure in the 1980s?",
+    "options": [
+      "Keith Haring",
+      "Jean-Michel Basquiat",
+      "Kenny Scharf",
+      "Banksy"
+    ],
+    "correctIndex": 1,
+    "funFact": "In 2017, Basquiat's 1982 skull painting 'Untitled' sold at auction for $110.5 million, setting a record for an American artist.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-148",
+    "category": "literature",
+    "prompt": "Which Japanese contemporary artist is celebrated worldwide for polka-dot pumpkins and hypnotic mirrored 'Infinity Rooms'?",
+    "options": [
+      "Takashi Murakami",
+      "Yoko Ono",
+      "Yayoi Kusama",
+      "Yoshitomo Nara"
+    ],
+    "correctIndex": 2,
+    "funFact": "Kusama created her very first Infinity Mirror Room back in 1965 in New York, decades before the age of social media.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-149",
+    "category": "literature",
+    "prompt": "Which Swedish visionary painted bold, non-representational spiritual abstractions in 1906—years before Kandinsky and Mondrian?",
+    "options": [
+      "Sonia Delaunay",
+      "Natalia Goncharova",
+      "Tamara de Lempicka",
+      "Hilma af Klint"
+    ],
+    "correctIndex": 3,
+    "funFact": "Af Klint stipulated in her will that her abstract paintings stay hidden for 20 years after her death because she felt the world wasn't ready.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-150",
+    "category": "literature",
+    "prompt": "Which French painter partnered closely with Pablo Picasso between 1907 and 1914 to co-invent Analytic and Synthetic Cubism?",
+    "options": [
+      "Georges Braque",
+      "Fernand Léger",
+      "Marcel Duchamp",
+      "Robert Delaunay"
+    ],
+    "correctIndex": 0,
+    "funFact": "Picasso and Braque worked so closely together that Braque compared the two of them to mountaineers roped together.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-151",
+    "category": "literature",
+    "prompt": "Which Russian avant-garde pioneer founded Suprematism and shocked 1915 Petrograd audiences with his stark painting 'Black Square'?",
+    "options": [
+      "El Lissitzky",
+      "Kazimir Malevich",
+      "Marc Chagall",
+      "Alexander Rodchenko"
+    ],
+    "correctIndex": 1,
+    "funFact": "Malevich hung Black Square high in the upper corner of the exhibition room—the traditional 'red corner' reserved for Russian Orthodox icons.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-152",
+    "category": "literature",
+    "prompt": "Which 1917 Dadaist 'readymade' sculpture by Marcel Duchamp consisted of an overturned porcelain urinal signed 'R. Mutt'?",
+    "options": [
+      "Bicycle Wheel",
+      "Bottle Rack",
+      "Fountain",
+      "L.H.O.O.Q."
+    ],
+    "correctIndex": 2,
+    "funFact": "Duchamp's cheeky pseudonym 'R. Mutt' was a pun on plumbing manufacturer J. L. Mott and the comic strip Mutt and Jeff.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-153",
+    "category": "literature",
+    "prompt": "Which Harlem Renaissance painter chronicled the Great Migration of Black Americans northward across a celebrated 60-panel series?",
+    "options": [
+      "Romare Bearden",
+      "Aaron Douglas",
+      "Horace Pippin",
+      "Jacob Lawrence"
+    ],
+    "correctIndex": 3,
+    "funFact": "Lawrence was only 23 years old when he completed The Migration Series in 1941, painting all 60 tempera panels simultaneously for uniform color.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-154",
+    "category": "literature",
+    "prompt": "Which French sculptor created the bronze masterpiece 'The Thinker,' originally designed for 'The Gates of Hell'?",
+    "options": [
+      "Auguste Rodin",
+      "Camille Claudel",
+      "Constantin Brâncuși",
+      "Alberto Giacometti"
+    ],
+    "correctIndex": 0,
+    "funFact": "Rodin originally titled the brooding figure 'The Poet,' intended to depict Dante Alighieri contemplating the circles of Hell.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-155",
+    "category": "literature",
+    "prompt": "Which renowned art museum in Florence houses Botticelli's 'Primavera' and 'The Birth of Venus'?",
+    "options": [
+      "Prado Museum",
+      "Uffizi Gallery",
+      "Borghese Gallery",
+      "Accademia Gallery"
+    ],
+    "correctIndex": 1,
+    "funFact": "Designed in 1560 by Giorgio Vasari for the Medici, the word Uffizi simply means 'offices' in Italian.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-156",
+    "category": "literature",
+    "prompt": "Which armless ancient Greek marble sculpture of the goddess Aphrodite has been displayed at the Louvre since 1821?",
+    "options": [
+      "Winged Victory of Samothrace",
+      "Laocoön and His Sons",
+      "Venus de Milo",
+      "Discobolus"
+    ],
+    "correctIndex": 2,
+    "funFact": "A peasant farmer named Yorgos Kentrotas uncovered the statue in two pieces on the Aegean island of Milos in 1820.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-157",
+    "category": "literature",
+    "prompt": "Which Amsterdam museum serves as the national showcase of Dutch Golden Age masters, anchored by 'The Night Watch'?",
+    "options": [
+      "Van Gogh Museum",
+      "Mauritshuis",
+      "Stedelijk Museum",
+      "Rijksmuseum"
+    ],
+    "correctIndex": 3,
+    "funFact": "The museum's central ground-floor passage was designed with an actual public bicycle lane running straight beneath the galleries.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-158",
+    "category": "literature",
+    "prompt": "Which iconic spiral art museum in New York City was designed by Frank Lloyd Wright and opened in 1959?",
+    "options": [
+      "Solomon R. Guggenheim Museum",
+      "Museum of Modern Art",
+      "Whitney Museum",
+      "Metropolitan Museum of Art"
+    ],
+    "correctIndex": 0,
+    "funFact": "Visitors traditionally ride an elevator to the top of the continuous six-story ramp and stroll effortlessly downward past the artworks.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-159",
+    "category": "literature",
+    "prompt": "Which towering Art Deco statue of Jesus overlooks Rio de Janeiro from the summit of Mount Corcovado?",
+    "options": [
+      "Christ of the Abyss",
+      "Christ the Redeemer",
+      "Cristo Rey",
+      "Christ of the Andes"
+    ],
+    "correctIndex": 1,
+    "funFact": "Its outer shell is tiled with roughly six million tiny triangular pieces of soapstone chosen to resist wind, rain, and cracking.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-160",
+    "category": "literature",
+    "prompt": "Which former Beaux-Arts railway station on the Left Bank of Paris now displays the world's finest collection of Impressionist art?",
+    "options": [
+      "Centre Pompidou",
+      "Musée de l'Orangerie",
+      "Musée d'Orsay",
+      "Petit Palais"
+    ],
+    "correctIndex": 2,
+    "funFact": "Built for the 1900 World's Fair, the station's platforms eventually proved too short for modern electric trains, saving it for museum conversion.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-161",
+    "category": "literature",
+    "prompt": "Which sprawling art museum in St. Petersburg was founded by Catherine the Great and occupies the historic Winter Palace?",
+    "options": [
+      "Tretyakov Gallery",
+      "Pushkin Museum",
+      "Kunsthistorisches Museum",
+      "Hermitage Museum"
+    ],
+    "correctIndex": 3,
+    "funFact": "A dedicated brigade of dozens of resident 'Hermitage cats' has guarded the palace basements against mice since the 18th century.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-162",
+    "category": "literature",
+    "prompt": "Which shimmering stainless-steel sculpture in Chicago's Millennium Park by Anish Kapoor is affectionately nicknamed 'The Bean'?",
+    "options": [
+      "Cloud Gate",
+      "Sky Mirror",
+      "Balloon Dog",
+      "Maman"
+    ],
+    "correctIndex": 0,
+    "funFact": "Welded from 168 curved steel plates polished so smoothly that no seams show, Kapoor was inspired by the reflections in liquid mercury.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-163",
+    "category": "literature",
+    "prompt": "Which Madrid museum holds the premier collections of Diego Velázquez, Francisco Goya, and El Greco?",
+    "options": [
+      "Reina Sofía",
+      "Museo del Prado",
+      "Thyssen-Bornemisza",
+      "Guggenheim Bilbao"
+    ],
+    "correctIndex": 1,
+    "funFact": "During the Spanish Civil War in 1936, museum staff evacuated over 1,800 Prado masterpieces by truck to Geneva to save them from bombing.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-164",
+    "category": "literature",
+    "prompt": "Which colossal bronze spider sculpture standing over 30 feet tall outside museums worldwide was created by Louise Bourgeois?",
+    "options": [
+      "Arachne",
+      "Widow",
+      "Maman",
+      "Spinner"
+    ],
+    "correctIndex": 2,
+    "funFact": "Named the French word for 'Mom,' Bourgeois created it as a loving tribute to her mother, who worked as a tapestry restorer.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-165",
+    "category": "literature",
+    "prompt": "Which Italian Baroque sculptor carved 'Apollo and Daphne,' capturing the instant marble fingers sprout into delicate laurel leaves?",
+    "options": [
+      "Antonio Canova",
+      "Benvenuto Cellini",
+      "Donatello",
+      "Gian Lorenzo Bernini"
+    ],
+    "correctIndex": 3,
+    "funFact": "Bernini completed the breathtaking life-sized marble masterpiece in Rome's Galleria Borghese before turning 27.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-166",
+    "category": "literature",
+    "prompt": "Which American sculptor invented kinetic hanging wire-and-metal 'mobiles' that gently drift on indoor air currents?",
+    "options": [
+      "Alexander Calder",
+      "Henry Moore",
+      "Isamu Noguchi",
+      "Richard Serra"
+    ],
+    "correctIndex": 0,
+    "funFact": "Fellow artist Marcel Duchamp coined the term 'mobile' in 1931—a clever French pun meaning both 'motion' and 'motive.'",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-167",
+    "category": "literature",
+    "prompt": "Which Swiss sculptor became famous for gaunt, elongated bronze human figures like 'Walking Man I'?",
+    "options": [
+      "Jean Arp",
+      "Alberto Giacometti",
+      "Constantin Brâncuși",
+      "Amedeo Modigliani"
+    ],
+    "correctIndex": 1,
+    "funFact": "Giacometti once joked that his sculptures shrank so thin during World War II that he could carry years of work in six matchboxes.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-168",
+    "category": "literature",
+    "prompt": "Which Hellenistic marble sculpture in the Vatican depicts a Trojan priest and his two sons struggling against giant sea serpents?",
+    "options": [
+      "Farnese Hercules",
+      "Dying Gaul",
+      "Laocoön and His Sons",
+      "Apollo Belvedere"
+    ],
+    "correctIndex": 2,
+    "funFact": "Unearthed in a Roman vineyard in 1506, Michelangelo was summoned on the spot to witness its excavation.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-169",
+    "category": "literature",
+    "prompt": "Which Romanian-born minimalist pioneer carved the sleek, abstract bronze sculpture 'Bird in Space'?",
+    "options": [
+      "Umberto Boccioni",
+      "Barbara Hepworth",
+      "Naum Gabo",
+      "Constantin Brâncuși"
+    ],
+    "correctIndex": 3,
+    "funFact": "In 1926, U.S. customs officials tried to tax Bird in Space as 'kitchen utensils,' triggering a landmark court case defining modern art.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-170",
+    "category": "literature",
+    "prompt": "Which Catalan architect designed Barcelona's still-unfinished basilica, the Sagrada Família?",
+    "options": [
+      "Antoni Gaudí",
+      "Santiago Calatrava",
+      "Rafael Moneo",
+      "Ricardo Bofill"
+    ],
+    "correctIndex": 0,
+    "funFact": "Construction began in 1882, and Gaudí joked that his client—God—was not in a hurry.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-171",
+    "category": "literature",
+    "prompt": "Which architectural feature—arched exterior stone ribs supporting high nave walls—enabled Gothic cathedrals to install huge stained-glass windows?",
+    "options": [
+      "Ionic columns",
+      "Flying buttresses",
+      "Geodesic domes",
+      "Cantilevers"
+    ],
+    "correctIndex": 1,
+    "funFact": "Notre-Dame de Paris was among the very first cathedrals to employ flying buttresses on a monumental scale in the 1180s.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-172",
+    "category": "literature",
+    "prompt": "Which Chinese-American architect designed the controversial glass-and-steel entrance pyramid in the Louvre courtyard?",
+    "options": [
+      "Norman Foster",
+      "Renzo Piano",
+      "I. M. Pei",
+      "Tadao Ando"
+    ],
+    "correctIndex": 2,
+    "funFact": "Though fiercely criticized before its 1989 opening, the 21-meter glass pyramid quickly became one of Paris's most beloved landmarks.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-173",
+    "category": "literature",
+    "prompt": "Which Australian landmark's white sail-like concrete shells were designed by Danish architect Jørn Utzon?",
+    "options": [
+      "Melbourne Arts Centre",
+      "National Gallery of Australia",
+      "Parliament House Canberra",
+      "Sydney Opera House"
+    ],
+    "correctIndex": 3,
+    "funFact": "Utzon cracked the engineering puzzle of the curved shells by slicing all of them from the geometry of a single imaginary sphere.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-174",
+    "category": "literature",
+    "prompt": "Which glamorous 1920s–1930s architectural style is epitomized by New York's Chrysler Building and Empire State Building?",
+    "options": [
+      "Art Deco",
+      "Brutalism",
+      "Art Nouveau",
+      "Baroque"
+    ],
+    "correctIndex": 0,
+    "funFact": "The Chrysler Building's stainless-steel spire was secretly assembled inside the tower and hoisted into place in 90 minutes to beat a rival.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-175",
+    "category": "literature",
+    "prompt": "Which influential German design school founded by Walter Gropius in 1919 united fine art, craft, and clean industrial modernism?",
+    "options": [
+      "De Stijl",
+      "Bauhaus",
+      "Wiener Werkstätte",
+      "Arts and Crafts"
+    ],
+    "correctIndex": 1,
+    "funFact": "Though it operated for only 14 years before being shuttered in 1933, Bauhaus shaped everything from tubular steel chairs to sans-serif typography.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-176",
+    "category": "literature",
+    "prompt": "Which Iraqi-British 'Queen of the Curve' became the first woman to win the Pritzker Architecture Prize in 2004?",
+    "options": [
+      "Kazuyo Sejima",
+      "Maya Lin",
+      "Zaha Hadid",
+      "Jeanne Gang"
+    ],
+    "correctIndex": 2,
+    "funFact": "Hadid's sweeping designs—like the Heydar Aliyev Center in Baku—were once thought unbuildable until advances in 3D structural software caught up.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-177",
+    "category": "literature",
+    "prompt": "Which dramatic Frank Lloyd Wright house in rural Pennsylvania cantilevers reinforced concrete terraces directly over a rushing Bear Run cascade?",
+    "options": [
+      "Robie House",
+      "Taliesin West",
+      "Villa Savoye",
+      "Fallingwater"
+    ],
+    "correctIndex": 3,
+    "funFact": "Wright famously drew the entire blueprint of Fallingwater in just a couple of hours right before his client drove over to inspect the plans.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-178",
+    "category": "literature",
+    "prompt": "Which raw, monolithic mid-20th-century architectural movement takes its name from the French phrase béton brut ('raw concrete')?",
+    "options": [
+      "Brutalism",
+      "Deconstructivism",
+      "Postmodernism",
+      "Metabolism"
+    ],
+    "correctIndex": 0,
+    "funFact": "Rather than referring to 'brutality,' the term honors exposed, unpainted concrete showing the wood grain of its casting molds.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-179",
+    "category": "literature",
+    "prompt": "Which titanium-clad museum in northern Spain, designed by Frank Gehry in 1997, revitalized an entire industrial city?",
+    "options": [
+      "Walt Disney Concert Hall",
+      "Guggenheim Museum Bilbao",
+      "Louvre Abu Dhabi",
+      "Oslo Opera House"
+    ],
+    "correctIndex": 1,
+    "funFact": "Urban planners coined the term 'the Bilbao Effect' for how a single daring landmark building can transform a city's global economy.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-180",
+    "category": "literature",
+    "prompt": "Which 15th-century Italian goldsmith engineered the massive self-supporting double-shell dome of Florence Cathedral?",
+    "options": [
+      "Leon Battista Alberti",
+      "Donato Bramante",
+      "Filippo Brunelleschi",
+      "Andrea Palladio"
+    ],
+    "correctIndex": 2,
+    "funFact": "Brunelleschi also rediscovered linear mathematical perspective and invented a herringbone brick pattern that locked the dome together without scaffolding.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-181",
+    "category": "literature",
+    "prompt": "Which Swiss-French modernist architect coined the famous maxim 'A house is a machine for living in'?",
+    "options": [
+      "Ludwig Mies van der Rohe",
+      "Alvar Aalto",
+      "Louis Kahn",
+      "Le Corbusier"
+    ],
+    "correctIndex": 3,
+    "funFact": "Born Charles-Édouard Jeanneret, he also designed the planned modernist city of Chandigarh in northern India.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-182",
+    "category": "literature",
+    "prompt": "Which ancient Roman architectural treatise by Vitruvius inspired Leonardo da Vinci's famous 'Vitruvian Man' drawing?",
+    "options": [
+      "De architectura",
+      "Naturalis Historia",
+      "Four Books of Architecture",
+      "On the Art of Building"
+    ],
+    "correctIndex": 0,
+    "funFact": "Vitruvius insisted every great building must achieve three virtues: firmitas (strength), utilitas (utility), and venustas (beauty).",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-183",
+    "category": "literature",
+    "prompt": "Which 16th-century Venetian architect's symmetrical villas and temple porticos directly inspired the White House and Thomas Jefferson's Monticello?",
+    "options": [
+      "Giacomo Barozzi da Vignola",
+      "Andrea Palladio",
+      "Baldassare Longhena",
+      "Giorgio Vasari"
+    ],
+    "correctIndex": 1,
+    "funFact": "In 2010, the U.S. Congress formally passed a resolution honoring Palladio as the 'Father of American Architecture.'",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-184",
+    "category": "literature",
+    "prompt": "Which French aviator wrote and illustrated the philosophical novella 'The Little Prince' in 1943?",
+    "options": [
+      "Jules Verne",
+      "Jean de Brunhoff",
+      "Antoine de Saint-Exupéry",
+      "Charles Perrault"
+    ],
+    "correctIndex": 2,
+    "funFact": "Saint-Exupéry wrote and painted the watercolors while living in exile in New York, just a year before vanishing on a wartime reconnaissance flight.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-185",
+    "category": "literature",
+    "prompt": "Which Danish fairy-tale writer created 'The Little Mermaid,' 'The Ugly Duckling,' and 'The Emperor's New Clothes'?",
+    "options": [
+      "Jacob Grimm",
+      "Charles Perrault",
+      "Carlo Collodi",
+      "Hans Christian Andersen"
+    ],
+    "correctIndex": 3,
+    "funFact": "Unlike the Brothers Grimm who collected oral folklore, Andersen invented almost all of his famous fairy tales from scratch.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-186",
+    "category": "literature",
+    "prompt": "Which Oxford mathematics lecturer wrote 'Alice's Adventures in Wonderland' under the pen name Lewis Carroll?",
+    "options": [
+      "Charles Lutwidge Dodgson",
+      "Kenneth Grahame",
+      "A. A. Milne",
+      "J. M. Barrie"
+    ],
+    "correctIndex": 0,
+    "funFact": "He first spun the tale aloud during a sunny 1862 Thames rowing trip to amuse ten-year-old Alice Liddell and her sisters.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-187",
+    "category": "literature",
+    "prompt": "Which Belgian cartoonist created globe-trotting reporter Tintin and his loyal white fox terrier Snowy?",
+    "options": [
+      "René Goscinny",
+      "Hergé",
+      "Moebius",
+      "Peyo"
+    ],
+    "correctIndex": 1,
+    "funFact": "Georges Remi created his pen name 'Hergé' from the French pronunciation of his reversed initials, R. G.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-188",
+    "category": "literature",
+    "prompt": "Which 1992 Pulitzer Prize-winning graphic novel by Art Spiegelman portrays Holocaust survivors as mice and Nazis as cats?",
+    "options": [
+      "Persepolis",
+      "Watchmen",
+      "Maus",
+      "Fun Home"
+    ],
+    "correctIndex": 2,
+    "funFact": "Maus became the very first graphic novel in history to receive a Pulitzer Prize, earning a Special Citation.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-189",
+    "category": "literature",
+    "prompt": "Which autobiographical black-and-white graphic novel by Marjane Satrapi recounts growing up in Tehran during Iran's 1979 revolution?",
+    "options": [
+      "Blankets",
+      "Jimmy Corrigan",
+      "Sabrina",
+      "Persepolis"
+    ],
+    "correctIndex": 3,
+    "funFact": "Its stark woodcut-inspired art style was influenced by German Expressionist cinema and traditional Persian miniatures.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-190",
+    "category": "literature",
+    "prompt": "Which 1986–1987 graphic novel by Alan Moore and Dave Gibbons deconstructed superhero myths against Cold War nuclear dread?",
+    "options": [
+      "Watchmen",
+      "V for Vendetta",
+      "The Sandman",
+      "Akira"
+    ],
+    "correctIndex": 0,
+    "funFact": "Time magazine included Watchmen as the only graphic novel on its 2005 list of the 100 greatest English-language novels since 1923.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-191",
+    "category": "literature",
+    "prompt": "Which Japanese manga pioneer, often called the 'God of Manga,' created 'Astro Boy' and 'Black Jack'?",
+    "options": [
+      "Akira Toriyama",
+      "Osamu Tezuka",
+      "Hayao Miyazaki",
+      "Katsuhiro Otomo"
+    ],
+    "correctIndex": 1,
+    "funFact": "Tezuka earned a medical degree and drew roughly 150,000 pages of comics across his extraordinarily prolific career.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-192",
+    "category": "literature",
+    "prompt": "Which 17th-century French courtier published the foundational literary versions of 'Cinderella,' 'Sleeping Beauty,' and 'Puss in Boots'?",
+    "options": [
+      "Jean de La Fontaine",
+      "Madame d'Aulnoy",
+      "Charles Perrault",
+      "Giambattista Basile"
+    ],
+    "correctIndex": 2,
+    "funFact": "Perrault is credited with introducing Cinderella's sparkling glass slipper—earlier European folk versions featured fur or gold shoes.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-193",
+    "category": "literature",
+    "prompt": "Which Swedish author created the super-strong, red-pigtailed rebel 'Pippi Longstocking' in 1945?",
+    "options": [
+      "Tove Jansson",
+      "Selma Lagerlöf",
+      "Cornelia Funke",
+      "Astrid Lindgren"
+    ],
+    "correctIndex": 3,
+    "funFact": "Lindgren invented the character's name and wild stories at bedside while caring for her seven-year-old daughter Karin, who had pneumonia.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-194",
+    "category": "literature",
+    "prompt": "Which Finnish illustrator and novelist created the beloved hippo-like white forest creatures known as the Moomins?",
+    "options": [
+      "Tove Jansson",
+      "Beatrix Potter",
+      "Elsa Beskow",
+      "Maurice Sendak"
+    ],
+    "correctIndex": 0,
+    "funFact": "Jansson originally drew a grumpy little Moomin figure as a humorous signature beside her political cartoons during World War II.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-195",
+    "category": "literature",
+    "prompt": "What painting technique involves applying water-based pigments directly onto freshly laid, still-wet lime plaster?",
+    "options": [
+      "Encaustic",
+      "Fresco",
+      "Impasto",
+      "Gouache"
+    ],
+    "correctIndex": 1,
+    "funFact": "As the plaster dries, a chemical reaction bonds the pigment into the wall itself, allowing Roman and Renaissance frescoes to endure for centuries.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-196",
+    "category": "literature",
+    "prompt": "What Italian artistic term describes painting with thick, heavily textured layers of paint that retain visible brush or palette-knife strokes?",
+    "options": [
+      "Sfumato",
+      "Pointillism",
+      "Impasto",
+      "Trompe-l'œil"
+    ],
+    "correctIndex": 2,
+    "funFact": "Vincent van Gogh laid impasto oil paint onto his canvases so thickly that some works took weeks or even months to fully dry.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-197",
+    "category": "literature",
+    "prompt": "Which American folk-rock songwriter shocked the literary world by winning the 2016 Nobel Prize in Literature?",
+    "options": [
+      "Leonard Cohen",
+      "Patti Smith",
+      "Joni Mitchell",
+      "Bob Dylan"
+    ],
+    "correctIndex": 3,
+    "funFact": "The Swedish Academy honored Dylan 'for having created new poetic expressions within the great American song tradition.'",
+    "difficulty": "easy"
+  },
+  {
+    "id": "art-198",
+    "category": "literature",
+    "prompt": "Which prized Renaissance blue pigment—often worth more than gold—was laboriously ground from semi-precious Afghan lapis lazuli?",
+    "options": [
+      "Ultramarine",
+      "Prussian blue",
+      "Cerulean",
+      "Cobalt blue"
+    ],
+    "correctIndex": 0,
+    "funFact": "Its name literally means 'beyond the sea,' referring to the long medieval trade voyage from Badakhshan mines to Venetian ports.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-199",
+    "category": "literature",
+    "prompt": "Which Italian Renaissance painting technique, perfected by Leonardo da Vinci, blends edges softly without sharp outlines like gentle smoke?",
+    "options": [
+      "Chiaroscuro",
+      "Sfumato",
+      "Tenebrism",
+      "Cangiante"
+    ],
+    "correctIndex": 1,
+    "funFact": "Derived from the Italian fumo ('smoke'), sfumato creates the famously enigmatic corners of the Mona Lisa's smile and eyes.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-200",
+    "category": "literature",
+    "prompt": "In 1913, which Bengali poet and polymath became the first non-European to win the Nobel Prize in Literature?",
+    "options": [
+      "Salman Rushdie",
+      "R. K. Narayan",
+      "Rabindranath Tagore",
+      "Vikram Seth"
+    ],
+    "correctIndex": 2,
+    "funFact": "Tagore holds the unique distinction of having composed the national anthems of two different countries: India and Bangladesh.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-201",
+    "category": "literature",
+    "prompt": "Which traditional Japanese ceramic art repairs broken pottery with lacquer dusted in powdered gold, celebrating flaws as part of its history?",
+    "options": [
+      "Raku",
+      "Origami",
+      "Ukiyo-e",
+      "Kintsugi"
+    ],
+    "correctIndex": 3,
+    "funFact": "Literally meaning 'golden joinery,' kintsugi reflects the Japanese aesthetic of wabi-sabi—finding beauty in imperfection and age.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "art-202",
+    "category": "literature",
+    "prompt": "Before oil painting dominated Europe, Renaissance artists mixed dry pigments with what kitchen ingredient to make fast-drying tempera paint?",
+    "options": [
+      "Egg yolk",
+      "Olive oil",
+      "Honey",
+      "Beeswax"
+    ],
+    "correctIndex": 0,
+    "funFact": "Egg tempera dries almost instantly to a luminous, satin finish that rarely yellows even after 600 years.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-203",
+    "category": "literature",
+    "prompt": "Which 1993 Nobel laureate became the first Black woman to win the Nobel Prize in Literature?",
+    "options": [
+      "Maya Angelou",
+      "Toni Morrison",
+      "Alice Walker",
+      "Nadine Gordimer"
+    ],
+    "correctIndex": 1,
+    "funFact": "Morrison did not publish her debut novel, The Bluest Eye, until age 39 while working full time as a senior editor at Random House.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-204",
+    "category": "literature",
+    "prompt": "Which French art term, literally meaning 'deceive the eye,' describes hyper-realistic paintings that trick viewers into seeing 3D objects?",
+    "options": [
+      "Grisaille",
+      "Plein air",
+      "Trompe-l'œil",
+      "Pentimento"
+    ],
+    "correctIndex": 2,
+    "funFact": "According to Pliny the Elder, ancient Greek painter Zeuxis painted grapes so realistically that passing birds flew down to peck at them.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-205",
+    "category": "literature",
+    "prompt": "Which ancient royal crimson-violet dye, prized by Phoenicians and Roman emperors, was extracted from thousands of Mediterranean sea snails?",
+    "options": [
+      "Cochineal",
+      "Madder lake",
+      "Woad",
+      "Tyrian purple"
+    ],
+    "correctIndex": 3,
+    "funFact": "Producing a single gram of Tyrian purple required mucus from roughly 10,000 murex snails, making it strictly reserved for royalty.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-206",
+    "category": "literature",
+    "prompt": "Which South Korean author won the 2024 Nobel Prize in Literature, celebrated for 'The Vegetarian' and 'Human Acts'?",
+    "options": [
+      "Han Kang",
+      "Shin Kyung-sook",
+      "Bae Suah",
+      "Hwang Sok-yong"
+    ],
+    "correctIndex": 0,
+    "funFact": "Han Kang became both the first South Korean writer and the first Asian woman ever awarded the Nobel Prize in Literature.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-207",
+    "category": "literature",
+    "prompt": "What art-conservation term refers to an earlier painted sketch or altered pose that gradually becomes visible beneath top paint layers?",
+    "options": [
+      "Craquelure",
+      "Pentimento",
+      "Gesso",
+      "Underpainting"
+    ],
+    "correctIndex": 1,
+    "funFact": "Pentimento comes from the Italian word for 'repentance'—revealing where a master changed their mind mid-painting.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "art-208",
+    "category": "literature",
+    "prompt": "Which ancient painting technique binds pigments with hot melted beeswax, famously used on lifelike Egyptian Fayum mummy portraits?",
+    "options": [
+      "Gouache",
+      "Casein",
+      "Encaustic",
+      "Silverpoint"
+    ],
+    "correctIndex": 2,
+    "funFact": "Sealed naturally by wax, two-thousand-year-old Fayum portraits from Roman Egypt retain colors nearly as vivid as the day they were painted.",
+    "difficulty": "hard"
+  }
+]

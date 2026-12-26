@@ -1,0 +1,2914 @@
+[
+  {
+    "id": "spt-1",
+    "category": "sports",
+    "prompt": "How many players from each team are on a standard soccer pitch during a match?",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "correctIndex": 2,
+    "funFact": "Ten outfield players and one goalkeeper make up each team’s starting eleven.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-2",
+    "category": "sports",
+    "prompt": "In tennis, what score does the word \"love\" represent?",
+    "options": [
+      "Zero",
+      "Fifteen",
+      "Thirty",
+      "Deuce"
+    ],
+    "correctIndex": 0,
+    "funFact": "One popular theory links it to l’œuf, French for “egg,” shaped like a zero.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-3",
+    "category": "sports",
+    "prompt": "Which board game has players buying streets like Boardwalk and Park Place?",
+    "options": [
+      "Clue",
+      "Monopoly",
+      "Risk",
+      "Life"
+    ],
+    "correctIndex": 1,
+    "funFact": "The classic U.S. board’s street names were taken from Atlantic City, New Jersey.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-4",
+    "category": "sports",
+    "prompt": "How many rings appear on the official Olympic flag?",
+    "options": [
+      "Four",
+      "Five",
+      "Six",
+      "Seven"
+    ],
+    "correctIndex": 1,
+    "funFact": "Their five colors plus white represented at least one color on every nation’s flag in 1913.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-5",
+    "category": "sports",
+    "prompt": "In chess, which piece can move only diagonally?",
+    "options": [
+      "Rook",
+      "Knight",
+      "Bishop",
+      "Pawn"
+    ],
+    "correctIndex": 2,
+    "funFact": "Each player begins with one light-squared bishop and one dark-squared bishop.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-6",
+    "category": "sports",
+    "prompt": "What is the maximum break possible in a single frame of snooker (without free balls)?",
+    "options": [
+      "120",
+      "137",
+      "147",
+      "155"
+    ],
+    "correctIndex": 2,
+    "funFact": "A 147 requires potting all 15 reds with blacks, followed by the six colors in order.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-7",
+    "category": "sports",
+    "prompt": "Which country has won the most FIFA Men’s World Cup titles?",
+    "options": [
+      "Germany",
+      "Italy",
+      "Argentina",
+      "Brazil"
+    ],
+    "correctIndex": 3,
+    "funFact": "Brazil has lifted the trophy five times: 1958, 1962, 1970, 1994, and 2002.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-8",
+    "category": "sports",
+    "prompt": "In bowling, what is it called when you knock down all 10 pins on your very first roll?",
+    "options": [
+      "Spare",
+      "Turkey",
+      "Strike",
+      "Split"
+    ],
+    "correctIndex": 2,
+    "funFact": "Rolling three strikes in a row is called a “turkey.”",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-9",
+    "category": "sports",
+    "prompt": "What is the distance of a standard marathon race (approx.)?",
+    "options": [
+      "21.1 km",
+      "32.0 km",
+      "42.2 km",
+      "50.0 km"
+    ],
+    "correctIndex": 2,
+    "funFact": "The exact distance (26 miles 385 yards) was fixed at the 1908 London Olympics.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-10",
+    "category": "sports",
+    "prompt": "Which video game franchise stars a plumber named Mario rescuing Princess Peach?",
+    "options": [
+      "Sonic the Hedgehog",
+      "Super Mario",
+      "The Legend of Zelda",
+      "Crash Bandicoot"
+    ],
+    "correctIndex": 1,
+    "funFact": "Mario originally debuted as “Jumpman” in the 1981 arcade hit Donkey Kong.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-11",
+    "category": "sports",
+    "prompt": "How many squares are on a standard chessboard?",
+    "options": [
+      "48",
+      "56",
+      "64",
+      "81"
+    ],
+    "correctIndex": 2,
+    "funFact": "That’s an 8×8 grid alternating between 32 light and 32 dark squares.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-12",
+    "category": "sports",
+    "prompt": "In basketball, how many points is a basket scored from beyond the arc worth?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctIndex": 1,
+    "funFact": "The NBA adopted the three-point line starting in the 1979–80 season.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-13",
+    "category": "sports",
+    "prompt": "Which Grand Slam tennis tournament is played on grass courts?",
+    "options": [
+      "Australian Open",
+      "French Open",
+      "Wimbledon",
+      "US Open"
+    ],
+    "correctIndex": 2,
+    "funFact": "Wimbledon is the oldest tennis tournament in the world, founded in 1877.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-14",
+    "category": "sports",
+    "prompt": "Which South American nation hosted and won the very first FIFA Men’s World Cup in 1930?",
+    "options": [
+      "Uruguay",
+      "Chile",
+      "Argentina",
+      "Brazil"
+    ],
+    "correctIndex": 0,
+    "funFact": "Uruguay defeated Argentina 4–2 in the final at Montevideo’s Estadio Centenario.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-15",
+    "category": "sports",
+    "prompt": "Which Spanish club has won more UEFA Champions League (and European Cup) titles than any other team?",
+    "options": [
+      "FC Barcelona",
+      "AC Milan",
+      "Bayern Munich",
+      "Real Madrid"
+    ],
+    "correctIndex": 3,
+    "funFact": "Real Madrid won the first five European Cups in a row from 1956 to 1960 and lifted their 15th trophy in 2024.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-16",
+    "category": "sports",
+    "prompt": "Who is the only player in history to win three FIFA Men’s World Cup trophies as a player?",
+    "options": [
+      "Pelé",
+      "Franz Beckenbauer",
+      "Cafu",
+      "Diego Maradona"
+    ],
+    "correctIndex": 0,
+    "funFact": "Pelé lifted the World Cup with Brazil in 1958 (at age 17), 1962, and 1970.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-17",
+    "category": "sports",
+    "prompt": "Which Argentine star scored the infamous \"Hand of God\" goal against England at the 1986 World Cup?",
+    "options": [
+      "Lionel Messi",
+      "Gabriel Batistuta",
+      "Mario Kempes",
+      "Diego Maradona"
+    ],
+    "correctIndex": 3,
+    "funFact": "Just four minutes later in the same quarterfinal, Maradona dribbled past five England players to score the \"Goal of the Century.\"",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-18",
+    "category": "sports",
+    "prompt": "What term describes a single soccer player scoring three goals in the same match?",
+    "options": [
+      "Hat-trick",
+      "Brace",
+      "Clean sheet",
+      "Volley"
+    ],
+    "correctIndex": 0,
+    "funFact": "A \"perfect hat-trick\" consists of one goal with the right foot, one with the left foot, and one with the head.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-19",
+    "category": "sports",
+    "prompt": "Which national team has won the most FIFA Women’s World Cup titles with four championships?",
+    "options": [
+      "Norway",
+      "Japan",
+      "Germany",
+      "United States"
+    ],
+    "correctIndex": 3,
+    "funFact": "The United States won the inaugural Women’s World Cup in 1991, followed by triumphs in 1999, 2015, and 2019.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-20",
+    "category": "sports",
+    "prompt": "In soccer, what phrase describes a goalkeeper preventing the opposing team from scoring for an entire match?",
+    "options": [
+      "Clean sheet",
+      "Dead ball",
+      "Shutout",
+      "Golden glove"
+    ],
+    "correctIndex": 0,
+    "funFact": "The phrase originated from reporters leaving the opposition’s column completely blank on paper match sheets.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-21",
+    "category": "sports",
+    "prompt": "Which legendary Rio de Janeiro stadium hosted both the decisive 1950 World Cup match and the 2014 World Cup final?",
+    "options": [
+      "La Bombonera",
+      "Estadio Azteca",
+      "Morumbi",
+      "Maracanã"
+    ],
+    "correctIndex": 3,
+    "funFact": "An estimated 200,000 spectators packed the Maracanã in 1950 when Uruguay stunned Brazil 2–1.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-22",
+    "category": "sports",
+    "prompt": "Which superstar won a record eighth Ballon d’Or trophy in 2023 after captaining Argentina to World Cup glory?",
+    "options": [
+      "Lionel Messi",
+      "Kylian Mbappé",
+      "Luka Modrić",
+      "Cristiano Ronaldo"
+    ],
+    "correctIndex": 0,
+    "funFact": "Messi won four consecutive Ballon d’Or awards from 2009 to 2012 before adding four more over the following decade.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-23",
+    "category": "sports",
+    "prompt": "Which German striker holds the all-time men’s FIFA World Cup goal-scoring record with 16 goals?",
+    "options": [
+      "Jürgen Klinsmann",
+      "Gerd Müller",
+      "Thomas Müller",
+      "Miroslav Klose"
+    ],
+    "correctIndex": 3,
+    "funFact": "Klose broke Ronaldo Nazário’s record of 15 during Germany’s astonishing 7–1 semifinal win over Brazil in 2014.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-24",
+    "category": "sports",
+    "prompt": "At which FIFA World Cup were yellow and red cards first used by referees?",
+    "options": [
+      "Mexico 1970",
+      "England 1966",
+      "West Germany 1974",
+      "Argentina 1978"
+    ],
+    "correctIndex": 0,
+    "funFact": "English referee Ken Aston conceived the card system after being inspired by the colors of traffic lights in London.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-25",
+    "category": "sports",
+    "prompt": "Which 5,000-to-1 underdog stunned world soccer by winning the 2015–16 English Premier League title?",
+    "options": [
+      "Nottingham Forest",
+      "Aston Villa",
+      "Blackburn Rovers",
+      "Leicester City"
+    ],
+    "correctIndex": 3,
+    "funFact": "Managed by Claudio Ranieri, Leicester had narrowly avoided relegation just one season earlier.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-26",
+    "category": "sports",
+    "prompt": "What audacious chipped penalty kick down the center of the goal is named after a Czechoslovakian hero of Euro 1976?",
+    "options": [
+      "Panenka",
+      "Scorpion",
+      "Rabona",
+      "Trivela"
+    ],
+    "correctIndex": 0,
+    "funFact": "Antonín Panenka practiced the delicate chip for two years before using it to beat West Germany’s Sepp Maier for the title.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-27",
+    "category": "sports",
+    "prompt": "Which Premier League club completed the entire 2003–04 league season undefeated, earning the nickname \"The Invincibles\"?",
+    "options": [
+      "Manchester United",
+      "Chelsea",
+      "Liverpool",
+      "Arsenal"
+    ],
+    "correctIndex": 3,
+    "funFact": "Arsène Wenger’s Arsenal won 26 and drew 12 matches, receiving a special gold Premier League trophy.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-28",
+    "category": "sports",
+    "prompt": "Before the current FIFA World Cup Trophy was introduced in 1974, what was the original gold trophy called?",
+    "options": [
+      "Jules Rimet Trophy",
+      "Copa Libertadores",
+      "Sir Thomas Lipton Trophy",
+      "Henri Delaunay Cup"
+    ],
+    "correctIndex": 0,
+    "funFact": "Brazil earned permanent ownership of the Jules Rimet Trophy after their third title in 1970, though it was tragically stolen in 1983.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-29",
+    "category": "sports",
+    "prompt": "Which iconic Dutch forward and manager popularized the tactical philosophy known as \"Total Football\" with Ajax and the Netherlands?",
+    "options": [
+      "Dennis Bergkamp",
+      "Marco van Basten",
+      "Ruud Gullit",
+      "Johan Cruyff"
+    ],
+    "correctIndex": 3,
+    "funFact": "Cruyff’s signature 180-degree drag-back turn against Sweden at the 1974 World Cup still bears his name.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-30",
+    "category": "sports",
+    "prompt": "Which Brazilian forward holds the all-time Women’s World Cup scoring record with 17 goals across five tournaments?",
+    "options": [
+      "Marta",
+      "Birgit Prinz",
+      "Abby Wambach",
+      "Christine Sinclair"
+    ],
+    "correctIndex": 0,
+    "funFact": "Marta was also named FIFA World Player of the Year six times, including five straight years from 2006 to 2010.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-31",
+    "category": "sports",
+    "prompt": "In the 1999 UEFA Champions League final, which English club scored twice in stoppage time to beat Bayern Munich 2–1?",
+    "options": [
+      "Arsenal",
+      "Newcastle United",
+      "Liverpool",
+      "Manchester United"
+    ],
+    "correctIndex": 3,
+    "funFact": "Substitutes Teddy Sheringham and Ole Gunnar Solskjær netted in the 91st and 93rd minutes to seal Manchester United’s historic Treble.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-32",
+    "category": "sports",
+    "prompt": "Which Barcelona stadium, Europe’s largest by capacity, literally translates from Catalan as \"New Field\"?",
+    "options": [
+      "Camp Nou",
+      "San Siro",
+      "Santiago Bernabéu",
+      "Mestalla"
+    ],
+    "correctIndex": 0,
+    "funFact": "Opened in 1957, Camp Nou was officially known as Estadi del FC Barcelona until club members voted to adopt its nickname in 2000.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-33",
+    "category": "sports",
+    "prompt": "Which French striker set a still-standing record by scoring 13 goals in a single World Cup tournament in 1958?",
+    "options": [
+      "Michel Platini",
+      "Raymond Kopa",
+      "Thierry Henry",
+      "Just Fontaine"
+    ],
+    "correctIndex": 3,
+    "funFact": "Remarkably, Fontaine played the entire 1958 tournament in a borrowed pair of boots after his own tore in training.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-34",
+    "category": "sports",
+    "prompt": "The famous UEFA Champions League anthem is a 1992 choral arrangement of which Baroque composer’s \"Zadok the Priest\"?",
+    "options": [
+      "George Frideric Handel",
+      "Antonio Vivaldi",
+      "Henry Purcell",
+      "Johann Sebastian Bach"
+    ],
+    "correctIndex": 0,
+    "funFact": "Handel originally composed \"Zadok the Priest\" for the 1727 coronation of Britain’s King George II.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-35",
+    "category": "sports",
+    "prompt": "Which landmark 1995 European Court of Justice decision allowed out-of-contract soccer players to move freely between EU clubs?",
+    "options": [
+      "Kolpak ruling",
+      "Webster ruling",
+      "Diarra ruling",
+      "Bosman ruling"
+    ],
+    "correctIndex": 3,
+    "funFact": "Belgian midfielder Jean-Marc Bosman challenged RFC Liège’s refusal to let him join Dunkerque, transforming global player transfers forever.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-36",
+    "category": "sports",
+    "prompt": "Which goalkeeper is the only player in his position ever to win the Ballon d’Or, claiming the prize in 1963?",
+    "options": [
+      "Lev Yashin",
+      "Dino Zoff",
+      "Gordon Banks",
+      "Gianluigi Buffon"
+    ],
+    "correctIndex": 0,
+    "funFact": "Nicknamed the \"Black Spider\" for his dark kit and acrobatic reach, Soviet keeper Lev Yashin saved over 150 career penalties.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-37",
+    "category": "sports",
+    "prompt": "Which Scottish club became the first British team to win the European Cup in 1967, with a squad all born within 30 miles of Glasgow?",
+    "options": [
+      "Aberdeen",
+      "Dundee United",
+      "Rangers",
+      "Celtic"
+    ],
+    "correctIndex": 3,
+    "funFact": "Known as the \"Lisbon Lions,\" Celtic defeated Inter Milan 2–1 in Portugal under manager Jock Stein.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-38",
+    "category": "sports",
+    "prompt": "Which country won Euro 1992 despite failing to qualify on the pitch, entering as a late replacement just ten days before kickoff?",
+    "options": [
+      "Denmark",
+      "Sweden",
+      "Greece",
+      "Czech Republic"
+    ],
+    "correctIndex": 0,
+    "funFact": "Called up when Yugoslavia was disqualified, Denmark’s players returned from summer holidays and defeated world champions Germany 2–0 in the final.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-39",
+    "category": "sports",
+    "prompt": "In soccer’s Laws of the Game, from which three restarts can an attacking player NOT be penalized for being offside?",
+    "options": [
+      "Free kick, penalty, and kickoff",
+      "Goal kick, throw-in, and corner kick",
+      "Drop ball, free kick, and corner kick",
+      "Penalty, throw-in, and kickoff"
+    ],
+    "correctIndex": 1,
+    "funFact": "Defenders still must stay alert on long throw-ins into the penalty area because offside simply does not apply.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-40",
+    "category": "sports",
+    "prompt": "Which city hosted the first modern Summer Olympic Games in 1896?",
+    "options": [
+      "London",
+      "Rome",
+      "Athens",
+      "Paris"
+    ],
+    "correctIndex": 2,
+    "funFact": "Fourteen nations and 241 athletes—all men at the time—competed across nine sports in Athens.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-41",
+    "category": "sports",
+    "prompt": "Which American swimmer retired as the most decorated Olympian of all time with 28 total medals, including 23 golds?",
+    "options": [
+      "Matt Biondi",
+      "Ryan Lochte",
+      "Mark Spitz",
+      "Michael Phelps"
+    ],
+    "correctIndex": 3,
+    "funFact": "Phelps swept all eight of his events at the 2008 Beijing Games, breaking Mark Spitz’s single-Games record of seven golds.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-42",
+    "category": "sports",
+    "prompt": "In the Parade of Nations at every Olympic Opening Ceremony, which country traditionally marches into the stadium first?",
+    "options": [
+      "Greece",
+      "France",
+      "Italy",
+      "Switzerland"
+    ],
+    "correctIndex": 0,
+    "funFact": "Greece leads the parade to honor the ancient Olympics’ birthplace, while the host country always enters last.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-43",
+    "category": "sports",
+    "prompt": "Which Winter Olympic sport combines cross-country skiing with precision rifle shooting?",
+    "options": [
+      "Ski mountaineering",
+      "Biathlon",
+      "Luge",
+      "Nordic combined"
+    ],
+    "correctIndex": 1,
+    "funFact": "Biathletes must calm their racing heart rates in seconds at the range to hit targets barely larger than a golf ball from 50 meters away.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-44",
+    "category": "sports",
+    "prompt": "How many distinct track and field events make up the Olympic decathlon?",
+    "options": [
+      "7",
+      "8",
+      "10",
+      "12"
+    ],
+    "correctIndex": 2,
+    "funFact": "Held over two grueling days, the decathlon ends with the 1,500-meter run, and its winner is traditionally hailed as the \"World’s Greatest Athlete.\"",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-45",
+    "category": "sports",
+    "prompt": "Which African-American sprinter won four gold medals at the 1936 Berlin Olympics in front of Adolf Hitler?",
+    "options": [
+      "Carl Lewis",
+      "Ralph Metcalfe",
+      "Jesse Owens",
+      "Tommie Smith"
+    ],
+    "correctIndex": 2,
+    "funFact": "Owens captured gold in the 100m, 200m, long jump, and 4x100m relay, forming a lasting friendship with German rival Luz Long.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-46",
+    "category": "sports",
+    "prompt": "Which Romanian gymnast became the first athlete in Olympic history to be awarded a perfect score of 10.0 in 1976?",
+    "options": [
+      "Mary Lou Retton",
+      "Svetlana Khorkina",
+      "Olga Korbut",
+      "Nadia Comăneci"
+    ],
+    "correctIndex": 3,
+    "funFact": "Montreal’s Omega scoreboards could only display three digits, so her historic 10.00 flashed up as \"1.00.\"",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-47",
+    "category": "sports",
+    "prompt": "In Olympic curling, what is the painted circular target area at each end of the ice sheet called?",
+    "options": [
+      "The house",
+      "The hack",
+      "The rink",
+      "The hog"
+    ],
+    "correctIndex": 0,
+    "funFact": "The dead-center bullseye inside the house is called the \"button,\" and sweepers melt a microscopic film of ice to steer the granite stone.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-48",
+    "category": "sports",
+    "prompt": "Which American gymnastics legend has five original skills officially named after her and won her second Olympic all-around gold at Paris 2024?",
+    "options": [
+      "Gabby Douglas",
+      "Simone Biles",
+      "Aly Raisman",
+      "Suni Lee"
+    ],
+    "correctIndex": 1,
+    "funFact": "Biles holds more combined Olympic and World Championship medals than any other gymnast in history.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-49",
+    "category": "sports",
+    "prompt": "Which French aristocrat founded the International Olympic Committee in 1894 and spearheaded the revival of the modern Games?",
+    "options": [
+      "Henri Desgrange",
+      "Gustave Eiffel",
+      "Pierre de Coubertin",
+      "Jules Rimet"
+    ],
+    "correctIndex": 2,
+    "funFact": "Coubertin also designed the iconic five-ring Olympic emblem in 1913.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-50",
+    "category": "sports",
+    "prompt": "Which Alpine town in France hosted the first-ever Winter Olympic Games in 1924?",
+    "options": [
+      "Grenoble",
+      "St. Moritz",
+      "Innsbruck",
+      "Chamonix"
+    ],
+    "correctIndex": 3,
+    "funFact": "Originally titled \"International Winter Sports Week,\" the event was retroactively designated the inaugural Winter Olympics two years later.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-51",
+    "category": "sports",
+    "prompt": "Which Ethiopian runner famously won the 1960 Rome Olympic marathon running completely barefoot?",
+    "options": [
+      "Abebe Bikila",
+      "Haile Gebrselassie",
+      "Kenenisa Bekele",
+      "Miruts Yifter"
+    ],
+    "correctIndex": 0,
+    "funFact": "Bikila defended his Olympic marathon crown in Tokyo four years later—this time wearing shoes—just weeks after an appendectomy.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-52",
+    "category": "sports",
+    "prompt": "At the 1968 Mexico City Olympics, which American high jumper revolutionized the event by clearing the bar backward headfirst?",
+    "options": [
+      "Javier Sotomayor",
+      "Dick Fosbury",
+      "Valeriy Brumel",
+      "Dwight Stones"
+    ],
+    "correctIndex": 1,
+    "funFact": "Coaches initially mocked the \"Fosbury Flop,\" yet within a decade virtually every elite high jumper in the world had adopted it.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-53",
+    "category": "sports",
+    "prompt": "At the 1980 Lake Placid Winter Games, the \"Miracle on Ice\" saw a U.S. college hockey team upset which four-time defending gold medalist?",
+    "options": [
+      "Sweden",
+      "Canada",
+      "Soviet Union",
+      "Czechoslovakia"
+    ],
+    "correctIndex": 2,
+    "funFact": "Broadcaster Al Michaels’s call—\"Do you believe in miracles? Yes!\"—remains one of the most famous lines in sports television.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-54",
+    "category": "sports",
+    "prompt": "Which country’s debut four-man bobsled team at the 1988 Calgary Winter Olympics inspired the beloved movie Cool Runnings?",
+    "options": [
+      "Trinidad and Tobago",
+      "Bahamas",
+      "Barbados",
+      "Jamaica"
+    ],
+    "correctIndex": 3,
+    "funFact": "Despite crashing on their third run, the Jamaican crew pushed their sled across the finish line to thunderous applause.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-55",
+    "category": "sports",
+    "prompt": "In 2021, the IOC added which fourth word to the classic Latin Olympic motto \"Citius, Altius, Fortius\" (Faster, Higher, Stronger)?",
+    "options": [
+      "Together",
+      "Braver",
+      "Fairer",
+      "Forever"
+    ],
+    "correctIndex": 0,
+    "funFact": "The updated motto reads \"Citius, Altius, Fortius – Communiter\" (\"Faster, Higher, Stronger – Together\").",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-56",
+    "category": "sports",
+    "prompt": "Which sliding sport sends athletes down an icy track headfirst on a tiny sled, chin inches above the ice?",
+    "options": [
+      "Toboggan",
+      "Skeleton",
+      "Luge",
+      "Bobsleigh"
+    ],
+    "correctIndex": 1,
+    "funFact": "Unlike skeleton’s headfirst dive, luge athletes slide feet-first lying on their backs.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-57",
+    "category": "sports",
+    "prompt": "Which city became the first in history to host both the Summer Olympics (2008) and the Winter Olympics (2022)?",
+    "options": [
+      "Tokyo",
+      "Salt Lake City",
+      "Beijing",
+      "Paris"
+    ],
+    "correctIndex": 2,
+    "funFact": "Beijing even repurposed its 2008 \"Water Cube\" aquatics center into the \"Ice Cube\" curling venue for 2022.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-58",
+    "category": "sports",
+    "prompt": "Before Michael Phelps surpassed her in 2012, which Soviet gymnast held the record for most Olympic medals for 48 years with 18?",
+    "options": [
+      "Věra Čáslavská",
+      "Ludmilla Tourischeva",
+      "Nadia Comăneci",
+      "Larisa Latynina"
+    ],
+    "correctIndex": 3,
+    "funFact": "Latynina won 9 gold, 5 silver, and 4 bronze medals across the 1956, 1960, and 1964 Summer Games.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-59",
+    "category": "sports",
+    "prompt": "Which American long jumper soared 8.90 meters at the 1968 Mexico City Games, shattering the world record by 55 centimeters in a single leap?",
+    "options": [
+      "Bob Beamon",
+      "Ralph Boston",
+      "Carl Lewis",
+      "Mike Powell"
+    ],
+    "correctIndex": 0,
+    "funFact": "Beamon’s jump overshot the optical measuring rail, forcing officials to fetch an old-fashioned steel tape measure.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-60",
+    "category": "sports",
+    "prompt": "Which Norwegian cross-country skier holds the all-time Winter Olympics medal record with 15 medals, including 8 golds?",
+    "options": [
+      "Ole Einar Bjørndalen",
+      "Marit Bjørgen",
+      "Bjørn Dæhlie",
+      "Johannes Høsflot Klæbo"
+    ],
+    "correctIndex": 1,
+    "funFact": "Bjørgen won five medals at the 2018 PyeongChang Games alone before retiring as Winter Olympic royalty.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-61",
+    "category": "sports",
+    "prompt": "Which legendary Native American athlete won both the pentathlon and decathlon at the 1912 Stockholm Olympics before King Gustav V called him \"the greatest athlete in the world\"?",
+    "options": [
+      "Louis Tewanima",
+      "Duke Kahanamoku",
+      "Jim Thorpe",
+      "Billy Mills"
+    ],
+    "correctIndex": 2,
+    "funFact": "Stripped of his medals in 1913 over minor semi-pro baseball pay, Thorpe was fully reinstated as sole champion by the IOC in 2022.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-62",
+    "category": "sports",
+    "prompt": "Which rare Olympic discipline debuted at Paris 2024 as a one-off sport featuring battles between \"B-Boys\" and \"B-Girls\"?",
+    "options": [
+      "Lacrosse",
+      "Parkour",
+      "Squash",
+      "Breaking"
+    ],
+    "correctIndex": 3,
+    "funFact": "Judges scored breakers on musicality, originality, technique, vocabulary, and execution during head-to-head throwdowns.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-63",
+    "category": "sports",
+    "prompt": "At which Summer Olympics was the modern Olympic torch relay from Olympia, Greece to the host stadium held for the very first time?",
+    "options": [
+      "Berlin 1936",
+      "Athens 1896",
+      "Paris 1924",
+      "London 1948"
+    ],
+    "correctIndex": 0,
+    "funFact": "While the ancient Greeks kept a sacred flame burning at Olympia, the cross-country relay itself was invented for the 1936 Berlin Games.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-64",
+    "category": "sports",
+    "prompt": "How high off the court is the rim of a regulation NBA, WNBA, and FIBA basketball hoop?",
+    "options": [
+      "9 feet",
+      "10 feet",
+      "11 feet",
+      "12 feet"
+    ],
+    "correctIndex": 1,
+    "funFact": "James Naismith nailed the original peach baskets to a Springfield YMCA gym balcony railing that happened to sit exactly 10 feet high.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-65",
+    "category": "sports",
+    "prompt": "Which Canadian physical education instructor invented basketball in Springfield, Massachusetts in December 1891?",
+    "options": [
+      "William G. Morgan",
+      "James Naismith",
+      "Abner Doubleday",
+      "Walter Camp"
+    ],
+    "correctIndex": 1,
+    "funFact": "Naismith created the game to keep restless rowers and football players active indoors during harsh New England winters.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-66",
+    "category": "sports",
+    "prompt": "Which NBA legend won six championships and six Finals MVP awards with the Chicago Bulls without ever playing a Game 7 in the Finals?",
+    "options": [
+      "Kobe Bryant",
+      "Scottie Pippen",
+      "Michael Jordan",
+      "Magic Johnson"
+    ],
+    "correctIndex": 2,
+    "funFact": "Jordan completed two separate \"three-peats\" (1991–93 and 1996–98) while also capturing ten NBA scoring titles.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-67",
+    "category": "sports",
+    "prompt": "How many seconds does an NBA team have on the shot clock to attempt a field goal that hits the rim?",
+    "options": [
+      "18 seconds",
+      "24 seconds",
+      "30 seconds",
+      "35 seconds"
+    ],
+    "correctIndex": 1,
+    "funFact": "Introduced in 1954 to stop boring stall tactics, the 24-second clock instantly lifted average NBA scores by 14 points per game.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-68",
+    "category": "sports",
+    "prompt": "Which superstar surpassed Kareem Abdul-Jabbar in February 2023 to become the NBA’s all-time regular-season scoring leader?",
+    "options": [
+      "Karl Malone",
+      "Kevin Durant",
+      "Kobe Bryant",
+      "LeBron James"
+    ],
+    "correctIndex": 3,
+    "funFact": "In March 2024, LeBron James became the first player in NBA history to surpass 40,000 career regular-season points.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-69",
+    "category": "sports",
+    "prompt": "Which Golden State Warriors guard revolutionized modern basketball and broke Ray Allen’s all-time NBA three-pointers record in 2021?",
+    "options": [
+      "Stephen Curry",
+      "Klay Thompson",
+      "Damian Lillard",
+      "James Harden"
+    ],
+    "correctIndex": 0,
+    "funFact": "Curry was also named the NBA’s first-ever unanimous regular-season MVP in 2016.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-70",
+    "category": "sports",
+    "prompt": "In basketball statistics, what is it called when a player reaches double digits in three categories such as points, rebounds, and assists in one game?",
+    "options": [
+      "Hat-trick",
+      "Triple-double",
+      "Quadruple play",
+      "Grand slam"
+    ],
+    "correctIndex": 1,
+    "funFact": "Russell Westbrook averaged a triple-double across four separate NBA seasons, a feat once thought almost unrepeatable.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-71",
+    "category": "sports",
+    "prompt": "Which towering center scored an astonishing 100 points in a single NBA game for the Philadelphia Warriors in March 1962?",
+    "options": [
+      "George Mikan",
+      "Bill Russell",
+      "Wilt Chamberlain",
+      "Elgin Baylor"
+    ],
+    "correctIndex": 2,
+    "funFact": "No television footage of the Hershey, Pennsylvania game exists—only a fourth-quarter radio broadcast and the iconic photo of Wilt holding a paper \"100.\"",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-72",
+    "category": "sports",
+    "prompt": "Which Boston Celtics center won an unmatched 11 NBA championships in 13 seasons between 1957 and 1969?",
+    "options": [
+      "Larry Bird",
+      "Bob Cousy",
+      "John Havlicek",
+      "Bill Russell"
+    ],
+    "correctIndex": 3,
+    "funFact": "In 2022, the NBA retired Russell’s #6 jersey league-wide in honor of his dominance and civil rights leadership.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-73",
+    "category": "sports",
+    "prompt": "What unstoppable, arcing one-handed shot became the trademark weapon of six-time NBA MVP Kareem Abdul-Jabbar?",
+    "options": [
+      "Skyhook",
+      "Floater",
+      "Eurostep",
+      "Fadeaway"
+    ],
+    "correctIndex": 0,
+    "funFact": "Kareem developed the skyhook as a teenager because the NCAA briefly banned dunking during his college years at UCLA.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-74",
+    "category": "sports",
+    "prompt": "At which Summer Olympics did the iconic USA men’s \"Dream Team\"—featuring Jordan, Magic, and Bird—win gold by an average margin of 43.8 points?",
+    "options": [
+      "Sydney 2000",
+      "Barcelona 1992",
+      "Seoul 1988",
+      "Atlanta 1996"
+    ],
+    "correctIndex": 1,
+    "funFact": "Head coach Chuck Daly famously did not call a single timeout during the entire 1992 Olympic tournament.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-75",
+    "category": "sports",
+    "prompt": "Which longtime rivals faced off in the 1979 NCAA championship game before defining the 1980s NBA as leaders of the Lakers and Celtics?",
+    "options": [
+      "Jordan and Thomas",
+      "Shaq and Olajuwon",
+      "Magic Johnson and Larry Bird",
+      "Dr. J and Moses Malone"
+    ],
+    "correctIndex": 2,
+    "funFact": "Their 1979 Michigan State vs. Indiana State clash remains the highest-rated televised basketball game in college history.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-76",
+    "category": "sports",
+    "prompt": "Which Phoenix Mercury guard became the first player in WNBA history to surpass 10,000 career regular-season points?",
+    "options": [
+      "Candace Parker",
+      "Maya Moore",
+      "Sue Bird",
+      "Diana Taurasi"
+    ],
+    "correctIndex": 3,
+    "funFact": "Taurasi also captured a record six Olympic gold medals with Team USA between 2004 and 2024.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-77",
+    "category": "sports",
+    "prompt": "Which Serbian center nicknamed \"The Joker\" was drafted 41st overall during a Taco Bell commercial before winning three NBA MVP awards?",
+    "options": [
+      "Nikola Jokić",
+      "Peja Stojaković",
+      "Luka Dončić",
+      "Vlade Divac"
+    ],
+    "correctIndex": 0,
+    "funFact": "Jokić led the Denver Nuggets to their first NBA championship in franchise history in 2023.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-78",
+    "category": "sports",
+    "prompt": "Before Russell Westbrook did it in 2017, who was the only NBA player ever to average a triple-double for an entire season (1961–62)?",
+    "options": [
+      "Jerry West",
+      "Oscar Robertson",
+      "Bob Cousy",
+      "Magic Johnson"
+    ],
+    "correctIndex": 1,
+    "funFact": "\"The Big O\" averaged 30.8 points, 12.5 rebounds, and 11.4 assists per game for the Cincinnati Royals.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-79",
+    "category": "sports",
+    "prompt": "Which NBA franchise won 73 regular-season games in 2015–16, breaking the 1995–96 Chicago Bulls’ record of 72?",
+    "options": [
+      "Los Angeles Lakers",
+      "Miami Heat",
+      "Golden State Warriors",
+      "San Antonio Spurs"
+    ],
+    "correctIndex": 2,
+    "funFact": "Despite their 73–9 regular season, the Warriors fell to LeBron James and the Cleveland Cavaliers in a dramatic seven-game Finals.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-80",
+    "category": "sports",
+    "prompt": "Whose silhouette served as the real-life model for the famous red, white, and blue NBA logo created in 1969?",
+    "options": [
+      "Bob Pettit",
+      "Wilt Chamberlain",
+      "Oscar Robertson",
+      "Jerry West"
+    ],
+    "correctIndex": 3,
+    "funFact": "Graphic designer Alan Siegel based the emblem on a photograph of Los Angeles Lakers legend Jerry West dribbling downcourt.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-81",
+    "category": "sports",
+    "prompt": "Which Nigerian-born Houston Rockets center is the NBA’s all-time leader in career blocked shots with 3,830?",
+    "options": [
+      "Hakeem Olajuwon",
+      "Dikembe Mutombo",
+      "David Robinson",
+      "Patrick Ewing"
+    ],
+    "correctIndex": 0,
+    "funFact": "Known for his dazzling \"Dream Shake\" post footwork, Olajuwon won back-to-back NBA titles and Finals MVPs in 1994 and 1995.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-82",
+    "category": "sports",
+    "prompt": "Which Grand Slam tennis tournament is played on crushed red brick clay courts in Paris?",
+    "options": [
+      "Australian Open",
+      "French Open",
+      "US Open",
+      "Wimbledon"
+    ],
+    "correctIndex": 1,
+    "funFact": "Officially named Roland-Garros after a French aviation pioneer, the tournament’s slow clay rewards heavy topspin and endurance.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-83",
+    "category": "sports",
+    "prompt": "Which Spanish left-hander earned the nickname \"King of Clay\" by winning an extraordinary 14 French Open singles titles?",
+    "options": [
+      "Juan Carlos Ferrero",
+      "Carlos Alcaraz",
+      "Rafael Nadal",
+      "David Ferrer"
+    ],
+    "correctIndex": 2,
+    "funFact": "Nadal compiled a staggering 112–4 lifetime match record at Roland-Garros across his legendary career.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-84",
+    "category": "sports",
+    "prompt": "In tennis, what is the score called when both players have won three points (40–40) in a game?",
+    "options": [
+      "Match point",
+      "Let",
+      "Break",
+      "Deuce"
+    ],
+    "correctIndex": 3,
+    "funFact": "Once a game reaches deuce, a player must win two consecutive points—first \"advantage,\" then game.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-85",
+    "category": "sports",
+    "prompt": "Which iconic fruit-and-dairy snack has been a Wimbledon spectator staple since the tournament’s earliest days in 1877?",
+    "options": [
+      "Strawberries and cream",
+      "Raspberries and yogurt",
+      "Blueberries and scones",
+      "Peaches and custard"
+    ],
+    "correctIndex": 0,
+    "funFact": "Fans devour roughly 28,000 kilograms of Kent-grown strawberries and over 10,000 liters of cream during the Wimbledon fortnight.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-86",
+    "category": "sports",
+    "prompt": "Which American icon won 23 Grand Slam women’s singles titles in the Open Era, including the 2017 Australian Open while eight weeks pregnant?",
+    "options": [
+      "Martina Navratilova",
+      "Serena Williams",
+      "Venus Williams",
+      "Chris Evert"
+    ],
+    "correctIndex": 1,
+    "funFact": "Serena also won 14 Grand Slam women’s doubles titles alongside her older sister Venus without losing a single major doubles final.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-87",
+    "category": "sports",
+    "prompt": "What is the largest stadium in tennis, serving as the centerpiece show court of the US Open in New York?",
+    "options": [
+      "Rod Laver Arena",
+      "Centre Court",
+      "Arthur Ashe Stadium",
+      "Court Philippe-Chatrier"
+    ],
+    "correctIndex": 2,
+    "funFact": "Named after the 1968 US Open champion and civil rights pioneer, Arthur Ashe Stadium seats nearly 24,000 fans.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-88",
+    "category": "sports",
+    "prompt": "Which German star achieved the only singles \"Golden Slam\" in tennis history in 1988, winning all four majors plus Olympic gold in one year?",
+    "options": [
+      "Martina Hingis",
+      "Chris Evert",
+      "Monica Seles",
+      "Steffi Graf"
+    ],
+    "correctIndex": 3,
+    "funFact": "Graf held the world No. 1 ranking for a then-record 377 total weeks thanks to her blistering forehand and laser slice backhand.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-89",
+    "category": "sports",
+    "prompt": "Who defeated Bobby Riggs in straight sets during the 1973 \"Battle of the Sexes\" exhibition watched by 90 million viewers worldwide?",
+    "options": [
+      "Billie Jean King",
+      "Virginia Wade",
+      "Margaret Court",
+      "Evonne Goolagong"
+    ],
+    "correctIndex": 0,
+    "funFact": "The same year, King founded the Women’s Tennis Association (WTA) and helped secure equal prize money at the US Open.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-90",
+    "category": "sports",
+    "prompt": "Which Serbian champion won his 24th Grand Slam men’s singles title at the 2023 US Open and completed his Career Golden Slam at the 2024 Paris Olympics?",
+    "options": [
+      "Roger Federer",
+      "Novak Djokovic",
+      "Andy Murray",
+      "Stan Wawrinka"
+    ],
+    "correctIndex": 1,
+    "funFact": "Djokovic is also the only man to win all four Grand Slam tournaments at least three times each.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-91",
+    "category": "sports",
+    "prompt": "What computer-vision tracking system debuted at major tennis tournaments in 2006 to let players challenge line calls?",
+    "options": [
+      "TrackMan",
+      "Cyclops",
+      "Hawk-Eye",
+      "VAR"
+    ],
+    "correctIndex": 2,
+    "funFact": "Using high-speed cameras triangulating the ball’s flight, Hawk-Eye Live now replaces human line judges at most top tournaments.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-92",
+    "category": "sports",
+    "prompt": "Which Swedish baseline prodigy won five consecutive Wimbledon singles titles from 1976 to 1980 before shockingly retiring at age 26?",
+    "options": [
+      "Ivan Lendl",
+      "Mats Wilander",
+      "Stefan Edberg",
+      "Björn Borg"
+    ],
+    "correctIndex": 3,
+    "funFact": "Borg’s epic 1980 Wimbledon final against John McEnroe featured an unforgettable 34-point fourth-set tiebreak.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-93",
+    "category": "sports",
+    "prompt": "Which Australian left-hander is the only player—male or female—to complete the Calendar-Year Grand Slam twice (1962 and 1969)?",
+    "options": [
+      "Rod Laver",
+      "Ken Rosewall",
+      "Roy Emerson",
+      "John Newcombe"
+    ],
+    "correctIndex": 0,
+    "funFact": "Melbourne Park’s main stadium, Rod Laver Arena, honors his unmatched feat of winning all four majors as both an amateur and a pro.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-94",
+    "category": "sports",
+    "prompt": "Which famous international men’s team tennis competition, founded in 1900, awards a massive silver salad bowl trophy?",
+    "options": [
+      "Hopman Cup",
+      "Davis Cup",
+      "ATP Cup",
+      "Laver Cup"
+    ],
+    "correctIndex": 1,
+    "funFact": "Harvard student Dwight F. Davis bought the original silver trophy out of his own pocket for a challenge match against Great Britain.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-95",
+    "category": "sports",
+    "prompt": "What strict dress-code rule has Wimbledon enforced for all competing players since the 19th century?",
+    "options": [
+      "No logos on rackets",
+      "No sleeveless shirts",
+      "Almost entirely white attire",
+      "Collared polo shirts only"
+    ],
+    "correctIndex": 2,
+    "funFact": "Even the soles of players’ shoes and any visible undergarments are inspected under Wimbledon’s \"predominantly white\" regulations.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-96",
+    "category": "sports",
+    "prompt": "Which two players contested the longest match in professional tennis history at Wimbledon 2010, lasting 11 hours and 5 minutes over three days?",
+    "options": [
+      "Nadal and Djokovic",
+      "Federer and Roddick",
+      "Anderson and Isner",
+      "John Isner and Nicolas Mahut"
+    ],
+    "correctIndex": 3,
+    "funFact": "Isner finally prevailed 70–68 in the fifth set, prompting Wimbledon to later introduce final-set tiebreaks.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-97",
+    "category": "sports",
+    "prompt": "Before the Open Era began in 1968, which Australian star amassed 24 Grand Slam singles titles across the amateur and Open eras?",
+    "options": [
+      "Margaret Court",
+      "Maureen Connolly",
+      "Helen Wills",
+      "Billie Jean King"
+    ],
+    "correctIndex": 0,
+    "funFact": "Court won 11 Australian Open crowns and swept the Calendar-Year Grand Slam in 1970.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-98",
+    "category": "sports",
+    "prompt": "Who became the youngest men’s singles champion in Wimbledon history in 1985, winning the title unseeded at just 17 years old?",
+    "options": [
+      "Pete Sampras",
+      "Boris Becker",
+      "Michael Chang",
+      "Rafael Nadal"
+    ],
+    "correctIndex": 1,
+    "funFact": "Nicknamed \"Boom Boom,\" Becker dove across the grass courts to defeat Kevin Curren in four sets.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-99",
+    "category": "sports",
+    "prompt": "In tennis scoring, what is it called when a serve clips the top of the net cord yet still lands inside the correct service box?",
+    "options": [
+      "Fault",
+      "Ace",
+      "Let",
+      "Hindrance"
+    ],
+    "correctIndex": 2,
+    "funFact": "A service let is replayed without penalty, though college tennis in the U.S. plays \"no-let\" serves live.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-100",
+    "category": "sports",
+    "prompt": "Which glamorous street circuit winds past Monte Carlo’s harbor and casino as Formula 1’s crown jewel race?",
+    "options": [
+      "Baku",
+      "Las Vegas",
+      "Singapore",
+      "Monaco"
+    ],
+    "correctIndex": 3,
+    "funFact": "First held in 1929, the Monaco Grand Prix is the shortest track on the F1 calendar, requiring 78 precision-packed laps.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-101",
+    "category": "sports",
+    "prompt": "Which two drivers share the Formula 1 record for most World Drivers’ Championships, with seven titles apiece?",
+    "options": [
+      "Michael Schumacher and Lewis Hamilton",
+      "Lauda and Verstappen",
+      "Senna and Prost",
+      "Fangio and Vettel"
+    ],
+    "correctIndex": 0,
+    "funFact": "Schumacher won five straight titles with Ferrari from 2000 to 2004, while Hamilton won six of his seven with Mercedes.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-102",
+    "category": "sports",
+    "prompt": "Which historic Italian constructor is the only team to have competed in every single Formula 1 World Championship season since 1950?",
+    "options": [
+      "Alfa Romeo",
+      "Ferrari",
+      "Maserati",
+      "McLaren"
+    ],
+    "correctIndex": 1,
+    "funFact": "Ferrari’s devoted fanbase, known as the Tifosi, flood the Monza straight in a sea of scarlet whenever the Scuderia wins in Italy.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-103",
+    "category": "sports",
+    "prompt": "At the Indianapolis 500, what unusual beverage does the race winner traditionally drink in Victory Lane?",
+    "options": [
+      "Lemonade",
+      "Iced tea",
+      "Milk",
+      "Champagne"
+    ],
+    "correctIndex": 2,
+    "funFact": "Three-time winner Louis Meyer sparked the tradition in 1936 by requesting cold buttermilk to cool down on a sweltering Indiana day.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-104",
+    "category": "sports",
+    "prompt": "Which flag is waved at the finish line to signal the official end of an auto race?",
+    "options": [
+      "Red flag",
+      "Yellow flag",
+      "Blue flag",
+      "Checkered flag"
+    ],
+    "correctIndex": 3,
+    "funFact": "Historians trace early black-and-white checkered flags to 1906 American road races where high-contrast patterns stood out through thick dust.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-105",
+    "category": "sports",
+    "prompt": "What is the world’s oldest active endurance sports car race, held annually in France around the clock?",
+    "options": [
+      "24 Hours of Le Mans",
+      "24 Hours of Daytona",
+      "12 Hours of Sebring",
+      "Spa 24 Hours"
+    ],
+    "correctIndex": 0,
+    "funFact": "First run in 1923, Le Mans tests both blistering speed along the Mulsanne Straight and mechanical survival through the night.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-106",
+    "category": "sports",
+    "prompt": "In Formula 1, what does the movable rear-wing overtaking aid abbreviated \"DRS\" stand for?",
+    "options": [
+      "Downforce Recovery Switch",
+      "Drag Reduction System",
+      "Dynamic Rear Spoiler",
+      "Direct Racing System"
+    ],
+    "correctIndex": 1,
+    "funFact": "A chasing driver within one second of the car ahead at a detection point can flatten the rear wing flap in designated straight-line zones.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-107",
+    "category": "sports",
+    "prompt": "Which beloved three-time Brazilian Formula 1 World Champion won the Monaco Grand Prix a record six times before his tragic death at Imola in 1994?",
+    "options": [
+      "Rubens Barrichello",
+      "Nelson Piquet",
+      "Ayrton Senna",
+      "Emerson Fittipaldi"
+    ],
+    "correctIndex": 2,
+    "funFact": "Senna’s masterclass in pouring rain at Donington Park in 1993 saw him overtake four rivals on the opening lap alone.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-108",
+    "category": "sports",
+    "prompt": "Which high-speed Italian Formula 1 circuit north of Milan is affectionately nicknamed the \"Temple of Speed\"?",
+    "options": [
+      "Imola",
+      "Mugello",
+      "Misano",
+      "Monza"
+    ],
+    "correctIndex": 3,
+    "funFact": "Drivers spend roughly 80 percent of a lap at Monza at full throttle, hitting speeds over 350 km/h (217 mph).",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-109",
+    "category": "sports",
+    "prompt": "Which Italian motorcycle racing icon known as \"The Doctor\" won nine Grand Prix World Championships wearing his signature fluorescent #46?",
+    "options": [
+      "Valentino Rossi",
+      "Marc Márquez",
+      "Casey Stoner",
+      "Giacomo Agostini"
+    ],
+    "correctIndex": 0,
+    "funFact": "Rossi is the only rider in history to win premier-class titles on 500cc two-strokes, 990cc, and 800cc four-stroke machines.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-110",
+    "category": "sports",
+    "prompt": "Which sweeping uphill left-right-left corner sequence at Belgium’s Spa-Francorchamps is among motorsport’s most famous turns?",
+    "options": [
+      "Corkscrew",
+      "Eau Rouge and Raidillon",
+      "Parabolica",
+      "130R"
+    ],
+    "correctIndex": 1,
+    "funFact": "Named after the iron-rich red stream flowing beneath the track, Eau Rouge compresses drivers into their seats before cresting blind over Raidillon.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-111",
+    "category": "sports",
+    "prompt": "In Formula 1 racing, what does waving a blue flag instruct a slower driver to do?",
+    "options": [
+      "Enter the pit lane immediately",
+      "Slow down for wet track conditions",
+      "Yield to a faster car about to lap them",
+      "Stop due to a mechanical hazard"
+    ],
+    "correctIndex": 2,
+    "funFact": "Ignoring three consecutive blue flags earns a lapped driver a time penalty from race stewards.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-112",
+    "category": "sports",
+    "prompt": "Which demanding 20.8-kilometer German circuit winding through the Eifel forest was dubbed \"The Green Hell\" by Jackie Stewart?",
+    "options": [
+      "Sachsenring",
+      "Norisring",
+      "Hockenheimring",
+      "Nürburgring Nordschleife"
+    ],
+    "correctIndex": 3,
+    "funFact": "With more than 70 corners and dramatic elevation shifts, the Nordschleife remains the ultimate proving ground for road-car lap records.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-113",
+    "category": "sports",
+    "prompt": "In World Rally Championship (WRC) stages, what are the detailed corner-by-corner instructions read aloud by the co-driver called?",
+    "options": [
+      "Pacenotes",
+      "Telemetry cues",
+      "Split sheets",
+      "Grid logs"
+    ],
+    "correctIndex": 0,
+    "funFact": "Drivers and co-drivers write their own shorthand pacenotes during low-speed reconnaissance runs days before flying over gravel at full speed.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-114",
+    "category": "sports",
+    "prompt": "Who is the only driver in motorsport history to complete the unofficial \"Triple Crown\": Monaco GP, Indy 500, and 24 Hours of Le Mans?",
+    "options": [
+      "Mario Andretti",
+      "Graham Hill",
+      "Fernando Alonso",
+      "Jim Clark"
+    ],
+    "correctIndex": 1,
+    "funFact": "Hill won Monaco five times, captured the 1966 Indianapolis 500 as a rookie, and sealed the Triple Crown at Le Mans in 1972.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-115",
+    "category": "sports",
+    "prompt": "Which legendary Argentine racer won five Formula 1 World Championships in the 1950s driving for four different constructors?",
+    "options": [
+      "Stirling Moss",
+      "José Froilán González",
+      "Juan Manuel Fangio",
+      "Alberto Ascari"
+    ],
+    "correctIndex": 2,
+    "funFact": "Fangio won titles with Alfa Romeo, Maserati, Mercedes-Benz, and Ferrari, winning nearly 47 percent of every Grand Prix he started.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-116",
+    "category": "sports",
+    "prompt": "Which historic British airfield hosted the very first Formula 1 World Championship race on May 13, 1950?",
+    "options": [
+      "Brooklands",
+      "Brands Hatch",
+      "Goodwood",
+      "Silverstone"
+    ],
+    "correctIndex": 3,
+    "funFact": "Giuseppe \"Nino\" Farina won that inaugural race for Alfa Romeo with King George VI watching from the royal box.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-117",
+    "category": "sports",
+    "prompt": "Why do Formula 1 teams use dry-weather \"slick\" tires with zero tread grooves instead of grooved road tires?",
+    "options": [
+      "To maximize rubber grip on dry asphalt",
+      "To cut rolling weight in half",
+      "To channel heat away from brakes",
+      "To reduce aerodynamic drag at speed"
+    ],
+    "correctIndex": 0,
+    "funFact": "On wet tracks, however, teams switch to grooved intermediate or full-wet tires capable of dispersing dozens of liters of standing water per second.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-118",
+    "category": "sports",
+    "prompt": "What is the exact distance of one full lap in the innermost lane of a standard outdoor running track?",
+    "options": [
+      "200 meters",
+      "400 meters",
+      "500 meters",
+      "800 meters"
+    ],
+    "correctIndex": 1,
+    "funFact": "Because outer lanes trace wider curves, runners in 200m and 400m races start staggered so everyone covers the exact same distance.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-119",
+    "category": "sports",
+    "prompt": "In Berlin in 2009, Jamaican sprinter Usain Bolt set the men’s 100-meter world record with what blistering time?",
+    "options": [
+      "9.48 seconds",
+      "9.58 seconds",
+      "9.69 seconds",
+      "9.74 seconds"
+    ],
+    "correctIndex": 1,
+    "funFact": "Bolt reached a peak top speed of 44.72 km/h (27.78 mph) between the 60- and 80-meter marks of that race.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-120",
+    "category": "sports",
+    "prompt": "What is the official length of a standard Olympic-size long-course swimming pool?",
+    "options": [
+      "25 meters",
+      "50 meters",
+      "75 meters",
+      "100 meters"
+    ],
+    "correctIndex": 1,
+    "funFact": "Olympic pools are also 25 meters wide with ten lanes, though lanes 0 and 9 are usually left empty to absorb wake waves.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-121",
+    "category": "sports",
+    "prompt": "Which four strokes are swum in Olympic competitive swimming?",
+    "options": [
+      "Crawl, backstroke, trudgen, and breaststroke",
+      "Freestyle, backstroke, breaststroke, and butterfly",
+      "Freestyle, backstroke, underwater, and dolphin",
+      "Freestyle, sidestroke, dog paddle, and butterfly"
+    ],
+    "correctIndex": 1,
+    "funFact": "In freestyle races, swimmers may technically use any stroke they wish, though virtually everyone chooses the fast front crawl.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-122",
+    "category": "sports",
+    "prompt": "Which English medical student became the first human to run a sub-four-minute mile at Oxford in May 1954?",
+    "options": [
+      "John Landy",
+      "Sebastian Coe",
+      "Roger Bannister",
+      "Steve Ovett"
+    ],
+    "correctIndex": 2,
+    "funFact": "Paced by friends Chris Brasher and Chris Chataway, Bannister clocked 3:59.4—and Australian rival John Landy broke it just 46 days later.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-123",
+    "category": "sports",
+    "prompt": "In an individual medley swimming race, in what exact order must a swimmer perform the four strokes?",
+    "options": [
+      "Freestyle, backstroke, breaststroke, butterfly",
+      "Backstroke, breaststroke, butterfly, freestyle",
+      "Breaststroke, butterfly, backstroke, freestyle",
+      "Butterfly, backstroke, breaststroke, freestyle"
+    ],
+    "correctIndex": 3,
+    "funFact": "By contrast, a four-person medley relay starts with backstroke so the lead swimmer can push off from the wall without interfering with a diving teammate.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-124",
+    "category": "sports",
+    "prompt": "Which long-distance track event requires runners to leap 28 fixed barriers and 7 water jumps over 3,000 meters?",
+    "options": [
+      "Steeplechase",
+      "Cross-country relay",
+      "Race walking",
+      "400m hurdles"
+    ],
+    "correctIndex": 0,
+    "funFact": "Unlike standard track hurdles that tip over if clipped, steeplechase barriers are heavy timber beams that will not budge.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-125",
+    "category": "sports",
+    "prompt": "Which American distance swimmer won four consecutive Olympic gold medals in the women’s 800-meter freestyle from 2012 to 2024?",
+    "options": [
+      "Jenny Thompson",
+      "Katie Ledecky",
+      "Missy Franklin",
+      "Janet Evans"
+    ],
+    "correctIndex": 1,
+    "funFact": "Ledecky’s dominance in the 1,500-meter freestyle is so extreme that she owns the vast majority of the fastest times in history.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-126",
+    "category": "sports",
+    "prompt": "In a 4x100-meter track relay, what happens if runners hand off the baton outside the designated exchange zone?",
+    "options": [
+      "A two-second penalty",
+      "A lane reassignment",
+      "Immediate disqualification",
+      "A mandatory restart"
+    ],
+    "correctIndex": 2,
+    "funFact": "Elite relay sprinters practice blind handoffs at top speed so the baton barely slows down inside the 30-meter exchange zone.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-127",
+    "category": "sports",
+    "prompt": "Which American swimmer won seven gold medals—setting seven world records—at the 1972 Munich Olympics?",
+    "options": [
+      "Greg Louganis",
+      "Don Schollander",
+      "Johnny Weissmuller",
+      "Mark Spitz"
+    ],
+    "correctIndex": 3,
+    "funFact": "Spitz famously joked to a Soviet coach that his trademark mustache deflected water away from his mouth, prompting several rivals to grow one too.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-128",
+    "category": "sports",
+    "prompt": "Which Kenyan marathon legend became the first human to cover 26.2 miles in under two hours (1:59:40) in a 2019 Vienna pace-assisted exhibition?",
+    "options": [
+      "Eliud Kipchoge",
+      "Paul Tergat",
+      "Wilson Kipsang",
+      "Kelvin Kiptum"
+    ],
+    "correctIndex": 0,
+    "funFact": "Because rotating pacemakers and a laser-beaming lead car were used, World Athletics did not ratify it as an official race record, though Kipchoge also won back-to-back Olympic marathon golds.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-129",
+    "category": "sports",
+    "prompt": "Which country does dominant world-record-shattering pole vaulter Armand \"Mondo\" Duplantis represent in international competition?",
+    "options": [
+      "United States",
+      "Sweden",
+      "France",
+      "Norway"
+    ],
+    "correctIndex": 1,
+    "funFact": "Born in Louisiana to an American pole-vaulting father and Swedish heptathlete mother, Duplantis chose to represent Sweden.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-130",
+    "category": "sports",
+    "prompt": "Which American sprinter’s 1988 women’s 100-meter world record of 10.49 seconds remains one of the longest-standing marks in track and field?",
+    "options": [
+      "Marion Jones",
+      "Evelyn Ashford",
+      "Florence Griffith-Joyner",
+      "Wilma Rudolph"
+    ],
+    "correctIndex": 2,
+    "funFact": "Known as \"Flo-Jo,\" Griffith-Joyner also set the enduring 200-meter world record of 21.34 seconds at the Seoul Olympics that same year.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-131",
+    "category": "sports",
+    "prompt": "In track and field, what are the three consecutive phases a triple jumper must execute in exact order before landing in the sandpit?",
+    "options": [
+      "Spring, glide, and flight",
+      "Skip, leap, and vault",
+      "Stride, bound, and dive",
+      "Hop, step, and jump"
+    ],
+    "correctIndex": 3,
+    "funFact": "A valid hop lands on the same foot you took off from, the step switches to the opposite foot, and the final jump launches into the pit.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-132",
+    "category": "sports",
+    "prompt": "In competitive swimming, which two strokes require swimmers to touch the wall with both hands simultaneously at turns and the finish?",
+    "options": [
+      "Breaststroke and butterfly",
+      "Freestyle and backstroke",
+      "Backstroke and butterfly",
+      "Freestyle and breaststroke"
+    ],
+    "correctIndex": 0,
+    "funFact": "Touching with only one hand—or unevenly—in breaststroke or butterfly results in immediate disqualification.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-133",
+    "category": "sports",
+    "prompt": "How many legal deliveries (balls) make up one standard over in cricket?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "correctIndex": 1,
+    "funFact": "After six legal balls, the umpire calls \"over\" and a different bowler bowls from the opposite end of the pitch.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-134",
+    "category": "sports",
+    "prompt": "Which historic Test cricket series contested between England and Australia awards a tiny terracotta urn?",
+    "options": [
+      "Frank Worrell Trophy",
+      "The Ashes",
+      "Border-Gavaskar Trophy",
+      "Wisden Trophy"
+    ],
+    "correctIndex": 1,
+    "funFact": "The name began after an 1882 satirical obituary in The Sporting Times lamented that English cricket had died and its body would be cremated and taken to Australia.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-135",
+    "category": "sports",
+    "prompt": "What traditional Māori war dance does New Zealand’s national rugby union team, the All Blacks, perform before kickoff?",
+    "options": [
+      "Siva Tau",
+      "Cibi",
+      "Haka",
+      "Sipi Tau"
+    ],
+    "correctIndex": 2,
+    "funFact": "The All Blacks most commonly perform \"Ka Mate,\" composed in the early 19th century by Ngāti Toa chief Te Rauparaha.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-136",
+    "category": "sports",
+    "prompt": "How many innings make up a standard regulation Major League Baseball game before any extra innings?",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "correctIndex": 2,
+    "funFact": "Each inning has a \"top\" half when the visiting team bats and a \"bottom\" half when the home team takes its turn.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-137",
+    "category": "sports",
+    "prompt": "Which jersey number worn by Brooklyn Dodgers pioneer Jackie Robinson is retired across every Major League Baseball team?",
+    "options": [
+      "24",
+      "34",
+      "42",
+      "99"
+    ],
+    "correctIndex": 2,
+    "funFact": "Every April 15 on Jackie Robinson Day, all MLB players and coaches wear #42 to honor his 1947 breaking of the color barrier.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-138",
+    "category": "sports",
+    "prompt": "What is the name of the iconic silver trophy awarded each year to the winner of the NFL’s Super Bowl?",
+    "options": [
+      "Heisman Trophy",
+      "George Halas Trophy",
+      "Walter Payton Trophy",
+      "Vince Lombardi Trophy"
+    ],
+    "correctIndex": 3,
+    "funFact": "Named after the legendary Green Bay Packers coach who won the first two Super Bowls, a brand-new Tiffany & Co. trophy is crafted each year.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-139",
+    "category": "sports",
+    "prompt": "How many points is a touchdown worth in American football before the extra-point kick or two-point conversion?",
+    "options": [
+      "3",
+      "5",
+      "6",
+      "7"
+    ],
+    "correctIndex": 2,
+    "funFact": "Unlike rugby, an NFL player does not need to physically touch the ball down to the turf—merely breaking the plane of the goal line scores.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-140",
+    "category": "sports",
+    "prompt": "Which famous silver chalice, the oldest trophy competed for by professional athletes in North America, is awarded to the NHL champion?",
+    "options": [
+      "Stanley Cup",
+      "Vezina Trophy",
+      "Calder Cup",
+      "Hart Trophy"
+    ],
+    "correctIndex": 0,
+    "funFact": "Donated by Canada’s Governor General Lord Stanley of Preston in 1892, the Cup has the names of winning players engraved right onto its silver bands.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-141",
+    "category": "sports",
+    "prompt": "Which jersey number worn by \"The Great One,\" Wayne Gretzky, is permanently retired by every NHL team?",
+    "options": [
+      "9",
+      "66",
+      "88",
+      "99"
+    ],
+    "correctIndex": 3,
+    "funFact": "Gretzky’s 1,963 career NHL assists alone exceed the combined goals and assists of every other player in league history.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-142",
+    "category": "sports",
+    "prompt": "What machine glides across ice hockey rinks between periods to shave and resurface the ice?",
+    "options": [
+      "Groomer",
+      "Zamboni",
+      "Scrubber",
+      "Snowcat"
+    ],
+    "correctIndex": 1,
+    "funFact": "Frank Zamboni invented the first self-propelled ice resurfacer in Paramount, California in 1949.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-143",
+    "category": "sports",
+    "prompt": "Which Indian batting legend became the first and only cricketer to score 100 international centuries across Tests and ODIs?",
+    "options": [
+      "Rahul Dravid",
+      "Virat Kohli",
+      "Sachin Tendulkar",
+      "Sunil Gavaskar"
+    ],
+    "correctIndex": 2,
+    "funFact": "Known as the \"Little Master,\" Tendulkar played international cricket for 24 years after debuting for India at age 16.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-144",
+    "category": "sports",
+    "prompt": "Which London cricket ground is famously revered worldwide as the \"Home of Cricket\"?",
+    "options": [
+      "The Oval",
+      "Edgbaston",
+      "Old Trafford",
+      "Lord’s"
+    ],
+    "correctIndex": 3,
+    "funFact": "Founded by Thomas Lord in 1814 in St John’s Wood, the ground features a famous 2.5-meter slope across the playing surface.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-145",
+    "category": "sports",
+    "prompt": "How many players per side are on the field at the start of a standard Rugby Union match (compared to 13 in Rugby League)?",
+    "options": [
+      "11",
+      "13",
+      "15",
+      "17"
+    ],
+    "correctIndex": 2,
+    "funFact": "Rugby Union splits its 15 players into eight powerful forwards who contest scrums and seven agile backs who attack open space.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-146",
+    "category": "sports",
+    "prompt": "What towering 37-foot-tall left-field wall is the signature landmark of Boston’s Fenway Park?",
+    "options": [
+      "The Green Monster",
+      "The Red Barrier",
+      "The Ivy Wall",
+      "The Tall Talus"
+    ],
+    "correctIndex": 0,
+    "funFact": "Opened in 1912, Fenway Park is the oldest active stadium in Major League Baseball, and fans can even sit atop the Green Monster.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-147",
+    "category": "sports",
+    "prompt": "Which Japanese two-way baseball sensation founded MLB’s 50–50 club in 2024 by hitting 54 home runs and stealing 59 bases for the Dodgers?",
+    "options": [
+      "Ichiro Suzuki",
+      "Shohei Ohtani",
+      "Hideki Matsui",
+      "Yu Darvish"
+    ],
+    "correctIndex": 1,
+    "funFact": "Ohtani clinched the historic 50–50 milestone with a jaw-dropping 6-for-6 game featuring three home runs and 10 RBIs in Miami.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-148",
+    "category": "sports",
+    "prompt": "Which quarterback won a record seven Super Bowl championships—six with New England and one with Tampa Bay?",
+    "options": [
+      "Peyton Manning",
+      "Patrick Mahomes",
+      "Tom Brady",
+      "Joe Montana"
+    ],
+    "correctIndex": 2,
+    "funFact": "Drafted 199th overall in the sixth round of the 2000 NFL Draft, Brady won more Super Bowls by himself than any single NFL franchise.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-149",
+    "category": "sports",
+    "prompt": "Which NFL franchise remains the only team in the Super Bowl era to complete a perfect undefeated season, finishing 17–0 in 1972?",
+    "options": [
+      "Chicago Bears",
+      "Pittsburgh Steelers",
+      "San Francisco 49ers",
+      "Miami Dolphins"
+    ],
+    "correctIndex": 3,
+    "funFact": "Coached by Don Shula, surviving members of the 1972 Dolphins famously toast with champagne whenever the season’s last unbeaten team loses.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-150",
+    "category": "sports",
+    "prompt": "In cricket, what does the dismissal acronym \"LBW\" stand for?",
+    "options": [
+      "Leg Before Wicket",
+      "Left Behind Wicket",
+      "Line Break Warning",
+      "Long Boundary Walk"
+    ],
+    "correctIndex": 0,
+    "funFact": "An umpire gives a batter out LBW when the ball strikes their leg or pad and would otherwise have gone on to hit the stumps.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-151",
+    "category": "sports",
+    "prompt": "Which annual Major League Baseball award honors the best pitcher in each league, named after a 511-game winner?",
+    "options": [
+      "Hank Aaron Award",
+      "Cy Young Award",
+      "Lou Gehrig Award",
+      "Babe Ruth Award"
+    ],
+    "correctIndex": 1,
+    "funFact": "Denton True \"Cy\" Young’s nickname came from \"Cyclone\" because his blazing fastball splintered wooden grandstand fences.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-152",
+    "category": "sports",
+    "prompt": "What are the six franchises that composed the National Hockey League from 1942 to 1967, including Toronto, Montreal, Boston, Detroit, Chicago, and New York Rangers?",
+    "options": [
+      "The Royal Six",
+      "The Founding Six",
+      "The Original Six",
+      "The Classic Six"
+    ],
+    "correctIndex": 2,
+    "funFact": "Despite the nickname, several earlier NHL teams had already folded before those six stabilized the league for 25 seasons.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-153",
+    "category": "sports",
+    "prompt": "Which Australian cricket icon finished his Test career with an almost mythic batting average of 99.94?",
+    "options": [
+      "Ricky Ponting",
+      "Shane Warne",
+      "Steve Waugh",
+      "Don Bradman"
+    ],
+    "correctIndex": 3,
+    "funFact": "Bradman needed just four runs in his final Test innings at The Oval in 1948 to retire with an even 100 average, but Eric Hollies bowled him for a duck.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-154",
+    "category": "sports",
+    "prompt": "What is the official name of the gold trophy awarded to the winner of the Men’s Rugby World Cup?",
+    "options": [
+      "Webb Ellis Cup",
+      "Bledisloe Cup",
+      "Raeburn Shield",
+      "Calcutta Cup"
+    ],
+    "correctIndex": 0,
+    "funFact": "It honors William Webb Ellis, the Rugby School pupil credited in legend with picking up the ball and running with it in 1823.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-155",
+    "category": "sports",
+    "prompt": "Which New York Yankees Hall of Famer played in 2,130 consecutive MLB games before Cal Ripken Jr. broke his \"Iron Horse\" streak in 1995?",
+    "options": [
+      "Yogi Berra",
+      "Lou Gehrig",
+      "Joe DiMaggio",
+      "Mickey Mantle"
+    ],
+    "correctIndex": 1,
+    "funFact": "Gehrig’s streak ended in 1939 only when he was diagnosed with ALS, now widely known as Lou Gehrig’s disease.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-156",
+    "category": "sports",
+    "prompt": "In ice hockey, what violation occurs when a player shoots the puck from behind the center red line all the way across the opponent’s goal line untouched?",
+    "options": [
+      "Offside",
+      "High-sticking",
+      "Icing",
+      "Slashing"
+    ],
+    "correctIndex": 2,
+    "funFact": "The offending team faces a face-off back in its own defensive zone and is forbidden from making a line change.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-157",
+    "category": "sports",
+    "prompt": "Which rare baseball feat occurs when one pitcher retires all 27 opposing batters in a nine-inning game with zero hits, zero walks, and zero errors?",
+    "options": [
+      "Immaculate game",
+      "Complete shutout",
+      "No-hitter",
+      "Perfect game"
+    ],
+    "correctIndex": 3,
+    "funFact": "In more than 145 years of Major League Baseball history, fewer than 25 official nine-inning perfect games have ever been thrown.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-158",
+    "category": "sports",
+    "prompt": "Which annual Northern Hemisphere rugby union championship expanded from five to six teams in 2000 when Italy joined?",
+    "options": [
+      "Six Nations",
+      "Super Rugby",
+      "Tri-Nations",
+      "Heineken Cup"
+    ],
+    "correctIndex": 0,
+    "funFact": "England, France, Ireland, Italy, Scotland, and Wales compete every spring, with a clean sweep of all five matches called a Grand Slam.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-159",
+    "category": "sports",
+    "prompt": "What color jersey does the overall time leader of the Tour de France wear each stage?",
+    "options": [
+      "Green",
+      "Yellow",
+      "Pink",
+      "Polka dot"
+    ],
+    "correctIndex": 1,
+    "funFact": "Introduced in 1919, the maillot jaune matched the yellow newsprint pages of L’Auto, the newspaper that sponsored the race.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-160",
+    "category": "sports",
+    "prompt": "Which prestigious golf major played every April at Augusta National awards its champion an iconic Green Jacket?",
+    "options": [
+      "PGA Championship",
+      "US Open",
+      "The Masters",
+      "The Open Championship"
+    ],
+    "correctIndex": 2,
+    "funFact": "Champions may take the Green Jacket home for one year before returning it to remain permanently in the Augusta National clubhouse.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-161",
+    "category": "sports",
+    "prompt": "In golf scoring, what term describes completing a hole in one stroke under par?",
+    "options": [
+      "Albatross",
+      "Bogey",
+      "Eagle",
+      "Birdie"
+    ],
+    "correctIndex": 3,
+    "funFact": "Two under par is an eagle, and the ultra-rare three under par—such as holing a second shot on a par 5—is an albatross.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-162",
+    "category": "sports",
+    "prompt": "In boxing, what nickname refers to a left-handed fighter who leads with their right hand and right foot forward?",
+    "options": [
+      "Southpaw",
+      "Orthodox",
+      "Switch-hitter",
+      "Counterpuncher"
+    ],
+    "correctIndex": 0,
+    "funFact": "The term migrated from 19th-century baseball stadiums oriented so left-handed pitchers threw from the south side of the mound.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-163",
+    "category": "sports",
+    "prompt": "What eight-sided caged arena is the trademark fighting enclosure of the Ultimate Fighting Championship (UFC)?",
+    "options": [
+      "The Pit",
+      "The Octagon",
+      "The Hexagon",
+      "The Ring"
+    ],
+    "correctIndex": 1,
+    "funFact": "Co-creator John Milius and art director Jason Cusson designed the chain-link Octagon so fighters couldn’t fall through ropes or get trapped in 90-degree corners.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-164",
+    "category": "sports",
+    "prompt": "How many holes make up a standard full round of championship golf?",
+    "options": [
+      "9",
+      "12",
+      "18",
+      "24"
+    ],
+    "correctIndex": 2,
+    "funFact": "St Andrews reduced its course from 22 holes to 18 in 1764, setting the universal benchmark for golf worldwide.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-165",
+    "category": "sports",
+    "prompt": "Which heavyweight boxing legend famously used his \"rope-a-dope\" strategy to knock out George Foreman in 1974’s \"Rumble in the Jungle\"?",
+    "options": [
+      "Joe Frazier",
+      "Sonny Liston",
+      "Muhammad Ali",
+      "Larry Holmes"
+    ],
+    "correctIndex": 2,
+    "funFact": "Staged in Kinshasa, Zaire (now DR Congo), the fight saw Ali absorb Foreman’s thunderous shots on the ropes before finishing him in the eighth round.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-166",
+    "category": "sports",
+    "prompt": "In the Tour de France, what does the red-and-white polka-dot jersey signify?",
+    "options": [
+      "Points sprint leader",
+      "Most aggressive rider",
+      "Best young rider",
+      "King of the Mountains"
+    ],
+    "correctIndex": 3,
+    "funFact": "The spotted pattern debuted in 1975 to mimic the polka-dot packaging of Chocolat Poulain, the classification’s first sponsor.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-167",
+    "category": "sports",
+    "prompt": "Which golfer holds the men’s all-time record for most major championships won, capturing 18 titles between 1962 and 1986?",
+    "options": [
+      "Jack Nicklaus",
+      "Gary Player",
+      "Tiger Woods",
+      "Arnold Palmer"
+    ],
+    "correctIndex": 0,
+    "funFact": "\"The Golden Bear\" also finished as runner-up in a staggering 19 major championships.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-168",
+    "category": "sports",
+    "prompt": "At age 20 years and 4 months in 1986, who became the youngest heavyweight boxing world champion in history?",
+    "options": [
+      "Floyd Patterson",
+      "Mike Tyson",
+      "Muhammad Ali",
+      "Joe Louis"
+    ],
+    "correctIndex": 1,
+    "funFact": "Tyson stopped Trevor Berbick in the second round to claim the WBC heavyweight belt.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-169",
+    "category": "sports",
+    "prompt": "Which biennial men’s golf match-play tournament pits a team from Europe against the United States?",
+    "options": [
+      "Walker Cup",
+      "Solheim Cup",
+      "Ryder Cup",
+      "Presidents Cup"
+    ],
+    "correctIndex": 2,
+    "funFact": "Seed merchant Samuel Ryder donated the gold trophy in 1927; Continental European players joined Great Britain and Ireland in 1979.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-170",
+    "category": "sports",
+    "prompt": "What color jersey is awarded to the overall race leader of Italy’s Giro d’Italia cycling Grand Tour?",
+    "options": [
+      "Blue",
+      "Yellow",
+      "Red",
+      "Pink"
+    ],
+    "correctIndex": 3,
+    "funFact": "Just like the Tour de France, the Giro’s maglia rosa matches the distinctive pink pages of founding newspaper La Gazzetta dello Sport.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-171",
+    "category": "sports",
+    "prompt": "Which Scottish seaside links course founded in the 15th century is universally celebrated as the \"Home of Golf\"?",
+    "options": [
+      "St Andrews Old Course",
+      "Muirfield",
+      "Royal Troon",
+      "Carnoustie"
+    ],
+    "correctIndex": 0,
+    "funFact": "The Old Course’s iconic 700-year-old Swilcan Bridge on the 18th fairway has hosted farewell walks by golf’s greatest legends.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-172",
+    "category": "sports",
+    "prompt": "Which Brazilian martial arts family helped launch the original UFC in 1993 to showcase Brazilian Jiu-Jitsu against larger strikers?",
+    "options": [
+      "Machida family",
+      "Gracie family",
+      "Nogueira family",
+      "Silva family"
+    ],
+    "correctIndex": 1,
+    "funFact": "At 176 pounds in a white gi, Royce Gracie submitted three heavier opponents in one night to win UFC 1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-173",
+    "category": "sports",
+    "prompt": "Which heavyweight boxing champion retired undefeated in 1956 with a pristine professional record of 49 wins and 0 losses?",
+    "options": [
+      "Gene Tunney",
+      "Jack Dempsey",
+      "Rocky Marciano",
+      "Joe Louis"
+    ],
+    "correctIndex": 2,
+    "funFact": "Marciano won 43 of his 49 bouts by knockout, including six successful defenses of the undisputed heavyweight title.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-174",
+    "category": "sports",
+    "prompt": "What feat did Tiger Woods accomplish between the 2000 US Open and the 2001 Masters, dubbed the \"Tiger Slam\"?",
+    "options": [
+      "Winning all four majors in one calendar year",
+      "Shooting under 65 in four straight rounds",
+      "Winning four Masters in a row",
+      "Holding all four major trophies simultaneously"
+    ],
+    "correctIndex": 3,
+    "funFact": "By sweeping the 2000 US Open, Open Championship, PGA Championship, and 2001 Masters, Woods became the only man in modern golf to hold all four majors at once.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-175",
+    "category": "sports",
+    "prompt": "Which 1867 code of boxing regulations introduced padded gloves, three-minute rounds, and the ten-second knockout count?",
+    "options": [
+      "Marquess of Queensberry Rules",
+      "Broughton’s Rules",
+      "New York Athletic Rules",
+      "London Prize Ring Rules"
+    ],
+    "correctIndex": 0,
+    "funFact": "John Graham Chambers actually drafted the twelve rules, while the 9th Marquess of Queensberry lent his aristocratic name and patronage.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-176",
+    "category": "sports",
+    "prompt": "Which Belgian cycling titan nicknamed \"The Cannibal\" won five Tours de France, five Giros d’Italia, and a record 525 career races?",
+    "options": [
+      "Miguel Induráin",
+      "Eddy Merckx",
+      "Bernard Hinault",
+      "Jacques Anquetil"
+    ],
+    "correctIndex": 1,
+    "funFact": "In 1969, Merckx became the only rider ever to win the Tour de France’s yellow, green, and mountains jerseys in the very same year.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-177",
+    "category": "sports",
+    "prompt": "Filipino boxing icon Manny Pacquiao set a historic professional record by winning recognized world championships across how many distinct weight divisions?",
+    "options": [
+      "Five",
+      "Six",
+      "Seven",
+      "Eight"
+    ],
+    "correctIndex": 3,
+    "funFact": "Pacquiao climbed all the way from flyweight (112 lbs) to light middleweight (154 lbs), becoming boxing’s sole eight-division world champion.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-178",
+    "category": "sports",
+    "prompt": "Which steeply banked oval indoor track hosts Olympic track cycling events like the keirin, omnium, and madison?",
+    "options": [
+      "Autodrome",
+      "Paddock",
+      "Velodrome",
+      "Hippodrome"
+    ],
+    "correctIndex": 2,
+    "funFact": "Track bikes have a single fixed gear and no brakes at all—riders slow down purely by resisting the pedals.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-179",
+    "category": "sports",
+    "prompt": "Which rare golf score—shooting three under par on a single hole—is also known as a \"double eagle\"?",
+    "options": [
+      "Ostrich",
+      "Condor",
+      "Falcon",
+      "Albatross"
+    ],
+    "correctIndex": 3,
+    "funFact": "Gene Sarazen’s famous 235-yard spoon shot into the 15th hole at the 1935 Masters is nicknamed \"the shot heard ’round the world.\"",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-180",
+    "category": "sports",
+    "prompt": "In golf, what is the oldest of the four men’s major championships, first contested at Prestwick Golf Club in 1860?",
+    "options": [
+      "The Open Championship",
+      "US Open",
+      "PGA Championship",
+      "The Masters"
+    ],
+    "correctIndex": 0,
+    "funFact": "Winners of The Open lift the Claret Jug and are proclaimed the \"Champion Golfer of the Year.\"",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-181",
+    "category": "sports",
+    "prompt": "In chess, what is the only move that allows a player to shift two pieces—the king and a rook—on the exact same turn?",
+    "options": [
+      "Promoting",
+      "Castling",
+      "Pinning",
+      "Forking"
+    ],
+    "correctIndex": 1,
+    "funFact": "Castling tucks the king safely behind a wall of pawns while bringing a rook swiftly toward the center of the board.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-182",
+    "category": "sports",
+    "prompt": "In classic English-language Scrabble, which two letters are worth the highest value of 10 points each?",
+    "options": [
+      "Q and X",
+      "J and X",
+      "Q and Z",
+      "K and Z"
+    ],
+    "correctIndex": 2,
+    "funFact": "Using all seven tiles from your rack in a single Scrabble turn earns a 50-point bonus known as a \"bingo.\"",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-183",
+    "category": "sports",
+    "prompt": "In the modern strategy board game Catan, rolling what total on two dice activates the Robber and forces players with over seven cards to discard half?",
+    "options": [
+      "2",
+      "7",
+      "11",
+      "12"
+    ],
+    "correctIndex": 1,
+    "funFact": "Because 7 is the mathematically most probable sum of two six-sided dice, no hex on the Catan island produces resources on a 7.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-184",
+    "category": "sports",
+    "prompt": "Which classic mystery board game asks players to deduce the culprit, weapon, and room among suspects like Miss Scarlett and Colonel Mustard?",
+    "options": [
+      "Scotland Yard",
+      "Battleship",
+      "Stratego",
+      "Clue"
+    ],
+    "correctIndex": 3,
+    "funFact": "Invented by British musician Anthony E. Pratt during World War II air-raid blackouts, it is sold outside North America under its original name, Cluedo.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-185",
+    "category": "sports",
+    "prompt": "In the ancient East Asian board game Go, what term warns an opponent that a stone or group has only one liberty left before capture?",
+    "options": [
+      "Atari",
+      "Hoshi",
+      "Komi",
+      "Sente"
+    ],
+    "correctIndex": 0,
+    "funFact": "Video game pioneer Nolan Bushnell loved Go so much that he named his legendary 1972 company Atari after this exact call.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-186",
+    "category": "sports",
+    "prompt": "In chess, what result occurs when a player has no legal moves available, yet their king is NOT currently in check?",
+    "options": [
+      "Checkmate",
+      "Stalemate",
+      "Forfeit",
+      "Resignation"
+    ],
+    "correctIndex": 1,
+    "funFact": "A stalemate immediately ends the game in a draw, giving a losing side a dramatic last-ditch escape tactic.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-187",
+    "category": "sports",
+    "prompt": "Which IBM chess supercomputer famously defeated reigning World Champion Garry Kasparov in a six-game match in May 1997?",
+    "options": [
+      "AlphaZero",
+      "Stockfish",
+      "Deep Blue",
+      "Watson"
+    ],
+    "correctIndex": 2,
+    "funFact": "Deep Blue evaluated up to 200 million chess positions per second, marking a watershed moment in artificial intelligence.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-188",
+    "category": "sports",
+    "prompt": "In which city did American challenger Bobby Fischer defeat Soviet champion Boris Spassky in the 1972 \"Match of the Century\"?",
+    "options": [
+      "Belgrade",
+      "Vienna",
+      "Zurich",
+      "Reykjavik"
+    ],
+    "correctIndex": 3,
+    "funFact": "Fischer lost Game 1 and forfeited Game 2 before roaring back to break a 24-year Soviet grip on the World Chess Championship.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-189",
+    "category": "sports",
+    "prompt": "What special French-named chess move lets a pawn capture an enemy pawn that has just advanced two squares beside it as if it had moved only one?",
+    "options": [
+      "En passant",
+      "Zugzwang",
+      "Fianchetto",
+      "Gambit"
+    ],
+    "correctIndex": 0,
+    "funFact": "En passant (\"in passing\") must be executed immediately on the very next turn, or the right to make that capture vanishes.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-190",
+    "category": "sports",
+    "prompt": "How many territories divide the world map in a classic game of Risk?",
+    "options": [
+      "32",
+      "42",
+      "48",
+      "54"
+    ],
+    "correctIndex": 1,
+    "funFact": "French filmmaker Albert Lamorisse invented the game in 1957 as La Conquête du Monde before Parker Brothers renamed it Risk.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-191",
+    "category": "sports",
+    "prompt": "Which Norwegian chess prodigy held the Classical World Championship title for a decade (2013–2023) and achieved the highest FIDE Elo rating in history (2882)?",
+    "options": [
+      "Viswanathan Anand",
+      "Magnus Carlsen",
+      "Fabiano Caruana",
+      "Hikaru Nakamura"
+    ],
+    "correctIndex": 1,
+    "funFact": "Carlsen stunned the chess world in 2022 by voluntarily declining to defend his classical crown while remaining world No. 1.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-192",
+    "category": "sports",
+    "prompt": "What are the five resource cards traded and harvested in the base game of Catan?",
+    "options": [
+      "Gold, iron, wood, stone, and food",
+      "Timber, clay, cotton, corn, and coal",
+      "Wood, brick, wool, grain, and ore",
+      "Lumber, stone, fish, wheat, and silver"
+    ],
+    "correctIndex": 2,
+    "funFact": "German dental technician Klaus Teuber designed Settlers of Catan in 1995, sparking the worldwide Eurogame board-gaming renaissance.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-193",
+    "category": "sports",
+    "prompt": "In chess, what fast four-move checkmate targets the opponent’s vulnerable f7 (or f2) pawn using the queen and bishop?",
+    "options": [
+      "Smothered Mate",
+      "Anastasia’s Mate",
+      "Fool’s Mate",
+      "Scholar’s Mate"
+    ],
+    "correctIndex": 3,
+    "funFact": "While Scholar’s Mate catches countless beginners, Fool’s Mate is even shorter—ending the game in just two moves if White blunders catastrophically.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-194",
+    "category": "sports",
+    "prompt": "What numbered six-sided cube introduced in 1920s New York clubs lets backgammon players raise the stakes mid-game?",
+    "options": [
+      "The doubling cube",
+      "The gammon stone",
+      "The wager die",
+      "The pip block"
+    ],
+    "correctIndex": 0,
+    "funFact": "Marked with 2, 4, 8, 16, 32, and 64, the doubling cube transforms backgammon into a sharp game of probability and nerve.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-195",
+    "category": "sports",
+    "prompt": "What are the dimensions of a standard tournament Go board (goban), whose stones are placed on line intersections rather than squares?",
+    "options": [
+      "15 by 15 lines",
+      "19 by 19 lines",
+      "21 by 21 lines",
+      "25 by 25 lines"
+    ],
+    "correctIndex": 1,
+    "funFact": "A 19×19 board contains 361 intersections and more legal board configurations than there are atoms in the observable universe.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-196",
+    "category": "sports",
+    "prompt": "Which German chess term describes a position in which any legal move a player makes will worsen their situation?",
+    "options": [
+      "Luft",
+      "Zugzwang",
+      "Zeitnot",
+      "Zwischenzug"
+    ],
+    "correctIndex": 1,
+    "funFact": "Literally meaning \"compulsion to move,\" zugzwang is especially decisive in king-and-pawn endgames where passing would save the draw.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-197",
+    "category": "sports",
+    "prompt": "Who was the Hungarian-American physics professor who invented the mathematical rating system still used to rank chess players worldwide?",
+    "options": [
+      "Alan Turing",
+      "John von Neumann",
+      "Arpad Elo",
+      "Claude Shannon"
+    ],
+    "correctIndex": 2,
+    "funFact": "Though often mistakenly capitalized as \"ELO,\" Elo is a surname rather than an acronym, adopted officially by FIDE in 1970.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-198",
+    "category": "sports",
+    "prompt": "In traditional Chinese Mahjong, which four compass directions name both the players’ seats and the Wind honor tiles?",
+    "options": [
+      "Spring, Summer, Autumn, and Winter",
+      "Bamboo, Character, Dot, and Dragon",
+      "Red, Green, White, and Gold",
+      "North, South, East, and West"
+    ],
+    "correctIndex": 3,
+    "funFact": "East is always the starting dealer seat, and after every round the prevailing wind rotates counterclockwise around the table.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-199",
+    "category": "sports",
+    "prompt": "What is the highest possible score a darts player can achieve with three darts in a single turn?",
+    "options": [
+      "150",
+      "160",
+      "180",
+      "200"
+    ],
+    "correctIndex": 2,
+    "funFact": "Hitting three consecutive treble 20s triggers the famous booming announcer call of \"One hundred and eighty!\"",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-200",
+    "category": "sports",
+    "prompt": "Which racket sport holds the record for the fastest projectile speed, with smashes exceeding 500 km/h (310 mph)?",
+    "options": [
+      "Badminton",
+      "Table tennis",
+      "Tennis",
+      "Squash"
+    ],
+    "correctIndex": 0,
+    "funFact": "A feathered shuttlecock blasts off the strings at blistering speed before aerodynamic drag slows it sharply across the net.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-201",
+    "category": "sports",
+    "prompt": "How many points are required to win a standard game (set) in modern international table tennis, provided you lead by two?",
+    "options": [
+      "11",
+      "15",
+      "21",
+      "25"
+    ],
+    "correctIndex": 0,
+    "funFact": "The ITTF shortened games from 21 points to 11 in 2001 to heighten television drama and make every point count.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-202",
+    "category": "sports",
+    "prompt": "Which iconic New York City indoor arena above Penn Station is billed as \"The World’s Most Famous Arena\"?",
+    "options": [
+      "Radio City Hall",
+      "Madison Square Garden",
+      "Yankee Stadium",
+      "Barclays Center"
+    ],
+    "correctIndex": 1,
+    "funFact": "Home to the Knicks and Rangers, the current MSG is actually the fourth arena to carry the name since 1879.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spt-203",
+    "category": "sports",
+    "prompt": "In Japanese sumo wrestling, what is the supreme grand champion rank that can never be demoted once earned?",
+    "options": [
+      "Komusubi",
+      "Ozeki",
+      "Yokozuna",
+      "Sekiwake"
+    ],
+    "correctIndex": 2,
+    "funFact": "Because a yokozuna cannot be demoted, wrestlers who can no longer compete at championship caliber are expected to retire with dignity.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-204",
+    "category": "sports",
+    "prompt": "What are the three distinct weapons contested in Olympic fencing?",
+    "options": [
+      "Rapier, broadsword, and cutlass",
+      "Foil, rapier, and dagger",
+      "Épée, sabre, and claymore",
+      "Foil, épée, and sabre"
+    ],
+    "correctIndex": 3,
+    "funFact": "While foil and épée score exclusively with the tip of the blade, sabre also allows slashing touches with the blade’s edge.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-205",
+    "category": "sports",
+    "prompt": "Which monumental steel arch soaring 133 meters above London crowns the rebuilt home of English football?",
+    "options": [
+      "Wembley Stadium",
+      "Twickenham Stadium",
+      "Olympic Stadium",
+      "Emirates Stadium"
+    ],
+    "correctIndex": 0,
+    "funFact": "Opened in 2007 on the site of the original Twin Towers stadium, Wembley’s arch supports the entire weight of the north roof.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spt-206",
+    "category": "sports",
+    "prompt": "In equestrian polo, what are the seven-minute timed periods of play called?",
+    "options": [
+      "Heats",
+      "Chukkers",
+      "Innings",
+      "Ends"
+    ],
+    "correctIndex": 1,
+    "funFact": "Derived from the Hindi word chakkar (\"circle\" or \"turn\"), a typical polo match spans four to six chukkers so riders can change fresh ponies.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-207",
+    "category": "sports",
+    "prompt": "In Olympic target archery, how many points does an arrow earn for striking the innermost gold bullseye ring?",
+    "options": [
+      "5 points",
+      "10 points",
+      "12 points",
+      "25 points"
+    ],
+    "correctIndex": 1,
+    "funFact": "Outdoor recurve archers shoot from 70 meters away at a 10-ring gold center barely 12.2 centimeters wide—roughly the diameter of a CD.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spt-208",
+    "category": "sports",
+    "prompt": "What is the traditional clay-and-sand wrestling ring edged with braided rice-straw bales used in sumo tournaments called?",
+    "options": [
+      "Dojo",
+      "Mawashi",
+      "Dohyo",
+      "Tatami"
+    ],
+    "correctIndex": 2,
+    "funFact": "Sumo wrestlers toss handfuls of salt onto the dohyo before bouts in a Shinto ritual meant to purify the sacred ring.",
+    "difficulty": "hard"
+  }
+]

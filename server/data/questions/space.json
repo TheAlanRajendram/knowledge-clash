@@ -1,0 +1,2914 @@
+[
+  {
+    "id": "spc-1",
+    "category": "space",
+    "prompt": "Which planet in our Solar System is famous for its prominent, bright system of icy rings?",
+    "options": [
+      "Saturn",
+      "Jupiter",
+      "Neptune",
+      "Mars"
+    ],
+    "correctIndex": 0,
+    "funFact": "Saturn's main rings stretch over 280,000 kilometers wide yet are often less than 20 meters thick.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-2",
+    "category": "space",
+    "prompt": "Who became the first human being to walk on the surface of the Moon in July 1969?",
+    "options": [
+      "John Glenn",
+      "Buzz Aldrin",
+      "Neil Armstrong",
+      "Michael Collins"
+    ],
+    "correctIndex": 2,
+    "funFact": "Armstrong's Apollo 11 lunar module Eagle touched down with less than 30 seconds of landing fuel remaining.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-3",
+    "category": "space",
+    "prompt": "Which planet is nicknamed the Red Planet due to iron oxide dust covering its surface?",
+    "options": [
+      "Jupiter",
+      "Mercury",
+      "Venus",
+      "Mars"
+    ],
+    "correctIndex": 3,
+    "funFact": "Rust-colored dust storms on Mars can grow so huge that they occasionally engulf the entire planet for weeks.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-4",
+    "category": "space",
+    "prompt": "What is the name of the spiral galaxy that contains Earth and our Solar System?",
+    "options": [
+      "Milky Way",
+      "Andromeda",
+      "Triangulum",
+      "Sombrero"
+    ],
+    "correctIndex": 0,
+    "funFact": "The Milky Way contains an estimated 100 to 400 billion stars spanning roughly 100,000 light-years across.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-5",
+    "category": "space",
+    "prompt": "Which planet orbits closest to the Sun?",
+    "options": [
+      "Mercury",
+      "Mars",
+      "Venus",
+      "Earth"
+    ],
+    "correctIndex": 0,
+    "funFact": "Mercury races around the Sun in just 88 Earth days, making it the fastest-orbiting planet in the Solar System.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-6",
+    "category": "space",
+    "prompt": "Which is the largest planet in our Solar System by both diameter and mass?",
+    "options": [
+      "Saturn",
+      "Neptune",
+      "Jupiter",
+      "Uranus"
+    ],
+    "correctIndex": 2,
+    "funFact": "Jupiter is more than twice as massive as all the other planets in the Solar System combined.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-7",
+    "category": "space",
+    "prompt": "What is the hottest planet in our Solar System, thanks to a thick carbon-dioxide greenhouse atmosphere?",
+    "options": [
+      "Mars",
+      "Venus",
+      "Jupiter",
+      "Mercury"
+    ],
+    "correctIndex": 1,
+    "funFact": "Surface temperatures on Venus hover around 465°C—hot enough to melt lead even during its nighttime.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-8",
+    "category": "space",
+    "prompt": "What is the name of the famous giant storm that has raged in Jupiter's southern hemisphere for centuries?",
+    "options": [
+      "Hexagon Storm",
+      "Eyewall Vortex",
+      "Great Red Spot",
+      "Great Dark Spot"
+    ],
+    "correctIndex": 2,
+    "funFact": "Although it has slowly shrunk over the past century, the Great Red Spot is still wider than Earth.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-9",
+    "category": "space",
+    "prompt": "Which Soviet cosmonaut became the first human to journey into outer space in April 1961?",
+    "options": [
+      "Alexei Leonov",
+      "Sergei Korolev",
+      "Yuri Gagarin",
+      "Gherman Titov"
+    ],
+    "correctIndex": 2,
+    "funFact": "Gagarin completed a single 108-minute orbit of Earth aboard Vostok 1 before parachuting safely back to land.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-10",
+    "category": "space",
+    "prompt": "Which famous space telescope launched aboard Space Shuttle Discovery in 1990 and revolutionized astronomy?",
+    "options": [
+      "Hubble Space Telescope",
+      "Spitzer Space Telescope",
+      "Kepler Space Telescope",
+      "James Webb Space Telescope"
+    ],
+    "correctIndex": 0,
+    "funFact": "Orbiting roughly 540 kilometers above Earth, Hubble has captured over 1.5 million observations of the cosmos.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-11",
+    "category": "space",
+    "prompt": "Which distant icy world was reclassified from a major planet to a dwarf planet by astronomers in 2006?",
+    "options": [
+      "Pluto",
+      "Eris",
+      "Neptune",
+      "Ceres"
+    ],
+    "correctIndex": 0,
+    "funFact": "Pluto is smaller in diameter than Earth's Moon and takes 248 Earth years to complete one trip around the Sun.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-12",
+    "category": "space",
+    "prompt": "Which bright star currently sits almost directly above Earth's North Pole, making it the North Star?",
+    "options": [
+      "Sirius",
+      "Betelgeuse",
+      "Vega",
+      "Polaris"
+    ],
+    "correctIndex": 3,
+    "funFact": "Because Earth's axis slowly wobbles over a 26,000-year cycle, Vega will eventually replace Polaris as the North Star.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-13",
+    "category": "space",
+    "prompt": "What astronomical unit of distance equals how far light travels in one Earth year?",
+    "options": [
+      "Light-year",
+      "Parsec",
+      "Astronomical unit",
+      "Kiloparsec"
+    ],
+    "correctIndex": 0,
+    "funFact": "One light-year measures about 9.46 trillion kilometers—roughly 63,000 times the distance from Earth to the Sun.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-14",
+    "category": "space",
+    "prompt": "Which constellation is famous for the three bright aligned stars that form the Hunter's Belt?",
+    "options": [
+      "Cassiopeia",
+      "Scorpius",
+      "Ursa Major",
+      "Orion"
+    ],
+    "correctIndex": 3,
+    "funFact": "The three belt stars—Alnitak, Alnilam, and Mintaka—are massive blue supergiants hundreds of light-years away.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-15",
+    "category": "space",
+    "prompt": "What is the name of the towering spacecraft launched in 1969 to carry Apollo astronauts to the Moon?",
+    "options": [
+      "Atlas V",
+      "Saturn V",
+      "Falcon Heavy",
+      "Titan IV"
+    ],
+    "correctIndex": 1,
+    "funFact": "Standing 111 meters tall, the Saturn V remains the only launch vehicle to have carried humans beyond low Earth orbit.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-16",
+    "category": "space",
+    "prompt": "Which rocky region of the Solar System contains millions of irregular space rocks orbiting between Mars and Jupiter?",
+    "options": [
+      "Van Allen Belt",
+      "Oort Cloud",
+      "Kuiper Belt",
+      "Asteroid Belt"
+    ],
+    "correctIndex": 3,
+    "funFact": "Despite Hollywood depictions, objects in the Asteroid Belt are spread so far apart that spacecraft fly through it safely.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-17",
+    "category": "space",
+    "prompt": "What do astronomers call a space rock that survives its fiery plunge through Earth's atmosphere and hits the ground?",
+    "options": [
+      "Nebula",
+      "Meteorite",
+      "Comet",
+      "Meteoroid"
+    ],
+    "correctIndex": 1,
+    "funFact": "Scientists estimate that tens of thousands of meteorites hit Earth's surface every year, though most fall unnoticed into the oceans.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-18",
+    "category": "space",
+    "prompt": "Which famous comet swings back into the inner Solar System roughly every 76 years?",
+    "options": [
+      "Shoemaker-Levy 9",
+      "Halley's Comet",
+      "Hale-Bopp",
+      "Comet Encke"
+    ],
+    "correctIndex": 1,
+    "funFact": "Edmond Halley realized sightings from 1531, 1607, and 1682 were all the same comet, and it is next due back in 2061.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-19",
+    "category": "space",
+    "prompt": "Which planet is the farthest officially recognized major planet from the Sun?",
+    "options": [
+      "Uranus",
+      "Saturn",
+      "Pluto",
+      "Neptune"
+    ],
+    "correctIndex": 3,
+    "funFact": "Orbiting 30 times farther from the Sun than Earth, Neptune receives less than 0.1% of the sunlight we enjoy.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-20",
+    "category": "space",
+    "prompt": "What phenomenon occurs when the Moon moves directly between Earth and the Sun, casting its shadow on Earth?",
+    "options": [
+      "Solar eclipse",
+      "Lunar eclipse",
+      "Solstice",
+      "Equinox"
+    ],
+    "correctIndex": 0,
+    "funFact": "Total solar eclipses are possible only because the Sun is roughly 400 times wider than the Moon and also about 400 times farther away.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-21",
+    "category": "space",
+    "prompt": "Which agency built and operates the Mars rovers Curiosity and Perseverance?",
+    "options": [
+      "NASA",
+      "JAXA",
+      "ESA",
+      "Roscosmos"
+    ],
+    "correctIndex": 0,
+    "funFact": "NASA's Jet Propulsion Laboratory in Pasadena, California, designs and drives the agency's robotic Mars rovers.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-22",
+    "category": "space",
+    "prompt": "Which massive glowing ball of hot plasma makes up more than 99.8% of the entire mass of our Solar System?",
+    "options": [
+      "The Sun",
+      "Jupiter",
+      "Alpha Centauri",
+      "Saturn"
+    ],
+    "correctIndex": 0,
+    "funFact": "Every second, the Sun fuses roughly 600 million tons of hydrogen into helium in its blazing core.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-23",
+    "category": "space",
+    "prompt": "What is the name of the permanently crewed orbital laboratory circling Earth about 400 kilometers overhead?",
+    "options": [
+      "Mir",
+      "International Space Station",
+      "Skylab",
+      "Salyut 1"
+    ],
+    "correctIndex": 1,
+    "funFact": "Humans have lived continuously aboard the International Space Station since November 2000, orbiting Earth 16 times every day.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-24",
+    "category": "space",
+    "prompt": "What was the name of the very first artificial satellite launched into Earth orbit by the Soviet Union in 1957?",
+    "options": [
+      "Vostok 1",
+      "Sputnik 1",
+      "Luna 1",
+      "Explorer 1"
+    ],
+    "correctIndex": 1,
+    "funFact": "About the size of a beach ball, Sputnik 1 broadcast steady radio beeps heard by amateur operators worldwide for 21 days.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-25",
+    "category": "space",
+    "prompt": "Which region of spacetime has gravity so intense that not even light can escape once it crosses the boundary?",
+    "options": [
+      "White dwarf",
+      "Pulsar",
+      "Quasar",
+      "Black hole"
+    ],
+    "correctIndex": 3,
+    "funFact": "Black holes do not act like cosmic vacuum cleaners—if the Sun were replaced by a black hole of equal mass, Earth's orbit would stay the same.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-26",
+    "category": "space",
+    "prompt": "Which bright star in the constellation Canis Major is the brightest star in Earth's night sky?",
+    "options": [
+      "Sirius",
+      "Polaris",
+      "Vega",
+      "Arcturus"
+    ],
+    "correctIndex": 0,
+    "funFact": "Nicknamed the Dog Star, Sirius lies just 8.6 light-years away and actually has a faint white-dwarf companion called Sirius B.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-27",
+    "category": "space",
+    "prompt": "What is the name of the nearest major spiral galaxy to our Milky Way?",
+    "options": [
+      "Pinwheel Galaxy",
+      "Andromeda Galaxy",
+      "Whirlpool Galaxy",
+      "Cartwheel Galaxy"
+    ],
+    "correctIndex": 1,
+    "funFact": "Located 2.5 million light-years away, Andromeda is the most distant object easily visible to the unaided human eye.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-28",
+    "category": "space",
+    "prompt": "Who became the first woman to fly in space aboard Vostok 6 in June 1963?",
+    "options": [
+      "Mae Jemison",
+      "Svetlana Savitskaya",
+      "Valentina Tereshkova",
+      "Sally Ride"
+    ],
+    "correctIndex": 2,
+    "funFact": "An avid amateur parachutist, Tereshkova completed 48 orbits of Earth in just under three days and remains the only woman to fly a solo space mission.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-29",
+    "category": "space",
+    "prompt": "Which ice giant planet is famous for rotating almost completely on its side, tilted roughly 98 degrees?",
+    "options": [
+      "Uranus",
+      "Saturn",
+      "Neptune",
+      "Venus"
+    ],
+    "correctIndex": 0,
+    "funFact": "Because of Uranus's extreme tilt, each of its poles endures 42 continuous Earth years of sunlight followed by 42 years of darkness.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-30",
+    "category": "space",
+    "prompt": "Which astronaut followed Neil Armstrong down the ladder to become the second person to walk on the Moon?",
+    "options": [
+      "Buzz Aldrin",
+      "Jim Lovell",
+      "Alan Shepard",
+      "Pete Conrad"
+    ],
+    "correctIndex": 0,
+    "funFact": "Aldrin's iconic visor photograph on the lunar surface—taken by Armstrong—remains one of the most famous images in history.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-31",
+    "category": "space",
+    "prompt": "What is the name of the giant volcano on Mars that is the tallest planetary mountain in our Solar System?",
+    "options": [
+      "Maxwell Montes",
+      "Mauna Kea",
+      "Mount Sharp",
+      "Olympus Mons"
+    ],
+    "correctIndex": 3,
+    "funFact": "Rising nearly 22 kilometers high, Olympus Mons is roughly two and a half times the height of Mount Everest above sea level.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-32",
+    "category": "space",
+    "prompt": "Which natural light display shimmers across polar night skies when charged solar particles strike Earth's upper atmosphere?",
+    "options": [
+      "Corona",
+      "Aurora",
+      "Zodiacal light",
+      "Supernova"
+    ],
+    "correctIndex": 1,
+    "funFact": "Oxygen atoms glow green and red during auroras, while nitrogen molecules produce shimmering shades of purple and blue.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-33",
+    "category": "space",
+    "prompt": "Which powerful infrared space telescope launched on Christmas Day 2021 to succeed Hubble?",
+    "options": [
+      "Chandra X-ray Observatory",
+      "Gaia Space Telescope",
+      "James Webb Space Telescope",
+      "Fermi Telescope"
+    ],
+    "correctIndex": 2,
+    "funFact": "JWST unfolds a 6.5-meter primary mirror made of 18 gold-coated beryllium hexagons to peer back to the universe's earliest galaxies.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-34",
+    "category": "space",
+    "prompt": "What do scientists call the leading cosmological theory that the universe expanded from an ultra-hot, dense state 13.8 billion years ago?",
+    "options": [
+      "String Theory",
+      "Big Bang",
+      "Steady State",
+      "Panspermia"
+    ],
+    "correctIndex": 1,
+    "funFact": "Ironically, the phrase 'Big Bang' was coined dismissively in 1949 by astronomer Fred Hoyle, who favored a rival theory.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-35",
+    "category": "space",
+    "prompt": "Which lunar landing mission became famous for its dramatic rescue after an oxygen tank exploded en route to the Moon in 1970?",
+    "options": [
+      "Apollo 13",
+      "Apollo 8",
+      "Apollo 12",
+      "Apollo 1"
+    ],
+    "correctIndex": 0,
+    "funFact": "Astronauts Jim Lovell, Jack Swigert, and Fred Haise used the Lunar Module Aquarius as a lifeboat to swing safely around the Moon.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-36",
+    "category": "space",
+    "prompt": "What name do North American stargazers give to the famous seven-star ladle pattern inside Ursa Major known in the UK as the Plough?",
+    "options": [
+      "Big Dipper",
+      "Little Dipper",
+      "Southern Cross",
+      "Pleiades"
+    ],
+    "correctIndex": 0,
+    "funFact": "Extending an imaginary line through the two outer stars of the Big Dipper's bowl points straight toward Polaris.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-37",
+    "category": "space",
+    "prompt": "Who became the first American woman to travel into space aboard Space Shuttle Challenger in 1983?",
+    "options": [
+      "Sally Ride",
+      "Christa McAuliffe",
+      "Peggy Whitson",
+      "Eileen Collins"
+    ],
+    "correctIndex": 0,
+    "funFact": "Before joining NASA, Ride earned a PhD in physics from Stanford and was a nationally ranked junior tennis player.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-38",
+    "category": "space",
+    "prompt": "Which planet is the only one in our Solar System known to support liquid water oceans on its surface?",
+    "options": [
+      "Europa",
+      "Earth",
+      "Venus",
+      "Mars"
+    ],
+    "correctIndex": 1,
+    "funFact": "Roughly 71% of Earth's surface is covered by liquid water, giving it its nickname, the Blue Marble.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-39",
+    "category": "space",
+    "prompt": "What is the name of the tiny robotic helicopter that made the first powered flight on Mars in April 2021?",
+    "options": [
+      "Opportunity",
+      "Perseverance",
+      "Sojourner",
+      "Ingenuity"
+    ],
+    "correctIndex": 3,
+    "funFact": "Originally designed for just five test flights, Ingenuity completed 72 flights across Mars over nearly three years.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-40",
+    "category": "space",
+    "prompt": "Which Polish astronomer sparked a scientific revolution in 1543 by proposing that Earth and the planets orbit the Sun?",
+    "options": [
+      "Tycho Brahe",
+      "Johannes Kepler",
+      "Nicolaus Copernicus",
+      "Galileo Galilei"
+    ],
+    "correctIndex": 2,
+    "funFact": "Copernicus waited until the final year of his life to publish his heliocentric masterpiece, De revolutionibus orbium coelestium.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-41",
+    "category": "space",
+    "prompt": "How many officially recognized major planets orbit our Sun?",
+    "options": [
+      "8",
+      "10",
+      "7",
+      "9"
+    ],
+    "correctIndex": 0,
+    "funFact": "The eight planets divide neatly into four rocky inner worlds, two gas giants, and two outer ice giants.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-42",
+    "category": "space",
+    "prompt": "Which colossal explosion marks the violent death of a massive star, briefly outshining an entire galaxy?",
+    "options": [
+      "Planetary nebula",
+      "Supernova",
+      "Solar flare",
+      "Nova"
+    ],
+    "correctIndex": 1,
+    "funFact": "Heavy elements like gold, iron, and calcium forged inside stars and supernovae make up the atoms in our bodies.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-43",
+    "category": "space",
+    "prompt": "What is the name of the bright open star cluster in Taurus often called the Seven Sisters?",
+    "options": [
+      "Hyades",
+      "Beehive Cluster",
+      "Omega Centauri",
+      "Pleiades"
+    ],
+    "correctIndex": 3,
+    "funFact": "The Pleiades inspire the six-star emblem of the Japanese carmaker Subaru—the Japanese name for the cluster.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-44",
+    "category": "space",
+    "prompt": "Which NASA program is currently working to return astronauts to the Moon and land the first woman and person of color there?",
+    "options": [
+      "Mercury",
+      "Artemis",
+      "Gemini",
+      "Constellation"
+    ],
+    "correctIndex": 1,
+    "funFact": "In Greek mythology, Artemis is the twin sister of Apollo and the goddess of the Moon.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-45",
+    "category": "space",
+    "prompt": "Which Italian scientist turned a telescope skyward in 1610 and discovered four large moons orbiting Jupiter?",
+    "options": [
+      "Edmond Halley",
+      "Isaac Newton",
+      "Galileo Galilei",
+      "Christiaan Huygens"
+    ],
+    "correctIndex": 2,
+    "funFact": "Those four moons—Io, Europa, Ganymede, and Callisto—are still called the Galilean satellites in his honor.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-46",
+    "category": "space",
+    "prompt": "Which company developed the Falcon 9, the first orbital-class rocket booster to land vertically and fly again?",
+    "options": [
+      "SpaceX",
+      "Rocket Lab",
+      "Boeing",
+      "Blue Origin"
+    ],
+    "correctIndex": 0,
+    "funFact": "SpaceX first landed a Falcon 9 booster upright at Cape Canaveral in December 2015, transforming launch economics.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-47",
+    "category": "space",
+    "prompt": "What name is given to the glowing cloud of gas and dust in space where new stars are often born?",
+    "options": [
+      "Quasar",
+      "Nebula",
+      "Pulsar",
+      "Asteroid"
+    ],
+    "correctIndex": 1,
+    "funFact": "The word nebula comes from the Latin term for 'cloud' or 'mist.'",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-48",
+    "category": "space",
+    "prompt": "Which flat dark volcanic plain on the Moon served as the landing site for Apollo 11?",
+    "options": [
+      "Sea of Tranquility",
+      "Sea of Serenity",
+      "Ocean of Storms",
+      "Sea of Crises"
+    ],
+    "correctIndex": 0,
+    "funFact": "Despite their watery names, lunar 'seas'—or maria—are ancient basins flooded by solidified basaltic lava billions of years ago.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-49",
+    "category": "space",
+    "prompt": "Which planet has the shortest day in our Solar System, spinning once on its axis in just under 10 hours?",
+    "options": [
+      "Jupiter",
+      "Mercury",
+      "Saturn",
+      "Mars"
+    ],
+    "correctIndex": 0,
+    "funFact": "Jupiter's furious spin flattens it slightly at the poles and whips its clouds into alternating bands and jet streams.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-50",
+    "category": "space",
+    "prompt": "What is the name of the twin NASA probes launched in 1977 that carry Golden Records of Earth's sounds and music?",
+    "options": [
+      "Viking",
+      "Voyager",
+      "Pioneer",
+      "Mariner"
+    ],
+    "correctIndex": 1,
+    "funFact": "Curated by a committee chaired by Carl Sagan, each Golden Record includes greetings in 55 languages, whale songs, and Chuck Berry's 'Johnny B. Goode.'",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-51",
+    "category": "space",
+    "prompt": "Which star is the closest star to Earth besides our own Sun?",
+    "options": [
+      "Proxima Centauri",
+      "Sirius",
+      "Betelgeuse",
+      "Barnard's Star"
+    ],
+    "correctIndex": 0,
+    "funFact": "Even at 4.24 light-years away, Proxima Centauri is a dim red dwarf far too faint to see without a telescope.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-52",
+    "category": "space",
+    "prompt": "Which Soviet space dog became the first living creature to orbit Earth aboard Sputnik 2 in 1957?",
+    "options": [
+      "Ham",
+      "Belka",
+      "Strelka",
+      "Laika"
+    ],
+    "correctIndex": 3,
+    "funFact": "A stray terrier mix picked up from the streets of Moscow, Laika proved living passengers could survive rocket launch and weightlessness.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-53",
+    "category": "space",
+    "prompt": "What phenomenon causes a comet to grow a glowing tail stretching millions of kilometers across space?",
+    "options": [
+      "Static electricity from Jupiter",
+      "Friction with Earth's air",
+      "Solar heat and wind vaporizing its ice",
+      "Volcanic eruptions inside its core"
+    ],
+    "correctIndex": 2,
+    "funFact": "A comet's tail always points away from the Sun—not behind the direction it travels—pushed back by sunlight and solar wind.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-54",
+    "category": "space",
+    "prompt": "Which Florida facility has served as the primary launchpad for NASA's crewed missions since the Apollo era?",
+    "options": [
+      "Vandenberg Space Force Base",
+      "Wallops Flight Facility",
+      "Johnson Space Center",
+      "Kennedy Space Center"
+    ],
+    "correctIndex": 3,
+    "funFact": "Launch Complex 39A at Kennedy Space Center launched Apollo 11, numerous Space Shuttles, and modern crewed Dragon flights.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-55",
+    "category": "space",
+    "prompt": "Which planet has two small, potato-shaped moons named Phobos and Deimos?",
+    "options": [
+      "Venus",
+      "Mercury",
+      "Mars",
+      "Uranus"
+    ],
+    "correctIndex": 2,
+    "funFact": "Named after the Greek gods of fear and dread, Phobos orbits Mars so closely that it rises in the west and sets in the east.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-56",
+    "category": "space",
+    "prompt": "What term describes any planet orbiting a star outside our own Solar System?",
+    "options": [
+      "Exoplanet",
+      "Rogue moon",
+      "Planetesimal",
+      "Dwarf planet"
+    ],
+    "correctIndex": 0,
+    "funFact": "Since the first discoveries in the 1990s, astronomers have confirmed more than 5,500 exoplanets across the Milky Way.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-57",
+    "category": "space",
+    "prompt": "Which bright planet is frequently nicknamed both the Morning Star and the Evening Star?",
+    "options": [
+      "Mars",
+      "Mercury",
+      "Venus",
+      "Jupiter"
+    ],
+    "correctIndex": 2,
+    "funFact": "Reflective sulfuric-acid clouds make Venus the brightest natural object in Earth's sky after the Sun and the Moon.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-58",
+    "category": "space",
+    "prompt": "Which massive red supergiant star marks the bright eastern shoulder of the constellation Orion?",
+    "options": [
+      "Antares",
+      "Betelgeuse",
+      "Rigel",
+      "Aldebaran"
+    ],
+    "correctIndex": 1,
+    "funFact": "If placed at the center of our Solar System, Betelgeuse's bloated outer layers would engulf the orbits of Mercury, Venus, Earth, and Mars.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-59",
+    "category": "space",
+    "prompt": "What is the name of the invisible force that keeps planets in orbit around the Sun and holds galaxies together?",
+    "options": [
+      "Radiation pressure",
+      "Magnetism",
+      "Nuclear fission",
+      "Gravity"
+    ],
+    "correctIndex": 3,
+    "funFact": "In Albert Einstein's general relativity, gravity is explained as the curvature of spacetime caused by mass and energy.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-60",
+    "category": "space",
+    "prompt": "Which moon of Saturn is larger than the planet Mercury and is veiled in thick orange haze?",
+    "options": [
+      "Europa",
+      "Enceladus",
+      "Ganymede",
+      "Titan"
+    ],
+    "correctIndex": 3,
+    "funFact": "Titan is the only world besides Earth known to have rain, rivers, and lakes on its surface—though they are made of liquid methane and ethane.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-61",
+    "category": "space",
+    "prompt": "What famous constellation visible in the Southern Hemisphere appears on the flags of Australia, New Zealand, and Brazil?",
+    "options": [
+      "Scorpius",
+      "Orion",
+      "Southern Cross",
+      "Centaurus"
+    ],
+    "correctIndex": 2,
+    "funFact": "Officially named Crux, the Southern Cross is the smallest of the 88 modern constellations yet one of the brightest and most recognizable.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-62",
+    "category": "space",
+    "prompt": "Who was the first American astronaut to travel into space, making a 15-minute suborbital flight in May 1961?",
+    "options": [
+      "Gus Grissom",
+      "Alan Shepard",
+      "John Glenn",
+      "Gordon Cooper"
+    ],
+    "correctIndex": 1,
+    "funFact": "Ten years later, as commander of Apollo 14, Shepard famously smuggled a six-iron club head to the Moon and hit two golf balls.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-63",
+    "category": "space",
+    "prompt": "Why do astronauts float weightlessly aboard the International Space Station?",
+    "options": [
+      "Cabin air pressure counteracts Earth's pull",
+      "Earth's gravity drops to zero above the atmosphere",
+      "Spinning station hulls cancel out gravity",
+      "They are in continuous free fall around Earth"
+    ],
+    "correctIndex": 3,
+    "funFact": "At the ISS's altitude, Earth's gravity is still about 90% as strong as on the ground—astronauts float because they and the station fall around Earth together.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-64",
+    "category": "space",
+    "prompt": "Which August meteor shower is one of the most reliable and popular annual 'shooting star' displays in the Northern Hemisphere?",
+    "options": [
+      "Leonids",
+      "Perseids",
+      "Lyrids",
+      "Quadrantids"
+    ],
+    "correctIndex": 1,
+    "funFact": "The Perseids occur each August when Earth plows through the dusty debris trail left behind by Comet Swift-Tuttle.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-65",
+    "category": "space",
+    "prompt": "Which reusable winged NASA spacecraft fleet flew 135 missions between 1981 and 2011?",
+    "options": [
+      "Space Shuttle",
+      "Soyuz",
+      "Apollo",
+      "Starliner"
+    ],
+    "correctIndex": 0,
+    "funFact": "Five spaceworthy orbiters flew in the program: Columbia, Challenger, Discovery, Atlantis, and Endeavour.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-66",
+    "category": "space",
+    "prompt": "What is the name of the famous 'blue dot' photograph of Earth taken by Voyager 1 from six billion kilometers away?",
+    "options": [
+      "Cosmic Cradle",
+      "Blue Marble",
+      "Pale Blue Dot",
+      "Earthrise"
+    ],
+    "correctIndex": 2,
+    "funFact": "Carl Sagan convinced NASA to turn Voyager 1's camera backward in 1990 to snap the portrait, in which Earth fills less than a single pixel.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-67",
+    "category": "space",
+    "prompt": "Which planet has an average density lower than liquid water, meaning it would theoretically float in a colossal bathtub?",
+    "options": [
+      "Uranus",
+      "Jupiter",
+      "Neptune",
+      "Saturn"
+    ],
+    "correctIndex": 3,
+    "funFact": "Composed mostly of hydrogen and helium, Saturn has a mean density of just 0.687 grams per cubic centimeter.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-68",
+    "category": "space",
+    "prompt": "Which famous 1968 Apollo 8 photograph showed our home planet rising above the stark gray horizon of the Moon?",
+    "options": [
+      "Blue Marble",
+      "Earthrise",
+      "Pale Blue Dot",
+      "Tranquility Dawn"
+    ],
+    "correctIndex": 1,
+    "funFact": "Snapped by astronaut Bill Anders on Christmas Eve 1968, Earthrise is widely credited with inspiring the modern environmental movement.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-69",
+    "category": "space",
+    "prompt": "Which spacecraft became the first American astronaut flight to orbit Earth, piloted by John Glenn in 1962?",
+    "options": [
+      "Gemini 3",
+      "Freedom 7",
+      "Friendship 7",
+      "Apollo 1"
+    ],
+    "correctIndex": 2,
+    "funFact": "John Glenn completed three orbits in under five hours and later returned to space at age 77 aboard Space Shuttle Discovery.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-70",
+    "category": "space",
+    "prompt": "What is the name of the bright outer atmosphere of the Sun, dramatically visible as a pearly halo during a total solar eclipse?",
+    "options": [
+      "Photosphere",
+      "Chromosphere",
+      "Heliopause",
+      "Corona"
+    ],
+    "correctIndex": 3,
+    "funFact": "Mysteriously, the Sun's corona burns at over one million degrees Celsius—hundreds of times hotter than the solar surface below it.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "spc-71",
+    "category": "space",
+    "prompt": "Which moon of Jupiter is the most volcanically active world in the entire Solar System?",
+    "options": [
+      "Io",
+      "Ganymede",
+      "Callisto",
+      "Europa"
+    ],
+    "correctIndex": 0,
+    "funFact": "Gravitational tugging from Jupiter and neighboring moons flexes Io's interior, fueling more than 400 active volcanoes.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-72",
+    "category": "space",
+    "prompt": "Who performed the first spacewalk in history, floating outside Voskhod 2 for 12 minutes in March 1965?",
+    "options": [
+      "Yuri Gagarin",
+      "Ed White",
+      "Alexei Leonov",
+      "Valeri Bykovsky"
+    ],
+    "correctIndex": 2,
+    "funFact": "Leonov's spacesuit ballooned so stiffly in the vacuum that he had to bleed air from it just to squeeze back through the airlock.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-73",
+    "category": "space",
+    "prompt": "Which planet rotates backward—from east to west—so that the Sun rises in the west and sets in the east?",
+    "options": [
+      "Venus",
+      "Mars",
+      "Neptune",
+      "Mercury"
+    ],
+    "correctIndex": 0,
+    "funFact": "Venus spins so slowly that a single sidereal Venusian day (243 Earth days) is actually longer than its 225-day year.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-74",
+    "category": "space",
+    "prompt": "Which spacecraft is the only probe ever to have visited all four giant planets: Jupiter, Saturn, Uranus, and Neptune?",
+    "options": [
+      "Cassini",
+      "Voyager 2",
+      "Pioneer 11",
+      "Voyager 1"
+    ],
+    "correctIndex": 1,
+    "funFact": "Voyager 2 took advantage of a rare 'Grand Tour' planetary alignment that happens only once every 175 years.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-75",
+    "category": "space",
+    "prompt": "Which massive canyon system on Mars stretches over 4,000 kilometers long, dwarfing Earth's Grand Canyon?",
+    "options": [
+      "Tharsis Rise",
+      "Valles Marineris",
+      "Gale Crater",
+      "Hellas Planitia"
+    ],
+    "correctIndex": 1,
+    "funFact": "Named after the Mariner 9 orbiter that discovered it, Valles Marineris would span nearly the entire width of the United States.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-76",
+    "category": "space",
+    "prompt": "What is the name of the largest moon in our Solar System, which orbits Jupiter and is bigger than Mercury?",
+    "options": [
+      "Triton",
+      "Ganymede",
+      "Callisto",
+      "Titan"
+    ],
+    "correctIndex": 1,
+    "funFact": "Ganymede is also the only moon in the Solar System known to generate its own intrinsic magnetic field.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-77",
+    "category": "space",
+    "prompt": "Which European-built lander detached from NASA's Cassini orbiter in 2005 to make the first landing in the outer Solar System on Titan?",
+    "options": [
+      "Philae",
+      "Schiaparelli",
+      "Beagle 2",
+      "Huygens"
+    ],
+    "correctIndex": 3,
+    "funFact": "Huygens snapped eerie orange photos of rounded water-ice 'pebbles' and transmitted data from Titan's frigid surface for 72 minutes.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-78",
+    "category": "space",
+    "prompt": "Which famous Hubble photograph depicts towering columns of interstellar gas and dust inside the Eagle Nebula?",
+    "options": [
+      "Pillars of Creation",
+      "Hands of God",
+      "Cosmic Cliffs",
+      "Horsehead Spire"
+    ],
+    "correctIndex": 0,
+    "funFact": "The tallest of the three Pillars of Creation spans roughly four to five light-years from base to tip.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-79",
+    "category": "space",
+    "prompt": "Which astronomer proved in the 1920s that Andromeda lies far outside the Milky Way and that the universe is expanding?",
+    "options": [
+      "Carl Sagan",
+      "Harlow Shapley",
+      "Georges Lemaitre",
+      "Edwin Hubble"
+    ],
+    "correctIndex": 3,
+    "funFact": "Using the 100-inch Hooker Telescope at Mount Wilson, Hubble measured Cepheid variable stars to reveal a cosmos packed with galaxies.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-80",
+    "category": "space",
+    "prompt": "What is the name of the icy moon of Jupiter whose fractured crust hides a global saltwater ocean?",
+    "options": [
+      "Europa",
+      "Io",
+      "Callisto",
+      "Amalthea"
+    ],
+    "correctIndex": 0,
+    "funFact": "Astrobiologists rank Europa among the most promising places beyond Earth to search for extraterrestrial microbial life.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-81",
+    "category": "space",
+    "prompt": "Which astronaut remained alone in lunar orbit aboard Command Module Columbia while Armstrong and Aldrin walked on the Moon?",
+    "options": [
+      "Stuart Roosa",
+      "Richard Gordon",
+      "Ken Mattingly",
+      "Michael Collins"
+    ],
+    "correctIndex": 3,
+    "funFact": "Whenever Collins passed behind the Moon's far side, he was temporarily more isolated from humanity than any person in history.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-82",
+    "category": "space",
+    "prompt": "Which planet was the first to be discovered through mathematical prediction before anyone spotted it through a telescope?",
+    "options": [
+      "Uranus",
+      "Pluto",
+      "Neptune",
+      "Mercury"
+    ],
+    "correctIndex": 2,
+    "funFact": "Unexplained tugs in Uranus's orbit led Urbain Le Verrier and John Couch Adams to calculate Neptune's position, confirmed by Johann Galle in 1846.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-83",
+    "category": "space",
+    "prompt": "What is the internationally recognized altitude boundary of outer space, known as the Kármán line?",
+    "options": [
+      "400 kilometers",
+      "100 kilometers",
+      "50 kilometers",
+      "250 kilometers"
+    ],
+    "correctIndex": 1,
+    "funFact": "Named after physicist Theodore von Kármán, it marks the approximate height where air becomes too thin for winged aircraft to fly.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-84",
+    "category": "space",
+    "prompt": "Which icy moon of Saturn blasts towering plumes of water vapor and organic molecules from fractures at its south pole?",
+    "options": [
+      "Dione",
+      "Rhea",
+      "Enceladus",
+      "Mimas"
+    ],
+    "correctIndex": 2,
+    "funFact": "Enceladus's geysers continuously feed fresh ice particles into Saturn's diffuse outer E ring.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-85",
+    "category": "space",
+    "prompt": "Which spacecraft flew past Pluto in July 2015, revealing its bright heart-shaped nitrogen glacier?",
+    "options": [
+      "Stardust",
+      "New Horizons",
+      "Dawn",
+      "Juno"
+    ],
+    "correctIndex": 1,
+    "funFact": "After Pluto, New Horizons flew past the distant snowman-shaped Kuiper Belt object Arrokoth on New Year's Day 2019.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-86",
+    "category": "space",
+    "prompt": "Which German mathematician formulated the three laws of planetary motion, showing that planets move in elliptical orbits?",
+    "options": [
+      "Isaac Newton",
+      "Galileo Galilei",
+      "Tycho Brahe",
+      "Johannes Kepler"
+    ],
+    "correctIndex": 3,
+    "funFact": "Kepler relied on Tycho Brahe's extraordinarily precise naked-eye observations of Mars to abandon circular orbits forever.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-87",
+    "category": "space",
+    "prompt": "What is the name of the supermassive black hole lurking at the very center of our Milky Way galaxy?",
+    "options": [
+      "Sagittarius A*",
+      "M87*",
+      "Cygnus X-1",
+      "TON 618"
+    ],
+    "correctIndex": 0,
+    "funFact": "Weighing roughly four million times the mass of our Sun, Sagittarius A* was directly imaged by the Event Horizon Telescope in 2022.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-88",
+    "category": "space",
+    "prompt": "Which NASA spacecraft became the fastest human-made object in history as it repeatedly dives through the Sun's outer corona?",
+    "options": [
+      "Voyager 1",
+      "New Horizons",
+      "Parker Solar Probe",
+      "Solar Orbiter"
+    ],
+    "correctIndex": 2,
+    "funFact": "Protected by a carbon-composite heat shield, Parker Solar Probe exceeds 635,000 kilometers per hour at closest solar approach.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-89",
+    "category": "space",
+    "prompt": "Which country achieved the first soft landing on the far side of the Moon with its Chang'e 4 mission in January 2019?",
+    "options": [
+      "Russia",
+      "Japan",
+      "India",
+      "China"
+    ],
+    "correctIndex": 3,
+    "funFact": "Because the Moon blocks direct radio signals from its far side, China placed the Queqiao relay satellite beyond the Moon to keep in touch.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-90",
+    "category": "space",
+    "prompt": "Which massive dwarf planet is the largest object residing in the main Asteroid Belt between Mars and Jupiter?",
+    "options": [
+      "Pallas",
+      "Vesta",
+      "Ceres",
+      "Eris"
+    ],
+    "correctIndex": 2,
+    "funFact": "Discovered in 1801, Ceres accounts for nearly a third of the entire Asteroid Belt's mass and was orbited by NASA's Dawn probe.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-91",
+    "category": "space",
+    "prompt": "Who became the first African American woman to fly in space aboard Space Shuttle Endeavour in 1992?",
+    "options": [
+      "Jeanette Epps",
+      "Katherine Johnson",
+      "Mae Jemison",
+      "Stephanie Wilson"
+    ],
+    "correctIndex": 2,
+    "funFact": "A physician and engineer, Jemison was such a Star Trek fan that she opened every mission shift with 'Hailing frequencies open.'",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-92",
+    "category": "space",
+    "prompt": "Which Soviet space probe achieved the first-ever soft landing on Venus in 1970, transmitting surface data for 23 minutes?",
+    "options": [
+      "Venera 7",
+      "Mariner 2",
+      "Vega 1",
+      "Luna 9"
+    ],
+    "correctIndex": 0,
+    "funFact": "Built like a titanium pressure hull, Venera 7 survived crushing pressure 90 times Earth's atmosphere before succumbing to Venusian heat.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-93",
+    "category": "space",
+    "prompt": "What term describes the orbital region around a star where temperatures allow liquid water to exist on a rocky planet's surface?",
+    "options": [
+      "Roche limit",
+      "Kuiper Belt",
+      "Terminator zone",
+      "Habitable zone"
+    ],
+    "correctIndex": 3,
+    "funFact": "Often nicknamed the Goldilocks zone, its distance depends on a star's brightness—sitting much closer around cool red dwarfs than around our Sun.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-94",
+    "category": "space",
+    "prompt": "Which Apollo 17 commander became the last human being to leave footprints on the Moon in December 1972?",
+    "options": [
+      "Harrison Schmitt",
+      "Charles Duke",
+      "John Young",
+      "Gene Cernan"
+    ],
+    "correctIndex": 3,
+    "funFact": "Before climbing the ladder for the final time, Cernan famously traced his daughter's initials 'TDC' into the lunar dust.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-95",
+    "category": "space",
+    "prompt": "Which planet boasts the fastest sustained winds in the Solar System, whipping methane clouds at over 2,000 kilometers per hour?",
+    "options": [
+      "Saturn",
+      "Jupiter",
+      "Venus",
+      "Neptune"
+    ],
+    "correctIndex": 3,
+    "funFact": "Neptune radiates more than twice as much internal heat as it receives from the distant Sun, powering its supersonic storms.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-96",
+    "category": "space",
+    "prompt": "What is the name of the icy region of small bodies orbiting beyond Neptune, home to Pluto, Eris, and Makemake?",
+    "options": [
+      "Oort Cloud",
+      "Asteroid Belt",
+      "Kuiper Belt",
+      "Trojan Belt"
+    ],
+    "correctIndex": 2,
+    "funFact": "Named after Dutch-American astronomer Gerard Kuiper, the belt resembles a thick donut stretching from 30 to 50 astronomical units from the Sun.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-97",
+    "category": "space",
+    "prompt": "Which famous supernova remnant in Taurus was created by a bright 'guest star' recorded by Chinese astronomers in 1054 CE?",
+    "options": [
+      "Crab Nebula",
+      "Orion Nebula",
+      "Ring Nebula",
+      "Helix Nebula"
+    ],
+    "correctIndex": 0,
+    "funFact": "At the heart of the Crab Nebula spins a neutron star pulsar rotating 30 times every second.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-98",
+    "category": "space",
+    "prompt": "Which 2022 NASA mission intentionally crashed a spacecraft into the asteroid moonlet Dimorphos to test planetary defense?",
+    "options": [
+      "Deep Impact",
+      "DART",
+      "OSIRIS-REx",
+      "Lucy"
+    ],
+    "correctIndex": 1,
+    "funFact": "The Double Asteroid Redirection Test shortened Dimorphos's orbit around Didymos by 33 minutes—far more than minimum mission goals.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-99",
+    "category": "space",
+    "prompt": "Which country became the first to softly land a spacecraft near the Moon's south polar region with Chandrayaan-3 in August 2023?",
+    "options": [
+      "United States",
+      "India",
+      "Japan",
+      "China"
+    ],
+    "correctIndex": 1,
+    "funFact": "Chandrayaan-3's Vikram lander and Pragyan rover confirmed the presence of sulfur and other elements in the southern lunar regolith.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-100",
+    "category": "space",
+    "prompt": "What is the name of America's first space station, launched in 1973 and occupied by three consecutive crews?",
+    "options": [
+      "Mir",
+      "Salyut 1",
+      "Freedom",
+      "Skylab"
+    ],
+    "correctIndex": 3,
+    "funFact": "Converted from the upper stage of a Saturn V rocket, Skylab had to be rescued in orbit by its first crew after losing a solar wing during launch.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-101",
+    "category": "space",
+    "prompt": "Which huge comet broke into over 20 fragments and slammed dramatically into Jupiter in July 1994?",
+    "options": [
+      "Comet Hyakutake",
+      "Shoemaker-Levy 9",
+      "Halley's Comet",
+      "Comet NEOWISE"
+    ],
+    "correctIndex": 1,
+    "funFact": "The impacts left Earth-sized dark scars across Jupiter's cloud tops, giving astronomers their first live view of a major Solar System collision.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-102",
+    "category": "space",
+    "prompt": "What type of ultra-dense stellar remnant is left behind after a Sun-like star sheds its outer layers as a planetary nebula?",
+    "options": [
+      "White dwarf",
+      "Black hole",
+      "Brown dwarf",
+      "Neutron star"
+    ],
+    "correctIndex": 0,
+    "funFact": "A white dwarf packs roughly the Sun's mass into a glowing ember about the size of Earth.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-103",
+    "category": "space",
+    "prompt": "Which distinctive geometric storm pattern circles Saturn's north pole, spanning nearly 30,000 kilometers across?",
+    "options": [
+      "An equilateral triangle",
+      "A six-sided hexagon",
+      "A twin-eyed spiral",
+      "A perfect square"
+    ],
+    "correctIndex": 1,
+    "funFact": "First spotted by Voyager and studied in detail by Cassini, Saturn's polar hexagon is a persistent jet stream wave.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-104",
+    "category": "space",
+    "prompt": "Which spaceport in Kazakhstan served as the launch site for both Sputnik 1 and Yuri Gagarin's Vostok 1?",
+    "options": [
+      "Vostochny Cosmodrome",
+      "Plesetsk Cosmodrome",
+      "Baikonur Cosmodrome",
+      "Kapustin Yar"
+    ],
+    "correctIndex": 2,
+    "funFact": "Still leased by Russia from Kazakhstan, Baikonur is the world's oldest and largest operational space launch facility.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-105",
+    "category": "space",
+    "prompt": "Which NASA planet-hunting telescope stared at a single patch of Cygnus from 2009 to 2013 and discovered over 2,600 exoplanets?",
+    "options": [
+      "Spitzer",
+      "Hubble",
+      "Chandra",
+      "Kepler"
+    ],
+    "correctIndex": 3,
+    "funFact": "Kepler proved statistically that planets outnumber stars in our Milky Way galaxy.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-106",
+    "category": "space",
+    "prompt": "Which massive blue supergiant star forms the bright western foot of the constellation Orion?",
+    "options": [
+      "Sirius",
+      "Betelgeuse",
+      "Bellatrix",
+      "Rigel"
+    ],
+    "correctIndex": 3,
+    "funFact": "Although Rigel lies roughly 860 light-years away, it shines tens of thousands of times more luminously than our Sun.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-107",
+    "category": "space",
+    "prompt": "What name is given to the boundary around a black hole beyond which no matter or light can escape?",
+    "options": [
+      "Ergosphere",
+      "Event horizon",
+      "Photon sphere",
+      "Roche lobe"
+    ],
+    "correctIndex": 1,
+    "funFact": "To a distant observer, an astronaut falling toward an event horizon would appear to slow down, redden, and freeze at the edge.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-108",
+    "category": "space",
+    "prompt": "Which European Space Agency probe chased Comet 67P for ten years and deployed the Philae lander onto its surface in 2014?",
+    "options": [
+      "BepiColombo",
+      "Giotto",
+      "Juice",
+      "Rosetta"
+    ],
+    "correctIndex": 3,
+    "funFact": "Philae bounced twice across the comet's weak gravity before settling under a cliff, yet still completed its primary science sequence.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-109",
+    "category": "space",
+    "prompt": "Which Saturnian moon bears a massive impact crater named Herschel, giving it an uncanny resemblance to the Death Star?",
+    "options": [
+      "Mimas",
+      "Tethys",
+      "Hyperion",
+      "Iapetus"
+    ],
+    "correctIndex": 0,
+    "funFact": "Measuring 130 kilometers wide, Herschel Crater covers nearly a third of Mimas's entire diameter.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-110",
+    "category": "space",
+    "prompt": "What is the name of the famous 'missing mass' that does not emit or absorb light yet holds galaxies together gravitationally?",
+    "options": [
+      "Dark matter",
+      "Cosmic dust",
+      "Antimatter",
+      "Dark energy"
+    ],
+    "correctIndex": 0,
+    "funFact": "Astronomers estimate that dark matter outweighs ordinary atomic matter by roughly five to one across the universe.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-111",
+    "category": "space",
+    "prompt": "Which U.S. astronomer discovered Pluto in February 1930 by comparing photographic plates at Lowell Observatory?",
+    "options": [
+      "Edwin Hubble",
+      "Clyde Tombaugh",
+      "Percival Lowell",
+      "Gerard Kuiper"
+    ],
+    "correctIndex": 1,
+    "funFact": "A small portion of Tombaugh's ashes traveled aboard the New Horizons spacecraft when it flew past Pluto in 2015.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-112",
+    "category": "space",
+    "prompt": "Which bright yellow-white star in Lyra forms the famous Summer Triangle together with Deneb and Altair?",
+    "options": [
+      "Capella",
+      "Arcturus",
+      "Vega",
+      "Spica"
+    ],
+    "correctIndex": 2,
+    "funFact": "Just 25 light-years away, Vega was the very first star other than the Sun to be photographed back in 1850.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-113",
+    "category": "space",
+    "prompt": "Which Canadian astronaut gained viral fame in 2013 by recording David Bowie's 'Space Oddity' aboard the International Space Station?",
+    "options": [
+      "David Saint-Jacques",
+      "Roberta Bondar",
+      "Chris Hadfield",
+      "Marc Garneau"
+    ],
+    "correctIndex": 2,
+    "funFact": "Hadfield also became the first Canadian to walk in space and the first to command the International Space Station.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-114",
+    "category": "space",
+    "prompt": "What is the name of the world's first space station, launched by the Soviet Union in April 1971?",
+    "options": [
+      "Mir",
+      "Salyut 1",
+      "Skylab",
+      "Tiangong-1"
+    ],
+    "correctIndex": 1,
+    "funFact": "Salyut 1 stayed in orbit for 175 days and pioneered the long-duration orbital station designs used ever since.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-115",
+    "category": "space",
+    "prompt": "Which large crater on Mars has been explored by NASA's Perseverance rover since February 2021 because it holds an ancient river delta?",
+    "options": [
+      "Endeavour Crater",
+      "Gale Crater",
+      "Gusev Crater",
+      "Jezero Crater"
+    ],
+    "correctIndex": 3,
+    "funFact": "Named after a town in Bosnia and Herzegovina, the Slavic word 'jezero' literally translates to 'lake.'",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-116",
+    "category": "space",
+    "prompt": "Which giant moon of Neptune orbits backward relative to the planet's rotation, suggesting it is a captured Kuiper Belt object?",
+    "options": [
+      "Proteus",
+      "Nereid",
+      "Triton",
+      "Miranda"
+    ],
+    "correctIndex": 2,
+    "funFact": "Voyager 2 spotted dark geysers of nitrogen gas erupting from Triton's frigid pink nitrogen-ice crust in 1989.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-117",
+    "category": "space",
+    "prompt": "What is the name of the phenomenon in which massive galaxies bend and magnify light from even more distant galaxies behind them?",
+    "options": [
+      "Chromatic dispersion",
+      "Parallax shift",
+      "Gravitational lensing",
+      "Doppler broadening"
+    ],
+    "correctIndex": 2,
+    "funFact": "Predicted by Einstein's general relativity, gravitational lensing acts like a natural cosmic telescope revealing faint early galaxies.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-118",
+    "category": "space",
+    "prompt": "Which NASA mission scooped rocky samples from near-Earth asteroid Bennu and delivered them to the Utah desert in September 2023?",
+    "options": [
+      "Genesis",
+      "Stardust",
+      "OSIRIS-REx",
+      "Hayabusa2"
+    ],
+    "correctIndex": 2,
+    "funFact": "Bennu's carbon-rich dust contains ancient water-bearing clays and organic compounds dating back to the birth of the Solar System.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-119",
+    "category": "space",
+    "prompt": "Which British-German astronomer discovered the planet Uranus in 1781 using a homemade telescope in Bath, England?",
+    "options": [
+      "William Herschel",
+      "Edmond Halley",
+      "John Flamsteed",
+      "Christiaan Huygens"
+    ],
+    "correctIndex": 0,
+    "funFact": "Herschel originally tried to name the new planet Georgium Sidus ('George's Star') in honor of King George III.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-120",
+    "category": "space",
+    "prompt": "Which constellation shaped like a giant W or M circles endlessly near the North Star in northern skies?",
+    "options": [
+      "Perseus",
+      "Draco",
+      "Cepheus",
+      "Cassiopeia"
+    ],
+    "correctIndex": 3,
+    "funFact": "Named after the boastful queen of Greek mythology, Cassiopeia sits directly opposite the Big Dipper across Polaris.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-121",
+    "category": "space",
+    "prompt": "What is the name of China's modular space station that has been continuously crewed in low Earth orbit since 2022?",
+    "options": [
+      "Tiangong",
+      "Shenzhou",
+      "Chang'e",
+      "Long March"
+    ],
+    "correctIndex": 0,
+    "funFact": "Tiangong translates to 'Heavenly Palace' and comprises three main pressurized modules: Tianhe, Wentian, and Mengtian.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-122",
+    "category": "space",
+    "prompt": "Which method detects the vast majority of known exoplanets by measuring tiny, rhythmic dips in a star's brightness?",
+    "options": [
+      "Astrometry",
+      "Transit method",
+      "Direct imaging",
+      "Gravitational microlensing"
+    ],
+    "correctIndex": 1,
+    "funFact": "When an exoplanet crosses in front of its star from Earth's viewpoint, starlight filters through its atmosphere, revealing its chemistry.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-123",
+    "category": "space",
+    "prompt": "What is the name of the hypothetical vast spherical shell of trillions of icy bodies surrounding our Solar System far beyond the Kuiper Belt?",
+    "options": [
+      "Local Bubble",
+      "Heliosheath",
+      "Asteroid Belt",
+      "Oort Cloud"
+    ],
+    "correctIndex": 3,
+    "funFact": "Long-period comets taking thousands of years to orbit the Sun are thought to originate from gravitational nudges in the Oort Cloud.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-124",
+    "category": "space",
+    "prompt": "Which spacecraft became the first human-made object to enter interstellar space beyond the Sun's heliopause in 2012?",
+    "options": [
+      "Voyager 1",
+      "Voyager 2",
+      "New Horizons",
+      "Pioneer 10"
+    ],
+    "correctIndex": 0,
+    "funFact": "More than 24 billion kilometers away, radio signals from Voyager 1 take over 22 hours to reach Earth at the speed of light.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-125",
+    "category": "space",
+    "prompt": "Which red supergiant star in Scorpius gets its Greek name from meaning 'rival of Mars' because of its reddish glow?",
+    "options": [
+      "Antares",
+      "Betelgeuse",
+      "Pollux",
+      "Aldebaran"
+    ],
+    "correctIndex": 0,
+    "funFact": "Antares sits close to the ecliptic path, meaning Mars regularly passes nearby in the sky to invite direct color comparisons.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-126",
+    "category": "space",
+    "prompt": "What is the name of the faint thermal afterglow of the Big Bang that fills the entire universe uniformly in microwave wavelengths?",
+    "options": [
+      "Hawking Radiation",
+      "Solar Wind",
+      "Interstellar Medium",
+      "Cosmic Microwave Background"
+    ],
+    "correctIndex": 3,
+    "funFact": "Discovered accidentally in 1964 by Arno Penzias and Robert Wilson, the CMB has cooled to just 2.7 Kelvin above absolute zero.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-127",
+    "category": "space",
+    "prompt": "Which Soviet modular space station orbited Earth for 15 years from 1986 until its controlled splashdown in the Pacific in 2001?",
+    "options": [
+      "Salyut 7",
+      "Almaz",
+      "Mir",
+      "Skylab"
+    ],
+    "correctIndex": 2,
+    "funFact": "Cosmonaut Valeri Polyakov set the still-standing single-spaceflight endurance record of 437 consecutive days aboard Mir.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-128",
+    "category": "space",
+    "prompt": "Which glowing star-forming cloud in Orion's sword is the closest massive stellar nursery to Earth and visible to the naked eye?",
+    "options": [
+      "Tarantula Nebula",
+      "Orion Nebula",
+      "Carina Nebula",
+      "Lagoon Nebula"
+    ],
+    "correctIndex": 1,
+    "funFact": "Located roughly 1,344 light-years away, the Orion Nebula is illuminated by four scorching young stars called the Trapezium.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-129",
+    "category": "space",
+    "prompt": "What type of 'failed star' is more massive than Jupiter yet lacks enough core pressure to sustain normal hydrogen fusion?",
+    "options": [
+      "Red dwarf",
+      "White dwarf",
+      "Blue straggler",
+      "Brown dwarf"
+    ],
+    "correctIndex": 3,
+    "funFact": "Bridging the gap between giant planets and low-mass stars, brown dwarfs weigh roughly 13 to 80 times the mass of Jupiter.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-130",
+    "category": "space",
+    "prompt": "Which Apollo 17 astronaut holds the distinction of being the only professional geologist ever to walk on the Moon?",
+    "options": [
+      "Edgar Mitchell",
+      "Harrison Schmitt",
+      "David Scott",
+      "Alan Bean"
+    ],
+    "correctIndex": 1,
+    "funFact": "Schmitt's trained eye spotted bright orange volcanic glass beads in the Taurus-Littrow valley, proving the Moon once had fire-fountain eruptions.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-131",
+    "category": "space",
+    "prompt": "What is the name of the dwarf galaxy group that includes the Milky Way, Andromeda, Triangulum, and dozens of smaller galaxies?",
+    "options": [
+      "Local Group",
+      "Coma Supercluster",
+      "Virgo Cluster",
+      "Centaurus Group"
+    ],
+    "correctIndex": 0,
+    "funFact": "Spanning roughly 10 million light-years across, the Local Group is dominated gravitationally by Andromeda and the Milky Way.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-132",
+    "category": "space",
+    "prompt": "Which massive star system just 40 light-years away hosts seven temperate, Earth-sized exoplanets packed tightly around an ultra-cool dwarf star?",
+    "options": [
+      "TRAPPIST-1",
+      "Gliese 581",
+      "51 Pegasi",
+      "Kepler-186"
+    ],
+    "correctIndex": 0,
+    "funFact": "All seven TRAPPIST-1 planets orbit closer to their dim host star than Mercury does to our Sun, yet several lie in the habitable zone.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-133",
+    "category": "space",
+    "prompt": "Which spacecraft was the first to land softly on Mars and transmit photographs from its rocky surface in July 1976?",
+    "options": [
+      "Mars Pathfinder",
+      "Phoenix",
+      "Mariner 4",
+      "Viking 1"
+    ],
+    "correctIndex": 3,
+    "funFact": "Viking 1 operated on Chryse Planitia for more than six years and carried the first dedicated biological experiments to test Martian soil.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-134",
+    "category": "space",
+    "prompt": "What is the name of the high circular orbit roughly 35,786 kilometers above the Equator where satellites appear motionless over one spot on Earth?",
+    "options": [
+      "Molniya orbit",
+      "Low Earth orbit",
+      "Sun-synchronous orbit",
+      "Geostationary orbit"
+    ],
+    "correctIndex": 3,
+    "funFact": "Popularized by sci-fi writer Arthur C. Clarke in 1945, geostationary orbit is vital for weather monitoring and satellite television.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-135",
+    "category": "space",
+    "prompt": "Which first American spacewalk was performed by Ed White in June 1965, using a handheld oxygen thruster gun?",
+    "options": [
+      "Gemini 8",
+      "Apollo 9",
+      "Gemini 4",
+      "Mercury-Atlas 6"
+    ],
+    "correctIndex": 2,
+    "funFact": "White enjoyed floating freely above Earth so much that Mission Control had to firmly order him back inside the capsule.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-136",
+    "category": "space",
+    "prompt": "What name is given to the stretching of light toward longer, redder wavelengths as distant galaxies move away from us?",
+    "options": [
+      "Blueshift",
+      "Scattering",
+      "Redshift",
+      "Refraction"
+    ],
+    "correctIndex": 2,
+    "funFact": "Cosmological redshift happens because the very fabric of space stretches while light waves travel across billions of light-years.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-137",
+    "category": "space",
+    "prompt": "Which dense, rapidly spinning stellar remnant sweeps beams of radio waves across space like a cosmic lighthouse?",
+    "options": [
+      "Protostar",
+      "Quasar",
+      "Pulsar",
+      "Blazar"
+    ],
+    "correctIndex": 2,
+    "funFact": "Some millisecond pulsars spin more than 700 times per second—faster than a kitchen blender—with clock-like regularity.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-138",
+    "category": "space",
+    "prompt": "Which giant moon of Pluto is half the dwarf planet's size, causing both worlds to orbit a point in empty space between them?",
+    "options": [
+      "Styx",
+      "Nix",
+      "Hydra",
+      "Charon"
+    ],
+    "correctIndex": 3,
+    "funFact": "Pluto and Charon are mutually tidally locked, meaning each world permanently shows the exact same face to the other.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-139",
+    "category": "space",
+    "prompt": "Which South American coastal territory hosts the Guiana Space Centre, the European Space Agency's equatorial launchport?",
+    "options": [
+      "Brazil",
+      "Suriname",
+      "Ecuador",
+      "French Guiana"
+    ],
+    "correctIndex": 3,
+    "funFact": "Launching near the Equator gives rockets like Ariane and the James Webb Space Telescope's booster an extra speed boost from Earth's rotation.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-140",
+    "category": "space",
+    "prompt": "Which mysterious force makes up roughly 68% of the universe's total energy budget and is driving its accelerating expansion?",
+    "options": [
+      "Weak nuclear force",
+      "Zero-point gravity",
+      "Dark energy",
+      "Dark matter"
+    ],
+    "correctIndex": 2,
+    "funFact": "Astronomers uncovered dark energy in 1998 when distant Type Ia supernovae appeared fainter—and therefore farther away—than expected.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-141",
+    "category": "space",
+    "prompt": "Which famous 18th-century French comet hunter compiled a catalog of 110 fuzzy nebulae and galaxies so he wouldn't mistake them for comets?",
+    "options": [
+      "Pierre-Simon Laplace",
+      "Urbain Le Verrier",
+      "Charles Messier",
+      "Jean-Dominique Cassini"
+    ],
+    "correctIndex": 2,
+    "funFact": "Ironically, Messier is far more celebrated today for his 'nuisance' list—including M31 (Andromeda) and M42 (Orion Nebula)—than for his comets.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-142",
+    "category": "space",
+    "prompt": "What is the name of the huge, bright companion galaxy visible to the naked eye in southern skies that orbits our Milky Way?",
+    "options": [
+      "Sombrero Galaxy",
+      "Triangulum Galaxy",
+      "Large Magellanic Cloud",
+      "Centaurus A"
+    ],
+    "correctIndex": 2,
+    "funFact": "Located about 163,000 light-years away, the Large Magellanic Cloud hosted SN 1987A, the closest observed supernova since the invention of the telescope.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-143",
+    "category": "space",
+    "prompt": "Which spacefaring milestone did Guion Bluford achieve aboard Space Shuttle Challenger in August 1983?",
+    "options": [
+      "First Black astronaut to walk on the Moon",
+      "First person to command the ISS",
+      "First African American in space",
+      "First American to perform a spacewalk"
+    ],
+    "correctIndex": 2,
+    "funFact": "A decorated Air Force fighter pilot and aerospace engineer, Bluford went on to fly four Space Shuttle missions logging 688 hours in orbit.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-144",
+    "category": "space",
+    "prompt": "What is the name of the bright dark-dust silhouette in Orion that resembles a chess knight?",
+    "options": [
+      "Cat's Eye Nebula",
+      "Horsehead Nebula",
+      "Eagle Nebula",
+      "Rosette Nebula"
+    ],
+    "correctIndex": 1,
+    "funFact": "Cataloged as Barnard 33, the Horsehead Nebula is a dense cloud of cold dust backlit by glowing red hydrogen gas.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-145",
+    "category": "space",
+    "prompt": "What orbital maneuver uses a planet's motion and gravity to accelerate or redirect a passing spacecraft without burning fuel?",
+    "options": [
+      "Lithobraking",
+      "Aerobraking",
+      "Orbital decay",
+      "Gravity assist"
+    ],
+    "correctIndex": 3,
+    "funFact": "Voyager, Cassini, and New Horizons all relied on planetary gravity assists to reach the outer Solar System years faster.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "spc-146",
+    "category": "space",
+    "prompt": "Which astronomer discovered the first radio pulsar in 1967 while analyzing miles of chart-recorder paper as a graduate student at Cambridge?",
+    "options": [
+      "Vera Rubin",
+      "Jill Tarter",
+      "Jocelyn Bell Burnell",
+      "Margaret Burbidge"
+    ],
+    "correctIndex": 2,
+    "funFact": "Her team initially nicknamed the strangely regular signal 'LGM-1' for 'Little Green Men' before identifying it as a spinning neutron star.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-147",
+    "category": "space",
+    "prompt": "In which constellation lies Messier 87, the giant elliptical galaxy whose supermassive black hole became the first ever directly imaged in 2019?",
+    "options": [
+      "Sagittarius",
+      "Andromeda",
+      "Virgo",
+      "Centaurus"
+    ],
+    "correctIndex": 2,
+    "funFact": "Weighing 6.5 billion solar masses, M87* was imaged by linking radio telescopes worldwide into the Earth-sized Event Horizon Telescope.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-148",
+    "category": "space",
+    "prompt": "What is the name of the first confirmed interstellar object spotted passing through our Solar System in October 2017?",
+    "options": [
+      "1I/'Oumuamua",
+      "2I/Borisov",
+      "486958 Arrokoth",
+      "99942 Apophis"
+    ],
+    "correctIndex": 0,
+    "funFact": "Named after the Hawaiian word for 'scout,' 'Oumuamua tumbled end-over-end with an unusually elongated cigar- or pancake-like shape.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-149",
+    "category": "space",
+    "prompt": "Which American astronomer's measurements of flat galaxy rotation curves in the 1970s provided landmark evidence for dark matter?",
+    "options": [
+      "Vera Rubin",
+      "Cecilia Payne-Gaposchkin",
+      "Nancy Grace Roman",
+      "Henrietta Swan Leavitt"
+    ],
+    "correctIndex": 0,
+    "funFact": "Outer stars in spiral galaxies orbited far too fast to stay bound by visible matter alone, prompting NASA and NSF to name Chile's Rubin Observatory after her.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-150",
+    "category": "space",
+    "prompt": "Which groundbreaking 1925 PhD thesis by Cecilia Payne-Gaposchkin proved that stars are composed overwhelmingly of hydrogen and helium?",
+    "options": [
+      "Harmonies of the World",
+      "The Realm of the Nebulae",
+      "On the Constitution of the Stars",
+      "Stellar Atmospheres"
+    ],
+    "correctIndex": 3,
+    "funFact": "Her advisor Henry Norris Russell initially urged her to call the finding 'almost certainly not real,' only to confirm she was completely right four years later.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-151",
+    "category": "space",
+    "prompt": "What is the name of the ~1.4-solar-mass upper limit above which a white dwarf collapses under gravity into a neutron star or explodes?",
+    "options": [
+      "Roche limit",
+      "Tolman-Oppenheimer-Volkoff limit",
+      "Eddington limit",
+      "Chandrasekhar limit"
+    ],
+    "correctIndex": 3,
+    "funFact": "Subrahmanyan Chandrasekhar derived the limit at age 19 during a 1930 ship voyage from India to England and won the 1983 Nobel Prize for it.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-152",
+    "category": "space",
+    "prompt": "Which observatory network in the United States made the first direct detection of gravitational waves in September 2015?",
+    "options": [
+      "ALMA",
+      "VLA",
+      "LIGO",
+      "Arecibo"
+    ],
+    "correctIndex": 2,
+    "funFact": "LIGO's four-kilometer laser interferometers measured a spacetime ripple smaller than one-thousandth the width of a proton from two merging black holes.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-153",
+    "category": "space",
+    "prompt": "Which Soviet spacecraft captured the first-ever photographs of the far side of the Moon in October 1959?",
+    "options": [
+      "Zond 5",
+      "Luna 9",
+      "Luna 2",
+      "Luna 3"
+    ],
+    "correctIndex": 3,
+    "funFact": "Luna 3 developed its film automatically onboard and scanned the grainy images back to Earth via radio, revealing surprisingly few dark maria.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-154",
+    "category": "space",
+    "prompt": "Which 1995 discovery by Michel Mayor and Didier Queloz became the first confirmed exoplanet orbiting a Sun-like main-sequence star?",
+    "options": [
+      "Proxima Centauri b",
+      "51 Pegasi b",
+      "HD 209458 b",
+      "Kepler-186f"
+    ],
+    "correctIndex": 1,
+    "funFact": "Orbiting its star in just four days, 51 Pegasi b introduced astronomers to 'hot Jupiters' and earned its discoverers a share of the 2019 Nobel Prize.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-155",
+    "category": "space",
+    "prompt": "Which gravitational balance point 1.5 million kilometers beyond Earth's night side is where the James Webb Space Telescope orbits?",
+    "options": [
+      "L4",
+      "L2",
+      "L1",
+      "L5"
+    ],
+    "correctIndex": 1,
+    "funFact": "At the Sun-Earth L2 Lagrange point, JWST can keep its five-layer sunshield constantly blocking heat from the Sun, Earth, and Moon all at once.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-156",
+    "category": "space",
+    "prompt": "Which Harvard 'computer' discovered the period-luminosity relationship of Cepheid variable stars in 1908, unlocking cosmic distance measurements?",
+    "options": [
+      "Henrietta Swan Leavitt",
+      "Annie Jump Cannon",
+      "Williamina Fleming",
+      "Maria Mitchell"
+    ],
+    "correctIndex": 0,
+    "funFact": "Leavitt's Law served as the crucial first rung of the cosmic distance ladder that enabled Edwin Hubble to measure the size of the universe.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-157",
+    "category": "space",
+    "prompt": "What is the name of the towering 20-kilometer-high ice cliff on Uranus's moon Miranda, the tallest known cliff in the Solar System?",
+    "options": [
+      "Olympus Scarp",
+      "Verona Rupes",
+      "Maxwell Rupes",
+      "Boosaule Montes"
+    ],
+    "correctIndex": 1,
+    "funFact": "In Miranda's feeble gravity, an object dropped off Verona Rupes would take roughly 12 minutes to reach the bottom.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-158",
+    "category": "space",
+    "prompt": "Which binary X-ray source in the constellation Cygnus became the first celestial object widely accepted as a stellar-mass black hole?",
+    "options": [
+      "Cygnus X-1",
+      "Vela X-1",
+      "Sagittarius A*",
+      "Scorpius X-1"
+    ],
+    "correctIndex": 0,
+    "funFact": "Stephen Hawking famously lost a playful bet with Kip Thorne in 1990 when mounting evidence confirmed Cygnus X-1 truly harbors a black hole.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-159",
+    "category": "space",
+    "prompt": "Which giant supercluster of roughly 100,000 galaxies—meaning 'immeasurable heaven' in Hawaiian—is home to the Milky Way?",
+    "options": [
+      "Perseus-Pisces Supercluster",
+      "Laniakea Supercluster",
+      "Shapley Supercluster",
+      "Hercules Supercluster"
+    ],
+    "correctIndex": 1,
+    "funFact": "Mapped by Brent Tully and colleagues in 2014, Laniakea spans over 500 million light-years and flows toward a gravitational hub called the Great Attractor.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-160",
+    "category": "space",
+    "prompt": "Which Saturnian moon is strikingly two-toned, with one hemisphere dark as coal and the other bright as fresh snow?",
+    "options": [
+      "Phoebe",
+      "Tethys",
+      "Hyperion",
+      "Iapetus"
+    ],
+    "correctIndex": 3,
+    "funFact": "Iapetus also sports a 20-kilometer-high equatorial ridge running halfway around the moon, giving it the profile of a giant walnut.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-161",
+    "category": "space",
+    "prompt": "What is the name of the quantum effect predicted in 1974 that causes black holes to emit faint thermal radiation and slowly evaporate?",
+    "options": [
+      "Cherenkov radiation",
+      "Synchrotron radiation",
+      "Hawking radiation",
+      "Unruh drift"
+    ],
+    "correctIndex": 2,
+    "funFact": "Virtual particle pairs near the event horizon steal tiny amounts of mass-energy, though stellar black holes will take trillions of trillions of years to vanish.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-162",
+    "category": "space",
+    "prompt": "Which December meteor shower is unusual because its parent body is the rocky asteroid 3200 Phaethon rather than a classic icy comet?",
+    "options": [
+      "Perseids",
+      "Geminids",
+      "Orionids",
+      "Draconids"
+    ],
+    "correctIndex": 1,
+    "funFact": "Phaethon swings so close to the Sun that thermal fracturing sheds rocky debris, producing up to 120 bright Geminid meteors per hour.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-163",
+    "category": "space",
+    "prompt": "Which fast-spinning, elongated dwarf planet in the Kuiper Belt completes a full rotation every 3.9 hours and even possesses its own ring?",
+    "options": [
+      "Quaoar",
+      "Haumea",
+      "Sedna",
+      "Makemake"
+    ],
+    "correctIndex": 1,
+    "funFact": "Haumea spins so rapidly that centrifugal force stretches the icy world into the shape of a flattened rugby ball.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-164",
+    "category": "space",
+    "prompt": "What is the name of the fuel-efficient elliptical flight path commonly used to transfer a spacecraft from Earth's orbit to Mars's orbit?",
+    "options": [
+      "Oberth spiral",
+      "Molniya transfer",
+      "Hohmann transfer orbit",
+      "Lissajous loop"
+    ],
+    "correctIndex": 2,
+    "funFact": "Published by German engineer Walter Hohmann in 1925, the maneuver uses two brief engine burns—one to leave Earth and one to match Mars.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-165",
+    "category": "space",
+    "prompt": "Which Japanese spacecraft returned pristine subsurface samples from carbonaceous asteroid Ryugu to Australia in December 2020?",
+    "options": [
+      "Kaguya",
+      "Akatsuki",
+      "SLIM",
+      "Hayabusa2"
+    ],
+    "correctIndex": 3,
+    "funFact": "Hayabusa2 even fired a copper impactor into Ryugu to blast open an artificial crater and sample unweathered material beneath the crust.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-166",
+    "category": "space",
+    "prompt": "Which ancient Greek scholar calculated Earth's circumference around 240 BCE by comparing noon shadows in Syene and Alexandria?",
+    "options": [
+      "Aristarchus",
+      "Hipparchus",
+      "Ptolemy",
+      "Eratosthenes"
+    ],
+    "correctIndex": 3,
+    "funFact": "Using simple geometry and the distance paced between the two Egyptian cities, Eratosthenes came within a few percent of Earth's true circumference.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-167",
+    "category": "space",
+    "prompt": "What is the name of the dark gap separating Saturn's bright outer A ring from its broad, dense B ring?",
+    "options": [
+      "Keeler Gap",
+      "Encke Gap",
+      "Cassini Division",
+      "Roche Division"
+    ],
+    "correctIndex": 2,
+    "funFact": "Spanning 4,800 kilometers wide, the Cassini Division is swept nearly clear by a 2:1 orbital resonance with the small moon Mimas.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-168",
+    "category": "space",
+    "prompt": "Which star in the constellation Ophiuchus exhibits the fastest proper motion across Earth's sky, shifting noticeably over a human lifetime?",
+    "options": [
+      "Barnard's Star",
+      "Wolf 359",
+      "Kapteyn's Star",
+      "Lalande 21185"
+    ],
+    "correctIndex": 0,
+    "funFact": "Located just six light-years away, Barnard's Star zips across the sky by the width of a full Moon roughly every 180 years.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-169",
+    "category": "space",
+    "prompt": "Who became the first woman to perform a spacewalk, stepping outside the Salyut 7 space station in July 1984?",
+    "options": [
+      "Kathryn Sullivan",
+      "Yelena Kondakova",
+      "Valentina Tereshkova",
+      "Svetlana Savitskaya"
+    ],
+    "correctIndex": 3,
+    "funFact": "During her 3-hour-35-minute EVA, Savitskaya tested a handheld electron-beam tool to cut and weld metal plates in open space.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-170",
+    "category": "space",
+    "prompt": "What is the name of the massive radio-telescope array of 66 high-precision dishes perched 5,000 meters high in Chile's Atacama Desert?",
+    "options": [
+      "VLA",
+      "MeerKAT",
+      "FAST",
+      "ALMA"
+    ],
+    "correctIndex": 3,
+    "funFact": "ALMA's dry high-altitude site lets it observe faint millimeter waves emitted by cold planet-forming disks around newborn stars.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-171",
+    "category": "space",
+    "prompt": "What astronomical paradox asks why the night sky is dark if the universe were infinite, eternal, and uniformly filled with stars?",
+    "options": [
+      "Fermi paradox",
+      "Schwarzschild paradox",
+      "Twin paradox",
+      "Olbers' paradox"
+    ],
+    "correctIndex": 3,
+    "funFact": "The night sky is dark because the universe has a finite age of 13.8 billion years and cosmic expansion redshifts distant starlight beyond visible wavelengths.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-172",
+    "category": "space",
+    "prompt": "Which astronomer created the O-B-A-F-G-K-M spectral classification system still used to categorize stars by temperature?",
+    "options": [
+      "Annie Jump Cannon",
+      "Henrietta Swan Leavitt",
+      "Maria Mitchell",
+      "Caroline Herschel"
+    ],
+    "correctIndex": 0,
+    "funFact": "Over her career at Harvard College Observatory, Cannon personally classified the spectra of roughly 350,000 stars.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-173",
+    "category": "space",
+    "prompt": "What is the name of the critical distance inside which a moon or comet will be torn apart into rings by a planet's tidal forces?",
+    "options": [
+      "Roche limit",
+      "Lagrange boundary",
+      "Schwarzschild radius",
+      "Hill sphere"
+    ],
+    "correctIndex": 0,
+    "funFact": "Comet Shoemaker-Levy 9 shattered into a 'string of pearls' in 1992 after straying inside Jupiter's Roche limit.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-174",
+    "category": "space",
+    "prompt": "Which ultra-luminous distant beacon is powered by a supermassive black hole devouring gas at the core of a young galaxy?",
+    "options": [
+      "Magnetar",
+      "Quasar",
+      "Cepheid",
+      "Red straggler"
+    ],
+    "correctIndex": 1,
+    "funFact": "Short for 'quasi-stellar radio source,' a single quasar can outshine hundreds of entire Milky Way galaxies combined.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-175",
+    "category": "space",
+    "prompt": "Which U.S. spacecraft was the first to fly closely past Mars in July 1965, dashing dreams of Martian canals by showing a cratered desert?",
+    "options": [
+      "Mariner 2",
+      "Viking 1",
+      "Mars 3",
+      "Mariner 4"
+    ],
+    "correctIndex": 3,
+    "funFact": "Impatient engineers at JPL famously hand-colored Mariner 4's first digital numeric printout with pastel chalks to see the Martian terrain.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-176",
+    "category": "space",
+    "prompt": "Which extreme subtype of neutron star possesses magnetic fields up to a thousand trillion times stronger than Earth's?",
+    "options": [
+      "T Tauri star",
+      "Magnetar",
+      "Wolf-Rayet star",
+      "White dwarf"
+    ],
+    "correctIndex": 1,
+    "funFact": "A magnetar's magnetic field is so intense that passing within a thousand kilometers would distort the very atoms inside a human body.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-177",
+    "category": "space",
+    "prompt": "What is the name of the first confirmed interstellar comet, discovered by an amateur Crimean astronomer in August 2019?",
+    "options": [
+      "1I/'Oumuamua",
+      "Comet McNaught",
+      "2I/Borisov",
+      "Comet Hale-Bopp"
+    ],
+    "correctIndex": 2,
+    "funFact": "Unlike enigmatic 'Oumuamua, 2I/Borisov sprouted a classic icy coma rich in carbon monoxide before heading back into interstellar space.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-178",
+    "category": "space",
+    "prompt": "Which ion-propelled NASA spacecraft became the first mission to orbit two distinct extraterrestrial worlds, visiting both Vesta and Ceres?",
+    "options": [
+      "Lucy",
+      "NEAR Shoemaker",
+      "Dawn",
+      "Psyche"
+    ],
+    "correctIndex": 2,
+    "funFact": "Dawn's xenon ion thrusters gave it an unprecedented velocity change, letting it break orbit from Vesta and cruise on to Ceres.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-179",
+    "category": "space",
+    "prompt": "What is the name of the famous astronomy graph that plots stars' luminosity against their surface temperature?",
+    "options": [
+      "Planck spectrum",
+      "Hubble tuning fork",
+      "Hertzsprung-Russell diagram",
+      "Kepler phase curve"
+    ],
+    "correctIndex": 2,
+    "funFact": "Most stars—including our Sun—fall along a diagonal band called the Main Sequence running across the Hertzsprung-Russell diagram.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-180",
+    "category": "space",
+    "prompt": "Which Soviet lander achieved humanity's first survivable soft landing on the Moon in February 1966, snapping the first lunar-surface panorama?",
+    "options": [
+      "Surveyor 1",
+      "Luna 2",
+      "Luna 9",
+      "Luna 16"
+    ],
+    "correctIndex": 2,
+    "funFact": "Luna 9's petal-shaped capsule proved the lunar surface was firm enough to support a lander rather than a bottomless sea of dust.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-181",
+    "category": "space",
+    "prompt": "What is the approximate diameter of the entire observable universe, accounting for cosmic expansion since the Big Bang?",
+    "options": [
+      "250 billion light-years",
+      "93 billion light-years",
+      "13.8 billion light-years",
+      "27.6 billion light-years"
+    ],
+    "correctIndex": 1,
+    "funFact": "Although light has traveled for only 13.8 billion years, space itself has stretched behind those photons, pushing the cosmic horizon to 46.5 billion light-years in every direction.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-182",
+    "category": "space",
+    "prompt": "Which iconic single-dish radio telescope in Puerto Rico collapsed in December 2020 after 57 years of landmark discoveries?",
+    "options": [
+      "Jodrell Bank",
+      "Effelsberg Telescope",
+      "Arecibo Observatory",
+      "Green Bank Telescope"
+    ],
+    "correctIndex": 2,
+    "funFact": "Built into a natural karst sinkhole, Arecibo beamed the famous 1974 interstellar radio message toward globular cluster M13.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-183",
+    "category": "space",
+    "prompt": "Which enormous impact basin on the Moon's far side is one of the largest and oldest impact craters in the entire Solar System?",
+    "options": [
+      "Mare Imbrium",
+      "South Pole-Aitken basin",
+      "Caloris Basin",
+      "Tycho crater"
+    ],
+    "correctIndex": 1,
+    "funFact": "Stretching roughly 2,500 kilometers wide and up to eight kilometers deep, the basin exposed deep material from the Moon's lower crust and mantle.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-184",
+    "category": "space",
+    "prompt": "Which first American satellite, launched in January 1958, carried a Geiger counter that discovered Earth's Van Allen radiation belts?",
+    "options": [
+      "Explorer 1",
+      "Telstar 1",
+      "Pioneer 1",
+      "Vanguard 1"
+    ],
+    "correctIndex": 0,
+    "funFact": "James Van Allen's instrument went mysteriously silent at high altitude—not from failure, but because intense trapped radiation saturated it.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-185",
+    "category": "space",
+    "prompt": "What is the exact value of one parsec—the distance at which one astronomical unit subtends an angle of one arcsecond?",
+    "options": [
+      "1.50 light-years",
+      "6.42 light-years",
+      "3.26 light-years",
+      "10.0 light-years"
+    ],
+    "correctIndex": 2,
+    "funFact": "The word parsec is a portmanteau of 'parallax' and 'arcsecond,' and professional astronomers prefer it over light-years.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-186",
+    "category": "space",
+    "prompt": "Which European Space Agency space observatory launched in 2013 has mapped the precise 3D positions and motions of nearly two billion Milky Way stars?",
+    "options": [
+      "Hipparcos",
+      "Planck",
+      "Euclid",
+      "Gaia"
+    ],
+    "correctIndex": 3,
+    "funFact": "Gaia's measurements are so sharp they are equivalent to gauging the width of a human hair from 1,000 kilometers away.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-187",
+    "category": "space",
+    "prompt": "Which specific class of exploding white dwarf stars always reaches nearly the same peak brightness, serving as cosmic 'standard candles'?",
+    "options": [
+      "Kilonova",
+      "Type II supernova",
+      "Hypernova",
+      "Type Ia supernova"
+    ],
+    "correctIndex": 3,
+    "funFact": "Because Type Ia supernovae detonate near the Chandrasekhar limit, comparing their apparent dimness lets astronomers measure distances billions of light-years away.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-188",
+    "category": "space",
+    "prompt": "What is the name of the colossal volcanic basin on Mercury spanning 1,550 kilometers across, ringed by two-kilometer-tall mountains?",
+    "options": [
+      "Sputnik Planitia",
+      "Caloris Basin",
+      "Hellas Basin",
+      "Valles Marineris"
+    ],
+    "correctIndex": 1,
+    "funFact": "The impact that carved Caloris was so violent that seismic shockwaves focused on the exact opposite side of Mercury, buckling the ground into chaotic hills.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-189",
+    "category": "space",
+    "prompt": "Which American biochemist became the first woman to command the International Space Station and set the U.S. record for cumulative time in space?",
+    "options": [
+      "Peggy Whitson",
+      "Sunita Williams",
+      "Eileen Collins",
+      "Christina Koch"
+    ],
+    "correctIndex": 0,
+    "funFact": "Whitson logged 665 days during her NASA career and added even more time in orbit by later commanding private Axiom missions.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-190",
+    "category": "space",
+    "prompt": "What is the name of the radius formula—equal to 2GM/c²—that defines the event horizon size of a non-rotating, uncharged black hole?",
+    "options": [
+      "Schwarzschild radius",
+      "Chandrasekhar radius",
+      "Jeans length",
+      "Kerr radius"
+    ],
+    "correctIndex": 0,
+    "funFact": "Karl Schwarzschild solved Einstein's field equations in 1916 while serving on the Russian front during World War I—Earth's Schwarzschild radius is just 9 millimeters.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-191",
+    "category": "space",
+    "prompt": "Which colossal radio telescope in southwestern China became the world's largest filled-aperture single dish upon opening in 2016?",
+    "options": [
+      "SKA",
+      "Parkes",
+      "FAST",
+      "LOFAR"
+    ],
+    "correctIndex": 2,
+    "funFact": "Nicknamed 'Tianyan' ('Eye of Heaven'), the Five-hundred-meter Aperture Spherical Telescope uses 4,450 movable panels to steer its focus.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-192",
+    "category": "space",
+    "prompt": "Which NASA lander touched down on Mars's Elysium Planitia in 2018 and recorded more than 1,300 marsquakes to map the planet's liquid core?",
+    "options": [
+      "Beagle 2",
+      "Spirit",
+      "Phoenix",
+      "InSight"
+    ],
+    "correctIndex": 3,
+    "funFact": "InSight's ultra-sensitive French-built seismometer could detect ground vibrations smaller than the width of a single hydrogen atom.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-193",
+    "category": "space",
+    "prompt": "What is the approximate escape velocity needed for an unpowered object to break completely free from Earth's surface gravity?",
+    "options": [
+      "4.3 kilometers per second",
+      "11.2 kilometers per second",
+      "7.9 kilometers per second",
+      "29.8 kilometers per second"
+    ],
+    "correctIndex": 1,
+    "funFact": "That equals over 40,000 kilometers per hour—about 33 times the speed of sound at sea level.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-194",
+    "category": "space",
+    "prompt": "Which milestone made the exoplanet Kepler-186f famous when NASA announced its discovery in April 2014?",
+    "options": [
+      "First validated Earth-sized planet in a star's habitable zone",
+      "First exoplanet photographed directly",
+      "First exoplanet confirmed to have rings",
+      "Closest exoplanet to Earth"
+    ],
+    "correctIndex": 0,
+    "funFact": "Orbiting a cool red dwarf roughly 580 light-years away in Cygnus, Kepler-186f is only about 10% wider than Earth.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-195",
+    "category": "space",
+    "prompt": "Which bright galaxy in Virgo is nicknamed the Sombrero Galaxy for its luminous central bulge and crisp equatorial dust lane?",
+    "options": [
+      "Messier 81",
+      "Messier 101",
+      "Messier 104",
+      "Messier 51"
+    ],
+    "correctIndex": 2,
+    "funFact": "Located about 31 million light-years away, Messier 104 hosts roughly 2,000 globular clusters—ten times as many as the Milky Way.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-196",
+    "category": "space",
+    "prompt": "Which Dutch astronomer discovered Saturn's giant moon Titan in 1655 and correctly deduced that Saturn is surrounded by a flat ring?",
+    "options": [
+      "Galileo Galilei",
+      "Christiaan Huygens",
+      "Giovanni Cassini",
+      "Tycho Brahe"
+    ],
+    "correctIndex": 1,
+    "funFact": "Galileo's earlier telescope had blurred Saturn's rings into mysterious 'ears' on either side of the planet.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-197",
+    "category": "space",
+    "prompt": "What is the name of the luminous region of heart-shaped nitrogen ice dominating Pluto's New Horizons portrait?",
+    "options": [
+      "Sputnik Planitia",
+      "Caloris Planitia",
+      "Utopia Planitia",
+      "Chryse Planitia"
+    ],
+    "correctIndex": 0,
+    "funFact": "Sputnik Planitia's smooth nitrogen-ice plains slowly churn like a glacial lava lamp, erasing all old impact craters.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-198",
+    "category": "space",
+    "prompt": "Which space mission launched in 1999 has spent more than two decades peering at hot black-hole accretion disks and galaxy clusters in X-rays?",
+    "options": [
+      "Compton Observatory",
+      "Spitzer Space Telescope",
+      "Swift Observatory",
+      "Chandra X-ray Observatory"
+    ],
+    "correctIndex": 3,
+    "funFact": "Named after Nobel laureate Subrahmanyan Chandrasekhar, Chandra orbits in an elongated loop reaching a third of the way to the Moon.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-199",
+    "category": "space",
+    "prompt": "Which Danish nobleman built the island observatory Uraniborg and compiled the finest pre-telescopic star and planet catalogs?",
+    "options": [
+      "Tycho Brahe",
+      "Johannes Kepler",
+      "Ole Romer",
+      "Nicolaus Copernicus"
+    ],
+    "correctIndex": 0,
+    "funFact": "Brahe's observation of the bright 1572 supernova shattered Aristotle's ancient dogma that the distant heavens never change.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-200",
+    "category": "space",
+    "prompt": "What colorful term do astrophysicists use for the vertical stretching and horizontal compression experienced by an object falling into a black hole?",
+    "options": [
+      "Roche shearing",
+      "Spaghettification",
+      "Tidal locking",
+      "Relativistic beaming"
+    ],
+    "correctIndex": 1,
+    "funFact": "Because gravity pulls much harder on your feet than your head near a small black hole, tidal forces stretch matter into a thin strand.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-201",
+    "category": "space",
+    "prompt": "Which planet's orbit displays a subtle precession of its perihelion that defied Newtonian physics until Einstein's general relativity explained it in 1915?",
+    "options": [
+      "Uranus",
+      "Mars",
+      "Mercury",
+      "Venus"
+    ],
+    "correctIndex": 2,
+    "funFact": "Before Einstein solved the 43-arcseconds-per-century anomaly, 19th-century astronomers searched in vain for a hypothetical inner planet named Vulcan.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-202",
+    "category": "space",
+    "prompt": "Which famous 1972 spacecraft was the first to cross the Asteroid Belt, fly past Jupiter, and carry an engraved gold-anodized plaque for alien finders?",
+    "options": [
+      "Mariner 10",
+      "Galileo",
+      "Pioneer 10",
+      "Voyager 1"
+    ],
+    "correctIndex": 2,
+    "funFact": "Designed by Carl Sagan and Frank Drake, the Pioneer plaque maps Earth's location relative to 14 distinct pulsars.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-203",
+    "category": "space",
+    "prompt": "What is the name of the massive rocky plateau on Venus that rises 11 kilometers above mean surface level, hosting Maxwell Montes?",
+    "options": [
+      "Tharsis Bulge",
+      "Ishtar Terra",
+      "Elysium Mons",
+      "Aphrodite Terra"
+    ],
+    "correctIndex": 1,
+    "funFact": "Nearly every geological feature on Venus is named after famous real or mythological women—Maxwell Montes is the lone male exception, honoring James Clerk Maxwell.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-204",
+    "category": "space",
+    "prompt": "Which distant dwarf planet discovered in 2005 is nearly the same size as Pluto and more massive, directly sparking the 2006 planet redefinition?",
+    "options": [
+      "Sedna",
+      "Ceres",
+      "Eris",
+      "Makemake"
+    ],
+    "correctIndex": 2,
+    "funFact": "Appropriately named after the Greek goddess of discord, Eris takes 558 Earth years to complete a single elongated orbit around the Sun.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-205",
+    "category": "space",
+    "prompt": "Which famous Danish astronomer made the first quantitative measurement of the speed of light in 1676 by timing eclipses of Jupiter's moon Io?",
+    "options": [
+      "Ole Romer",
+      "James Bradley",
+      "Tycho Brahe",
+      "Christiaan Huygens"
+    ],
+    "correctIndex": 0,
+    "funFact": "Rømer noticed Io's eclipses ran roughly 22 minutes late when Earth was farthest from Jupiter, proving light travels at a finite speed.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-206",
+    "category": "space",
+    "prompt": "What is the name of the twin-lobed Kuiper Belt object visited by New Horizons in 2019—the farthest world ever explored up close?",
+    "options": [
+      "Vesta",
+      "Arrokoth",
+      "Psyche",
+      "Bennu"
+    ],
+    "correctIndex": 1,
+    "funFact": "Located 6.5 billion kilometers from Earth, Arrokoth formed when two icy planetesimals gently merged at walking speed 4.5 billion years ago.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-207",
+    "category": "space",
+    "prompt": "Which NASA mission launched in 2011 entered polar orbit around Jupiter in 2016 to peer beneath its clouds and map its deep magnetic field?",
+    "options": [
+      "Cassini",
+      "Juno",
+      "Galileo",
+      "Europa Clipper"
+    ],
+    "correctIndex": 1,
+    "funFact": "Juno became the farthest solar-powered spacecraft ever operated, using three massive nine-meter solar arrays to harvest dim Jovian sunlight.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spc-208",
+    "category": "space",
+    "prompt": "What term describes the violent merger of two neutron stars, which forges heavy elements like gold and platinum while emitting gravitational waves?",
+    "options": [
+      "Microquasar",
+      "Kilonova",
+      "Magnetar flare",
+      "Type Ia supernova"
+    ],
+    "correctIndex": 1,
+    "funFact": "In August 2017, LIGO and telescopes worldwide witnessed kilonova GW170817 simultaneously in both gravitational waves and light for the first time.",
+    "difficulty": "hard"
+  }
+]

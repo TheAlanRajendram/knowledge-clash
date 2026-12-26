@@ -1,5 +1,12 @@
 import crypto from 'node:crypto';
-import { CATEGORIES, QUESTIONS, getQuestionsByCategory } from './questions.js';
+import {
+  CATEGORIES,
+  CATEGORY_PRESETS,
+  QUESTIONS,
+  getCategoryById,
+  getQuestionsByCategory,
+  getQuestionsPool,
+} from './questions.js';
 
 export const AVATARS = [
   { id: 'nova', name: 'Nova', color: '#F59E0B' },
@@ -13,6 +20,9 @@ export const AVATARS = [
 ];
 
 export const PYRAMID_SUMMIT = 10;
+export const CROWN_RING_SIZE = 18;
+const LINEUP_CATEGORIES_COUNT = 4;
+const VALID_EMOTES = new Set(['cheer', 'laugh', 'applause', 'airhorn', 'flex']);
 
 const ROOM_CODE_ALPHABET = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
 const MIN_PLAYERS = 2;
@@ -26,6 +36,9 @@ const MAX_PYRAMID_QUESTIONS = 10;
 const DEFAULTS = {
   introMs: 4_500,
   categoryVoteMs: 12_000,
+  lineupDraftMs: 14_000,
+  crownStrideMs: 11_000,
+  crownMoveMs: 6_500,
   revealMs: 7_500,
   standingsMs: 7_500,
   earlyAdvanceMs: 1_000,
@@ -90,6 +103,7 @@ export class GameManager {
   constructor(onStateChange = () => {}, options = {}) {
     this.rooms = new Map();
     this.onStateChange = onStateChange;
+    this.onEmote = typeof options.onEmote === 'function' ? options.onEmote : () => {};
     this.durations = { ...DEFAULTS, ...options };
     this.cleanupTimer = setInterval(() => this.pruneExpiredRooms(), CLEANUP_INTERVAL_MS);
     if (this.cleanupTimer.unref) this.cleanupTimer.unref();
@@ -170,15 +184,41 @@ export class GameManager {
     }
   }
 
-  _drawFreshQuestion(room, categoryId = null) {
-    let pool = categoryId ? getQuestionsByCategory(categoryId) : QUESTIONS;
+  _getEnabledCategories(room) {
+    const enabled = Array.isArray(room.settings.enabledCategories)
+      ? room.settings.enabledCategories
+      : CATEGORIES.map((c) => c.id);
+    const allowed = new Set(enabled);
+    const matched = CATEGORIES.filter((c) => allowed.has(c.id));
+    return matched.length > 0 ? matched : CATEGORIES;
+  }
+
+  _setStoryEvent(room, payload) {
+    if (!payload || !payload.type) return;
+    room.storySeq = (room.storySeq || 0) + 1;
+    room.storyEvent = {
+      seq: room.storySeq,
+      ...payload,
+    };
+  }
+
+  _drawFreshQuestion(room, categoryId = null, difficultyOverride = null) {
+    const diff = difficultyOverride || room.settings.difficulty || 'mix';
+    let pool = categoryId
+      ? getQuestionsByCategory(categoryId, diff)
+      : getQuestionsPool(room.settings.enabledCategories, diff);
+    if (pool.length === 0) {
+      pool = categoryId ? getQuestionsByCategory(categoryId, 'mix') : QUESTIONS;
+    }
+    if (pool.length === 0) pool = QUESTIONS;
+
     let unused = pool.filter((q) => !room.usedQuestionIds.has(q.id));
     if (unused.length === 0) {
       if (categoryId) {
         unused = pool;
       } else {
         room.usedQuestionIds.clear();
-        unused = QUESTIONS;
+        unused = pool;
       }
     }
     const picked = unused[crypto.randomInt(unused.length)];
@@ -194,11 +234,15 @@ export class GameManager {
       tvConnected: Boolean(tvSocketId),
       phase: 'LOBBY',
       settings: {
-        mode: 'gameshow', // 'gameshow' | 'classic'
+        mode: 'gameshow', // 'gameshow' | 'crown' | 'classic'
+        showLength: 'full', // 'full' (5-Act) | 'lineup' (6-Act w/ Lineup) | 'quick' (3-Act)
+        crownTargetShards: 4, // 4 | 6
         totalRounds: 3, // used for classic mode (2 or 3)
         questionSeconds: 15,
+        difficulty: 'mix', // 'mix' | 'casual' | 'brainiac'
+        enabledCategories: CATEGORIES.map((c) => c.id),
       },
-      act: 0, // 1..5 in gameshow mode
+      act: 0,
       round: 0,
       questionInRound: 0,
       players: [],
@@ -216,13 +260,19 @@ export class GameManager {
       answers: {},
       lastReveal: null,
       previousRanks: {},
-      // Point Stealer (Act 2)
+      // The Lineup (Tactical Multiplier Draft)
+      isLineup: false,
+      lineupCategories: [],
+      lineupMultipliers: {}, // playerId -> { [catId]: 1|2|3|4 }
+      // Crown Quest (Simultaneous 3D Ring Board)
+      crown: null,
+      // Point Stealer
       stealerIndex: 0,
       stealerLockedOut: new Set(),
       stealerBuzzedPlayerId: null,
       stealerWinnerId: null,
       stealerResult: null,
-      // Pass the Bomb (Act 3)
+      // Pass the Bomb
       bombRound: 0,
       bombHolderId: null,
       bombStartedAt: null,
@@ -233,16 +283,19 @@ export class GameManager {
       bombExplosion: null,
       bombTimer: null,
       bombPulseTimer: null,
-      // High Stakes (Act 4)
+      // High Stakes
       isHighStakes: false,
       highStakesIndex: 0,
       highStakesCategory: null,
       wagers: {}, // playerId -> amount
-      // Pyramid Finale (Act 5)
+      // Pyramid Finale
       pyramidMode: false,
       pyramidQuestionIndex: 0,
       pyramidClimb: null,
       pyramidWinnerId: null,
+      // Match Story Events
+      storySeq: 0,
+      storyEvent: null,
       // Shared
       phaseEndsAt: null,
       timer: null,
@@ -323,8 +376,14 @@ export class GameManager {
       const actor = room.players.find((p) => p.id === actorPlayerId);
       if (!actor || !actor.isVip) return { error: 'Only the VIP can change settings.' };
     }
-    if (partial.mode === 'gameshow' || partial.mode === 'classic') {
+    if (partial.mode === 'gameshow' || partial.mode === 'crown' || partial.mode === 'classic') {
       room.settings.mode = partial.mode;
+    }
+    if (partial.showLength === 'full' || partial.showLength === 'lineup' || partial.showLength === 'quick') {
+      room.settings.showLength = partial.showLength;
+    }
+    if (partial.crownTargetShards === 4 || partial.crownTargetShards === 6) {
+      room.settings.crownTargetShards = partial.crownTargetShards;
     }
     if (partial.totalRounds === 2 || partial.totalRounds === 3) {
       room.settings.totalRounds = partial.totalRounds;
@@ -332,8 +391,40 @@ export class GameManager {
     if (partial.questionSeconds === 15 || partial.questionSeconds === 20) {
       room.settings.questionSeconds = partial.questionSeconds;
     }
+    if (partial.difficulty === 'mix' || partial.difficulty === 'casual' || partial.difficulty === 'brainiac') {
+      room.settings.difficulty = partial.difficulty;
+    }
+    if (Array.isArray(partial.enabledCategories)) {
+      const validIds = new Set(CATEGORIES.map((c) => c.id));
+      const cleaned = [...new Set(partial.enabledCategories.filter((id) => validIds.has(id)))];
+      if (cleaned.length >= 1) {
+        room.settings.enabledCategories = cleaned;
+      }
+    }
     this._emit(room);
     return { ok: true };
+  }
+
+  triggerEmote(rawCode, playerId, emoteId) {
+    const room = this.rooms.get(sanitizeRoomCode(rawCode));
+    if (!room) return { error: 'Room not found.' };
+    if (!VALID_EMOTES.has(emoteId)) return { error: 'Invalid emote.' };
+    const player = room.players.find((p) => p.id === playerId);
+    if (!player) return { error: 'Player not found.' };
+    const now = Date.now();
+    if (player.lastEmoteAt && now - player.lastEmoteAt < 900) {
+      return { error: 'Hold on a beat before reacting again!' };
+    }
+    player.lastEmoteAt = now;
+    const payload = {
+      playerId: player.id,
+      playerName: player.name,
+      avatarId: player.avatarId,
+      emoteId,
+      ts: now,
+    };
+    this.onEmote(room.code, payload);
+    return { ok: true, emote: payload };
   }
 
   joinRoom({ roomCode, name, avatarId, socketId = null }) {
@@ -364,12 +455,19 @@ export class GameManager {
       streak: 0,
       bestStreak: 0,
       correctCount: 0,
+      answeredCount: 0,
       fastestCount: 0,
       stealsCount: 0,
       bombsPassed: 0,
+      bestMultiplierHit: 1,
+      crownShards: [],
+      categoryStreaks: {},
+      crownPos: 0,
       totalResponseMs: 0,
+      fastestResponseMs: null,
       pyramidStep: 0,
       lastPyramidResponseMs: 999_999,
+      lastEmoteAt: 0,
       isVip,
       connected: true,
       socketId,
@@ -411,6 +509,8 @@ export class GameManager {
     delete room.categoryVotes[removed.id];
     delete room.answers[removed.id];
     delete room.wagers[removed.id];
+    delete room.lineupMultipliers[removed.id];
+    if (room.crown?.choices) delete room.crown.choices[removed.id];
     this._ensureVip(room);
     this._handlePlayerUnavailable(room, removed.id);
     this._checkEarlyAdvance(room);
@@ -449,17 +549,23 @@ export class GameManager {
     this._resetMatchState(room);
     room.round = 1;
     room.act = 1;
-    if (room.settings.mode === 'gameshow') {
-      this._showRoundIntro(
-        room,
-        {
-          act: 1,
-          badge: 'ACT 1 · POINT BUILDER',
-          title: 'Build Your Bank',
-          subtitle: 'Vote on a category door and answer fast to build your opening score.',
-        },
-        () => this._enterCategoryVote(room),
-      );
+    if (room.settings.mode === 'crown') {
+      this._startCrownQuestMatch(room);
+    } else if (room.settings.mode === 'gameshow') {
+      if (room.settings.showLength === 'quick') {
+        this._startLineupAct(room, 1);
+      } else {
+        this._showRoundIntro(
+          room,
+          {
+            act: 1,
+            badge: 'ACT 1 · POINT BUILDER',
+            title: 'Build Your Bank',
+            subtitle: 'Vote on a category door, answer fast, and forge Knowledge Crown Shards!',
+          },
+          () => this._enterCategoryVote(room),
+        );
+      }
     } else {
       this._enterCategoryVote(room);
     }
@@ -473,6 +579,10 @@ export class GameManager {
     room.currentQuestion = null;
     room.lastReveal = null;
     room.intro = null;
+    room.isLineup = false;
+    room.lineupCategories = [];
+    room.lineupMultipliers = {};
+    room.crown = null;
     room.stealerIndex = 0;
     room.stealerLockedOut = new Set();
     room.stealerBuzzedPlayerId = null;
@@ -494,16 +604,23 @@ export class GameManager {
     room.pyramidQuestionIndex = 0;
     room.pyramidClimb = null;
     room.pyramidWinnerId = null;
+    room.storyEvent = null;
 
     for (const p of room.players) {
       p.score = 0;
       p.streak = 0;
       p.bestStreak = 0;
       p.correctCount = 0;
+      p.answeredCount = 0;
       p.fastestCount = 0;
       p.stealsCount = 0;
       p.bombsPassed = 0;
+      p.bestMultiplierHit = 1;
+      p.crownShards = [];
+      p.categoryStreaks = {};
+      p.crownPos = 0;
       p.totalResponseMs = 0;
+      p.fastestResponseMs = null;
       p.pyramidStep = 0;
       p.lastPyramidResponseMs = 999_999;
       room.previousRanks[p.id] = 1;
@@ -528,30 +645,34 @@ export class GameManager {
   _enterCategoryVote(room) {
     this._clearAllTimers(room);
     room.isHighStakes = false;
-    const unusedCategories = CATEGORIES.filter((c) => {
+    room.isLineup = false;
+
+    const enabledCats = this._getEnabledCategories(room);
+    const diff = room.settings.difficulty || 'mix';
+    const doorCount = Math.min(4, enabledCats.length);
+
+    const unusedCategories = enabledCats.filter((c) => {
       if (room.usedCategories.has(c.id)) return false;
-      const availableQuestions = getQuestionsByCategory(c.id).filter(
+      const availableQuestions = getQuestionsByCategory(c.id, diff).filter(
         (q) => !room.usedQuestionIds.has(q.id),
       );
       return availableQuestions.length >= QUESTIONS_PER_ROUND;
     });
 
     let pool = unusedCategories;
-    if (pool.length < 4) {
+    if (pool.length < doorCount) {
       room.usedCategories.clear();
-      pool = CATEGORIES.filter(
+      pool = enabledCats.filter(
         (c) =>
-          getQuestionsByCategory(c.id).filter((q) => !room.usedQuestionIds.has(q.id)).length >=
+          getQuestionsByCategory(c.id, diff).filter((q) => !room.usedQuestionIds.has(q.id)).length >=
           QUESTIONS_PER_ROUND,
       );
     }
-    if (pool.length < 4) {
-      room.usedQuestionIds.clear();
-      room.usedCategories.clear();
-      pool = CATEGORIES;
+    if (pool.length < doorCount) {
+      pool = enabledCats;
     }
 
-    room.categoryOptions = shuffle(pool).slice(0, 4);
+    room.categoryOptions = shuffle(pool).slice(0, doorCount);
     room.categoryVotes = {};
     room.selectedCategory = null;
     room.tieBreakCategories = null;
@@ -600,11 +721,12 @@ export class GameManager {
     room.tieBreakCategories = tiedIds.length > 1 ? tiedIds : null;
     room.usedCategories.add(chosen.id);
 
-    const available = getQuestionsByCategory(chosen.id).filter(
-      (q) => !room.usedQuestionIds.has(q.id),
-    );
+    const diff = room.settings.difficulty || 'mix';
+    let catPool = getQuestionsByCategory(chosen.id, diff);
+    if (catPool.length < QUESTIONS_PER_ROUND) catPool = getQuestionsByCategory(chosen.id, 'mix');
+    const available = catPool.filter((q) => !room.usedQuestionIds.has(q.id));
     const picked = shuffle(
-      available.length >= QUESTIONS_PER_ROUND ? available : getQuestionsByCategory(chosen.id),
+      available.length >= QUESTIONS_PER_ROUND ? available : catPool,
     ).slice(0, QUESTIONS_PER_ROUND);
     for (const q of picked) room.usedQuestionIds.add(q.id);
     room.roundQuestions = picked;
@@ -622,6 +744,9 @@ export class GameManager {
     }
 
     room.currentQuestion = question;
+    if (room.isLineup) {
+      room.selectedCategory = getCategoryById(question.category) || room.selectedCategory;
+    }
     room.questionDurationMs = room.settings.questionSeconds * 1000;
     room.questionStartedAt = Date.now();
     room.answers = {};
@@ -630,6 +755,27 @@ export class GameManager {
 
     this._schedule(room, room.questionDurationMs, () => this._finalizeQuestion(room));
     this._emit(room);
+  }
+
+  _recordAnswerMetrics(player, responseMs, isCorrect) {
+    player.answeredCount += 1;
+    if (isCorrect) {
+      player.totalResponseMs += responseMs;
+      if (player.fastestResponseMs === null || responseMs < player.fastestResponseMs) {
+        player.fastestResponseMs = responseMs;
+      }
+    }
+  }
+
+  _maybeForgeShard(player, categoryId, forceShard = false) {
+    if (!categoryId) return null;
+    player.categoryStreaks[categoryId] = (player.categoryStreaks[categoryId] || 0) + 1;
+    const alreadyOwned = player.crownShards.includes(categoryId);
+    if (!alreadyOwned && (forceShard || player.categoryStreaks[categoryId] >= 2)) {
+      player.crownShards.push(categoryId);
+      return categoryId;
+    }
+    return null;
   }
 
   submitAnswer(rawCode, playerId, optionIndex) {
@@ -649,6 +795,9 @@ export class GameManager {
     }
     if (room.phase === 'PYRAMID_QUESTION') {
       return this._submitPyramidAnswer(room, playerId, optionIndex);
+    }
+    if (room.phase === 'CROWN_QUESTION') {
+      return this._submitCrownAnswer(room, playerId, optionIndex);
     }
 
     if (room.phase !== 'QUESTION_ACTIVE') return { error: 'Not accepting answers right now.' };
@@ -683,21 +832,38 @@ export class GameManager {
         : null;
 
     const results = {};
+    let featuredStory = null;
+
     for (const p of room.players) {
       const entry = room.answers[p.id];
       const isCorrect = Boolean(entry && entry.optionIndex === question.correctIndex);
+      if (entry) this._recordAnswerMetrics(p, entry.responseMs, isCorrect);
 
       if (room.isHighStakes) {
         const wager = room.wagers[p.id] ?? 200;
+        const maxPossible = Math.max(800, p.score);
+        const wasAllIn = wager >= maxPossible && maxPossible >= 800;
         if (isCorrect) {
           p.streak += 1;
           if (p.streak > p.bestStreak) p.bestStreak = p.streak;
           p.correctCount += 1;
-          p.totalResponseMs += entry.responseMs;
           const fastestBonus = p.id === fastestPlayerId ? 150 : 0;
           if (p.id === fastestPlayerId) p.fastestCount += 1;
           const pointsEarned = wager + fastestBonus;
           p.score += pointsEarned;
+          const shardForged = this._maybeForgeShard(p, question.category, question.difficulty === 'hard');
+          if (wasAllIn) {
+            featuredStory = { type: 'allInWin', playerId: p.id, playerName: p.name, avatarId: p.avatarId };
+          } else if (shardForged && !featuredStory) {
+            const cat = getCategoryById(shardForged);
+            featuredStory = {
+              type: 'shardForged',
+              playerId: p.id,
+              playerName: p.name,
+              avatarId: p.avatarId,
+              detail: cat?.label,
+            };
+          }
           results[p.id] = {
             optionIndex: entry.optionIndex,
             responseMs: entry.responseMs,
@@ -708,13 +874,18 @@ export class GameManager {
             fastestBonus,
             streakBonus: 0,
             wager,
+            shardForged,
             isFastest: p.id === fastestPlayerId,
             streak: p.streak,
           };
         } else {
           p.streak = 0;
+          p.categoryStreaks[question.category] = 0;
           const lost = Math.min(p.score, wager);
           p.score -= lost;
+          if (wasAllIn && !featuredStory) {
+            featuredStory = { type: 'allInBust', playerId: p.id, playerName: p.name, avatarId: p.avatarId };
+          }
           results[p.id] = {
             optionIndex: entry ? entry.optionIndex : null,
             responseMs: entry ? entry.responseMs : null,
@@ -725,6 +896,89 @@ export class GameManager {
             fastestBonus: 0,
             streakBonus: 0,
             wager,
+            shardForged: null,
+            isFastest: false,
+            streak: 0,
+          };
+        }
+      } else if (room.isLineup) {
+        const mult = room.lineupMultipliers[p.id]?.[question.category] || 1;
+        if (isCorrect) {
+          p.streak += 1;
+          if (p.streak > p.bestStreak) p.bestStreak = p.streak;
+          p.correctCount += 1;
+          if (mult > p.bestMultiplierHit) p.bestMultiplierHit = mult;
+
+          const basePoints = 300;
+          const speedBonus = Math.round(
+            200 * Math.max(0, 1 - entry.responseMs / room.questionDurationMs),
+          );
+          const fastestBonus = p.id === fastestPlayerId ? 150 : 0;
+          const streakBonus = p.streak >= 2 ? 100 : 0;
+          const pointsEarned = (basePoints + speedBonus) * mult + fastestBonus + streakBonus;
+          p.score += pointsEarned;
+          if (p.id === fastestPlayerId) p.fastestCount += 1;
+
+          const shardForged = this._maybeForgeShard(
+            p,
+            question.category,
+            mult === 4 || question.difficulty === 'hard',
+          );
+          if (mult === 4) {
+            const cat = getCategoryById(question.category);
+            featuredStory = {
+              type: 'lineup4xHit',
+              playerId: p.id,
+              playerName: p.name,
+              avatarId: p.avatarId,
+              detail: cat?.label,
+            };
+          } else if (shardForged && !featuredStory) {
+            const cat = getCategoryById(shardForged);
+            featuredStory = {
+              type: 'shardForged',
+              playerId: p.id,
+              playerName: p.name,
+              avatarId: p.avatarId,
+              detail: cat?.label,
+            };
+          }
+          results[p.id] = {
+            optionIndex: entry.optionIndex,
+            responseMs: entry.responseMs,
+            correct: true,
+            pointsEarned,
+            basePoints,
+            speedBonus,
+            fastestBonus,
+            streakBonus,
+            multiplier: mult,
+            shardForged,
+            isFastest: p.id === fastestPlayerId,
+            streak: p.streak,
+          };
+        } else {
+          p.streak = 0;
+          p.categoryStreaks[question.category] = 0;
+          if (mult === 4 && !featuredStory) {
+            featuredStory = {
+              type: 'lineup4xBust',
+              playerId: p.id,
+              playerName: p.name,
+              avatarId: p.avatarId,
+            };
+          }
+          results[p.id] = {
+            optionIndex: entry ? entry.optionIndex : null,
+            responseMs: entry ? entry.responseMs : null,
+            correct: false,
+            pointsEarned: 0,
+            basePoints: 0,
+            speedBonus: 0,
+            fastestBonus: 0,
+            streakBonus: 0,
+            multiplier: mult,
+            shardForged: null,
             isFastest: false,
             streak: 0,
           };
@@ -733,7 +987,6 @@ export class GameManager {
         p.streak += 1;
         if (p.streak > p.bestStreak) p.bestStreak = p.streak;
         p.correctCount += 1;
-        p.totalResponseMs += entry.responseMs;
 
         const basePoints = 500;
         const speedBonus = Math.round(
@@ -745,6 +998,18 @@ export class GameManager {
         p.score += pointsEarned;
         if (p.id === fastestPlayerId) p.fastestCount += 1;
 
+        const shardForged = this._maybeForgeShard(p, question.category, question.difficulty === 'hard');
+        if (shardForged && !featuredStory) {
+          const cat = getCategoryById(shardForged);
+          featuredStory = {
+            type: 'shardForged',
+            playerId: p.id,
+            playerName: p.name,
+            avatarId: p.avatarId,
+            detail: cat?.label,
+          };
+        }
+
         results[p.id] = {
           optionIndex: entry.optionIndex,
           responseMs: entry.responseMs,
@@ -754,11 +1019,13 @@ export class GameManager {
           speedBonus,
           fastestBonus,
           streakBonus,
+          shardForged,
           isFastest: p.id === fastestPlayerId,
           streak: p.streak,
         };
       } else {
         p.streak = 0;
+        p.categoryStreaks[question.category] = 0;
         results[p.id] = {
           optionIndex: entry ? entry.optionIndex : null,
           responseMs: entry ? entry.responseMs : null,
@@ -768,17 +1035,28 @@ export class GameManager {
           speedBonus: 0,
           fastestBonus: 0,
           streakBonus: 0,
+          shardForged: null,
           isFastest: false,
           streak: 0,
         };
       }
     }
 
+    if (!featuredStory) {
+      if (correctResponders.length === room.players.length && room.players.length >= 2) {
+        featuredStory = { type: 'unanimousCorrect' };
+      } else if (correctResponders.length === 0 && room.players.length >= 2) {
+        featuredStory = { type: 'totalWipeout' };
+      }
+    }
+    if (featuredStory) this._setStoryEvent(room, featuredStory);
+
     room.lastReveal = {
       correctIndex: question.correctIndex,
       funFact: question.funFact,
       fastestPlayerId,
       isHighStakes: room.isHighStakes,
+      isLineup: room.isLineup,
       results,
     };
     room.phase = 'ANSWER_REVEAL';
@@ -804,8 +1082,382 @@ export class GameManager {
       room.questionInRound += 1;
       this._enterQuestionActive(room);
     } else {
+      room.isLineup = false;
       this._finishCurrentAct(room);
     }
+  }
+
+  // =========================================================================
+  // THE LINEUP: TACTICAL 1x / 2x / 3x / 4x MULTIPLIER DRAFT
+  // =========================================================================
+  _startLineupAct(room, actNumber = 2) {
+    room.act = actNumber;
+    room.isHighStakes = false;
+    room.isLineup = true;
+    this._showRoundIntro(
+      room,
+      {
+        act: actNumber,
+        badge: `ACT ${actNumber} · THE LINEUP`,
+        title: 'Stack Your Multipliers!',
+        subtitle:
+          'Four categories are dealt face-up. Secretly slot your 1x, 2x, 3x, and 4x gold chips based on your own strengths!',
+      },
+      () => this._enterLineupDraft(room),
+    );
+  }
+
+  _enterLineupDraft(room) {
+    this._clearAllTimers(room);
+    room.isLineup = true;
+    room.isHighStakes = false;
+    const enabled = this._getEnabledCategories(room);
+    const shuffled = shuffle(enabled);
+    const dealt = [];
+    for (let i = 0; i < LINEUP_CATEGORIES_COUNT; i += 1) {
+      dealt.push(shuffled[i % shuffled.length]);
+    }
+    // Deduplicate only if enabled has >= 4
+    room.lineupCategories = enabled.length >= LINEUP_CATEGORIES_COUNT
+      ? shuffled.slice(0, LINEUP_CATEGORIES_COUNT)
+      : dealt;
+    room.lineupMultipliers = {};
+    room.answers = {};
+    room.lastReveal = null;
+    room.currentQuestion = null;
+    room.phase = 'LINEUP_DRAFT';
+
+    this._schedule(room, this.durations.lineupDraftMs, () => this._finalizeLineupDraft(room));
+    this._emit(room);
+  }
+
+  submitLineup(rawCode, playerId, multipliers) {
+    const room = this.rooms.get(sanitizeRoomCode(rawCode));
+    if (!room || room.phase !== 'LINEUP_DRAFT') return { error: 'Lineup draft is closed.' };
+    const player = room.players.find((p) => p.id === playerId);
+    if (!player) return { error: 'Player not found.' };
+    if (!multipliers || typeof multipliers !== 'object') return { error: 'Invalid multiplier map.' };
+
+    const dealtIds = room.lineupCategories.map((c) => c.id);
+    const uniqueDealt = [...new Set(dealtIds)];
+    const assignedValues = [];
+    const cleaned = {};
+    for (const catId of uniqueDealt) {
+      const val = Number(multipliers[catId]);
+      if (!Number.isInteger(val) || val < 1 || val > 4) {
+        return { error: 'Assign 1x, 2x, 3x, and 4x to the dealt categories.' };
+      }
+      cleaned[catId] = val;
+      assignedValues.push(val);
+    }
+    if (uniqueDealt.length === 4 && new Set(assignedValues).size !== 4) {
+      return { error: 'Each multiplier (1x, 2x, 3x, 4x) must be used exactly once.' };
+    }
+
+    room.lineupMultipliers[playerId] = cleaned;
+    this._checkEarlyAdvance(room);
+    this._emit(room);
+    return { ok: true };
+  }
+
+  _finalizeLineupDraft(room) {
+    this._clearPhaseTimer(room);
+    // Assign sensible defaults for any player who didn't lock in
+    const uniqueDealt = [...new Set(room.lineupCategories.map((c) => c.id))];
+    for (const p of room.players) {
+      if (!room.lineupMultipliers[p.id]) {
+        const def = {};
+        uniqueDealt.forEach((catId, idx) => {
+          def[catId] = Math.min(4, idx + 1);
+        });
+        room.lineupMultipliers[p.id] = def;
+      }
+    }
+
+    const picked = [];
+    for (const cat of room.lineupCategories) {
+      const q = this._drawFreshQuestion(room, cat.id);
+      if (q) picked.push(q);
+    }
+    room.roundQuestions = picked;
+    room.questionInRound = 0;
+    room.selectedCategory = room.lineupCategories[0] || null;
+    this._enterQuestionActive(room);
+  }
+
+  // =========================================================================
+  // CROWN QUEST: SIMULTANEOUS 3D STUDIO RING BOARD MODE
+  // =========================================================================
+  _buildCrownBoard(room) {
+    const enabled = this._getEnabledCategories(room);
+    const shuffled = shuffle(enabled);
+    const hubCategories = [];
+    for (let i = 0; i < 6; i += 1) {
+      hubCategories.push(shuffled[i % shuffled.length]);
+    }
+    const boardSpaces = [];
+    for (let i = 0; i < CROWN_RING_SIZE; i += 1) {
+      const sector = Math.floor(i / 3) % 6;
+      const cat = hubCategories[sector];
+      boardSpaces.push({
+        index: i,
+        categoryId: cat.id,
+        categoryLabel: cat.label,
+        categoryIcon: cat.icon,
+        color: cat.color,
+        isHub: i % 3 === 0,
+      });
+    }
+    return { hubCategories, boardSpaces };
+  }
+
+  _startCrownQuestMatch(room) {
+    const { hubCategories, boardSpaces } = this._buildCrownBoard(room);
+    room.crown = {
+      boardSpaces,
+      hubCategories,
+      targetShards: room.settings.crownTargetShards || 4,
+      turnNumber: 0,
+      choices: {}, // playerId -> { direction: 'cw'|'ccw', strideRisk: 1|2|3 }
+      activeCategory: hubCategories[0],
+      moveReveal: null,
+    };
+    // Spread players evenly around starting hubs so board looks lively right away
+    room.players.forEach((p, idx) => {
+      p.crownPos = (idx * 3) % CROWN_RING_SIZE;
+      p.crownShards = [];
+    });
+
+    this._showRoundIntro(
+      room,
+      {
+        act: 1,
+        badge: 'CROWN QUEST · 3D STUDIO BOARD',
+        title: `Forge ${room.crown.targetShards} Crown Shards!`,
+        subtitle:
+          'Steer Clockwise or Counter-Clockwise and pick your Stride Risk (+1, +2, or +3). Cross Crown Hubs to forge Shards and unlock the Summit!',
+      },
+      () => this._enterCrownStride(room),
+    );
+  }
+
+  _enterCrownStride(room) {
+    this._clearAllTimers(room);
+    if (!room.crown) return;
+    room.crown.turnNumber += 1;
+    room.crown.choices = {};
+    room.crown.moveReveal = null;
+    room.answers = {};
+    room.currentQuestion = null;
+    room.phase = 'CROWN_STRIDE';
+
+    this._schedule(room, this.durations.crownStrideMs, () => this._finalizeCrownStride(room));
+    this._emit(room);
+  }
+
+  submitCrownStride(rawCode, playerId, { direction, strideRisk } = {}) {
+    const room = this.rooms.get(sanitizeRoomCode(rawCode));
+    if (!room || room.phase !== 'CROWN_STRIDE' || !room.crown) {
+      return { error: 'Stride selection is closed.' };
+    }
+    const player = room.players.find((p) => p.id === playerId);
+    if (!player) return { error: 'Player not found.' };
+
+    const dir = direction === 'ccw' ? 'ccw' : 'cw';
+    const risk = Number(strideRisk);
+    if (risk !== 1 && risk !== 2 && risk !== 3) {
+      return { error: 'Choose Stride +1, +2, or +3.' };
+    }
+
+    room.crown.choices[playerId] = { direction: dir, strideRisk: risk };
+    this._checkEarlyAdvance(room);
+    this._emit(room);
+    return { ok: true };
+  }
+
+  _finalizeCrownStride(room) {
+    this._clearPhaseTimer(room);
+    if (!room.crown) return;
+
+    const categoryDemand = new Map();
+    let totalRisk = 0;
+    for (const p of room.players) {
+      if (!room.crown.choices[p.id]) {
+        room.crown.choices[p.id] = { direction: 'cw', strideRisk: 1 };
+      }
+      const choice = room.crown.choices[p.id];
+      totalRisk += choice.strideRisk;
+      const stepDelta = choice.direction === 'cw' ? 1 : -1;
+      const destPos =
+        (p.crownPos + stepDelta * choice.strideRisk + CROWN_RING_SIZE * 4) % CROWN_RING_SIZE;
+      const space = room.crown.boardSpaces[destPos];
+      if (space) {
+        const boost = !p.crownShards.includes(space.categoryId) ? 2 : 1;
+        categoryDemand.set(space.categoryId, (categoryDemand.get(space.categoryId) || 0) + boost);
+      }
+    }
+
+    let bestCatId = room.crown.hubCategories[0]?.id;
+    let bestScore = -1;
+    for (const [catId, score] of categoryDemand.entries()) {
+      if (score > bestScore) {
+        bestScore = score;
+        bestCatId = catId;
+      }
+    }
+
+    const avgRisk = totalRisk / Math.max(1, room.players.length);
+    const diffOverride =
+      room.settings.difficulty !== 'mix'
+        ? room.settings.difficulty
+        : avgRisk >= 2.4
+          ? 'hard'
+          : avgRisk <= 1.4
+            ? 'easy'
+            : 'medium';
+
+    const question = this._drawFreshQuestion(room, bestCatId, diffOverride);
+    room.crown.activeCategory = getCategoryById(question.category) || room.crown.hubCategories[0];
+    room.selectedCategory = room.crown.activeCategory;
+    room.currentQuestion = question;
+    room.questionDurationMs = room.settings.questionSeconds * 1000;
+    room.questionStartedAt = Date.now();
+    room.answers = {};
+    room.phase = 'CROWN_QUESTION';
+
+    this._schedule(room, room.questionDurationMs, () => this._finalizeCrownQuestion(room));
+    this._emit(room);
+  }
+
+  _submitCrownAnswer(room, playerId, optionIndex) {
+    if (room.answers[playerId]) return { error: 'Answer already locked in.' };
+    const now = Date.now();
+    const responseMs = Math.min(room.questionDurationMs, Math.max(50, now - room.questionStartedAt));
+    room.answers[playerId] = { optionIndex, responseMs, answeredAt: now };
+
+    this._checkEarlyAdvance(room);
+    this._emit(room);
+    return { ok: true, responseMs };
+  }
+
+  _finalizeCrownQuestion(room) {
+    this._clearPhaseTimer(room);
+    if (!room.crown || !room.currentQuestion) return;
+    const question = room.currentQuestion;
+    const results = {};
+    let story = null;
+    let correctCount = 0;
+
+    for (const p of room.players) {
+      const entry = room.answers[p.id];
+      const choice = room.crown.choices[p.id] || { direction: 'cw', strideRisk: 1 };
+      const isCorrect = Boolean(entry && entry.optionIndex === question.correctIndex);
+      if (entry) this._recordAnswerMetrics(p, entry.responseMs, isCorrect);
+
+      const prevPos = p.crownPos;
+      if (isCorrect) {
+        correctCount += 1;
+        p.streak += 1;
+        if (p.streak > p.bestStreak) p.bestStreak = p.streak;
+        p.correctCount += 1;
+
+        const dirSign = choice.direction === 'cw' ? 1 : -1;
+        let shardForged = null;
+        let cursor = prevPos;
+        for (let step = 1; step <= choice.strideRisk; step += 1) {
+          cursor = (cursor + dirSign + CROWN_RING_SIZE) % CROWN_RING_SIZE;
+          const sp = room.crown.boardSpaces[cursor];
+          if (sp && sp.isHub && !p.crownShards.includes(sp.categoryId) && !shardForged) {
+            p.crownShards.push(sp.categoryId);
+            shardForged = sp.categoryId;
+          }
+        }
+        // Vault Leap (+3) on any unowned active category also forges that Shard!
+        if (!shardForged && choice.strideRisk === 3 && !p.crownShards.includes(question.category)) {
+          p.crownShards.push(question.category);
+          shardForged = question.category;
+        }
+        p.crownPos = cursor;
+
+        const basePts = choice.strideRisk === 3 ? 1000 : choice.strideRisk === 2 ? 600 : 350;
+        const speedBonus = Math.round(
+          250 * Math.max(0, 1 - entry.responseMs / room.questionDurationMs),
+        );
+        const shardBonus = shardForged ? 400 : 0;
+        const pointsEarned = basePts + speedBonus + shardBonus;
+        p.score += pointsEarned;
+
+        if (p.crownShards.length === room.crown.targetShards - 1 && shardForged) {
+          story = { type: 'crownMatchPoint', playerId: p.id, playerName: p.name, avatarId: p.avatarId };
+        } else if (shardForged && !story) {
+          const cat = getCategoryById(shardForged);
+          story = {
+            type: 'shardForged',
+            playerId: p.id,
+            playerName: p.name,
+            avatarId: p.avatarId,
+            detail: cat?.label,
+          };
+        }
+
+        results[p.id] = {
+          optionIndex: entry.optionIndex,
+          correct: true,
+          direction: choice.direction,
+          strideRisk: choice.strideRisk,
+          prevPos,
+          newPos: cursor,
+          stepsMoved: choice.strideRisk,
+          pointsEarned,
+          shardForged,
+        };
+      } else {
+        p.streak = 0;
+        results[p.id] = {
+          optionIndex: entry ? entry.optionIndex : null,
+          correct: false,
+          direction: choice.direction,
+          strideRisk: choice.strideRisk,
+          prevPos,
+          newPos: prevPos,
+          stepsMoved: 0,
+          pointsEarned: 0,
+          shardForged: null,
+        };
+      }
+    }
+
+    if (!story) {
+      if (correctCount === room.players.length && room.players.length >= 2) {
+        story = { type: 'unanimousCorrect' };
+      } else if (correctCount === 0 && room.players.length >= 2) {
+        story = { type: 'totalWipeout' };
+      }
+    }
+    if (story) this._setStoryEvent(room, story);
+
+    room.crown.moveReveal = {
+      correctIndex: question.correctIndex,
+      funFact: question.funFact,
+      results,
+    };
+    room.phase = 'CROWN_MOVE';
+
+    this._schedule(room, this.durations.crownMoveMs, () => this._advanceAfterCrownMove(room));
+    this._emit(room);
+  }
+
+  _advanceAfterCrownMove(room) {
+    this._clearPhaseTimer(room);
+    if (!room.crown) return;
+    const readyForSummit = room.players.some(
+      (p) => p.crownShards.length >= room.crown.targetShards,
+    );
+    if (readyForSummit || room.crown.turnNumber >= 12) {
+      this._startPyramidAct(room);
+      return;
+    }
+    this._enterCrownStride(room);
   }
 
   // =========================================================================
@@ -1266,7 +1918,7 @@ export class GameManager {
   // =========================================================================
   _startPyramidAct(room) {
     this._clearAllTimers(room);
-    room.act = 5;
+    room.act = room.settings.mode === 'crown' ? 2 : room.settings.showLength === 'lineup' ? 6 : room.settings.showLength === 'quick' ? 3 : 5;
     room.pyramidMode = true;
     room.pyramidQuestionIndex = 0;
     room.pyramidClimb = null;
@@ -1277,10 +1929,15 @@ export class GameManager {
     const maxScore = Math.max(...scores);
 
     for (const p of room.players) {
-      if (maxScore === minScore) {
-        p.pyramidStep = 2;
+      if (room.settings.mode === 'crown') {
+        p.pyramidStep = Math.min(PYRAMID_SUMMIT - 2, Math.max(1, p.crownShards.length * 2));
       } else {
-        p.pyramidStep = 1 + Math.round(((p.score - minScore) / (maxScore - minScore)) * 4);
+        const baseStep =
+          maxScore === minScore
+            ? 2
+            : 1 + Math.round(((p.score - minScore) / (maxScore - minScore)) * 4);
+        const shardBonus = Math.min(3, p.crownShards.length);
+        p.pyramidStep = Math.min(PYRAMID_SUMMIT - 2, baseStep + shardBonus);
       }
       p.lastPyramidResponseMs = 999_999;
     }
@@ -1295,7 +1952,7 @@ export class GameManager {
     const question = this._drawFreshQuestion(room);
     room.pyramidQuestionIndex += 1;
     room.currentQuestion = question;
-    room.selectedCategory = CATEGORIES.find((c) => c.id === question.category) || null;
+    room.selectedCategory = getCategoryById(question.category) || null;
     room.questionDurationMs = this.durations.pyramidQuestionMs;
     room.questionStartedAt = Date.now();
     room.answers = {};
@@ -1343,10 +2000,10 @@ export class GameManager {
     for (const p of room.players) {
       const entry = room.answers[p.id];
       const reward = stepRewards.get(p.id);
+      if (entry) this._recordAnswerMetrics(p, entry.responseMs, Boolean(reward));
       const prevStep = p.pyramidStep;
       if (reward) {
         p.correctCount += 1;
-        p.totalResponseMs += reward.responseMs;
         p.lastPyramidResponseMs = reward.responseMs;
         if (reward.order === 1 && room.players.length >= 2) p.fastestCount += 1;
         p.pyramidStep = Math.min(PYRAMID_SUMMIT, p.pyramidStep + reward.steps);
@@ -1379,6 +2036,9 @@ export class GameManager {
     if (summitCrossers.length > 0) {
       summitCrossers.sort((a, b) => a.responseMs - b.responseMs);
       room.pyramidWinnerId = summitCrossers[0].player.id;
+      if (summitCrossers.length >= 2) {
+        this._setStoryEvent(room, { type: 'photoFinish', playerId: room.pyramidWinnerId });
+      }
     }
 
     room.pyramidClimb = {
@@ -1415,8 +2075,35 @@ export class GameManager {
       currentRanks[p.id] = idx + 1;
     });
 
+    // Detect dramatic standings story events (lead change / huge comeback)
+    if (ranked.length >= 2) {
+      const leader = ranked[0];
+      const prevLeaderRank = room.previousRanks[leader.id];
+      if (prevLeaderRank && prevLeaderRank > 1) {
+        this._setStoryEvent(room, {
+          type: 'leadChange',
+          playerId: leader.id,
+          playerName: leader.name,
+          avatarId: leader.avatarId,
+        });
+      } else {
+        const climber = ranked.find((p, idx) => (room.previousRanks[p.id] || idx + 1) - (idx + 1) >= 2);
+        if (climber) {
+          this._setStoryEvent(room, {
+            type: 'hugeComeback',
+            playerId: climber.id,
+            playerName: climber.name,
+            avatarId: climber.avatarId,
+          });
+        }
+      }
+    }
+
     if (room.settings.mode === 'classic') {
       if (room.round >= room.settings.totalRounds) {
+        if (ranked.length >= 2 && ranked[0].score - ranked[1].score <= 350) {
+          this._setStoryEvent(room, { type: 'photoFinish', playerId: ranked[0].id });
+        }
         room.phase = 'PODIUM';
         room.phaseEndsAt = null;
         this._emit(room);
@@ -1432,11 +2119,6 @@ export class GameManager {
       return;
     }
 
-    // Game Show mode 5-Act flow:
-    // Act 1 -> Standings -> Act 2 (Point Stealer)
-    // Act 2 -> Standings -> Act 3 (Pass the Bomb)
-    // Act 3 -> Standings -> Act 4 (High Stakes)
-    // Act 4 -> Standings -> Act 5 (Pyramid Finale)
     room.phase = 'ROUND_STANDINGS';
     this._schedule(room, this.durations.standingsMs, () => {
       room.previousRanks = currentRanks;
@@ -1446,6 +2128,44 @@ export class GameManager {
   }
 
   _advanceToNextGameShowAct(room) {
+    if (room.settings.showLength === 'quick') {
+      // Quick 3-Act Show: Act 1 The Lineup -> Act 2 Point Stealer -> Act 3 Pyramid Finale
+      if (room.act === 1) {
+        this._startPointStealerAct(room);
+      } else if (room.act === 2) {
+        this._startPyramidAct(room);
+      } else {
+        room.phase = 'PODIUM';
+        room.phaseEndsAt = null;
+        this._emit(room);
+      }
+      return;
+    }
+
+    if (room.settings.showLength === 'lineup') {
+      // Extended 6-Act Show: Point Builder -> The Lineup -> Point Stealer -> Bomb -> High Stakes -> Pyramid
+      if (room.act === 1) {
+        this._startLineupAct(room, 2);
+      } else if (room.act === 2) {
+        this._startPointStealerAct(room);
+        room.act = 3;
+      } else if (room.act === 3) {
+        this._startBombAct(room);
+        room.act = 4;
+      } else if (room.act === 4) {
+        this._startHighStakesAct(room);
+        room.act = 5;
+      } else if (room.act === 5) {
+        this._startPyramidAct(room);
+      } else {
+        room.phase = 'PODIUM';
+        room.phaseEndsAt = null;
+        this._emit(room);
+      }
+      return;
+    }
+
+    // Standard 5-Act Show: Point Builder -> Point Stealer -> Bomb -> High Stakes -> Pyramid
     if (room.act === 1) {
       this._startPointStealerAct(room);
     } else if (room.act === 2) {
@@ -1478,6 +2198,10 @@ export class GameManager {
     }
     if (room.phase === 'ANSWER_REVEAL') {
       this._advanceAfterReveal(room);
+      return { ok: true };
+    }
+    if (room.phase === 'CROWN_MOVE') {
+      this._advanceAfterCrownMove(room);
       return { ok: true };
     }
     if (room.phase === 'STEALER_RESULT') {
@@ -1523,6 +2247,21 @@ export class GameManager {
       if (allVoted && room.phaseEndsAt && room.phaseEndsAt - Date.now() > this.durations.earlyAdvanceMs) {
         this._schedule(room, this.durations.earlyAdvanceMs, () => this._finalizeCategoryVote(room));
       }
+    } else if (room.phase === 'LINEUP_DRAFT') {
+      const allDrafted = connected.every((p) => Boolean(room.lineupMultipliers[p.id]));
+      if (allDrafted && room.phaseEndsAt && room.phaseEndsAt - Date.now() > this.durations.earlyAdvanceMs) {
+        this._schedule(room, this.durations.earlyAdvanceMs, () => this._finalizeLineupDraft(room));
+      }
+    } else if (room.phase === 'CROWN_STRIDE' && room.crown) {
+      const allChosen = connected.every((p) => Boolean(room.crown.choices[p.id]));
+      if (allChosen && room.phaseEndsAt && room.phaseEndsAt - Date.now() > this.durations.earlyAdvanceMs) {
+        this._schedule(room, this.durations.earlyAdvanceMs, () => this._finalizeCrownStride(room));
+      }
+    } else if (room.phase === 'CROWN_QUESTION') {
+      const allAnswered = connected.every((p) => Boolean(room.answers[p.id]));
+      if (allAnswered && room.phaseEndsAt && room.phaseEndsAt - Date.now() > this.durations.earlyAdvanceMs) {
+        this._schedule(room, this.durations.earlyAdvanceMs, () => this._finalizeCrownQuestion(room));
+      }
     } else if (room.phase === 'HIGH_STAKES_WAGER') {
       const allWagered = connected.every((p) => room.wagers[p.id] !== undefined);
       if (allWagered && room.phaseEndsAt && room.phaseEndsAt - Date.now() > this.durations.earlyAdvanceMs) {
@@ -1554,6 +2293,11 @@ export class GameManager {
           return a.lastPyramidResponseMs - b.lastPyramidResponseMs;
         }
       }
+      if (room.settings.mode === 'crown' && !room.pyramidMode) {
+        if (b.crownShards.length !== a.crownShards.length) {
+          return b.crownShards.length - a.crownShards.length;
+        }
+      }
       if (b.score !== a.score) return b.score - a.score;
       if (b.correctCount !== a.correctCount) return b.correctCount - a.correctCount;
       return a.totalResponseMs - b.totalResponseMs;
@@ -1562,6 +2306,9 @@ export class GameManager {
 
   _serializePlayerSummary(p, rank, previousRank, room) {
     const avgResponseMs = p.correctCount > 0 ? Math.round(p.totalResponseMs / p.correctCount) : null;
+    const activeCatId = room.currentQuestion?.category || room.selectedCategory?.id || null;
+    const activeMultiplier =
+      room.isLineup && activeCatId ? room.lineupMultipliers[p.id]?.[activeCatId] ?? null : null;
     return {
       id: p.id,
       name: p.name,
@@ -1570,18 +2317,26 @@ export class GameManager {
       streak: p.streak,
       bestStreak: p.bestStreak,
       correctCount: p.correctCount,
+      answeredCount: p.answeredCount,
       fastestCount: p.fastestCount,
       stealsCount: p.stealsCount,
       bombsPassed: p.bombsPassed,
+      bestMultiplierHit: p.bestMultiplierHit,
+      crownShards: [...p.crownShards],
+      crownPos: p.crownPos,
       pyramidStep: p.pyramidStep,
       avgResponseMs,
+      fastestResponseMs: p.fastestResponseMs,
       isVip: p.isVip,
       connected: p.connected,
       rank,
       previousRank: previousRank ?? rank,
       hasVoted: Boolean(room.categoryVotes[p.id]),
       hasWagered: room.wagers[p.id] !== undefined,
+      hasDraftedLineup: Boolean(room.lineupMultipliers[p.id]),
+      hasChosenStride: Boolean(room.crown?.choices?.[p.id]),
       wager: room.isHighStakes ? room.wagers[p.id] ?? null : null,
+      activeMultiplier,
       hasAnswered: Boolean(room.answers[p.id]),
       isLockedOut: room.stealerLockedOut.has(p.id),
       hasBomb: room.bombHolderId === p.id,
@@ -1591,6 +2346,17 @@ export class GameManager {
   _getSuperlatives(room) {
     if (room.players.length === 0) return [];
     const badges = [];
+    const shardKing = [...room.players].sort((a, b) => b.crownShards.length - a.crownShards.length)[0];
+    if (shardKing && shardKing.crownShards.length >= 2) {
+      badges.push({
+        id: 'shards',
+        title: 'Crown Collector',
+        playerId: shardKing.id,
+        playerName: shardKing.name,
+        avatarId: shardKing.avatarId,
+        detail: `${shardKing.crownShards.length} shards forged`,
+      });
+    }
     const withCorrect = room.players.filter((p) => p.correctCount > 0);
     if (withCorrect.length > 0) {
       const fastest = [...withCorrect].sort(
@@ -1655,6 +2421,7 @@ export class GameManager {
     return {
       id: q.id,
       category: q.category,
+      difficulty: q.difficulty || 'medium',
       prompt: q.prompt,
       options: q.options,
     };
@@ -1664,6 +2431,8 @@ export class GameManager {
     return (
       phase === 'QUESTION_ACTIVE' ||
       phase === 'ANSWER_REVEAL' ||
+      phase === 'CROWN_QUESTION' ||
+      phase === 'CROWN_MOVE' ||
       phase === 'STEALER_BUZZ' ||
       phase === 'STEALER_ANSWER' ||
       phase === 'STEALER_PICK_TARGET' ||
@@ -1672,6 +2441,14 @@ export class GameManager {
       phase === 'PYRAMID_QUESTION' ||
       phase === 'PYRAMID_CLIMB'
     );
+  }
+
+  _getTotalActs(room) {
+    if (room.settings.mode === 'classic') return room.settings.totalRounds;
+    if (room.settings.mode === 'crown') return 2;
+    if (room.settings.showLength === 'quick') return 3;
+    if (room.settings.showLength === 'lineup') return 6;
+    return 5;
   }
 
   getTvState(rawCode) {
@@ -1688,9 +2465,15 @@ export class GameManager {
     return {
       roomCode: room.code,
       phase: room.phase,
-      settings: { ...room.settings },
+      settings: {
+        ...room.settings,
+        enabledCategories: [...room.settings.enabledCategories],
+      },
+      allCategories: CATEGORIES,
+      categoryPresets: CATEGORY_PRESETS,
+      totalQuestionsInBank: QUESTIONS.length,
       act: room.act,
-      totalActs: room.settings.mode === 'gameshow' ? 5 : room.settings.totalRounds,
+      totalActs: this._getTotalActs(room),
       round: room.round,
       totalRounds: room.settings.totalRounds,
       questionInRound: room.isHighStakes
@@ -1699,12 +2482,16 @@ export class GameManager {
           ? room.stealerIndex + 1
           : room.pyramidMode
             ? room.pyramidQuestionIndex
-            : room.questionInRound + 1,
+            : room.crown && room.phase.startsWith('CROWN')
+              ? room.crown.turnNumber
+              : room.questionInRound + 1,
       questionsPerRound: room.isHighStakes
         ? HIGH_STAKES_QUESTIONS
-        : room.phase.startsWith('STEALER')
-          ? STEALER_QUESTIONS
-          : QUESTIONS_PER_ROUND,
+        : room.isLineup
+          ? room.lineupCategories.length || LINEUP_CATEGORIES_COUNT
+          : room.phase.startsWith('STEALER')
+            ? STEALER_QUESTIONS
+            : QUESTIONS_PER_ROUND,
       phaseEndsAt: room.phaseEndsAt,
       questionDurationMs: room.questionDurationMs,
       serverTime: Date.now(),
@@ -1724,7 +2511,29 @@ export class GameManager {
       selectedCategory: room.selectedCategory,
       wasTieBreak: Boolean(room.tieBreakCategories),
       isHighStakes: room.isHighStakes,
+      isLineup: room.isLineup,
       highStakesCategory: room.highStakesCategory,
+      lineup:
+        room.isLineup || room.phase === 'LINEUP_DRAFT'
+          ? {
+              categories: room.lineupCategories,
+              questionIndex: room.questionInRound + 1,
+              totalQuestions: room.lineupCategories.length || LINEUP_CATEGORIES_COUNT,
+              currentCategoryId: room.currentQuestion?.category || null,
+              submittedPlayerIds: Object.keys(room.lineupMultipliers),
+            }
+          : null,
+      crown: room.crown
+        ? {
+            boardSpaces: room.crown.boardSpaces,
+            targetShards: room.crown.targetShards,
+            turnNumber: room.crown.turnNumber,
+            hubCategories: room.crown.hubCategories,
+            activeCategory: room.crown.activeCategory,
+            chosenPlayerIds: Object.keys(room.crown.choices || {}),
+            moveReveal: room.phase === 'CROWN_MOVE' ? room.crown.moveReveal : null,
+          }
+        : null,
       question: showQuestion ? this._safeQuestion(room.currentQuestion) : null,
       reveal: room.phase === 'ANSWER_REVEAL' ? room.lastReveal : null,
       stealer: room.phase.startsWith('STEALER')
@@ -1756,6 +2565,7 @@ export class GameManager {
             climb: room.phase === 'PYRAMID_CLIMB' ? room.pyramidClimb : null,
           }
         : null,
+      storyEvent: room.storyEvent,
       superlatives: room.phase === 'PODIUM' ? this._getSuperlatives(room) : [],
     };
   }
@@ -1775,12 +2585,15 @@ export class GameManager {
     const myReveal =
       room.phase === 'ANSWER_REVEAL' && room.lastReveal ? room.lastReveal.results[playerId] : null;
     const rivals = ranked
-      .filter((p) => p.id !== playerId)
-      .map((p) => ({
+      .map((p, rIdx) => ({ p, rIdx }))
+      .filter(({ p }) => p.id !== playerId)
+      .map(({ p, rIdx }) => ({
         id: p.id,
         name: p.name,
         avatarId: p.avatarId,
         score: p.score,
+        rank: rIdx + 1,
+        crownShards: [...p.crownShards],
         connected: p.connected,
       }));
 
@@ -1790,9 +2603,14 @@ export class GameManager {
     return {
       roomCode: room.code,
       phase: room.phase,
-      settings: { ...room.settings },
+      settings: {
+        ...room.settings,
+        enabledCategories: [...room.settings.enabledCategories],
+      },
+      allCategories: CATEGORIES,
+      categoryPresets: CATEGORY_PRESETS,
       act: room.act,
-      totalActs: room.settings.mode === 'gameshow' ? 5 : room.settings.totalRounds,
+      totalActs: this._getTotalActs(room),
       round: room.round,
       totalRounds: room.settings.totalRounds,
       questionInRound: room.isHighStakes
@@ -1801,12 +2619,16 @@ export class GameManager {
           ? room.stealerIndex + 1
           : room.pyramidMode
             ? room.pyramidQuestionIndex
-            : room.questionInRound + 1,
+            : room.crown && room.phase.startsWith('CROWN')
+              ? room.crown.turnNumber
+              : room.questionInRound + 1,
       questionsPerRound: room.isHighStakes
         ? HIGH_STAKES_QUESTIONS
-        : room.phase.startsWith('STEALER')
-          ? STEALER_QUESTIONS
-          : QUESTIONS_PER_ROUND,
+        : room.isLineup
+          ? room.lineupCategories.length || LINEUP_CATEGORIES_COUNT
+          : room.phase.startsWith('STEALER')
+            ? STEALER_QUESTIONS
+            : QUESTIONS_PER_ROUND,
       phaseEndsAt: room.phaseEndsAt,
       questionDurationMs: room.questionDurationMs,
       serverTime: Date.now(),
@@ -1828,9 +2650,40 @@ export class GameManager {
       myVote: room.categoryVotes[playerId] || null,
       selectedCategory: room.selectedCategory,
       isHighStakes: room.isHighStakes,
+      isLineup: room.isLineup,
       highStakesCategory: room.highStakesCategory,
       wagerOptions: room.phase === 'HIGH_STAKES_WAGER' ? getWagerOptions(rawPlayer.score) : [],
       myWager: room.isHighStakes ? room.wagers[playerId] ?? null : null,
+      lineup:
+        room.isLineup || room.phase === 'LINEUP_DRAFT'
+          ? {
+              categories: room.lineupCategories,
+              questionIndex: room.questionInRound + 1,
+              totalQuestions: room.lineupCategories.length || LINEUP_CATEGORIES_COUNT,
+              currentCategoryId: room.currentQuestion?.category || null,
+              submittedPlayerIds: Object.keys(room.lineupMultipliers),
+              myMultipliers: room.lineupMultipliers[playerId] || null,
+            }
+          : null,
+      crown: room.crown
+        ? {
+            boardSpaces: room.crown.boardSpaces,
+            targetShards: room.crown.targetShards,
+            turnNumber: room.crown.turnNumber,
+            myPos: rawPlayer.crownPos,
+            myShards: [...rawPlayer.crownShards],
+            myChoice: room.crown.choices?.[playerId] || null,
+            activeCategory: room.crown.activeCategory,
+            myMove:
+              room.phase === 'CROWN_MOVE' && room.crown.moveReveal
+                ? {
+                    correctIndex: room.crown.moveReveal.correctIndex,
+                    funFact: room.crown.moveReveal.funFact,
+                    ...room.crown.moveReveal.results[playerId],
+                  }
+                : null,
+          }
+        : null,
       question: showQuestion ? this._safeQuestion(room.currentQuestion) : null,
       myAnswer: myAnswer ? { optionIndex: myAnswer.optionIndex, responseMs: myAnswer.responseMs } : null,
       myReveal:
@@ -1839,6 +2692,7 @@ export class GameManager {
               correctIndex: room.lastReveal.correctIndex,
               funFact: room.lastReveal.funFact,
               isHighStakes: room.isHighStakes,
+              isLineup: room.isLineup,
               ...myReveal,
             }
           : null,
@@ -1880,6 +2734,7 @@ export class GameManager {
                 : null,
           }
         : null,
+      superlatives: room.phase === 'PODIUM' ? this._getSuperlatives(room) : [],
       leaderboardTop:
         room.phase === 'ROUND_STANDINGS' || room.phase === 'PODIUM'
           ? ranked.slice(0, 8).map((p, i) => ({
@@ -1888,6 +2743,7 @@ export class GameManager {
               avatarId: p.avatarId,
               score: p.score,
               pyramidStep: p.pyramidStep,
+              crownShards: [...p.crownShards],
               rank: i + 1,
             }))
           : [],
@@ -1956,7 +2812,7 @@ export class GameManager {
     const bots = room.players.filter((p) => p.isBot);
     if (bots.length === 0) return;
 
-    const scheduleKey = `${room.phase}|${room.round}|${room.questionInRound}|${room.stealerIndex}|${room.stealerBuzzedPlayerId || ''}|${room.stealerWinnerId || ''}|${room.bombRound}|${room.bombHolderId || ''}|${room.bombPasses}|${room.highStakesIndex}|${room.pyramidQuestionIndex}|${room.currentQuestion?.id || ''}`;
+    const scheduleKey = `${room.phase}|${room.round}|${room.questionInRound}|${room.crown?.turnNumber || 0}|${room.stealerIndex}|${room.stealerBuzzedPlayerId || ''}|${room.stealerWinnerId || ''}|${room.bombRound}|${room.bombHolderId || ''}|${room.bombPasses}|${room.highStakesIndex}|${room.pyramidQuestionIndex}|${room.currentQuestion?.id || ''}`;
     if (scheduleKey === room.lastBotScheduleKey) return;
     room.lastBotScheduleKey = scheduleKey;
     this._clearBotTimers(room);
@@ -1966,8 +2822,35 @@ export class GameManager {
         const delay = 900 + idx * 550 + crypto.randomInt(700);
         this._queueBotTimer(room, delay, () => {
           if (room.phase !== 'CATEGORY_VOTE' || room.categoryVotes[bot.id]) return;
-          const cat = room.categoryOptions[crypto.randomInt(room.categoryOptions.length)];
+          // Prefer a category whose Shard this bot hasn't forged yet!
+          const needed = room.categoryOptions.filter((c) => !bot.crownShards.includes(c.id));
+          const pool = needed.length > 0 ? needed : room.categoryOptions;
+          const cat = pool[crypto.randomInt(pool.length)];
           this.voteCategory(room.code, bot.id, cat.id);
+        });
+      });
+    } else if (room.phase === 'LINEUP_DRAFT' && room.lineupCategories.length > 0) {
+      bots.forEach((bot, idx) => {
+        const delay = 1100 + idx * 550 + crypto.randomInt(900);
+        this._queueBotTimer(room, delay, () => {
+          if (room.phase !== 'LINEUP_DRAFT' || room.lineupMultipliers[bot.id]) return;
+          const uniqueCats = [...new Set(room.lineupCategories.map((c) => c.id))];
+          const mults = shuffle([1, 2, 3, 4]);
+          const map = {};
+          uniqueCats.forEach((catId, i) => {
+            map[catId] = mults[i] || 1;
+          });
+          this.submitLineup(room.code, bot.id, map);
+        });
+      });
+    } else if (room.phase === 'CROWN_STRIDE' && room.crown) {
+      bots.forEach((bot, idx) => {
+        const delay = 950 + idx * 500 + crypto.randomInt(850);
+        this._queueBotTimer(room, delay, () => {
+          if (room.phase !== 'CROWN_STRIDE' || !room.crown || room.crown.choices[bot.id]) return;
+          const dir = crypto.randomInt(2) === 0 ? 'cw' : 'ccw';
+          const risk = [1, 2, 2, 3][crypto.randomInt(4)];
+          this.submitCrownStride(room.code, bot.id, { direction: dir, strideRisk: risk });
         });
       });
     } else if (room.phase === 'HIGH_STAKES_WAGER') {
@@ -1981,7 +2864,9 @@ export class GameManager {
         });
       });
     } else if (
-      (room.phase === 'QUESTION_ACTIVE' || room.phase === 'PYRAMID_QUESTION') &&
+      (room.phase === 'QUESTION_ACTIVE' ||
+        room.phase === 'PYRAMID_QUESTION' ||
+        room.phase === 'CROWN_QUESTION') &&
       room.currentQuestion
     ) {
       const qId = room.currentQuestion.id;
@@ -1990,7 +2875,9 @@ export class GameManager {
         const delay = 1600 + idx * 750 + crypto.randomInt(2200);
         this._queueBotTimer(room, delay, () => {
           if (
-            (room.phase !== 'QUESTION_ACTIVE' && room.phase !== 'PYRAMID_QUESTION') ||
+            (room.phase !== 'QUESTION_ACTIVE' &&
+              room.phase !== 'PYRAMID_QUESTION' &&
+              room.phase !== 'CROWN_QUESTION') ||
             room.currentQuestion?.id !== qId ||
             room.answers[bot.id]
           ) {

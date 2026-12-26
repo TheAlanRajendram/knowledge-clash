@@ -2,6 +2,10 @@ export type GamePhase =
   | 'LOBBY'
   | 'ROUND_INTRO'
   | 'CATEGORY_VOTE'
+  | 'LINEUP_DRAFT'
+  | 'CROWN_STRIDE'
+  | 'CROWN_QUESTION'
+  | 'CROWN_MOVE'
   | 'QUESTION_ACTIVE'
   | 'ANSWER_REVEAL'
   | 'ROUND_STANDINGS'
@@ -18,8 +22,13 @@ export type GamePhase =
   | 'PYRAMID_CLIMB'
   | 'PODIUM';
 
-export type GameMode = 'gameshow' | 'classic';
+export type GameMode = 'gameshow' | 'crown' | 'classic';
+export type ShowLength = 'full' | 'lineup' | 'quick';
+export type DifficultyMix = 'mix' | 'casual' | 'brainiac';
 export type BombIntensity = 'calm' | 'warm' | 'frantic';
+export type EmoteId = 'cheer' | 'laugh' | 'applause' | 'airhorn' | 'flex';
+export type CrownDirection = 'cw' | 'ccw';
+export type CrownStrideRisk = 1 | 2 | 3;
 
 export type AvatarId =
   | 'nova'
@@ -33,8 +42,12 @@ export type AvatarId =
 
 export interface GameSettings {
   mode: GameMode;
+  showLength: ShowLength;
+  crownTargetShards: 4 | 6;
   totalRounds: 2 | 3;
   questionSeconds: 15 | 20;
+  difficulty: DifficultyMix;
+  enabledCategories: string[];
 }
 
 export interface RoundIntroInfo {
@@ -49,6 +62,41 @@ export interface CategoryInfo {
   label: string;
   icon: string;
   color: string;
+  questionCount?: number;
+}
+
+export interface CategoryPreset {
+  id: string;
+  label: string;
+  categories: string[];
+}
+
+export interface StoryEvent {
+  seq: number;
+  type:
+    | 'shardForged'
+    | 'crownMatchPoint'
+    | 'lineup4xHit'
+    | 'lineup4xBust'
+    | 'photoFinish'
+    | 'leadChange'
+    | 'allInWin'
+    | 'allInBust'
+    | 'hugeComeback'
+    | 'unanimousCorrect'
+    | 'totalWipeout';
+  playerId?: string;
+  playerName?: string;
+  avatarId?: AvatarId;
+  detail?: string;
+}
+
+export interface EmoteEvent {
+  playerId: string;
+  playerName: string;
+  avatarId: AvatarId;
+  emoteId: EmoteId;
+  ts: number;
 }
 
 export interface PlayerSummary {
@@ -59,18 +107,26 @@ export interface PlayerSummary {
   streak: number;
   bestStreak: number;
   correctCount: number;
+  answeredCount: number;
   fastestCount: number;
   stealsCount: number;
   bombsPassed: number;
+  bestMultiplierHit: number;
+  crownShards: string[];
+  crownPos: number;
   pyramidStep: number;
   avgResponseMs: number | null;
+  fastestResponseMs: number | null;
   isVip: boolean;
   connected: boolean;
   rank: number;
   previousRank: number;
   hasVoted: boolean;
   hasWagered: boolean;
+  hasDraftedLineup: boolean;
+  hasChosenStride: boolean;
   wager: number | null;
+  activeMultiplier: number | null;
   hasAnswered: boolean;
   isLockedOut: boolean;
   hasBomb: boolean;
@@ -81,12 +137,15 @@ export interface RivalSummary {
   name: string;
   avatarId: AvatarId;
   score: number;
+  rank: number;
+  crownShards: string[];
   connected: boolean;
 }
 
 export interface ActiveQuestion {
   id: string;
   category: string;
+  difficulty?: 'easy' | 'medium' | 'hard';
   prompt: string;
   options: [string, string, string, string];
 }
@@ -101,6 +160,8 @@ export interface PlayerRevealResult {
   fastestBonus: number;
   streakBonus: number;
   wager?: number;
+  multiplier?: number;
+  shardForged?: string | null;
   isFastest: boolean;
   streak: number;
 }
@@ -110,7 +171,62 @@ export interface TvRevealData {
   funFact: string;
   fastestPlayerId: string | null;
   isHighStakes?: boolean;
+  isLineup?: boolean;
   results: Record<string, PlayerRevealResult>;
+}
+
+export interface LineupState {
+  categories: CategoryInfo[];
+  questionIndex: number;
+  totalQuestions: number;
+  currentCategoryId: string | null;
+  submittedPlayerIds: string[];
+}
+
+export interface CrownSpace {
+  index: number;
+  categoryId: string;
+  categoryLabel: string;
+  categoryIcon: string;
+  color: string;
+  isHub: boolean;
+}
+
+export interface CrownMoveResult {
+  optionIndex: number | null;
+  correct: boolean;
+  direction: CrownDirection;
+  strideRisk: CrownStrideRisk;
+  prevPos: number;
+  newPos: number;
+  stepsMoved: number;
+  pointsEarned: number;
+  shardForged: string | null;
+}
+
+export interface TvCrownState {
+  boardSpaces: CrownSpace[];
+  targetShards: number;
+  turnNumber: number;
+  hubCategories: CategoryInfo[];
+  activeCategory: CategoryInfo | null;
+  chosenPlayerIds: string[];
+  moveReveal: {
+    correctIndex: number;
+    funFact: string;
+    results: Record<string, CrownMoveResult>;
+  } | null;
+}
+
+export interface PhoneCrownState {
+  boardSpaces: CrownSpace[];
+  targetShards: number;
+  turnNumber: number;
+  myPos: number;
+  myShards: string[];
+  myChoice: { direction: CrownDirection; strideRisk: CrownStrideRisk } | null;
+  activeCategory: CategoryInfo | null;
+  myMove: (CrownMoveResult & { correctIndex: number; funFact: string }) | null;
 }
 
 export interface StealerResult {
@@ -236,6 +352,9 @@ export interface TvState {
   roomCode: string;
   phase: GamePhase;
   settings: GameSettings;
+  allCategories: CategoryInfo[];
+  categoryPresets: CategoryPreset[];
+  totalQuestionsInBank: number;
   act: number;
   totalActs: number;
   round: number;
@@ -254,12 +373,16 @@ export interface TvState {
   selectedCategory: CategoryInfo | null;
   wasTieBreak: boolean;
   isHighStakes: boolean;
+  isLineup: boolean;
   highStakesCategory: CategoryInfo | null;
+  lineup: LineupState | null;
+  crown: TvCrownState | null;
   question: ActiveQuestion | null;
   reveal: TvRevealData | null;
   stealer: TvStealerState | null;
   bomb: TvBombState | null;
   pyramid: TvPyramidState | null;
+  storyEvent: StoryEvent | null;
   superlatives: SuperlativeBadge[];
 }
 
@@ -267,6 +390,7 @@ export interface PhoneRevealData extends PlayerRevealResult {
   correctIndex: number;
   funFact: string;
   isHighStakes?: boolean;
+  isLineup?: boolean;
 }
 
 export interface LeaderboardRow {
@@ -275,6 +399,7 @@ export interface LeaderboardRow {
   avatarId: AvatarId;
   score: number;
   pyramidStep: number;
+  crownShards: string[];
   rank: number;
 }
 
@@ -282,6 +407,8 @@ export interface PlayerState {
   roomCode: string;
   phase: GamePhase;
   settings: GameSettings;
+  allCategories: CategoryInfo[];
+  categoryPresets: CategoryPreset[];
   act: number;
   totalActs: number;
   round: number;
@@ -302,14 +429,18 @@ export interface PlayerState {
   myVote: string | null;
   selectedCategory: CategoryInfo | null;
   isHighStakes: boolean;
+  isLineup: boolean;
   highStakesCategory: CategoryInfo | null;
   wagerOptions: WagerOption[];
   myWager: number | null;
+  lineup: (LineupState & { myMultipliers: Record<string, number> | null }) | null;
+  crown: PhoneCrownState | null;
   question: ActiveQuestion | null;
   myAnswer: { optionIndex: number; responseMs: number } | null;
   myReveal: PhoneRevealData | null;
   stealer: PhoneStealerState | null;
   bomb: PhoneBombState | null;
   pyramid: PhonePyramidState | null;
+  superlatives: SuperlativeBadge[];
   leaderboardTop: LeaderboardRow[];
 }

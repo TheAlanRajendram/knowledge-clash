@@ -10,23 +10,34 @@ import {
   Coins,
   Crown,
   Flame,
+  Layers,
   Mic,
   MicOff,
   Mountain,
+  Music,
   Play,
   Radio,
   RotateCcw,
   SkipForward,
   Sparkles,
+  TrendingDown,
+  TrendingUp,
   Trophy,
   UserPlus,
   Users,
   Volume2,
   VolumeX,
   WifiOff,
+  X,
   Zap,
 } from 'lucide-react';
-import type { GameMode, TvState } from '../types/game';
+import type {
+  DifficultyMix,
+  EmoteEvent,
+  GameMode,
+  ShowLength,
+  TvState,
+} from '../types/game';
 import type { HostMood } from '../data/voiceManifest';
 import { getSocket } from '../utils/socket';
 import { sound, type MusicBedMode } from '../utils/sound';
@@ -36,18 +47,52 @@ import { Avatar } from '../components/Avatars';
 import { CategoryIcon, OPTION_META, OptionShape } from '../components/Icons';
 import { TimerBar, TimerRing } from '../components/TimerBar';
 import { PyramidBoard } from '../components/PyramidBoard';
+import { CrownBoard } from '../components/CrownBoard';
 import { StudioStage3D } from '../components/StudioStage3D';
 import { BroadcastStinger, HostSubtitleBar } from '../components/BroadcastOverlay';
 
 const TV_ROOM_KEY = 'kc_tv_room';
 
-const ACT_LABELS: Record<number, string> = {
-  1: 'Act 1 · Point Builder',
-  2: 'Act 2 · Point Stealer',
-  3: 'Act 3 · Pass the Bomb',
-  4: 'Act 4 · High Stakes',
-  5: 'Act 5 · Pyramid Finale',
+const EMOTE_META: Record<string, { emoji: string; label: string }> = {
+  cheer: { emoji: '🙌', label: 'CHEER!' },
+  laugh: { emoji: '😂', label: 'HAHA!' },
+  applause: { emoji: '👏', label: 'APPLAUSE!' },
+  airhorn: { emoji: '📯', label: 'AIRHORN!' },
+  flex: { emoji: '💪', label: 'FLEX!' },
 };
+
+function getActLabel(state: TvState, actNum: number): string {
+  if (state.settings.mode === 'crown') {
+    return actNum >= 2 ? 'Center Summit Finale' : 'Crown Quest · 3D Ring';
+  }
+  if (state.settings.showLength === 'quick') {
+    const map: Record<number, string> = {
+      1: 'Act 1 · The Lineup',
+      2: 'Act 2 · Point Stealer',
+      3: 'Act 3 · Pyramid Finale',
+    };
+    return map[actNum] || `Act ${actNum}`;
+  }
+  if (state.settings.showLength === 'lineup') {
+    const map: Record<number, string> = {
+      1: 'Act 1 · Point Builder',
+      2: 'Act 2 · The Lineup',
+      3: 'Act 3 · Point Stealer',
+      4: 'Act 4 · Pass the Bomb',
+      5: 'Act 5 · High Stakes',
+      6: 'Act 6 · Pyramid Finale',
+    };
+    return map[actNum] || `Act ${actNum}`;
+  }
+  const map: Record<number, string> = {
+    1: 'Act 1 · Point Builder',
+    2: 'Act 2 · Point Stealer',
+    3: 'Act 3 · Pass the Bomb',
+    4: 'Act 4 · High Stakes',
+    5: 'Act 5 · Pyramid Finale',
+  };
+  return map[actNum] || `Act ${actNum}`;
+}
 
 function computeHostMood(state: TvState | null, subtitle: ActiveSubtitle | null): HostMood {
   if (subtitle?.speaking) return subtitle.mood;
@@ -57,12 +102,17 @@ function computeHostMood(state: TvState | null, subtitle: ActiveSubtitle | null)
       return 'welcome';
     case 'ROUND_INTRO':
     case 'CATEGORY_VOTE':
+    case 'LINEUP_DRAFT':
+    case 'CROWN_STRIDE':
     case 'ROUND_STANDINGS':
       return 'hype';
     case 'QUESTION_ACTIVE':
+    case 'CROWN_QUESTION':
     case 'HIGH_STAKES_WAGER':
     case 'PYRAMID_QUESTION':
       return 'suspense';
+    case 'CROWN_MOVE':
+      return 'celebrate';
     case 'ANSWER_REVEAL': {
       const results = Object.values(state.reveal?.results || {});
       const correctCount = results.filter((r) => r.correct).length;
@@ -96,6 +146,12 @@ function getMusicForPhase(state: TvState | null): MusicBedMode {
     case 'ROUND_STANDINGS':
       return 'lobby';
     case 'CATEGORY_VOTE':
+    case 'LINEUP_DRAFT':
+      return 'doors';
+    case 'CROWN_STRIDE':
+    case 'CROWN_QUESTION':
+    case 'CROWN_MOVE':
+      return 'crown';
     case 'QUESTION_ACTIVE':
     case 'ANSWER_REVEAL':
       return state.isHighStakes ? 'wager' : 'tension';
@@ -125,11 +181,15 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
   const [state, setState] = useState<TvState | null>(null);
   const [qrDataUrl, setQrDataUrl] = useState<string>('');
   const [muted, setMuted] = useState(false);
+  const [musicEnabled, setMusicEnabled] = useState(true);
   const [readQuestions, setReadQuestions] = useState(true);
   const [audioUnlocked, setAudioUnlocked] = useState(false);
   const [connected, setConnected] = useState(true);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
   const [subtitle, setSubtitle] = useState<ActiveSubtitle | null>(null);
+  const [categoryPickerOpen, setCategoryPickerOpen] = useState(false);
+  const [activeEmote, setActiveEmote] = useState<EmoteEvent | null>(null);
+  const [emoteFeed, setEmoteFeed] = useState<EmoteEvent[]>([]);
   const [stinger, setStinger] = useState<{ label: string; active: boolean }>({
     label: '',
     active: false,
@@ -137,6 +197,7 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
 
   const prevStateRef = useRef<TvState | null>(null);
   const lastTickSecondRef = useRef<number | null>(null);
+  const lastStorySeqRef = useRef<number>(0);
   const podiumConfettiDoneRef = useRef(false);
   const lobbyWelcomeDoneRef = useRef(false);
   const questionSpeakTimerRef = useRef<number | null>(null);
@@ -176,6 +237,13 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
     const next = !muted;
     setMuted(next);
     sound.setMuted(next);
+  };
+
+  const toggleMusic = () => {
+    unlockAudio();
+    const next = !musicEnabled;
+    setMusicEnabled(next);
+    sound.setMusicEnabled(next);
   };
 
   const toggleReadQuestions = () => {
@@ -230,11 +298,20 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
       setErrorMsg(msg);
       setTimeout(() => setErrorMsg(null), 4000);
     };
+    const onStudioEmote = (ev: EmoteEvent) => {
+      sound.playEmote(ev.emoteId);
+      setActiveEmote(ev);
+      setEmoteFeed((prev) => [...prev.slice(-3), ev]);
+      window.setTimeout(() => {
+        setEmoteFeed((prev) => prev.filter((item) => item.ts !== ev.ts || item.playerId !== ev.playerId));
+      }, 2800);
+    };
 
     socket.on('connect', onConnect);
     socket.on('disconnect', onDisconnect);
     socket.on('state:tv', onTvState);
     socket.on('room:error', onRoomError);
+    socket.on('studio:emote', onStudioEmote);
 
     if (socket.connected) ensureRoom();
 
@@ -243,6 +320,7 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
       socket.off('disconnect', onDisconnect);
       socket.off('state:tv', onTvState);
       socket.off('room:error', onRoomError);
+      socket.off('studio:emote', onStudioEmote);
     };
   }, []);
 
@@ -472,6 +550,46 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
         }
       }
 
+      // Lineup Draft & Crown Quest Audio Cues
+      if (state.phase === 'LINEUP_DRAFT') {
+        if (phaseChanged) {
+          sound.playCardFlip();
+        } else {
+          const prevDrafted = prev.players.filter((p) => p.hasDraftedLineup).length;
+          const curDrafted = state.players.filter((p) => p.hasDraftedLineup).length;
+          if (curDrafted > prevDrafted) sound.playChipSlot();
+        }
+      }
+      if (state.phase === 'CROWN_STRIDE') {
+        if (phaseChanged) {
+          sound.playCardFlip();
+        } else {
+          const prevAimed = prev.players.filter((p) => p.hasChosenStride).length;
+          const curAimed = state.players.filter((p) => p.hasChosenStride).length;
+          if (curAimed > prevAimed) sound.playLockIn();
+        }
+      }
+      if (state.phase === 'CROWN_QUESTION' && (phaseChanged || prev.question?.id !== state.question?.id)) {
+        sound.playQuestionStart();
+        lastTickSecondRef.current = null;
+        if (state.question && voiceDirector.isReadQuestionsEnabled()) {
+          voiceDirector.playQuestionClip(state.question.id, state.question.prompt, { interrupt: true });
+        }
+      }
+      if (state.phase === 'CROWN_MOVE' && phaseChanged && state.crown?.moveReveal) {
+        const moves = Object.values(state.crown.moveReveal.results || {});
+        const anyShard = moves.some((m) => Boolean(m.shardForged));
+        const maxSteps = Math.max(0, ...moves.map((m) => m.stepsMoved));
+        if (anyShard) {
+          sound.playShardForge();
+          confetti({ particleCount: 55, spread: 65, origin: { y: 0.55 } });
+        } else if (maxSteps > 0) {
+          sound.playStrideHop(maxSteps);
+        } else {
+          sound.playReveal(false);
+        }
+      }
+
       // Final Podium!
       if (state.phase === 'PODIUM' && phaseChanged) {
         triggerStinger('GRAND CHAMPION!');
@@ -482,6 +600,19 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
           voiceDirector.playCharacterReaction(champ.avatarId, 'hype');
         }
       }
+    }
+
+    // Match Story Events (Shard forged, 4x Lineup hit/bust, lead change, huge comeback, all-in, photo finish)
+    if (state.storyEvent && state.storyEvent.seq > lastStorySeqRef.current) {
+      lastStorySeqRef.current = state.storyEvent.seq;
+      if (state.storyEvent.type === 'shardForged') {
+        sound.playShardForge();
+      } else if (state.storyEvent.type === 'leadChange' || state.storyEvent.type === 'hugeComeback') {
+        sound.playRankUp();
+      } else if (state.storyEvent.type === 'lineup4xBust' || state.storyEvent.type === 'allInBust') {
+        sound.playCrowdGroan();
+      }
+      voiceDirector.announceStoryEvent(state.storyEvent);
     }
 
     if (state.phase === 'PODIUM' && !podiumConfettiDoneRef.current) {
@@ -498,18 +629,22 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
     prevStateRef.current = state;
   }, [state, audioUnlocked, triggerStinger]);
 
-  // Countdown tick + 5s urgency host callout
+  // Countdown tick + 5s urgency music escalation & host callout
   useEffect(() => {
     if (
       !state ||
-      (state.phase !== 'QUESTION_ACTIVE' && state.phase !== 'PYRAMID_QUESTION') ||
+      (state.phase !== 'QUESTION_ACTIVE' &&
+        state.phase !== 'PYRAMID_QUESTION' &&
+        state.phase !== 'CROWN_QUESTION') ||
       !state.phaseEndsAt
     ) {
+      sound.setMusicUrgent(false);
       return;
     }
     const offset = state.serverTime - Date.now();
     const id = window.setInterval(() => {
       const sec = Math.ceil((state.phaseEndsAt! - (Date.now() + offset)) / 1000);
+      sound.setMusicUrgent(sec <= 5 && sec >= 1);
       if (sec <= 5 && sec >= 1 && sec !== lastTickSecondRef.current) {
         lastTickSecondRef.current = sec;
         sound.playTick(sec <= 2);
@@ -518,15 +653,19 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
         }
       }
     }, 150);
-    return () => window.clearInterval(id);
+    return () => {
+      sound.setMusicUrgent(false);
+      window.clearInterval(id);
+    };
   }, [state?.phase, state?.phaseEndsAt, state?.serverTime]);
 
-  // Bomb ticking sound that speeds up with intensity
+  // Bomb ticking sound + dynamic BPM engine syncing with fuse intensity
   useEffect(() => {
     if (!state || (state.phase !== 'BOMB_ACTIVE' && state.phase !== 'BOMB_PASS') || !state.bomb) {
       return;
     }
     const intensity = state.bomb.intensity;
+    sound.setBombIntensity(intensity);
     const intervalMs = intensity === 'frantic' ? 240 : intensity === 'warm' ? 460 : 780;
     const id = window.setInterval(() => {
       sound.playBombTick(intensity);
@@ -547,11 +686,24 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
 
   const handleUpdateSettings = (partial: {
     mode?: GameMode;
+    showLength?: ShowLength;
+    crownTargetShards?: 4 | 6;
     totalRounds?: 2 | 3;
     questionSeconds?: 15 | 20;
+    difficulty?: DifficultyMix;
+    enabledCategories?: string[];
   }) => {
     unlockAudio();
     getSocket().emit('tv:updateSettings', partial);
+  };
+
+  const handleToggleCategory = (catId: string) => {
+    if (!state) return;
+    const cur = state.settings.enabledCategories || [];
+    const exists = cur.includes(catId);
+    if (exists && cur.length <= 1) return; // Always keep at least 1 category enabled
+    const next = exists ? cur.filter((id) => id !== catId) : [...cur, catId];
+    handleUpdateSettings({ enabledCategories: next });
   };
 
   const handleAddBot = () => {
@@ -609,9 +761,17 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
   const podiumTop3 = [state.players[1], state.players[0], state.players[2]];
   const others = state.players.slice(3);
   const isGameShow = state.settings.mode === 'gameshow';
-  const stageBadge = isGameShow
-    ? ACT_LABELS[state.act] || `Act ${state.act}`
-    : `Round ${state.round}/${state.totalRounds}`;
+  const isCrownMode = state.settings.mode === 'crown';
+  const stageBadge =
+    isGameShow || isCrownMode
+      ? getActLabel(state, state.act)
+      : `Round ${state.round}/${state.totalRounds}`;
+
+  const enabledSet = new Set(state.settings.enabledCategories || []);
+  const activeQuestionCount = (state.allCategories || []).reduce(
+    (sum, cat) => (enabledSet.has(cat.id) ? sum + (cat.questionCount || 0) : sum),
+    0,
+  );
 
   const bombHolder = state.bomb?.holderId
     ? state.players.find((p) => p.id === state.bomb?.holderId) || null
@@ -630,9 +790,31 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
       onClick={() => !audioUnlocked && unlockAudio()}
     >
       {/* FULL-BLEED 3D BROADCAST STUDIO STAGE */}
-      <StudioStage3D tvState={state} hostMood={hostMood} getVoiceLevel={getVoiceLevel} />
+      <StudioStage3D
+        tvState={state}
+        hostMood={hostMood}
+        getVoiceLevel={getVoiceLevel}
+        activeEmote={activeEmote}
+      />
       <div className="studio-vignette" aria-hidden="true" />
       <BroadcastStinger label={stinger.label} active={stinger.active} />
+
+      {/* FLOATING LIVE STUDIO EMOTE REACTIONS */}
+      {emoteFeed.length > 0 && (
+        <div className="tv-emote-feed" aria-live="polite">
+          {emoteFeed.map((ev) => {
+            const meta = EMOTE_META[ev.emoteId] || EMOTE_META.cheer;
+            return (
+              <div key={`${ev.playerId}-${ev.ts}`} className="tv-emote-toast animate-pop">
+                <Avatar id={ev.avatarId} size={30} />
+                <span className="tv-emote-emoji">{meta.emoji}</span>
+                <strong>{ev.playerName}</strong>
+                <span>{meta.label}</span>
+              </div>
+            );
+          })}
+        </div>
+      )}
 
       <header className="tv-topbar">
         <div className="tv-topbar-left">
@@ -693,6 +875,9 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
                   · Q{state.questionInRound}/{state.questionsPerRound}
                 </span>
               )}
+              {state.phase.startsWith('CROWN') && state.crown && (
+                <span>· Turn {state.crown.turnNumber}</span>
+              )}
               {state.phase.startsWith('BOMB') && state.bomb && (
                 <span>
                   · Bomb {state.bomb.bombRound}/{state.bomb.totalBombRounds}
@@ -703,6 +888,16 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
               )}
             </div>
           )}
+
+          <button
+            id="tv-music-btn"
+            className={`icon-btn ${musicEnabled ? 'active' : ''}`}
+            onClick={toggleMusic}
+            aria-label={musicEnabled ? 'Turn broadcast music off' : 'Turn broadcast music on'}
+            title={musicEnabled ? 'Broadcast Music (ON)' : 'Broadcast Music (OFF)'}
+          >
+            <Music size={20} style={{ opacity: musicEnabled ? 1 : 0.4 }} />
+          </button>
 
           <button
             id="tv-voice-reader-btn"
@@ -727,7 +922,7 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
       </header>
 
       <main className="tv-main">
-        {/* === LOBBY (Broadcast Open-Stage Layout!) === */}
+        {/* === LOBBY (Broadcast Open-Stage Layout + Category Deck Picker!) === */}
         {state.phase === 'LOBBY' && (
           <div className="tv-lobby-broadcast animate-pop">
             <aside className="tv-join-panel tv-glass-light">
@@ -753,9 +948,15 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
                 <div className="tv-lobby-headline-pill">
                   <h1 className="tv-lobby-title">Take Your Podiums!</h1>
                   <p className="tv-lobby-sub">
-                    {state.settings.mode === 'gameshow'
-                      ? '5-Act Prime-Time Show: Point Builder → Point Stealer → Pass the Bomb → High Stakes → Pyramid Finale'
-                      : `${state.settings.totalRounds} classic trivia rounds · Live 3D Studio`}
+                    {state.settings.mode === 'crown'
+                      ? `Crown Quest 3D Ring · Steer & Stride to forge ${state.settings.crownTargetShards} Knowledge Shards → Center Summit`
+                      : state.settings.mode === 'gameshow'
+                        ? state.settings.showLength === 'quick'
+                          ? 'Quick 3-Act Show: The Lineup (1x–4x) → Point Stealer → Pyramid Finale'
+                          : state.settings.showLength === 'lineup'
+                            ? 'Extended 6-Act Show: Point Builder → The Lineup → Point Stealer → Bomb → High Stakes → Pyramid'
+                            : '5-Act Prime-Time Show: Point Builder → Point Stealer → Pass the Bomb → High Stakes → Pyramid Finale'
+                        : `${state.settings.totalRounds} classic trivia rounds · Knowledge Crown Shards active`}
                   </p>
                 </div>
               </div>
@@ -768,6 +969,17 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
                       {state.players.length}/{state.maxPlayers} On Stage
                     </span>
                     <div className="tv-bot-actions">
+                      <button
+                        id="tv-categories-btn"
+                        className="btn-secondary tv-bot-btn tv-deck-trigger"
+                        onClick={() => {
+                          unlockAudio();
+                          setCategoryPickerOpen(true);
+                        }}
+                      >
+                        <Layers size={15} /> Decks: {enabledSet.size}/{state.allCategories.length} ·{' '}
+                        {activeQuestionCount.toLocaleString()} Qs
+                      </button>
                       <button
                         id="tv-add-bot-btn"
                         className="btn-secondary tv-bot-btn"
@@ -821,7 +1033,14 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
                           className={state.settings.mode === 'gameshow' ? 'active' : ''}
                           onClick={() => handleUpdateSettings({ mode: 'gameshow' })}
                         >
-                          Game Show
+                          Prime-Time
+                        </button>
+                        <button
+                          id="tv-mode-crown-btn"
+                          className={state.settings.mode === 'crown' ? 'active' : ''}
+                          onClick={() => handleUpdateSettings({ mode: 'crown' })}
+                        >
+                          Crown Quest
                         </button>
                         <button
                           className={state.settings.mode === 'classic' ? 'active' : ''}
@@ -831,6 +1050,46 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
                         </button>
                       </div>
                     </div>
+
+                    {state.settings.mode === 'gameshow' && (
+                      <div className="tv-setting">
+                        <span className="tv-setting-label">Show</span>
+                        <div className="tv-seg">
+                          {(
+                            [
+                              ['full', '5-Act'],
+                              ['lineup', '6-Act+'],
+                              ['quick', 'Quick 3'],
+                            ] as const
+                          ).map(([val, lbl]) => (
+                            <button
+                              key={val}
+                              className={state.settings.showLength === val ? 'active' : ''}
+                              onClick={() => handleUpdateSettings({ showLength: val })}
+                            >
+                              {lbl}
+                            </button>
+                          ))}
+                        </div>
+                      </div>
+                    )}
+
+                    {state.settings.mode === 'crown' && (
+                      <div className="tv-setting">
+                        <span className="tv-setting-label">Shards</span>
+                        <div className="tv-seg">
+                          {([4, 6] as const).map((n) => (
+                            <button
+                              key={n}
+                              className={state.settings.crownTargetShards === n ? 'active' : ''}
+                              onClick={() => handleUpdateSettings({ crownTargetShards: n })}
+                            >
+                              {n} Shards
+                            </button>
+                          ))}
+                        </div>
+                      </div>
+                    )}
 
                     {state.settings.mode === 'classic' && (
                       <div className="tv-setting">
@@ -848,6 +1107,27 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
                         </div>
                       </div>
                     )}
+
+                    <div className="tv-setting">
+                      <span className="tv-setting-label">Level</span>
+                      <div className="tv-seg">
+                        {(
+                          [
+                            ['mix', 'Mix'],
+                            ['casual', 'Casual'],
+                            ['brainiac', 'Brainiac'],
+                          ] as const
+                        ).map(([val, lbl]) => (
+                          <button
+                            key={val}
+                            className={state.settings.difficulty === val ? 'active' : ''}
+                            onClick={() => handleUpdateSettings({ difficulty: val })}
+                          >
+                            {lbl}
+                          </button>
+                        ))}
+                      </div>
+                    </div>
 
                     <div className="tv-setting">
                       <span className="tv-setting-label">Timer</span>
@@ -879,6 +1159,88 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
                 </div>
               </div>
             </section>
+
+            {/* === SELECTABLE CATEGORY DECK PICKER MODAL === */}
+            {categoryPickerOpen && (
+              <div
+                className="tv-deck-modal-backdrop"
+                onClick={() => setCategoryPickerOpen(false)}
+              >
+                <div
+                  className="tv-deck-modal animate-pop"
+                  onClick={(e) => e.stopPropagation()}
+                >
+                  <div className="tv-deck-modal-head">
+                    <div>
+                      <h2>Select Prewritten Trivia Decks</h2>
+                      <p>
+                        {enabledSet.size} of {state.allCategories.length} categories enabled ·{' '}
+                        <strong>{activeQuestionCount.toLocaleString()}</strong> curated questions ready
+                      </p>
+                    </div>
+                    <button
+                      className="icon-btn"
+                      onClick={() => setCategoryPickerOpen(false)}
+                      aria-label="Close category picker"
+                    >
+                      <X size={20} />
+                    </button>
+                  </div>
+
+                  <div className="tv-deck-presets">
+                    {state.categoryPresets.map((preset) => (
+                      <button
+                        key={preset.id}
+                        className="tv-preset-chip"
+                        onClick={() =>
+                          handleUpdateSettings({ enabledCategories: preset.categories })
+                        }
+                      >
+                        <Sparkles size={13} /> {preset.label}
+                      </button>
+                    ))}
+                  </div>
+
+                  <div className="tv-deck-grid">
+                    {state.allCategories.map((cat) => {
+                      const active = enabledSet.has(cat.id);
+                      return (
+                        <button
+                          key={cat.id}
+                          className={`tv-deck-tile ${active ? 'selected' : ''}`}
+                          style={{
+                            borderColor: active ? cat.color : undefined,
+                            boxShadow: active ? `0 0 18px ${cat.color}44` : undefined,
+                          }}
+                          onClick={() => handleToggleCategory(cat.id)}
+                        >
+                          <span className="tv-deck-icon" style={{ background: cat.color }}>
+                            <CategoryIcon icon={cat.icon} size={22} />
+                          </span>
+                          <div className="tv-deck-info">
+                            <strong>{cat.label}</strong>
+                            <span>{cat.questionCount || 0} curated Qs</span>
+                          </div>
+                          <span className={`tv-deck-check ${active ? 'on' : ''}`}>
+                            {active && <Check size={14} strokeWidth={3} />}
+                          </span>
+                        </button>
+                      );
+                    })}
+                  </div>
+
+                  <div className="tv-deck-footer">
+                    <span>Tip: Pick 1–3 categories for a focused themed night, or 4+ for Category Doors!</span>
+                    <button
+                      className="btn-primary"
+                      onClick={() => setCategoryPickerOpen(false)}
+                    >
+                      Done
+                    </button>
+                  </div>
+                </div>
+              </div>
+            )}
           </div>
         )}
 
@@ -895,6 +1257,155 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
             </div>
           </div>
         )}
+
+        {/* === THE LINEUP: TACTICAL 1x / 2x / 3x / 4x MULTIPLIER DRAFT === */}
+        {state.phase === 'LINEUP_DRAFT' && state.lineup && (
+          <div className="tv-phase-stack">
+            <div className="tv-vote-header">
+              <div className="tv-header-plate">
+                <span className="tv-intro-badge" style={{ marginBottom: '0.3rem' }}>
+                  <Layers size={14} /> THE LINEUP · SECRET MULTIPLIER DRAFT
+                </span>
+                <h1 className="tv-phase-title">Assign Your 1x – 4x Chips!</h1>
+                <p className="tv-phase-sub">
+                  Slap 4x on your strongest category and hide 1x on your weakest — live on your phone!
+                </p>
+              </div>
+              <TimerRing
+                phaseEndsAt={state.phaseEndsAt}
+                durationMs={14_000}
+                serverTime={state.serverTime}
+                size={88}
+              />
+            </div>
+
+            <div className="tv-stage-window" aria-hidden="true" />
+
+            <div className="tv-doors-grid">
+              {state.lineup.categories.map((cat, idx) => (
+                <div
+                  key={`${cat.id}-${idx}`}
+                  className="tv-door tv-lineup-card animate-pop"
+                  style={{ borderColor: `${cat.color}88` }}
+                >
+                  <span className="tv-lineup-slot-tag">ROUND {idx + 1}</span>
+                  <div className="tv-door-icon" style={{ background: cat.color }}>
+                    <CategoryIcon icon={cat.icon} size={34} />
+                  </div>
+                  <div className="tv-door-title">{cat.label}</div>
+                  <div className="tv-door-votes">1x · 2x · 3x · 4x?</div>
+                </div>
+              ))}
+            </div>
+
+            <div className="tv-player-dock">
+              {state.players.map((p) => (
+                <div key={p.id} className={`tv-dock-pill ${p.hasDraftedLineup ? 'ready' : ''}`}>
+                  <Avatar id={p.avatarId} size={30} />
+                  <span>{p.name}</span>
+                  {p.hasDraftedLineup && (
+                    <span className="tv-dock-status">
+                      <Check size={14} strokeWidth={3} />
+                    </span>
+                  )}
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {/* === CROWN QUEST: SIMULTANEOUS 3D STUDIO RING BOARD === */}
+        {(state.phase === 'CROWN_STRIDE' ||
+          state.phase === 'CROWN_QUESTION' ||
+          state.phase === 'CROWN_MOVE') &&
+          state.crown && (
+            <div className="tv-phase-stack">
+              <div className="tv-question-header">
+                <div className="tv-header-plate" style={{ padding: '0.55rem 1rem' }}>
+                  <h1 className="tv-phase-title" style={{ fontSize: 'clamp(1.3rem, 2.4vw, 1.9rem)' }}>
+                    {state.phase === 'CROWN_STRIDE'
+                      ? 'Steer & Choose Your Stride!'
+                      : state.phase === 'CROWN_QUESTION'
+                        ? `Crown Trial · ${state.crown.activeCategory?.label || 'Trivia'}`
+                        : 'Advancing Around the Crown Ring!'}
+                  </h1>
+                </div>
+                {state.phase === 'CROWN_MOVE' ? (
+                  <button id="tv-next-btn" className="btn-primary" onClick={handleNextPhase}>
+                    <SkipForward size={18} /> Next Turn
+                  </button>
+                ) : (
+                  <TimerRing
+                    phaseEndsAt={state.phaseEndsAt}
+                    durationMs={state.phase === 'CROWN_STRIDE' ? 11_000 : state.questionDurationMs}
+                    serverTime={state.serverTime}
+                    size={78}
+                  />
+                )}
+              </div>
+
+              {state.phase === 'CROWN_STRIDE' && (
+                <CrownBoard crown={state.crown} players={state.players} phase={state.phase} />
+              )}
+
+              {(state.phase === 'CROWN_QUESTION' || state.phase === 'CROWN_MOVE') && state.question && (
+                <div className="tv-crown-play-layout">
+                  <div className="tv-crown-q-col">
+                    <div className="tv-question-card animate-pop">
+                      <div className="tv-question-text">{state.question.prompt}</div>
+                    </div>
+                    {state.phase === 'CROWN_QUESTION' && (
+                      <TimerBar
+                        phaseEndsAt={state.phaseEndsAt}
+                        durationMs={state.questionDurationMs}
+                        serverTime={state.serverTime}
+                        hideSeconds
+                      />
+                    )}
+                    <div className="tv-options-grid">
+                      {state.question.options.map((opt, idx) => {
+                        const meta = OPTION_META[idx];
+                        const isMove = state.phase === 'CROWN_MOVE';
+                        const isCorrect = isMove && state.crown?.moveReveal?.correctIndex === idx;
+                        return (
+                          <div
+                            key={idx}
+                            className={`tv-option-tile ${
+                              isMove ? (isCorrect ? 'tv-option-correct' : 'tv-option-dimmed') : ''
+                            }`}
+                            style={{ background: meta.color }}
+                          >
+                            <div className="tv-option-row">
+                              <span className="tv-option-badge">
+                                <OptionShape index={idx} size={17} />
+                                <span>{meta.letter}</span>
+                              </span>
+                              <span className="tv-option-text">{opt}</span>
+                              {isCorrect && (
+                                <span className="tv-correct-mark">
+                                  <Check size={22} strokeWidth={3.2} />
+                                </span>
+                              )}
+                            </div>
+                          </div>
+                        );
+                      })}
+                    </div>
+                    {state.phase === 'CROWN_MOVE' && state.crown.moveReveal?.funFact && (
+                      <div className="tv-funfact-bar animate-pop">
+                        <div className="tv-funfact-text">
+                          <strong>Did you know?</strong>
+                          {state.crown.moveReveal.funFact}
+                        </div>
+                      </div>
+                    )}
+                  </div>
+
+                  <CrownBoard crown={state.crown} players={state.players} phase={state.phase} />
+                </div>
+              )}
+            </div>
+          )}
 
         {/* === CATEGORY VOTE === */}
         {state.phase === 'CATEGORY_VOTE' && (
@@ -1018,7 +1529,12 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
                       <Coins size={15} /> HIGH STAKES
                     </span>
                   )}
-                  {state.wasTieBreak && !state.isHighStakes && state.questionInRound === 1 && (
+                  {state.isLineup && (
+                    <span className="tv-highstakes-tag">
+                      <Layers size={15} /> THE LINEUP
+                    </span>
+                  )}
+                  {state.wasTieBreak && !state.isHighStakes && !state.isLineup && state.questionInRound === 1 && (
                     <span className="tv-tiebreak-note">Tie-break pick!</span>
                   )}
                 </div>
@@ -1092,11 +1608,17 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
                               <span key={p.id} className="tv-voter-chip">
                                 <Avatar id={p.avatarId} size={22} />
                                 <span>{p.name}</span>
+                                {r?.multiplier && r.multiplier > 1 && (
+                                  <span style={{ color: '#fde047', fontWeight: 900 }}>
+                                    {r.multiplier}x
+                                  </span>
+                                )}
                                 {r && r.pointsEarned !== 0 && (
                                   <span className={`tv-voter-pts ${r.pointsEarned < 0 ? 'neg' : ''}`}>
                                     {r.pointsEarned > 0 ? `+${r.pointsEarned}` : r.pointsEarned}
                                   </span>
                                 )}
+                                {r?.shardForged && <Crown size={13} color="#FFE066" fill="#FFE066" />}
                                 {r?.isFastest && <Zap size={13} color="#FFCB62" fill="#FFCB62" />}
                               </span>
                             );
@@ -1123,6 +1645,9 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
                       <span>{p.name}</span>
                       {state.isHighStakes && p.wager !== null && (
                         <span style={{ color: '#FFCB62', fontWeight: 900 }}>{p.wager}</span>
+                      )}
+                      {state.isLineup && p.activeMultiplier && (
+                        <span style={{ color: '#fde047', fontWeight: 900 }}>{p.activeMultiplier}x</span>
                       )}
                       {p.hasAnswered && (
                         <span className="tv-dock-status">
@@ -1558,7 +2083,7 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
           </div>
         )}
 
-        {/* === ROUND STANDINGS === */}
+        {/* === ROUND STANDINGS (ANIMATED SCOREBOARD RACE!) === */}
         {state.phase === 'ROUND_STANDINGS' && (
           <div className="tv-phase-stack animate-pop">
             <div className="tv-vote-header">
@@ -1568,7 +2093,7 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
                 </h1>
                 <p className="tv-phase-sub">
                   {isGameShow
-                    ? `Up next: ${ACT_LABELS[state.act + 1] || 'Grand Finale'}`
+                    ? `Up next: ${getActLabel(state, state.act + 1)}`
                     : `${state.totalRounds - state.round} more ${
                         state.totalRounds - state.round === 1 ? 'round' : 'rounds'
                       } to go!`}
@@ -1580,30 +2105,65 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
             </div>
 
             <div className="tv-standings-list">
-              {state.players.map((p, idx) => (
-                <div key={p.id} className={`tv-standing-row ${idx === 0 ? 'leader' : ''}`}>
-                  <div className="tv-rank-num">#{p.rank}</div>
-                  <Avatar id={p.avatarId} size={48} />
-                  <div className="tv-standing-info">
-                    <div className="tv-standing-name-row">
-                      <span>{p.name}</span>
-                      {p.streak >= 2 && (
-                        <span className="tv-streak-pill">
-                          <Flame size={13} style={{ verticalAlign: '-2px', marginRight: 3 }} />
-                          {p.streak} streak
+              {state.players.map((p, idx) => {
+                const delta = (p.previousRank || p.rank) - p.rank;
+                return (
+                  <div
+                    key={p.id}
+                    className={`tv-standing-row ${idx === 0 ? 'leader' : ''} ${delta > 0 ? 'climbed' : ''}`}
+                    style={{ animationDelay: `${idx * 65}ms` }}
+                  >
+                    <div className="tv-rank-col">
+                      <div className="tv-rank-num">#{p.rank}</div>
+                      {delta > 0 && (
+                        <span className="tv-rank-delta up">
+                          <TrendingUp size={12} /> +{delta}
+                        </span>
+                      )}
+                      {delta < 0 && (
+                        <span className="tv-rank-delta down">
+                          <TrendingDown size={12} /> {delta}
                         </span>
                       )}
                     </div>
-                    <div className="tv-score-track">
-                      <div
-                        className="tv-score-fill"
-                        style={{ width: `${Math.max(6, (p.score / maxScore) * 100)}%` }}
-                      />
+                    <Avatar id={p.avatarId} size={48} />
+                    <div className="tv-standing-info">
+                      <div className="tv-standing-name-row">
+                        <span>{p.name}</span>
+                        {p.crownShards.length > 0 && (
+                          <span className="tv-shards-inline" title="Knowledge Crown Shards forged">
+                            <Crown size={13} color="#FFCB62" />
+                            {p.crownShards.map((catId) => {
+                              const cat = state.allCategories.find((c) => c.id === catId);
+                              return (
+                                <span
+                                  key={catId}
+                                  className="shard-mini-gem"
+                                  style={{ background: cat?.color || '#FFCB62' }}
+                                  title={cat?.label || catId}
+                                />
+                              );
+                            })}
+                          </span>
+                        )}
+                        {p.streak >= 2 && (
+                          <span className="tv-streak-pill">
+                            <Flame size={13} style={{ verticalAlign: '-2px', marginRight: 3 }} />
+                            {p.streak} streak
+                          </span>
+                        )}
+                      </div>
+                      <div className="tv-score-track">
+                        <div
+                          className="tv-score-fill"
+                          style={{ width: `${Math.max(6, (p.score / maxScore) * 100)}%` }}
+                        />
+                      </div>
                     </div>
+                    <div className="tv-standing-score">{p.score.toLocaleString()} pts</div>
                   </div>
-                  <div className="tv-standing-score">{p.score.toLocaleString()} pts</div>
-                </div>
-              ))}
+                );
+              })}
             </div>
           </div>
         )}

@@ -85,6 +85,32 @@ function getThemeForPhase(state: TvState | null, attractMode: boolean): Lighting
       wallTitle: 'PASS THE BOMB',
     };
   }
+  if (p.startsWith('CROWN')) {
+    return {
+      primary: '#0e364f',
+      accent: '#38BDF8',
+      ambientHex: 0x0369a1,
+      keyHex: 0xfef3c7,
+      beamHexA: 0x38bdf8,
+      beamHexB: 0xfbbf24,
+      fogHex: 0x051122,
+      energy: p === 'CROWN_MOVE' ? 0.92 : 0.68,
+      wallTitle: 'CROWN QUEST',
+    };
+  }
+  if (p === 'LINEUP_DRAFT' || state.isLineup) {
+    return {
+      primary: '#2c1254',
+      accent: '#FACC15',
+      ambientHex: 0x6d28d9,
+      keyHex: 0xfef3c7,
+      beamHexA: 0xa855f7,
+      beamHexB: 0xfbbf24,
+      fogHex: 0x0d0720,
+      energy: 0.78,
+      wallTitle: 'THE LINEUP',
+    };
+  }
   if (p === 'HIGH_STAKES_WAGER' || state.isHighStakes) {
     return {
       primary: '#3f2806',
@@ -605,6 +631,29 @@ export class StudioScene {
           reaction = p.hasWagered ? 'locked' : 'thinking';
           highlight = p.hasWagered ? 'leader' : 'normal';
           statusText = p.hasWagered ? 'WAGERED' : 'BETTING';
+        } else if (phase === 'LINEUP_DRAFT') {
+          reaction = p.hasDraftedLineup ? 'locked' : 'thinking';
+          highlight = p.hasDraftedLineup ? 'leader' : 'normal';
+          statusText = p.hasDraftedLineup ? 'STACKED!' : 'DRAFTING';
+        } else if (phase === 'CROWN_STRIDE') {
+          reaction = p.hasChosenStride ? 'locked' : 'thinking';
+          highlight = p.hasChosenStride ? 'leader' : 'normal';
+          statusText = p.hasChosenStride ? 'AIM LOCKED' : 'STEERING';
+        } else if (phase === 'CROWN_QUESTION') {
+          reaction = p.hasAnswered ? 'locked' : 'thinking';
+          highlight = p.hasAnswered ? 'leader' : 'normal';
+          statusText = p.hasAnswered ? 'LOCKED' : 'THINKING';
+        } else if (phase === 'CROWN_MOVE' && tv.crown?.moveReveal) {
+          const mv = tv.crown.moveReveal.results[p.id];
+          if (mv?.correct) {
+            reaction = 'celebrate';
+            highlight = 'correct';
+            statusText = mv.shardForged ? 'SHARD!' : `+${mv.stepsMoved} STEP`;
+          } else {
+            reaction = 'sad';
+            highlight = 'wrong';
+            statusText = 'HOLD';
+          }
         } else if (phase === 'ROUND_STANDINGS') {
           reaction = p.rank === 1 ? 'celebrate' : 'idle';
           highlight = p.rank === 1 ? 'leader' : 'normal';
@@ -674,6 +723,27 @@ export class StudioScene {
     this.updateCameraTargets(phase, tv, attract);
   }
 
+  public triggerEmote(playerId: string, emoteId: string) {
+    const handle = this.podiumMap.get(playerId);
+    const p = this.runtime.tvState?.players.find((x) => x.id === playerId);
+    if (!handle || !p) return;
+    const labelMap: Record<string, string> = {
+      cheer: 'WOOHOO!',
+      laugh: 'HAHA!',
+      applause: 'CLAP!',
+      airhorn: 'AIRHORN!',
+      flex: 'FLEX!',
+    };
+    handle.setDisplay({
+      name: p.name,
+      score: p.score,
+      rank: p.rank || 1,
+      statusText: labelMap[emoteId] || 'HYPE!',
+      highlight: 'leader',
+      reaction: emoteId === 'airhorn' || emoteId === 'flex' ? 'buzzed' : 'celebrate',
+    });
+  }
+
   private updateCameraTargets(phase: string, tv: TvState | null, attract: boolean) {
     if (attract) {
       this.cameraModeLabel = 'attract-orbit';
@@ -690,10 +760,14 @@ export class StudioScene {
       this.cameraModeLabel = 'host-hero';
       this.targetCamPos.set(0.25, 2.35, 4.15);
       this.targetCamLook.set(0, 1.65, -2.0);
-    } else if (phase === 'CATEGORY_VOTE') {
-      this.cameraModeLabel = 'category-doors';
+    } else if (phase === 'CATEGORY_VOTE' || phase === 'LINEUP_DRAFT') {
+      this.cameraModeLabel = phase === 'LINEUP_DRAFT' ? 'lineup-draft' : 'category-doors';
       this.targetCamPos.set(0, 2.85, 10.6);
       this.targetCamLook.set(0, 1.75, -3.2);
+    } else if (phase.startsWith('CROWN')) {
+      this.cameraModeLabel = 'crown-ring';
+      this.targetCamPos.set(0, 4.2, 12.2);
+      this.targetCamLook.set(0, 1.5, -1.0);
     } else if (phase === 'QUESTION_ACTIVE') {
       this.cameraModeLabel = 'question-crane';
       this.targetCamPos.set(0, 3.35, 12.6);

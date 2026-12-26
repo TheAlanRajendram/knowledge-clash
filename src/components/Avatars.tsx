@@ -3,19 +3,20 @@ import type { AvatarId } from '../types/game';
 export interface AvatarMeta {
   id: AvatarId;
   name: string;
+  tagline: string;
   bg: string;
   ring: string;
 }
 
 export const AVATAR_LIST: AvatarMeta[] = [
-  { id: 'nova', name: 'Nova', bg: '#F59E0B', ring: '#FDE68A' },
-  { id: 'whiskers', name: 'Whiskers', bg: '#E84855', ring: '#FECACA' },
-  { id: 'fox', name: 'Rusty', bg: '#EA580C', ring: '#FED7AA' },
-  { id: 'ember', name: 'Ember', bg: '#2B6CB0', ring: '#BFDBFE' },
-  { id: 'panda', name: 'Pip', bg: '#0F9D6E', ring: '#A7F3D0' },
-  { id: 'bananas', name: 'Ziggy', bg: '#CA8A04', ring: '#FEF08A' },
-  { id: 'owl', name: 'Hoot', bg: '#0284C7', ring: '#BAE6FD' },
-  { id: 'cactus', name: 'Spike', bg: '#4D7C0F', ring: '#D9F99D' },
+  { id: 'nova', name: 'Nova', tagline: 'Starlight Ace', bg: '#F59E0B', ring: '#FDE68A' },
+  { id: 'whiskers', name: 'Whiskers', tagline: 'Quick Tactician', bg: '#E84855', ring: '#FECACA' },
+  { id: 'fox', name: 'Rusty', tagline: 'Trivia Bandit', bg: '#EA580C', ring: '#FED7AA' },
+  { id: 'ember', name: 'Ember', tagline: 'Clutch Finisher', bg: '#2B6CB0', ring: '#BFDBFE' },
+  { id: 'panda', name: 'Pip', tagline: 'Wildcard Pro', bg: '#0F9D6E', ring: '#A7F3D0' },
+  { id: 'bananas', name: 'Ziggy', tagline: 'Studio DJ', bg: '#CA8A04', ring: '#FEF08A' },
+  { id: 'owl', name: 'Hoot', tagline: 'Grand Scholar', bg: '#0284C7', ring: '#BAE6FD' },
+  { id: 'cactus', name: 'Spike', tagline: 'Sharp Maverick', bg: '#4D7C0F', ring: '#D9F99D' },
 ];
 
 export function getAvatarMeta(id: AvatarId): AvatarMeta {

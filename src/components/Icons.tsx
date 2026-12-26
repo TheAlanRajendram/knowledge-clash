@@ -9,6 +9,8 @@ import {
   Cpu,
   PawPrint,
   BookOpen,
+  Gamepad2,
+  Rocket,
   Sparkles,
 } from 'lucide-react';
 
@@ -34,6 +36,10 @@ export function CategoryIcon({ icon, size = 28 }: { icon: string; size?: number 
       return <PawPrint size={size} strokeWidth={2.2} />;
     case 'book':
       return <BookOpen size={size} strokeWidth={2.2} />;
+    case 'gamepad':
+      return <Gamepad2 size={size} strokeWidth={2.2} />;
+    case 'rocket':
+      return <Rocket size={size} strokeWidth={2.2} />;
     default:
       return <Sparkles size={size} strokeWidth={2.2} />;
   }

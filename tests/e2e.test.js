@@ -167,4 +167,40 @@ describe('4-player real-time Socket.IO flow', () => {
     expect(fillRes.count).toBe(4);
     expect(appServer.game.getTvState(created.roomCode).players.length).toBe(4);
   });
+
+  it('broadcasts live studio emotes and runs Crown Quest over Socket.IO', async () => {
+    const tv = await connectClient();
+    const created = await emitAck(tv, 'tv:createRoom');
+    const { roomCode } = created;
+
+    const p1 = await connectClient();
+    const p2 = await connectClient();
+    await emitAck(p1, 'player:joinRoom', { roomCode, name: 'Elena', avatarId: 'nova' });
+    await emitAck(p2, 'player:joinRoom', { roomCode, name: 'Marcus', avatarId: 'owl' });
+
+    const emotePromise = waitForEvent(tv, 'studio:emote', (e) => e.emoteId === 'airhorn');
+    const emoteRes = await emitAck(p1, 'player:emote', { emoteId: 'airhorn' });
+    expect(emoteRes.ok).toBe(true);
+    const emote = await emotePromise;
+    expect(emote.playerName).toBe('Elena');
+
+    await emitAck(tv, 'tv:updateSettings', {
+      mode: 'crown',
+      crownTargetShards: 4,
+      enabledCategories: ['space', 'videogames', 'science', 'movies', 'geography', 'history'],
+    });
+    const introP = waitForEvent(tv, 'state:tv', (s) => s.phase === 'ROUND_INTRO');
+    await emitAck(tv, 'tv:startGame');
+    await introP;
+
+    const strideP = waitForEvent(tv, 'state:tv', (s) => s.phase === 'CROWN_STRIDE');
+    await emitAck(tv, 'tv:nextPhase');
+    const strideTv = await strideP;
+    expect(strideTv.crown.boardSpaces.length).toBe(18);
+
+    const qP = waitForEvent(tv, 'state:tv', (s) => s.phase === 'CROWN_QUESTION');
+    await emitAck(p1, 'player:submitCrownStride', { direction: 'cw', strideRisk: 3 });
+    await emitAck(p2, 'player:submitCrownStride', { direction: 'ccw', strideRisk: 2 });
+    await qP;
+  });
 });

@@ -85,8 +85,8 @@ export function HomePage({ onNavigate }: { onNavigate: (to: string) => void }) {
               <div className="home-card-copy">
                 <h2>Host on TV</h2>
                 <p>
-                  Launch the 3D Studio with host Rex Sterling, live voice acting, animated podiums
-                  &amp; AI bots.
+                  2,400+ curated questions across 12 decks, Crown Quest 3D Ring, The Lineup,
+                  adaptive music &amp; Rex Sterling live!
                 </p>
               </div>
               <span className="home-card-cta">
@@ -109,8 +109,8 @@ export function HomePage({ onNavigate }: { onNavigate: (to: string) => void }) {
               <div className="home-card-copy">
                 <h2>Join on Phone</h2>
                 <p>
-                  Pair as a wireless Buzz! controller — slam the Big Red Buzzer, pass the bomb &amp;
-                  race the Pyramid.
+                  Foil-trimmed studio cards, 1x–4x multiplier drafting, Crown Quest steering, live
+                  emotes &amp; Buzz! keycaps.
                 </p>
               </div>
               <span className="home-card-cta">

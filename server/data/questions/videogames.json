@@ -1,0 +1,2914 @@
+[
+  {
+    "id": "vid-1",
+    "category": "videogames",
+    "prompt": "Before becoming Mario, what simple nickname did Nintendo's mustachioed hero go by in the original 1981 'Donkey Kong' arcade cabinet?",
+    "options": [
+      "Red Cap",
+      "Plumber Pete",
+      "Jumpman",
+      "Mr. Video"
+    ],
+    "correctIndex": 2,
+    "funFact": "Nintendo of America later renamed him Mario after Mario Segale, the landlord of their Seattle warehouse.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-2",
+    "category": "videogames",
+    "prompt": "Which legendary Japanese game designer created Mario, The Legend of Zelda, Donkey Kong, and Pikmin for Nintendo?",
+    "options": [
+      "Shigeru Miyamoto",
+      "Satoru Iwata",
+      "Masahiro Sakurai",
+      "Hideo Kojima"
+    ],
+    "correctIndex": 0,
+    "funFact": "Miyamoto originally studied industrial design and joined Nintendo in 1977 as the company's very first staff artist.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-3",
+    "category": "videogames",
+    "prompt": "In the 'Mario Kart' series, what dreaded power-up automatically flies ahead to blast whichever racer is currently in first place?",
+    "options": [
+      "Bullet Bill",
+      "Red Shell",
+      "Spiny Shell",
+      "Lightning Bolt"
+    ],
+    "correctIndex": 2,
+    "funFact": "Universally nicknamed the 'Blue Shell', it debuted in 'Mario Kart 64' to keep trailing players in contention until the finish line.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-4",
+    "category": "videogames",
+    "prompt": "In 'Animal Crossing', which entrepreneurial raccoon—or tanuki in Japan—happily saddles players with a home loan?",
+    "options": [
+      "Redd",
+      "K.K. Slider",
+      "Blathers",
+      "Tom Nook"
+    ],
+    "correctIndex": 3,
+    "funFact": "Despite his reputation as a ruthless landlord, Tom Nook charges zero interest and never sets a deadline to pay off your mortgage.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-5",
+    "category": "videogames",
+    "prompt": "What pink, spherical Nintendo hero from Planet Popstar can inhale enemies and copy their special abilities?",
+    "options": [
+      "Kirby",
+      "Toad",
+      "Yoshi",
+      "Jigglypuff"
+    ],
+    "correctIndex": 0,
+    "funFact": "Kirby was originally drawn as a simple placeholder blob by 19-year-old creator Masahiro Sakurai, who grew so fond of the doodle that it became final.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-6",
+    "category": "videogames",
+    "prompt": "What sentient white-gloved hat teams up with Mario in 'Super Mario Odyssey' to capture enemies and objects?",
+    "options": [
+      "Luma",
+      "Tippi",
+      "F.L.U.D.D.",
+      "Cappy"
+    ],
+    "correctIndex": 3,
+    "funFact": "Cappy hails from the Cap Kingdom and joins Mario to rescue both Princess Peach and Cappy's sister Tiara from Bowser.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-7",
+    "category": "videogames",
+    "prompt": "What is the name of the loyal green dinosaur who carries Mario across levels and gobbles enemies with his long tongue?",
+    "options": [
+      "Koopa",
+      "Yoshi",
+      "Birdo",
+      "Rex"
+    ],
+    "correctIndex": 1,
+    "funFact": "Miyamoto wanted Mario to ride a dinosaur since the NES era, but hardware limits delayed Yoshi's debut until 1990's 'Super Mario World'.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-8",
+    "category": "videogames",
+    "prompt": "In the 'Super Smash Bros.' fighting games, what giant floating white glove traditionally serves as the classic mode final boss?",
+    "options": [
+      "Galeem",
+      "Giga Bowser",
+      "Tabuu",
+      "Master Hand"
+    ],
+    "correctIndex": 3,
+    "funFact": "Master Hand represents the hand of a child imagining their favorite Nintendo action figures battling across a bedroom.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-9",
+    "category": "videogames",
+    "prompt": "How many total Power Stars can players collect in the original Nintendo 64 version of 'Super Mario 64'?",
+    "options": [
+      "64",
+      "100",
+      "120",
+      "150"
+    ],
+    "correctIndex": 2,
+    "funFact": "Collecting all 120 Stars unlocks a cannon outside Peach's Castle that launches Mario onto the roof to meet Yoshi.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-10",
+    "category": "videogames",
+    "prompt": "Which British studio developed 1994's 'Donkey Kong Country' for the SNES using groundbreaking pre-rendered 3D graphics?",
+    "options": [
+      "Codemasters",
+      "Argonaut",
+      "Rare",
+      "Factor 5"
+    ],
+    "correctIndex": 2,
+    "funFact": "Rare built the game's lush visuals on expensive Silicon Graphics workstations, convincing stunned players it was running on next-gen hardware.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-11",
+    "category": "videogames",
+    "prompt": "In 'Super Mario Bros. 3', what power-up lets Mario fly briefly and even transform into an invincible stone statue?",
+    "options": [
+      "Hammer Suit",
+      "Tanooki Suit",
+      "Cape Feather",
+      "Frog Suit"
+    ],
+    "correctIndex": 1,
+    "funFact": "The suit is inspired by Japanese folklore about tanuki (raccoon dogs) magically disguising themselves as roadside Jizō statues.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-12",
+    "category": "videogames",
+    "prompt": "In 'Splatoon', what squid-like kids switch between humanoid and cephalopod forms to claim turf with colorful ink?",
+    "options": [
+      "Inklings",
+      "Squidlings",
+      "Octolings",
+      "Splatterlings"
+    ],
+    "correctIndex": 0,
+    "funFact": "During early prototyping, the developers used plain white and black tofu blocks spraying ink before settling on stylish squids.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-13",
+    "category": "videogames",
+    "prompt": "What miniature spacefaring captain crash-lands on an Earth-like planet and commands armies of plant-like creatures in 'Pikmin'?",
+    "options": [
+      "Captain Falcon",
+      "Fox McCloud",
+      "Captain Toad",
+      "Captain Olimar"
+    ],
+    "correctIndex": 3,
+    "funFact": "In Japanese, 'Olimar' (Orima) is an anagram of 'Mario' (Mario -> Orima), and his rival Louie's name is a nod to Luigi.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-14",
+    "category": "videogames",
+    "prompt": "In 'Star Fox 64', which veteran hare pilot repeatedly yells the iconic flight tip 'Do a barrel roll!'?",
+    "options": [
+      "Peppy Hare",
+      "Slippy Toad",
+      "General Pepper",
+      "Falco Lombardi"
+    ],
+    "correctIndex": 0,
+    "funFact": "Aviation buffs love pointing out that the maneuver Peppy teaches—spinning cleanly around your nose—is technically an aileron roll, not a barrel roll.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-15",
+    "category": "videogames",
+    "prompt": "What ghost-sucking vacuum cleaner does Professor E. Gadd hand Luigi in the 'Luigi's Mansion' series?",
+    "options": [
+      "PhantomSweep",
+      "BooBuster X",
+      "Poltergust 3000",
+      "SpecterVac 2000"
+    ],
+    "correctIndex": 2,
+    "funFact": "Luigi's Mansion was the first Nintendo console launch title in history to star Luigi instead of his brother Mario.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-16",
+    "category": "videogames",
+    "prompt": "Which high-speed futuristic racing franchise introduced bounty hunter Captain Falcon and his signature 'Falcon Punch'?",
+    "options": [
+      "Wave Race",
+      "Excitebike",
+      "F-Zero",
+      "Wipeout"
+    ],
+    "correctIndex": 2,
+    "funFact": "Captain Falcon never actually threw a Falcon Punch in F-Zero—the move was invented for the original 1999 'Super Smash Bros.'.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-17",
+    "category": "videogames",
+    "prompt": "The Western release of 'Super Mario Bros. 2' was actually a reskinned version of which 1987 Japanese Famicom Disk System game?",
+    "options": [
+      "Wrecking Crew '98",
+      "Yume Kōjō: Doki Doki Panic",
+      "The Lost Levels",
+      "Kaeru no Tame ni Kane wa Naru"
+    ],
+    "correctIndex": 1,
+    "funFact": "That detour is why Shy Guys, Birdo, and Bob-ombs became permanent residents of the Mario universe.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-18",
+    "category": "videogames",
+    "prompt": "In the cult-classic SNES RPG 'EarthBound' (Mother 2), what suburban town does the baseball-cap-wearing hero Ness call home?",
+    "options": [
+      "Fourside",
+      "Twoson",
+      "Threed",
+      "Onett"
+    ],
+    "correctIndex": 3,
+    "funFact": "Creator Shigesato Itoi cleverly hid English numbers inside the towns' names: Onett (1), Twoson (2), Threed (3), and Fourside (4).",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-19",
+    "category": "videogames",
+    "prompt": "Before Western audiences met Marth and Roy in 'Super Smash Bros. Melee', which tactical Nintendo RPG series was famous in Japan for permanent character death?",
+    "options": [
+      "Golden Sun",
+      "Advance Wars",
+      "Fire Emblem",
+      "Xenoblade Chronicles"
+    ],
+    "correctIndex": 2,
+    "funFact": "Marth's surprise popularity in Melee convinced Nintendo to localize 'Fire Emblem: The Blazing Blade' for the Game Boy Advance in 2003.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-20",
+    "category": "videogames",
+    "prompt": "What is the name of the golden crocodile king who steals Donkey Kong's banana hoard as the main villain of 'Donkey Kong Country'?",
+    "options": [
+      "King Wart",
+      "King Dedede",
+      "King K. Rool",
+      "King Boo"
+    ],
+    "correctIndex": 2,
+    "funFact": "K. Rool is a pun on 'cruel', and he adopts fresh personas across sequels including pirate Kaptain K. Rool and mad scientist Baron K. Roolenstein.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-21",
+    "category": "videogames",
+    "prompt": "In 'Super Mario Bros.', what clever memory-saving graphic trick did Nintendo artists use for both the clouds in the sky and the bushes on the ground?",
+    "options": [
+      "Recolored Bowser shells as floating clouds",
+      "Flipped upside-down Goombas into shrubs",
+      "Recolored the exact same sprite for both",
+      "Stretched Warp Pipe tiles into bushes"
+    ],
+    "correctIndex": 2,
+    "funFact": "Because the entire original game had to squeeze into just 40 kilobytes, artists recycled shapes wherever possible—a tiny fraction of a modern photo.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-22",
+    "category": "videogames",
+    "prompt": "What is the official currency used in the 'Animal Crossing' games, shaped like little jingling pouches and coins?",
+    "options": [
+      "Leaves",
+      "Rupees",
+      "Bells",
+      "Stars"
+    ],
+    "correctIndex": 2,
+    "funFact": "Players can even grow money trees by burying bags of Bells inside glowing golden spots on the ground.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-23",
+    "category": "videogames",
+    "prompt": "In 'The Legend of Zelda', what three golden triangles unite to form the sacred Triforce?",
+    "options": [
+      "Fire, Water, and Forest",
+      "Strength, Magic, and Honor",
+      "Light, Time, and Spirit",
+      "Power, Wisdom, and Courage"
+    ],
+    "correctIndex": 3,
+    "funFact": "Each piece traditionally aligns with a key figure: Power with Ganon, Wisdom with Princess Zelda, and Courage with Link.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-24",
+    "category": "videogames",
+    "prompt": "What is the name of the iconic green-tunic hero—frequently mistaken for Zelda—who wields the Master Sword to save Hyrule?",
+    "options": [
+      "Link",
+      "Sheik",
+      "Tingle",
+      "Ganon"
+    ],
+    "correctIndex": 0,
+    "funFact": "Shigeru Miyamoto named him Link because he serves as the connecting link between the player and the fantasy world.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-25",
+    "category": "videogames",
+    "prompt": "Which electric mouse Pokémon holds National Pokédex number 025 and serves as the franchise's worldwide mascot?",
+    "options": [
+      "Eevee",
+      "Raichu",
+      "Pikachu",
+      "Pichu"
+    ],
+    "correctIndex": 2,
+    "funFact": "The name combines Japanese onomatopoeia 'pikapika' (electric sparkle) and 'chūchū' (the squeak of a mouse).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-26",
+    "category": "videogames",
+    "prompt": "In the original 1996 Pokémon Red and Blue games, which three starter Pokémon can new trainers choose from Professor Oak's lab?",
+    "options": [
+      "Bulbasaur, Charmander, and Squirtle",
+      "Chikorita, Cyndaquil, and Totodile",
+      "Treecko, Torchic, and Mudkip",
+      "Pikachu, Eevee, and Meowth"
+    ],
+    "correctIndex": 0,
+    "funFact": "Bulbasaur is Pokédex #001, though Rhydon was actually the very first Pokémon ever designed by developer Game Freak.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-27",
+    "category": "videogames",
+    "prompt": "Which rare purple-and-white Poké Ball guarantees capturing any wild Pokémon on the first throw without fail?",
+    "options": [
+      "Premier Ball",
+      "Ultra Ball",
+      "Timer Ball",
+      "Master Ball"
+    ],
+    "correctIndex": 3,
+    "funFact": "Players typically receive only one Master Ball per main-series game, inspiring decades of debates over whether to save it for Mewtwo or a roaming legendary.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-28",
+    "category": "videogames",
+    "prompt": "Which augmented-reality mobile phenomenon launched by Niantic in July 2016 sent millions of players outdoors hunting virtual creatures?",
+    "options": [
+      "Ingress",
+      "Monster Hunter Now",
+      "Pokémon GO",
+      "Pikmin Bloom"
+    ],
+    "correctIndex": 2,
+    "funFact": "Pokémon GO evolved directly out of a viral 2014 Google Maps April Fools' Day prank that let users catch Pokémon on map pins.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-29",
+    "category": "videogames",
+    "prompt": "What is the name of the armored galactic bounty hunter who stars in Nintendo's 'Metroid' series?",
+    "options": [
+      "Samus Aran",
+      "Lara Croft",
+      "Jill Valentine",
+      "Commander Shepard"
+    ],
+    "correctIndex": 0,
+    "funFact": "Completing the 1986 NES original fast enough stunned players with a twist ending revealing Samus removes her helmet and is a woman.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-30",
+    "category": "videogames",
+    "prompt": "What is the name of Link's faithful chestnut mare first introduced in 'The Legend of Zelda: Ocarina of Time'?",
+    "options": [
+      "Agro",
+      "Epona",
+      "Shadowmere",
+      "Roach"
+    ],
+    "correctIndex": 1,
+    "funFact": "Epona is named after the ancient Celtic goddess of horses and horsemanship.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-31",
+    "category": "videogames",
+    "prompt": "Which Japanese game designer created Pokémon, inspired by his childhood hobby of collecting insects in the countryside outside Tokyo?",
+    "options": [
+      "Junichi Masuda",
+      "Tsunekazu Ishihara",
+      "Ken Sugimori",
+      "Satoshi Tajiri"
+    ],
+    "correctIndex": 3,
+    "funFact": "In Japan, the animated series protagonist Ash Ketchum is named 'Satoshi' in tribute to Tajiri.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-32",
+    "category": "videogames",
+    "prompt": "In 'The Legend of Zelda: Breath of the Wild', how many hidden Korok Seeds are scattered across Hyrule for completionists to find?",
+    "options": [
+      "120",
+      "450",
+      "900",
+      "1,000"
+    ],
+    "correctIndex": 2,
+    "funFact": "Anyone patient enough to collect all 900 receives Hestu's Gift—a cheeky golden swirl that does absolutely nothing except prove bragging rights.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-33",
+    "category": "videogames",
+    "prompt": "Which darkly atmospheric Zelda game forces Link to relive the same 72-hour cycle to stop an angry moon from crashing into Termina?",
+    "options": [
+      "Skyward Sword",
+      "Majora's Mask",
+      "Twilight Princess",
+      "Link's Awakening"
+    ],
+    "correctIndex": 1,
+    "funFact": "Nintendo built Majora's Mask in roughly one year by reusing character models and engine assets from 'Ocarina of Time'.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-34",
+    "category": "videogames",
+    "prompt": "How many distinct evolved forms—known collectively by fans as 'Eeveelutions'—can the Normal-type Pokémon Eevee evolve into?",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "10"
+    ],
+    "correctIndex": 2,
+    "funFact": "Eevee can become Vaporeon, Jolteon, Flareon, Espeon, Umbreon, Leafeon, Glaceon, or Sylveon depending on stones, friendship, or time of day.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-35",
+    "category": "videogames",
+    "prompt": "Which two iconic 1986–1997 exploration-driven franchises combined their names to coin the 'Metroidvania' video game genre?",
+    "options": [
+      "Metroid and Turrican",
+      "Metroid and Transylvania",
+      "Metroid and Castlevania",
+      "Metroid and Megamania"
+    ],
+    "correctIndex": 2,
+    "funFact": "The term specifically celebrates 'Super Metroid' and 'Castlevania: Symphony of the Night' for popularizing interconnected maps unlocked by new abilities.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-36",
+    "category": "videogames",
+    "prompt": "What ancient, bird-like alien civilization raised the orphaned Samus Aran on Planet Zebes and crafted her Power Suit?",
+    "options": [
+      "Ing",
+      "Space Pirates",
+      "Chozo",
+      "Luminoth"
+    ],
+    "correctIndex": 2,
+    "funFact": "Chozo statues holding glowing power-up spheres remain one of the most recognizable landmarks across the Metroid universe.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-37",
+    "category": "videogames",
+    "prompt": "In 'Ocarina of Time', which chatty blue fairy accompanies Link and famously chimes 'Hey! Listen!' to offer hints?",
+    "options": [
+      "Tatl",
+      "Fi",
+      "Midna",
+      "Navi"
+    ],
+    "correctIndex": 3,
+    "funFact": "Navi's name is short for 'navigation', reflecting her gameplay role introducing Z-targeting lock-on combat in 3D games.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-38",
+    "category": "videogames",
+    "prompt": "In 'The Legend of Zelda: The Wind Waker', what is the name of the talking red sailboat that carries Link across the Great Sea?",
+    "options": [
+      "SS Linebeck",
+      "Hyrule Voyager",
+      "King of Red Lions",
+      "Crimson Tide"
+    ],
+    "correctIndex": 2,
+    "funFact": "Early fans initially scoffed at Wind Waker's bright cel-shaded cartoon style, yet it aged far more gracefully than darker games from the same era.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-39",
+    "category": "videogames",
+    "prompt": "Which Austin, Texas studio—initially a risky newcomer—surprised critics in 2002 by successfully reinventing Metroid in first-person with 'Metroid Prime'?",
+    "options": [
+      "MercurySteam",
+      "Silicon Knights",
+      "Retro Studios",
+      "Next Level Games"
+    ],
+    "correctIndex": 2,
+    "funFact": "Metroid Prime won widespread Game of the Year honors and remains one of the highest-rated titles on Metacritic.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-40",
+    "category": "videogames",
+    "prompt": "In the original 'Pokémon Red and Blue' for Game Boy, what infamous glitch creature appears along Cinnabar Island's coast as a scrambled block of pixels?",
+    "options": [
+      "MissingNo.",
+      "Glitch Mew",
+      "Bad Egg",
+      "Ghost Marowak"
+    ],
+    "correctIndex": 0,
+    "funFact": "Short for 'Missing Number', encountering MissingNo. famously duplicated whatever item was sitting in the sixth slot of the player's bag.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-41",
+    "category": "videogames",
+    "prompt": "Who was the American novelist and jazz-age socialite after whom Shigeru Miyamoto named Princess Zelda?",
+    "options": [
+      "Zelda Fitzgerald",
+      "Zelda Popkin",
+      "Zelda Rubinstein",
+      "Zelda Wynn Valdes"
+    ],
+    "correctIndex": 0,
+    "funFact": "Miyamoto read a book about F. Scott Fitzgerald's wife and loved how regal and timeless the name Zelda sounded.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-42",
+    "category": "videogames",
+    "prompt": "What towering purple space-dragon pirate serves as Samus Aran's recurring arch-nemesis—named after the director of the 1979 film 'Alien'?",
+    "options": [
+      "Phantoon",
+      "Ridley",
+      "Kraid",
+      "Draygon"
+    ],
+    "correctIndex": 1,
+    "funFact": "The entire Metroid series drew heavy atmospheric inspiration from Ridley Scott's 'Alien', right down to claustrophobic corridors and parasitic monsters.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-43",
+    "category": "videogames",
+    "prompt": "Which genetically engineered Psychic-type Pokémon was cloned from an eyelash fossil of Mew inside Cinnabar Island's Pokémon Mansion?",
+    "options": [
+      "Genesect",
+      "Mewtwo",
+      "Deoxys",
+      "Celebi"
+    ],
+    "correctIndex": 1,
+    "funFact": "In the Japanese diaries found inside the ruined mansion, scientists note that Mewtwo was born on February 6.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-44",
+    "category": "videogames",
+    "prompt": "What legendary Nintendo composer wrote the unforgettable overworld themes for both 'Super Mario Bros.' and 'The Legend of Zelda'?",
+    "options": [
+      "Hirokazu Tanaka",
+      "Yoko Shimomura",
+      "Nobuo Uematsu",
+      "Koji Kondo"
+    ],
+    "correctIndex": 3,
+    "funFact": "Kondo originally planned to use Maurice Ravel's 'Boléro' for Zelda's title screen until realizing copyright rules forced him to compose an original anthem overnight.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-45",
+    "category": "videogames",
+    "prompt": "What is the codename and Spartan service number of the armored supersoldier who stars in Microsoft's 'Halo' franchise?",
+    "options": [
+      "Master Chief (John-117)",
+      "Noble Six (B312)",
+      "Spartan Locke (088)",
+      "Sergeant Johnson (004)"
+    ],
+    "correctIndex": 0,
+    "funFact": "Throughout the original Bungie trilogy, Master Chief never fully removes his green Mjolnir helmet on camera.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-46",
+    "category": "videogames",
+    "prompt": "In Sony's 'God of War' series, which Spartan warrior battles Greek gods before relocating to the realms of Norse mythology?",
+    "options": [
+      "Perseus",
+      "Ares",
+      "Deimos",
+      "Kratos"
+    ],
+    "correctIndex": 3,
+    "funFact": "The 2018 soft reboot transformed Kratos from a rage-fueled antihero into a guarded father journeying with his son Atreus.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-47",
+    "category": "videogames",
+    "prompt": "In Naughty Dog's 'The Last of Us', what real-world genus of parasitic fungus mutates to trigger a civilization-ending apocalypse?",
+    "options": [
+      "Cordyceps",
+      "Penicillium",
+      "Aspergillus",
+      "Amanita"
+    ],
+    "correctIndex": 0,
+    "funFact": "Creators Neil Druckmann and Bruce Straley were inspired by a BBC 'Planet Earth' clip showing Cordyceps hijacking ants in the rainforest.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-48",
+    "category": "videogames",
+    "prompt": "Which wisecracking treasure hunter headlines PlayStation's globe-trotting 'Uncharted' adventure series?",
+    "options": [
+      "Cole MacGrath",
+      "Sam Fisher",
+      "Nathan Drake",
+      "Max Payne"
+    ],
+    "correctIndex": 2,
+    "funFact": "Voice actor Nolan North performed both the voice and full-body motion capture for Nathan Drake across four main games.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-49",
+    "category": "videogames",
+    "prompt": "What spiky-haired orange marsupial became the unofficial mascot of the original PlayStation in 1996, spinning through crates for Wumpa Fruit?",
+    "options": [
+      "Sly Cooper",
+      "Ratchet",
+      "Crash Bandicoot",
+      "Jak"
+    ],
+    "correctIndex": 2,
+    "funFact": "During development at Naughty Dog, the game was nicknamed 'Sonic's Ass Game' because players spent the entire time looking at Crash's back.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-50",
+    "category": "videogames",
+    "prompt": "What blue holographic AI companion rides inside Master Chief's neural interface throughout the 'Halo' games?",
+    "options": [
+      "GLaDOS",
+      "SHODAN",
+      "VEGA",
+      "Cortana"
+    ],
+    "correctIndex": 3,
+    "funFact": "Microsoft later named its real-world Windows voice assistant Cortana, voiced by the exact same actress—Jen Taylor.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-51",
+    "category": "videogames",
+    "prompt": "In 'Horizon Zero Dawn', what red-haired Nora outcast hunts towering robotic dinosaurs across a lush post-apocalyptic American West?",
+    "options": [
+      "Lara",
+      "Ellie",
+      "Aloy",
+      "Senua"
+    ],
+    "correctIndex": 2,
+    "funFact": "Dutch developer Guerrilla Games pitched over 40 concepts after 'Killzone' before settling on 'tribal hunter versus robot machines'.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-52",
+    "category": "videogames",
+    "prompt": "Which Japanese auteur directed the stealth-action 'Metal Gear Solid' series, famous for Solid Snake hiding inside cardboard boxes?",
+    "options": [
+      "Hideo Kojima",
+      "Shinji Mikami",
+      "Fumito Ueda",
+      "Hideki Kamiya"
+    ],
+    "correctIndex": 0,
+    "funFact": "In the 1998 PlayStation classic, players had to physically plug their controller into Port 2 so telepathic boss Psycho Mantis couldn't 'read their mind'.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-53",
+    "category": "videogames",
+    "prompt": "In 'Gears of War', what signature assault rifle wielded by Marcus Fenix features a motorized chainsaw bayonet?",
+    "options": [
+      "Gnasher",
+      "Lancer",
+      "Hammerburst",
+      "Longshot"
+    ],
+    "correctIndex": 1,
+    "funFact": "Designer Cliff Bleszinski pushed for the chainsaw bayonet to encourage aggressive close-quarters brawling alongside cover-based shooting.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-54",
+    "category": "videogames",
+    "prompt": "Which realistic PlayStation racing simulator—subtitled 'The Real Driving Simulator'—has been crafted by Kazunori Yamauchi's Polyphony Digital since 1997?",
+    "options": [
+      "Need for Speed",
+      "Ridge Racer",
+      "Burnout",
+      "Gran Turismo"
+    ],
+    "correctIndex": 3,
+    "funFact": "Gran Turismo's GT Academy program proved so realistic that top gamers actually graduated to race real cars at the 24 Hours of Le Mans.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-55",
+    "category": "videogames",
+    "prompt": "In 2005's poetic PlayStation 2 classic 'Shadow of the Colossus', how many towering stone-and-fur giants must Wander climb and defeat?",
+    "options": [
+      "8",
+      "12",
+      "16",
+      "24"
+    ],
+    "correctIndex": 2,
+    "funFact": "Aside from a few harmless lizards and birds, the entire sprawling forbidden land contains zero regular enemies—only the 16 colossi.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-56",
+    "category": "videogames",
+    "prompt": "In 'Persona 5', what stylish Tokyo vigilante group steals distorted desires from corrupt adults' subconscious 'Palaces'?",
+    "options": [
+      "Investigation Team",
+      "Phantom Thieves",
+      "Midnight Watch",
+      "Shadow Operatives"
+    ],
+    "correctIndex": 1,
+    "funFact": "Their mascot Morgana is a talking feline-like companion who insists—repeatedly and indignantly—that he is NOT a cat.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-57",
+    "category": "videogames",
+    "prompt": "Which gothic PlayStation 4 action RPG from FromSoftware traps hunters inside the plague-ridden Victorian city of Yharnam?",
+    "options": [
+      "Demon's Souls",
+      "Sekiro",
+      "Nioh",
+      "Bloodborne"
+    ],
+    "correctIndex": 3,
+    "funFact": "Unlike Dark Souls' shield-heavy combat, Bloodborne ditches reliable shields and rewards aggressive counterattacks with a 'rally' health-recovery mechanic.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-58",
+    "category": "videogames",
+    "prompt": "In 'Ghost of Tsushima', samurai Jin Sakai fights to repel a 13th-century invasion of his island homeland by which empire?",
+    "options": [
+      "Roman Empire",
+      "Ming Dynasty",
+      "Mongol Empire",
+      "Ottoman Empire"
+    ],
+    "correctIndex": 2,
+    "funFact": "Instead of cluttering the screen with minimaps and waypoints, developer Sucker Punch designed a 'Guiding Wind' that blows leaves toward your destination.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-59",
+    "category": "videogames",
+    "prompt": "Which charming knitted burlap doll stars in Media Molecule's PlayStation 'create-play-share' platformer 'LittleBigPlanet'?",
+    "options": [
+      "Astro",
+      "Yarny",
+      "Clank",
+      "Sackboy"
+    ],
+    "correctIndex": 3,
+    "funFact": "British actor Stephen Fry provided the warm, whimsical narration that guided players through LittleBigPlanet's level-building tutorials.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-60",
+    "category": "videogames",
+    "prompt": "Which purple fire-breathing dragon—created by Insomniac Games in 1998—originally featured music composed by The Police drummer Stewart Copeland?",
+    "options": [
+      "Bahamut",
+      "Spyro",
+      "Paarthurnax",
+      "Ridley"
+    ],
+    "correctIndex": 1,
+    "funFact": "Copeland actually played through early builds of every Spyro level so he could tailor each upbeat track to the pace of gliding and charging.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-61",
+    "category": "videogames",
+    "prompt": "In Konami's psychological horror landmark 'Silent Hill 2', what iconic rusted-helmet executioner stalks protagonist James Sunderland?",
+    "options": [
+      "Slender Man",
+      "Pyramid Head",
+      "Nemesis",
+      "Big Daddy"
+    ],
+    "correctIndex": 1,
+    "funFact": "Creature designer Masahiro Ito modeled Pyramid Head's sharp geometric helm partly on the angled armor of World War II German King Tiger tanks.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-62",
+    "category": "videogames",
+    "prompt": "Which quirky British Xbox RPG series—set in the whimsical fantasy land of Albion—was famously hyped by designer Peter Molyneux?",
+    "options": [
+      "Fable",
+      "Jade Empire",
+      "Kameo",
+      "Lost Odyssey"
+    ],
+    "correctIndex": 0,
+    "funFact": "In Fable, your moral choices physically transformed your hero—growing a glowing halo for virtuous deeds or devil horns for villainy.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-63",
+    "category": "videogames",
+    "prompt": "Before launching on Xbox in 2001, 'Halo: Combat Evolved' was originally unveiled by Steve Jobs in 1999 as a showcase title for which platform?",
+    "options": [
+      "Apple Macintosh",
+      "PlayStation 2",
+      "Nintendo 64",
+      "Sega Dreamcast"
+    ],
+    "correctIndex": 0,
+    "funFact": "Halo also began life as a real-time strategy game before evolving into a third-person shooter and finally the FPS that defined console gaming.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-64",
+    "category": "videogames",
+    "prompt": "In 'God of War', what twin chained blades were seared permanently onto Kratos's forearms by Ares in a fateful blood oath?",
+    "options": [
+      "Leviathan Blades",
+      "Blades of Olympus",
+      "Blades of Chaos",
+      "Swords of Sparta"
+    ],
+    "correctIndex": 2,
+    "funFact": "In the 2018 Norse chapter, Kratos initially swaps them for the frost-imbued Leviathan Axe before dramatically retrieving the Blades of Chaos mid-story.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-65",
+    "category": "videogames",
+    "prompt": "Which delightful 2024 PlayStation 5 platformer starring a tiny white-and-blue robot celebrating 30 years of PlayStation history won Game of the Year at The Game Awards?",
+    "options": [
+      "Returnal",
+      "Sackboy: A Big Adventure",
+      "Astro Bot",
+      "Ratchet & Clank: Rift Apart"
+    ],
+    "correctIndex": 2,
+    "funFact": "Team Asobi packed Astro Bot with over 150 collectible VIP Bots dressed up as classic PlayStation characters from Crash to Solid Snake.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-66",
+    "category": "videogames",
+    "prompt": "In Valve's puzzle masterpiece 'Portal', what passive-aggressive AI promises you a celebratory dessert—spawning the meme 'The cake is a lie'?",
+    "options": [
+      "SHODAN",
+      "Wheatley",
+      "HAL 9000",
+      "GLaDOS"
+    ],
+    "correctIndex": 3,
+    "funFact": "GLaDOS stands for 'Genetic Lifeform and Disk Operating System', and her closing credits ballad 'Still Alive' became an instant gaming anthem.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-67",
+    "category": "videogames",
+    "prompt": "What everyday construction tool serves as theoretical physicist Gordon Freeman's signature weapon in 'Half-Life'?",
+    "options": [
+      "Crowbar",
+      "Sledgehammer",
+      "Chainsaw",
+      "Wrench"
+    ],
+    "correctIndex": 0,
+    "funFact": "Valve originally picked the crowbar simply as a placeholder melee weapon, never expecting it to become one of gaming's most iconic silhouettes.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-68",
+    "category": "videogames",
+    "prompt": "In 'The Sims', what floating green diamond hovers above the currently selected character to reflect their mood?",
+    "options": [
+      "Prism",
+      "SimGem",
+      "Plumbob",
+      "MoodShard"
+    ],
+    "correctIndex": 2,
+    "funFact": "Its name comes from a real carpenter's 'plumb bob'—a weighted pointed metal pendant suspended from a string to check vertical alignment.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-69",
+    "category": "videogames",
+    "prompt": "Which 1993 id Software shooter set on the moons of Mars pioneered 3D PC gaming and spawned the phrase 'Can it run ___?'?",
+    "options": [
+      "Doom",
+      "Quake",
+      "Wolfenstein 3D",
+      "Duke Nukem 3D"
+    ],
+    "correctIndex": 0,
+    "funFact": "Programmers have famously ported Doom to run on everything from pregnancy tests and smart fridges to LEGO bricks and even inside Minecraft.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-70",
+    "category": "videogames",
+    "prompt": "Which Blizzard MMORPG launched in 2004 divided millions of players in Azeroth into two rival factions: the Alliance and the Horde?",
+    "options": [
+      "EverQuest",
+      "Guild Wars",
+      "Runescape",
+      "World of Warcraft"
+    ],
+    "correctIndex": 3,
+    "funFact": "In 2005, an accidental 'Corrupted Blood' plague bug inside World of Warcraft was so realistic that real-world epidemiologists published academic studies on it.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-71",
+    "category": "videogames",
+    "prompt": "What infamous 19th-century ailment became the most quoted cause of death in the classic educational PC game 'The Oregon Trail'?",
+    "options": [
+      "Rickets",
+      "Scurvy",
+      "Dysentery",
+      "Malaria"
+    ],
+    "correctIndex": 2,
+    "funFact": "Three Minnesota student teachers originally coded the very first text-only version of 'The Oregon Trail' on a school teletype in 1971.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-72",
+    "category": "videogames",
+    "prompt": "Which three asymmetric sci-fi factions clash in Blizzard's legendary real-time strategy game 'StarCraft'?",
+    "options": [
+      "Terran, Zerg, and Protoss",
+      "Covenant, Flood, and UNSC",
+      "Humans, Orcs, and Undead",
+      "Nod, GDI, and Scrin"
+    ],
+    "correctIndex": 0,
+    "funFact": "The insectoid Zerg's tendency to swarm opponents early gave English the popular slang phrase 'Zerg rush'.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-73",
+    "category": "videogames",
+    "prompt": "Before Valve bought the rights and made it a standalone esports titan, 'Counter-Strike' began in 1999 as a fan-made mod for which PC game?",
+    "options": [
+      "Half-Life",
+      "Unreal Tournament",
+      "Quake II",
+      "Doom II"
+    ],
+    "correctIndex": 0,
+    "funFact": "University students Minh Le and Jess Cliffe built the original Counter-Strike beta in their spare time while studying computer science.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-74",
+    "category": "videogames",
+    "prompt": "In the underwater dystopia of 'BioShock', what polite three-word phrase secretly triggers mind control over the protagonist?",
+    "options": [
+      "Please obey now",
+      "Would you kindly",
+      "Do as asked",
+      "If you please"
+    ],
+    "correctIndex": 1,
+    "funFact": "Set in the Art Deco submarine city of Rapture, BioShock drew heavy inspiration from Ayn Rand's philosophy of Objectivism.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-75",
+    "category": "videogames",
+    "prompt": "Which 1993 point-and-click puzzle adventure by brothers Rand and Robyn Miller held the title of best-selling PC game of all time until 'The Sims'?",
+    "options": [
+      "Monkey Island",
+      "Grim Fandango",
+      "King's Quest",
+      "Myst"
+    ],
+    "correctIndex": 3,
+    "funFact": "Myst's gorgeous pre-rendered island worlds were a major reason families rushed out to buy CD-ROM drives for their home PCs in the 1990s.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-76",
+    "category": "videogames",
+    "prompt": "What gibberish fictional language—improvised by voice actors using snippets of Ukrainian, Tagalog, and Navajo—do characters speak in 'The Sims'?",
+    "options": [
+      "Plumbese",
+      "Simsian",
+      "Maxispeak",
+      "Simlish"
+    ],
+    "correctIndex": 3,
+    "funFact": "Major pop stars including Katy Perry, Carly Rae Jepsen, and Paramore have recorded official Simlish versions of their hit singles.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-77",
+    "category": "videogames",
+    "prompt": "In 'Age of Empires', what hilarious two-syllable chant do Priest units utter while converting enemy soldiers to your side?",
+    "options": [
+      "Kirov",
+      "Rogan",
+      "Huzzah",
+      "Wololo"
+    ],
+    "correctIndex": 3,
+    "funFact": "Sound designer Stephen Rippy recorded the iconic 'Wololo!' clip himself—it became one of PC gaming's most enduring audio memes.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-78",
+    "category": "videogames",
+    "prompt": "What iconic three-lane battleground map is the primary competitive arena in Riot Games' 'League of Legends'?",
+    "options": [
+      "Blood Gulch",
+      "Summoner's Rift",
+      "Dust II",
+      "2Fort"
+    ],
+    "correctIndex": 1,
+    "funFact": "Like 'Dota 2', League of Legends descends from 'Defense of the Ancients', a community-built custom map inside Blizzard's 'Warcraft III'.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-79",
+    "category": "videogames",
+    "prompt": "In Valve's cartoon team shooter 'Team Fortress 2', how many distinct playable mercenary classes—from Scout to Spy—can players choose from?",
+    "options": [
+      "6",
+      "7",
+      "9",
+      "12"
+    ],
+    "correctIndex": 2,
+    "funFact": "Team Fortress 2 spent nine years in development—shifting from a realistic military shooter to a 1960s spy-film aesthetic—before launching in 2007.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-80",
+    "category": "videogames",
+    "prompt": "Scottish developer Chris Sawyer single-handedly wrote 99% of the 1999 hit 'RollerCoaster Tycoon' in what notoriously low-level programming language?",
+    "options": [
+      "x86 Assembly",
+      "C++",
+      "Fortran",
+      "Pascal"
+    ],
+    "correctIndex": 0,
+    "funFact": "Coding directly in assembly allowed RollerCoaster Tycoon to smoothly simulate thousands of park guests and physics-accurate coasters on modest 1990s PCs.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-81",
+    "category": "videogames",
+    "prompt": "Which famous urban legend from Sid Meier's 'Civilization' claimed an integer underflow bug turned which peaceful historical leader into a nuke-happy warmonger?",
+    "options": [
+      "Cyrus the Great",
+      "Mahatma Gandhi",
+      "Queen Victoria",
+      "Abraham Lincoln"
+    ],
+    "correctIndex": 1,
+    "funFact": "Sid Meier later confirmed in his 2020 memoir that the original integer-underflow bug never actually existed—though Firaxis intentionally added 'Nuclear Gandhi' as an Easter egg in 'Civilization V'!",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-82",
+    "category": "videogames",
+    "prompt": "In 2005, what viral 'World of Warcraft' raid clip featured a player recklessly charging into a room of dragon whelps while screaming his own character's name?",
+    "options": [
+      "Corrupted Blood",
+      "South Park Sword",
+      "Leeroy Jenkins",
+      "Onyxia Wipe"
+    ],
+    "correctIndex": 2,
+    "funFact": "Blizzard embraced the meme by adding an official 'Jenkins' title, an NPC, and a legendary 'Hearthstone' card for Leeroy.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-83",
+    "category": "videogames",
+    "prompt": "How did id Software distribute the first episode of 1993's 'Doom' ('Knee-Deep in the Dead') so it spread across college campuses worldwide overnight?",
+    "options": [
+      "Pre-installed on Windows 95",
+      "Released free as downloadable shareware",
+      "Bundled inside cereal boxes",
+      "Sold exclusively in arcades"
+    ],
+    "correctIndex": 1,
+    "funFact": "Players could freely copy and share the nine-level first episode on floppy disks or university FTP servers, then mail-order the full trilogy.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-84",
+    "category": "videogames",
+    "prompt": "In 'Diablo', which elderly Horadric scholar greets adventurers in Tristram with the soothing catchphrase 'Stay awhile and listen'?",
+    "options": [
+      "Deckard Cain",
+      "Mephisto",
+      "Wirt",
+      "Tyrael"
+    ],
+    "correctIndex": 0,
+    "funFact": "Cain's first name was a subtle homage to Rick Deckard, the protagonist of Ridley Scott's sci-fi film 'Blade Runner'.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-85",
+    "category": "videogames",
+    "prompt": "What groundbreaking 2000 cyberpunk immersive sim by Ion Storm—starring nano-augmented agent JC Denton—let players solve missions via stealth, hacking, or combat?",
+    "options": [
+      "Deus Ex",
+      "Thief: The Dark Project",
+      "System Shock 2",
+      "Vampire: The Masquerade"
+    ],
+    "correctIndex": 0,
+    "funFact": "Director Warren Spector named the game after the theatrical plot device 'deus ex machina' ('god from the machine').",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-86",
+    "category": "videogames",
+    "prompt": "In 'Portal', what affectionate pink-heart-emblazoned steel box must Chell carry through Test Chamber 17 before GLaDOS orders its incineration?",
+    "options": [
+      "Empathy Crate",
+      "Friendship Prism",
+      "Weighted Companion Cube",
+      "Aperture Storage Block"
+    ],
+    "correctIndex": 2,
+    "funFact": "Designer Kim Swift added hearts to the cube after playtesters kept forgetting to carry an ordinary gray box through the puzzle.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-87",
+    "category": "videogames",
+    "prompt": "Which silent, green, exploding 'Minecraft' monster was actually created by accident when creator Notch botched the proportions of a pig?",
+    "options": [
+      "Ghast",
+      "Creeper",
+      "Enderman",
+      "Slime"
+    ],
+    "correctIndex": 1,
+    "funFact": "Markus 'Notch' Persson swapped the pig's height and length values in code, producing a tall four-legged oddity he recolored leaf-green.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-88",
+    "category": "videogames",
+    "prompt": "In the hit social deduction game 'Among Us', what do crewmates call the sabotaging shapeshifters secretly hiding among them?",
+    "options": [
+      "Impostors",
+      "Mimics",
+      "Traitors",
+      "Infiltrators"
+    ],
+    "correctIndex": 0,
+    "funFact": "Tiny three-person studio InnerSloth released 'Among Us' in 2018 to modest numbers before Twitch streamers turned it into a global 2020 phenomenon.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-89",
+    "category": "videogames",
+    "prompt": "In 'Fortnite Battle Royale', what airborne blue vehicle drops 100 competing players over the island at the start of every match?",
+    "options": [
+      "Battle Bus",
+      "Loot Zeppelin",
+      "Storm Glider",
+      "Drop Ship"
+    ],
+    "correctIndex": 0,
+    "funFact": "After a viral fan petition, Epic Games added an actual button letting players 'thank the bus driver' before jumping out.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-90",
+    "category": "videogames",
+    "prompt": "Which cozy farming RPG—set in Pelican Town—was single-handedly programmed, drawn, written, and scored by solo developer Eric 'ConcernedApe' Barone?",
+    "options": [
+      "Harvest Moon",
+      "Stardew Valley",
+      "My Time at Portia",
+      "Slime Rancher"
+    ],
+    "correctIndex": 1,
+    "funFact": "Barone spent over four years working 10-hour days on Stardew Valley to polish his résumé, only for it to sell more than 40 million copies.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-91",
+    "category": "videogames",
+    "prompt": "Which quirky 2015 indie RPG by Toby Fox lets players spare every monster—and features a pun-loving skeleton named Sans?",
+    "options": [
+      "Deltarune",
+      "Undertale",
+      "OMORI",
+      "EarthBound"
+    ],
+    "correctIndex": 1,
+    "funFact": "Sans and his brother Papyrus are both named after—and speak exclusively in—the Comic Sans and Papyrus computer fonts.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-92",
+    "category": "videogames",
+    "prompt": "What 2017 run-and-gun boss rush by Studio MDHR painstakingly hand-drew its visuals to replicate 1930s rubber-hose cartoons?",
+    "options": [
+      "Hollow Knight",
+      "Ori and the Blind Forest",
+      "Cuphead",
+      "Bendy and the Ink Machine"
+    ],
+    "correctIndex": 2,
+    "funFact": "Brothers Chad and Jared Moldenhauer remortgaged their homes to fund Cuphead's traditional hand-inked paper animation and live jazz soundtrack.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-93",
+    "category": "videogames",
+    "prompt": "Which high-octane multiplayer phenomenon by Psyonix combines rocket-powered stunt cars with giant-ball soccer?",
+    "options": [
+      "Twisted Metal",
+      "Trackmania",
+      "Destruction AllStars",
+      "Rocket League"
+    ],
+    "correctIndex": 3,
+    "funFact": "Rocket League is actually the streamlined sequel to a 2008 PlayStation 3 cult game with the mouthful title 'Supersonic Acrobatic Rocket-Powered Battle-Cars'.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-94",
+    "category": "videogames",
+    "prompt": "In Supergiant Games' acclaimed roguelike 'Hades', which rebellious prince of the Underworld battles repeatedly to escape his father's realm?",
+    "options": [
+      "Zagreus",
+      "Orpheus",
+      "Thanatos",
+      "Achilles"
+    ],
+    "correctIndex": 0,
+    "funFact": "Hades was the very first video game ever to win a Hugo Award, taking home Best Video Game in 2021.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-95",
+    "category": "videogames",
+    "prompt": "Which critically beloved 2017 Metroidvania by three-person Australian studio Team Cherry explores the ruined insect kingdom of Hallownest?",
+    "options": [
+      "Blasphemous",
+      "Axiom Verge",
+      "Dead Cells",
+      "Hollow Knight"
+    ],
+    "correctIndex": 3,
+    "funFact": "Hollow Knight began life as a tiny 2013 Ludum Dare game-jam entry called 'Hungry Knight' made in just 72 hours.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-96",
+    "category": "videogames",
+    "prompt": "In the precision indie platformer 'Celeste', climber Madeline scales a supernatural mountain in which Canadian province while confronting anxiety?",
+    "options": [
+      "British Columbia",
+      "Alberta",
+      "Quebec",
+      "Ontario"
+    ],
+    "correctIndex": 0,
+    "funFact": "Mount Celeste is inspired by real-life Mount Celeste on Vancouver Island, and the game includes generous Assist Mode options so anyone can finish the story.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-97",
+    "category": "videogames",
+    "prompt": "What hypnotically addictive 2024 poker-themed roguelike deckbuilder—filled with rule-bending Joker cards—was created by anonymous solo developer LocalThunk?",
+    "options": [
+      "Inscryption",
+      "Slay the Spire",
+      "Monster Train",
+      "Balatro"
+    ],
+    "correctIndex": 3,
+    "funFact": "The word 'balatro' comes from Latin for a professional jester or buffoon, fitting the game's 150 eccentric Joker cards.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-98",
+    "category": "videogames",
+    "prompt": "In Lucas Pope's bleak border-inspector thriller 'Papers, Please', which fictional Eastern Bloc nation do you stamp passports for—greeting arrivals with 'Glory to ___!'?",
+    "options": [
+      "Arstotzka",
+      "Republia",
+      "Obristan",
+      "Kolechia"
+    ],
+    "correctIndex": 0,
+    "funFact": "The game turns tedious bureaucratic paperwork into gripping moral drama, forcing you to balance feeding your family against helping desperate refugees.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-99",
+    "category": "videogames",
+    "prompt": "Which survival exploration hit by Unknown Worlds strands players on the alien ocean world Planet 4546B after the starship Aurora crashes?",
+    "options": [
+      "Grounded",
+      "Raft",
+      "No Man's Sky",
+      "Subnautica"
+    ],
+    "correctIndex": 3,
+    "funFact": "Subnautica intentionally excludes lethal firearms in response to real-world gun violence, emphasizing stealth, sonar, and non-lethal tools instead.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-100",
+    "category": "videogames",
+    "prompt": "Which side-scrolling 2D sandbox adventure—often compared to Minecraft with vastly deeper boss fights—was released by Re-Logic in 2011?",
+    "options": [
+      "Don't Starve",
+      "Spelunky",
+      "Starbound",
+      "Terraria"
+    ],
+    "correctIndex": 3,
+    "funFact": "Despite announcing multiple 'final updates' over the years, Re-Logic kept returning to expand Terraria, which has sold over 58 million copies.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-101",
+    "category": "videogames",
+    "prompt": "In Mobius Digital's space-archaeology mystery 'Outer Wilds', how many minutes elapse in each time loop before the sun goes supernova?",
+    "options": [
+      "12 minutes",
+      "18 minutes",
+      "22 minutes",
+      "30 minutes"
+    ],
+    "correctIndex": 2,
+    "funFact": "Outer Wilds simulates an entire miniature solar system with real-time orbital physics—sand literally drains from one twin planet onto the other each loop.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-102",
+    "category": "videogames",
+    "prompt": "In ZA/UM's literary detective RPG 'Disco Elysium', what is the name of the decaying coastal city where an amnesiac detective investigates a hanging?",
+    "options": [
+      "Revachol",
+      "Novigrad",
+      "Dunwall",
+      "Yara"
+    ],
+    "correctIndex": 0,
+    "funFact": "Rather than traditional combat, Disco Elysium features over one million words of dialogue and 24 warring facets of the detective's own psyche.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-103",
+    "category": "videogames",
+    "prompt": "What 2022 reverse-bullet-hell sensation—developed by solo Italian programmer Luca Galante—popularized the 'auto-shooter' genre for just a few dollars?",
+    "options": [
+      "Enter the Gungeon",
+      "Hades II",
+      "Brotato",
+      "Vampire Survivors"
+    ],
+    "correctIndex": 3,
+    "funFact": "Galante previously worked in online gambling software, which taught him how to make opening treasure chests feel irresistibly flashy with fanfare and confetti.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-104",
+    "category": "videogames",
+    "prompt": "In 'Minecraft', what tall, dark, teleporting creatures become hostile only when players stare directly into their purple eyes?",
+    "options": [
+      "Endermen",
+      "Phantoms",
+      "Wither Skeletons",
+      "Wardens"
+    ],
+    "correctIndex": 0,
+    "funFact": "Endermen speech is actually reversed, pitch-shifted English phrases like 'Hey!', 'What's up?', and 'Look for the eye!'.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-105",
+    "category": "videogames",
+    "prompt": "Which retro 8-bit-inspired 2014 platformer by Yacht Club Games stars a blue-armored hero who battles the Order of No Quarter using a gardening implement?",
+    "options": [
+      "The Messenger",
+      "Axiom Verge",
+      "Shovel Knight",
+      "Cave Story"
+    ],
+    "correctIndex": 2,
+    "funFact": "Shovel Knight's chiptune soundtrack was composed using real NES sound-chip rules, with guest tracks by Mega Man composer Manami Matsumae.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-106",
+    "category": "videogames",
+    "prompt": "What is the name of the default spaceship map in 'Among Us' where players swipe admin cards and empty garbage chutes?",
+    "options": [
+      "The Skeld",
+      "MIRA HQ",
+      "Polus",
+      "The Airship"
+    ],
+    "correctIndex": 0,
+    "funFact": "Designed with a turtle-like hull silhouette, The Skeld was the only playable map when 'Among Us' first launched in 2018.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-107",
+    "category": "videogames",
+    "prompt": "Which Swedish studio founded by Markus Persson created 'Minecraft' before Microsoft acquired the company for $2.5 billion in 2014?",
+    "options": [
+      "DICE",
+      "Mojang",
+      "Avalanche",
+      "Paradox"
+    ],
+    "correctIndex": 1,
+    "funFact": "'Mojang' comes from the Swedish word 'mojäng', which translates roughly to 'gadget' or 'thingamajig'.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-108",
+    "category": "videogames",
+    "prompt": "Which 1972 table-tennis arcade game from Atari became the first commercially successful video game in history?",
+    "options": [
+      "Breakout",
+      "Pong",
+      "Asteroids",
+      "Spacewar!"
+    ],
+    "correctIndex": 1,
+    "funFact": "When Atari tested the first Pong cabinet at Andy Capp's Tavern in Sunnyvale, it stopped working after two days—only because the coin box was jammed full of quarters.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-109",
+    "category": "videogames",
+    "prompt": "Inspired by a pizza with a missing slice, what yellow arcade icon did Namco designer Toru Iwatani create in 1980?",
+    "options": [
+      "Q*bert",
+      "Dig Dug",
+      "Pac-Man",
+      "Bub"
+    ],
+    "correctIndex": 2,
+    "funFact": "Originally named 'Puck Man' in Japan after 'paku-paku' (chomping), Midway renamed it Pac-Man in North America so vandals couldn't scratch the 'P' into an 'F'.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-110",
+    "category": "videogames",
+    "prompt": "Which Soviet software engineer created 'Tetris' in 1984 at the Moscow Academy of Sciences, naming it after 'tetra' (four) and his favorite sport, tennis?",
+    "options": [
+      "Garry Kasparov",
+      "Alexey Pajitnov",
+      "Henk Rogers",
+      "Sergei Brin"
+    ],
+    "correctIndex": 1,
+    "funFact": "Because he developed it while employed by the Soviet government, Pajitnov didn't begin earning royalties from Tetris until 1996.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-111",
+    "category": "videogames",
+    "prompt": "What iconic Sega mascot zooms through Green Hill Zone collecting golden rings and battling the mustachioed Dr. Eggman?",
+    "options": [
+      "Tails",
+      "Alex Kidd",
+      "Sonic the Hedgehog",
+      "Knuckles"
+    ],
+    "correctIndex": 2,
+    "funFact": "Artist Naoto Ohshima designed Sonic's red sneakers with a white buckle partly inspired by Michael Jackson's boots on the 'Bad' album cover and Santa Claus.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-112",
+    "category": "videogames",
+    "prompt": "What famous sequence of controller inputs—starting with Up, Up, Down, Down, Left, Right, Left, Right—unlocks extra lives in classic games like 'Contra'?",
+    "options": [
+      "The Konami Code",
+      "The Capcom Combo",
+      "The Sega Secret",
+      "The Atari Cipher"
+    ],
+    "correctIndex": 0,
+    "funFact": "Programmer Kazuhisa Hashimoto originally created the cheat while testing the NES port of 'Gradius' because he found the game too difficult to beat himself.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-113",
+    "category": "videogames",
+    "prompt": "In 'Street Fighter II', what blue energy fireball does martial artist Ryu launch while shouting its Japanese name?",
+    "options": [
+      "Shoryuken",
+      "Tatsumaki",
+      "Sonic Boom",
+      "Hadouken"
+    ],
+    "correctIndex": 3,
+    "funFact": "Street Fighter II's famous combo system actually started as a programming bug that let players cancel one attack's animation into a special move.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-114",
+    "category": "videogames",
+    "prompt": "In 'Mortal Kombat', which yellow-clad undead ninja harpoons rivals across the screen while yelling 'Get over here!'?",
+    "options": [
+      "Reptile",
+      "Scorpion",
+      "Sub-Zero",
+      "Raiden"
+    ],
+    "correctIndex": 1,
+    "funFact": "Co-creator Ed Boon personally recorded Scorpion's iconic 'Get over here!' voice line—and still voices the shout decades later.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-115",
+    "category": "videogames",
+    "prompt": "In the original 'Pac-Man', what are the English nicknames of the four colorful ghosts who chase Pac-Man through the maze?",
+    "options": [
+      "Red, Pink, Blue, and Orange",
+      "Blinky, Pinky, Inky, and Clyde",
+      "Spooky, Kooky, Boo, and Sue",
+      "Shadow, Speedy, Bashful, and Pokey"
+    ],
+    "correctIndex": 1,
+    "funFact": "Each ghost follows a distinct AI algorithm—Blinky chases Pac-Man directly, while Pinky tries to ambush four tiles ahead of him.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-116",
+    "category": "videogames",
+    "prompt": "Why did the descending rows of alien ships speed up as you shot more of them in 1978's 'Space Invaders'?",
+    "options": [
+      "A hidden timer boosted each alien's speed",
+      "Arcade owners turned up an internal dial",
+      "Fewer sprites let the slow CPU draw faster",
+      "Each wave shifted to higher clock voltage"
+    ],
+    "correctIndex": 2,
+    "funFact": "Nishikado realized the unintentional hardware quirk created thrilling suspense and kept it—inventing the modern video game difficulty curve by accident.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-117",
+    "category": "videogames",
+    "prompt": "Which brutally violent 1992 fighting game—alongside 'Night Trap'—triggered U.S. Congressional hearings that led to the creation of the ESRB age-rating system?",
+    "options": [
+      "Killer Instinct",
+      "Virtua Fighter",
+      "Street Fighter II",
+      "Mortal Kombat"
+    ],
+    "correctIndex": 3,
+    "funFact": "Nintendo censored blood into gray 'sweat' on the SNES port of Mortal Kombat, while Sega's uncensored Genesis version outsold it by a huge margin.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-118",
+    "category": "videogames",
+    "prompt": "In Capcom's survival horror classic 'Resident Evil', which sinister pharmaceutical conglomerate accidentally unleashes the T-virus in Raccoon City?",
+    "options": [
+      "Umbrella Corporation",
+      "Shinra Electric",
+      "Weyland-Yutani",
+      "Aperture Science"
+    ],
+    "correctIndex": 0,
+    "funFact": "In Japan, the franchise is known as 'Biohazard', but Capcom renamed it 'Resident Evil' in the West to avoid a trademark clash with a New York punk band.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-119",
+    "category": "videogames",
+    "prompt": "Which blue-armored robot hero—originally named 'Rockman' in Japan—battles Dr. Wily's Robot Masters to steal their weapons?",
+    "options": [
+      "Bomberman",
+      "Proto Man",
+      "Mega Man",
+      "Astro Boy"
+    ],
+    "correctIndex": 2,
+    "funFact": "Capcom chose blue for Mega Man purely because the NES hardware's 54-color palette contained more shades of blue than any other color.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-120",
+    "category": "videogames",
+    "prompt": "In Konami's gothic whip-cracking series 'Castlevania', which family of vampire hunters battles Count Dracula across generations?",
+    "options": [
+      "The Belmont clan",
+      "The Alucard line",
+      "The Morris clan",
+      "The Van Helsing clan"
+    ],
+    "correctIndex": 0,
+    "funFact": "The 1986 NES original packed its manual with tongue-in-cheek 'credits' attributing monsters to classic Hollywood horror icons like Bela Lugosi.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-121",
+    "category": "videogames",
+    "prompt": "Which 2005 rhythm game developed by Harmonix had millions of players strumming five-button plastic instruments to rock anthems?",
+    "options": [
+      "PaRappa the Rapper",
+      "Guitar Hero",
+      "Beat Saber",
+      "Rock Band"
+    ],
+    "correctIndex": 1,
+    "funFact": "Guitar Hero was directly inspired by Konami's Japanese arcade game 'GuitarFreaks', which had already been rocking Tokyo arcades since 1999.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-122",
+    "category": "videogames",
+    "prompt": "What 1981 Konami arcade classic challenges players to guide an amphibian across five lanes of speeding traffic and a river of turtles and logs?",
+    "options": [
+      "Q*bert",
+      "Centipede",
+      "Paperboy",
+      "Frogger"
+    ],
+    "correctIndex": 3,
+    "funFact": "Frogger was immortalized in a classic 1998 episode of 'Seinfeld' where George Costanza tries to move an arcade cabinet across Manhattan traffic without unplugging his high score.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-123",
+    "category": "videogames",
+    "prompt": "Who was the pioneering Atari programmer who co-created the 1981 arcade hit 'Centipede', becoming one of the very first female arcade game developers?",
+    "options": [
+      "Jade Raymond",
+      "Carol Shaw",
+      "Dona Bailey",
+      "Roberta Williams"
+    ],
+    "correctIndex": 2,
+    "funFact": "Bailey and co-creator Ed Logg gave Centipede vibrant pastel colors and a trackball controller, making it one of the first arcade hits with a huge female audience.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-124",
+    "category": "videogames",
+    "prompt": "What is the geometric name for the seven distinct four-square puzzle blocks—I, J, L, O, S, T, and Z—that fall down the well in 'Tetris'?",
+    "options": [
+      "Polyominoes",
+      "Hexominoes",
+      "Tetrominoes",
+      "Pentominoes"
+    ],
+    "correctIndex": 2,
+    "funFact": "Modern official Tetris games use a '7-Bag' randomizer that shuffles all seven tetrominoes like a deck of cards so you never suffer an impossible drought of straight pieces.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-125",
+    "category": "videogames",
+    "prompt": "In 1982's 'Q*bert', what gibberish expletive—printed inside a speech bubble—does the orange big-nosed hero utter whenever he falls off the pyramid?",
+    "options": [
+      "$#@!*?",
+      "@!#?@!",
+      "#%&*!",
+      "!@%#&"
+    ],
+    "correctIndex": 1,
+    "funFact": "Audio designer David Thiel generated Q*bert's hilarious babbling voice by feeding random bytes into a Votrax speech synthesizer chip.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-126",
+    "category": "videogames",
+    "prompt": "In Namco's 3D fighting series 'Tekken', which ruthless Mishima family patriarch regularly tosses his own son Kazuya off cliffs and into volcanoes?",
+    "options": [
+      "Paul Phoenix",
+      "Akuma",
+      "Jin Kazama",
+      "Heihachi Mishima"
+    ],
+    "correctIndex": 3,
+    "funFact": "Running since 1994, Tekken holds the Guinness World Record for the longest-running continuous video game storyline.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-127",
+    "category": "videogames",
+    "prompt": "In 'Pac-Man', what happens if a master player reaches Level 256 without losing all their lives?",
+    "options": [
+      "All four ghosts freeze permanently in place",
+      "An 8-bit overflow corrupts half the maze",
+      "The cabinet prints a high-score certificate",
+      "Pac-Man unlocks a hidden wedding cutscene"
+    ],
+    "correctIndex": 1,
+    "funFact": "Because the fruit-counter byte rolls over from 255 back to 0, Level 256 becomes an unbeatable 'split-screen' glitched maze—the famous cap for a 3,333,360 perfect score.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-128",
+    "category": "videogames",
+    "prompt": "Which Atari engineer—hired by Nolan Bushnell as Atari's third employee—designed and wired the original 'Pong' arcade hardware as a warm-up training exercise?",
+    "options": [
+      "Allan Alcorn",
+      "Ralph Baer",
+      "Ted Dabney",
+      "Steve Jobs"
+    ],
+    "correctIndex": 0,
+    "funFact": "Bushnell fibbed to Alcorn that General Electric had commissioned the game so Alcorn would take the training exercise seriously.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-129",
+    "category": "videogames",
+    "prompt": "In 'The Elder Scrolls V: Skyrim', what legendary three-word Dragon Shout blasts enemies backward with the force of a hurricane?",
+    "options": [
+      "Lok Vah Koor",
+      "Yol Toor Shul",
+      "Fus Ro Dah",
+      "Wuld Nah Kest"
+    ],
+    "correctIndex": 2,
+    "funFact": "In Skyrim's fictional dragon language, 'Fus Ro Dah' literally translates to 'Force, Balance, Push'.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-130",
+    "category": "videogames",
+    "prompt": "What iconic spiky-haired mercenary wields the massive Buster Sword against Sephiroth in 1997's 'Final Fantasy VII'?",
+    "options": [
+      "Tidus",
+      "Cloud Strife",
+      "Squall Leonhart",
+      "Zack Fair"
+    ],
+    "correctIndex": 1,
+    "funFact": "Final Fantasy VII was the first mainline entry on PlayStation CDs, using three discs to hold its groundbreaking cinematic cutscenes.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-131",
+    "category": "videogames",
+    "prompt": "In 'The Witcher 3: Wild Hunt', what silver-haired monster hunter searches the Continent for his adopted daughter Ciri?",
+    "options": [
+      "Geralt of Rivia",
+      "Eredin",
+      "Vesemir",
+      "Dandelion"
+    ],
+    "correctIndex": 0,
+    "funFact": "The game's addictive in-world collectible card minigame, Gwent, proved so popular that Polish studio CD Projekt Red spun it off into a standalone game.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-132",
+    "category": "videogames",
+    "prompt": "Which wrist-mounted retro-futuristic computer tracks your health, map, and radio stations across the nuclear wasteland of 'Fallout'?",
+    "options": [
+      "Sheikah Slate",
+      "Pip-Boy",
+      "Holo-Pad",
+      "Omnitool"
+    ],
+    "correctIndex": 1,
+    "funFact": "Short for 'Personal Information Processor', the Pip-Boy features Vault-Tec's grinning thumbs-up mascot, Vault Boy.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-133",
+    "category": "videogames",
+    "prompt": "In Rockstar's blockbuster 'Grand Theft Auto V', what sun-drenched fictional California metropolis serves as the main playground for Michael, Franklin, and Trevor?",
+    "options": [
+      "Los Santos",
+      "Vice City",
+      "San Fierro",
+      "Liberty City"
+    ],
+    "correctIndex": 0,
+    "funFact": "Grand Theft Auto V became the fastest entertainment product in history to cross $1 billion in retail sales, reaching the mark in just three days.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-134",
+    "category": "videogames",
+    "prompt": "Which acclaimed 2022 FromSoftware open-world RPG invited 'Game of Thrones' author George R.R. Martin to craft the mythic backstory of the Lands Between?",
+    "options": [
+      "Demon's Souls",
+      "Elden Ring",
+      "Sekiro",
+      "Dark Souls III"
+    ],
+    "correctIndex": 1,
+    "funFact": "Notice how many major demigods in Elden Ring—Godfrey, Rennala, Radahn, Malenia, Mohg, Morgott—begin with George R.R. Martin's own initials: G, R, or M.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-135",
+    "category": "videogames",
+    "prompt": "What oversized, bright-yellow flightless birds serve as beloved rideable mounts throughout the 'Final Fantasy' series?",
+    "options": [
+      "Chocobos",
+      "Tonberries",
+      "Cactuars",
+      "Moogles"
+    ],
+    "correctIndex": 0,
+    "funFact": "Introduced in 1988's 'Final Fantasy II', Chocobos were named after a Japanese chocolate-peanut snack whose bird mascot chirped 'kweh'.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-136",
+    "category": "videogames",
+    "prompt": "In Rockstar's Western epic 'Red Dead Redemption 2', who is the gravelly-voiced outlaw protagonist riding with Dutch van der Linde's gang?",
+    "options": [
+      "John Marston",
+      "Micah Bell",
+      "Sadie Adler",
+      "Arthur Morgan"
+    ],
+    "correctIndex": 3,
+    "funFact": "Actor Roger Clark recorded dialogue and motion capture for Arthur Morgan over five years, delivering more than 500,000 lines of game script across the cast.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-137",
+    "category": "videogames",
+    "prompt": "Which Hollywood actor lent his likeness and voice to rebellious rockerboy ghost Johnny Silverhand in 'Cyberpunk 2077'?",
+    "options": [
+      "Keanu Reeves",
+      "Mads Mikkelsen",
+      "Idris Elba",
+      "Norman Reedus"
+    ],
+    "correctIndex": 0,
+    "funFact": "Reeves's surprise E3 2019 stage appearance sparked the viral 'You're breathtaking!' meme after an audience member shouted the compliment at him.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-138",
+    "category": "videogames",
+    "prompt": "Which Belgian studio swept virtually every major 2023 Game of the Year award with the sprawling Dungeons & Dragons RPG 'Baldur's Gate 3'?",
+    "options": [
+      "Obsidian Entertainment",
+      "Owlcat Games",
+      "BioWare",
+      "Larian Studios"
+    ],
+    "correctIndex": 3,
+    "funFact": "Baldur's Gate 3 features roughly 174 hours of cinematics—more than twice the total runtime of all eight seasons of 'Game of Thrones'.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-139",
+    "category": "videogames",
+    "prompt": "In Square Enix and Disney's crossover RPG 'Kingdom Hearts', what oversized key-shaped weapon does spiky-haired hero Sora wield?",
+    "options": [
+      "Buster Key",
+      "Starlock",
+      "Heartbreaker",
+      "Keyblade"
+    ],
+    "correctIndex": 3,
+    "funFact": "The series began by chance when Square and Disney executives happened to share an elevator in the Tokyo office building where both companies had offices.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-140",
+    "category": "videogames",
+    "prompt": "In Ubisoft's 'Assassin's Creed', what high-tech virtual reality machine lets modern subjects relive the genetic memories of their historical ancestors?",
+    "options": [
+      "The Helix",
+      "The Cortex",
+      "The Nexus",
+      "The Animus"
+    ],
+    "correctIndex": 3,
+    "funFact": "The original 'Assassin's Creed' started early development as a spin-off titled 'Prince of Persia: Assassins' before becoming its own franchise.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-141",
+    "category": "videogames",
+    "prompt": "In BioWare's sci-fi trilogy 'Mass Effect', what is the name of the sleek stealth frigate commanded by Commander Shepard?",
+    "options": [
+      "SSV Enterprise",
+      "UNSC Pillar of Autumn",
+      "SSV Normandy",
+      "USCSS Nostromo"
+    ],
+    "correctIndex": 2,
+    "funFact": "The ship is named after the historic 1944 Battle of Normandy, honoring Allied cooperation between humanity and the alien Turians who co-designed it.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-142",
+    "category": "videogames",
+    "prompt": "In 'Dark Souls', what glowing checkpoints—impaled with a coiled sword—restore a player's health and Estus Flask while respawning defeated enemies?",
+    "options": [
+      "Beacons",
+      "Bonfires",
+      "Sites of Grace",
+      "Wayshrines"
+    ],
+    "correctIndex": 1,
+    "funFact": "Director Hidetaka Miyazaki conceived 'Dark Souls' asynchronous multiplayer after strangers silently helped push his car up a snowy hill—and vanished without a word.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-143",
+    "category": "videogames",
+    "prompt": "What famously cute blue droplet-shaped monster—drawn by 'Dragon Ball' creator Akira Toriyama—is the mascot of Japan's 'Dragon Quest' RPG series?",
+    "options": [
+      "Cactuar",
+      "Poring",
+      "Moogle",
+      "Slime"
+    ],
+    "correctIndex": 3,
+    "funFact": "Dragon Quest games became so culturally massive in Japan that Square Enix traditionally releases new entries on weekends to keep people from skipping school and work.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-144",
+    "category": "videogames",
+    "prompt": "Which legendary 1995 SNES time-travel RPG united a 'Dream Team' of Final Fantasy's Hironobu Sakaguchi, Dragon Quest's Yuji Horii, and manga artist Akira Toriyama?",
+    "options": [
+      "Secret of Mana",
+      "Final Fantasy VI",
+      "EarthBound",
+      "Chrono Trigger"
+    ],
+    "correctIndex": 3,
+    "funFact": "Chrono Trigger helped popularize the 'New Game Plus' mode and featured over a dozen distinct endings depending on when you confront final boss Lavos.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-145",
+    "category": "videogames",
+    "prompt": "In 'Elden Ring', which notoriously brutal optional demigod boss—wielding a scarlet-rot katana—taunts defeated players with 'I am ___, Blade of Miquella'?",
+    "options": [
+      "Ranni",
+      "Rennala",
+      "Marika",
+      "Malenia"
+    ],
+    "correctIndex": 3,
+    "funFact": "Malenia proved so punishing that a heroic online summon wearing nothing but a loincloth and a jar on his head—'Let Me Solo Her'—became a folk legend by defeating her thousands of times for struggling players.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-146",
+    "category": "videogames",
+    "prompt": "In Sega's 'Yakuza' ('Like a Dragon') series, what bustling fictional Tokyo red-light district—modeled after real-life Kabukichō—hosts Kazuma Kiryu's dramas and karaoke nights?",
+    "options": [
+      "Sotenbori",
+      "Shibuya Crossing",
+      "Akihabara",
+      "Kamurochō"
+    ],
+    "correctIndex": 3,
+    "funFact": "Players can visit the same lovingly recreated few blocks of Kamurochō across nearly 40 years of fictional in-game history from 1988 to the 2020s.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-147",
+    "category": "videogames",
+    "prompt": "In Capcom's 'Monster Hunter' games, what loyal, bipedal cat companions cook elaborate pre-hunt meals and swing tiny weapons beside your hunter?",
+    "options": [
+      "Palicoes",
+      "Moogles",
+      "Chao",
+      "Chocobos"
+    ],
+    "correctIndex": 0,
+    "funFact": "Their English name is a playful blend of 'pal' and 'calico', while in Japan they are known as 'Otomo Airū'.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-148",
+    "category": "videogames",
+    "prompt": "What massive open-world fantasy realm of seven elemental nations—starting with Mondstadt and Liyue—is the setting of HoYoverse's 'Genshin Impact'?",
+    "options": [
+      "Tamriel",
+      "Teyvat",
+      "Azeroth",
+      "Eorzea"
+    ],
+    "correctIndex": 1,
+    "funFact": "Genshin Impact became one of the highest-grossing mobile and PC games in history, earning over $1 billion on mobile alone within six months of launch.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-149",
+    "category": "videogames",
+    "prompt": "In 'The Elder Scrolls V: Skyrim', what absurdly repetitive excuse do town guards offer for why they retired from being adventurers like you?",
+    "options": [
+      "They got frostbite climbing High Hrothgar",
+      "They took an arrow in the knee",
+      "They insulted a Jarl in Whiterun",
+      "They lost their sweetroll to bandits"
+    ],
+    "correctIndex": 1,
+    "funFact": "Bethesda designer Emil Pagliarulo tossed the throwaway line into the script late in development, never imagining it would become one of the internet's biggest memes.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-150",
+    "category": "videogames",
+    "prompt": "Which Sony home console—boosted by its affordable built-in DVD player—remains the best-selling video game console of all time at over 160 million units?",
+    "options": [
+      "PlayStation 1",
+      "PlayStation 2",
+      "PlayStation 4",
+      "Nintendo Wii"
+    ],
+    "correctIndex": 1,
+    "funFact": "Sony continued manufacturing the PlayStation 2 for nearly 13 years, with 'FIFA 14' launching on it in 2013—months before the PS4 arrived.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-151",
+    "category": "videogames",
+    "prompt": "Which groundbreaking 2006 Nintendo console brought motion-controlled bowling and tennis into retirement homes and living rooms via 'Wii Sports'?",
+    "options": [
+      "Nintendo Switch",
+      "Nintendo GameCube",
+      "Nintendo Wii U",
+      "Nintendo Wii"
+    ],
+    "correctIndex": 3,
+    "funFact": "During early development, the Wii carried the sleek codename 'Revolution' before Nintendo renamed it 'Wii' to sound like 'we'—everyone playing together.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-152",
+    "category": "videogames",
+    "prompt": "What pioneering 1989 monochrome handheld from Nintendo came bundled with 'Tetris' in North America and ran for up to 30 hours on four AA batteries?",
+    "options": [
+      "Sega Game Gear",
+      "Game Boy",
+      "Neo Geo Pocket",
+      "Atari Lynx"
+    ],
+    "correctIndex": 1,
+    "funFact": "A Game Boy survived a Gulf War barracks bombing in 1991—melted on the outside, its screen and Tetris still worked and were displayed at Nintendo New York for decades.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-153",
+    "category": "videogames",
+    "prompt": "What hybrid console did Nintendo launch in March 2017 with detachable Joy-Con controllers that snap from handheld play straight into a TV dock?",
+    "options": [
+      "Nintendo Switch",
+      "Wii U",
+      "Game Boy Advance",
+      "Nintendo 3DS"
+    ],
+    "correctIndex": 0,
+    "funFact": "Its launch title 'The Legend of Zelda: Breath of the Wild' briefly achieved an over-100% attach rate—meaning people bought copies of the game before even finding a console in stock.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-154",
+    "category": "videogames",
+    "prompt": "Which digital storefront launched by Valve in September 2003 grew from a 'Counter-Strike' patch updater into the dominant PC gaming platform?",
+    "options": [
+      "Steam",
+      "Origin",
+      "GOG",
+      "Epic Games Store"
+    ],
+    "correctIndex": 0,
+    "funFact": "In its first year, many PC gamers loudly hated Steam for forcing online activation of 'Half-Life 2'—before its legendary seasonal sales won everyone over.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-155",
+    "category": "videogames",
+    "prompt": "What portable Linux-based handheld gaming PC did Valve release in 2022 to play desktop Steam libraries on the go?",
+    "options": [
+      "Steam Deck",
+      "ASUS ROG Ally",
+      "Nvidia Shield",
+      "PlayStation Portal"
+    ],
+    "correctIndex": 0,
+    "funFact": "Its Proton compatibility layer translates Windows DirectX calls on the fly so thousands of Windows PC games run seamlessly on Linux.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-156",
+    "category": "videogames",
+    "prompt": "What 3D game engine developed by Epic Games—famous for powering 'Fortnite' and Hollywood virtual film sets—shares its name with a 1998 sci-fi shooter?",
+    "options": [
+      "Unity",
+      "Source",
+      "Frostbite",
+      "Unreal Engine"
+    ],
+    "correctIndex": 3,
+    "funFact": "Disney's 'The Mandalorian' used Unreal Engine to render photorealistic alien deserts in real time on giant curved LED walls behind live actors.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-157",
+    "category": "videogames",
+    "prompt": "The original Sony PlayStation only came into existence after which rival company abruptly canceled a joint CD-ROM add-on partnership in 1991?",
+    "options": [
+      "Sega",
+      "Panasonic",
+      "Atari",
+      "Nintendo"
+    ],
+    "correctIndex": 3,
+    "funFact": "Just one day after Sony announced the 'Nintendo Play Station' prototype at CES 1991, Nintendo stunned Sony by announcing a rival deal with Philips—fueling Sony's determination to go solo.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-158",
+    "category": "videogames",
+    "prompt": "In 1983, Atari secretly buried hundreds of thousands of unsold cartridges—including which notorious movie tie-in—in a New Mexico landfill?",
+    "options": [
+      "Star Wars: Jedi Arena",
+      "Superman: The Movie",
+      "E.T. the Extra-Terrestrial",
+      "Raiders of the Lost Ark"
+    ],
+    "correctIndex": 2,
+    "funFact": "Dismissed as an urban myth for 30 years, documentary filmmakers excavated the Alamogordo landfill in 2014 and pulled up hundreds of real E.T. cartridges.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-159",
+    "category": "videogames",
+    "prompt": "Which 1972 system invented by German-American engineer Ralph Baer was the world's very first commercial home video game console?",
+    "options": [
+      "Magnavox Odyssey",
+      "Fairchild Channel F",
+      "Atari 2600",
+      "ColecoVision"
+    ],
+    "correctIndex": 0,
+    "funFact": "Because the Odyssey could only draw three white squares on screen, it shipped with translucent colored plastic overlays that players taped directly onto their TV glass.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-160",
+    "category": "videogames",
+    "prompt": "What short-lived 1999 console—featuring a built-in dial-up modem and screen-equipped VMU memory cards—was Sega's final home video game system?",
+    "options": [
+      "Sega Saturn",
+      "Sega Dreamcast",
+      "Sega Master System",
+      "Sega Genesis"
+    ],
+    "correctIndex": 1,
+    "funFact": "Despite critical gems like 'Soulcalibur', 'Crazy Taxi', and 'Jet Set Radio', Sega discontinued the Dreamcast in 2001 and transitioned into a third-party game publisher.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-161",
+    "category": "videogames",
+    "prompt": "Where did Microsoft get the name 'Xbox' for its 2001 debut console?",
+    "options": [
+      "From 'X-treme Box'",
+      "From 'DirectX Box'",
+      "From 'Generation X Box'",
+      "From 'Experimental Box'"
+    ],
+    "correctIndex": 1,
+    "funFact": "Marketing tried to replace 'Xbox' with sleeker names like 'Midway' and '11-X', but focus groups consistently rated 'Xbox' highest—so the prototype nickname stuck.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-162",
+    "category": "videogames",
+    "prompt": "What catchy, slightly exaggerated 1990s Sega Genesis marketing buzzword claimed the console ran faster than the Super Nintendo?",
+    "options": [
+      "Hyper Threading",
+      "Super FX",
+      "Blast Processing",
+      "Mode 7 Turbo"
+    ],
+    "correctIndex": 2,
+    "funFact": "Sega marketers coined 'Blast Processing' from a real DMA memory trick and a higher CPU clock speed, turning it into one of the most memorable console-war ads ever.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-163",
+    "category": "videogames",
+    "prompt": "Which South Korean esports superstar—known as the 'Unkillable Demon King'—has won multiple 'League of Legends' World Championships with T1?",
+    "options": [
+      "Ninja",
+      "Faker",
+      "s1mple",
+      "Uzi"
+    ],
+    "correctIndex": 1,
+    "funFact": "Lee Sang-hyeok ('Faker') became the very first inductee into Riot Games' Hall of Legends in 2024 after more than a decade at the summit of pro esports.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-164",
+    "category": "videogames",
+    "prompt": "Which visionary Nintendo hardware engineer—creator of the D-pad, Game & Watch, and the Game Boy—championed 'Lateral Thinking with Withered Technology'?",
+    "options": [
+      "Hiroshi Yamauchi",
+      "Gunpei Yokoi",
+      "Genyo Takeda",
+      "Ken Kutaragi"
+    ],
+    "correctIndex": 1,
+    "funFact": "Yokoi's philosophy held that affordable, well-understood components combined creatively beat fragile, battery-draining bleeding-edge tech every time.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-165",
+    "category": "videogames",
+    "prompt": "What notorious 1995 Nintendo tabletop 'portable' headset displayed stereoscopic 3D exclusively in eyestrain-inducing red-and-black LEDs?",
+    "options": [
+      "Power Glove",
+      "R.O.B.",
+      "64DD",
+      "Virtual Boy"
+    ],
+    "correctIndex": 3,
+    "funFact": "Selling fewer than 800,000 units before being discontinued within a year, the Virtual Boy remains Nintendo's worst-selling hardware platform.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-166",
+    "category": "videogames",
+    "prompt": "What unique physical feature did Nintendo build onto the back of the 2001 purple GameCube console so players could easily tote it to a friend's house?",
+    "options": [
+      "A fold-out miniature screen",
+      "A built-in carrying handle",
+      "A pop-out kickstand",
+      "Magnetic controller docks"
+    ],
+    "correctIndex": 1,
+    "funFact": "The GameCube also used tiny 8-centimeter proprietary miniDVDs—holding 1.5 GB—to thwart disc piracy and speed up load times.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-167",
+    "category": "videogames",
+    "prompt": "What proprietary mini-optical disc encased in a protective plastic shell powered Sony's 2004 PlayStation Portable (PSP) for both games and full-length movies?",
+    "options": [
+      "GD-ROM",
+      "UMD",
+      "MiniDisc",
+      "HD DVD"
+    ],
+    "correctIndex": 1,
+    "funFact": "Hollywood studios briefly released hundreds of hit movies on UMD, including 'Spider-Man 2', which came bundled with early PSP systems.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-168",
+    "category": "videogames",
+    "prompt": "Which annual 'Dota 2' world championship tournament—crowdfunded in part by player Battle Passes—shattered esports records with a $40 million prize pool in 2021?",
+    "options": [
+      "DreamHack",
+      "Intel Extreme Masters",
+      "The International",
+      "Evo"
+    ],
+    "correctIndex": 2,
+    "funFact": "Valve stunned the esports world at the very first International in 2011 by offering a $1 million grand prize when most tournaments paid just thousands.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-169",
+    "category": "videogames",
+    "prompt": "Which teenager sparked the modern consumer VR boom in 2012 by launching a $2.4 million Kickstarter for the Oculus Rift headset from his parents' garage?",
+    "options": [
+      "Gabe Newell",
+      "Palmer Luckey",
+      "John Carmack",
+      "Brendan Iribe"
+    ],
+    "correctIndex": 1,
+    "funFact": "Doom co-creator John Carmack borrowed an early duct-taped prototype from Luckey to demo at E3 2012, catapulting Oculus toward a $2 billion acquisition by Facebook.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-170",
+    "category": "videogames",
+    "prompt": "In 'Dungeons & Dragons', rolling a 20 on a 20-sided die—known as a 'Natural 20'—typically scores what dramatic combat result?",
+    "options": [
+      "Critical hit",
+      "Fumble",
+      "Initiative tie",
+      "Saving throw"
+    ],
+    "correctIndex": 0,
+    "funFact": "Conversely, rolling a 'Natural 1' is a dreaded critical miss that often sends a hero's sword flying across the tavern.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-171",
+    "category": "videogames",
+    "prompt": "Which classic German strategy board game by Klaus Teuber has players trading sheep, brick, wheat, ore, and wood to build roads and settlements on hexagonal tiles?",
+    "options": [
+      "Carcassonne",
+      "Ticket to Ride",
+      "Agricola",
+      "Catan"
+    ],
+    "correctIndex": 3,
+    "funFact": "Originally published in 1995 as 'Die Siedler von Catan', it sparked the modern wave of 'Eurogames' across North America and Europe.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-172",
+    "category": "videogames",
+    "prompt": "In 'Dungeons & Dragons', what floating spherical monster with a giant central eye and ten writhing eyestalks is one of the game's most iconic originals?",
+    "options": [
+      "Gelatinous Cube",
+      "Mind Flayer",
+      "Owlbear",
+      "Beholder"
+    ],
+    "correctIndex": 3,
+    "funFact": "Beholders are copyrighted 'Product Identity' of Wizards of the Coast—meaning third-party fantasy publishers can't legally put them in non-D&D books.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-173",
+    "category": "videogames",
+    "prompt": "Which legendary 1993 trading card game created by mathematician Richard Garfield uses five colors of mana: White, Blue, Black, Red, and Green?",
+    "options": [
+      "Flesh and Blood",
+      "Magic: The Gathering",
+      "Yu-Gi-Oh!",
+      "Hearthstone"
+    ],
+    "correctIndex": 1,
+    "funFact": "An ultra-rare mint-condition 1993 Alpha 'Black Lotus' card—one of the 'Power Nine'—has sold at auction for over $500,000 (and a signed Pristine copy for $3 million!).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-174",
+    "category": "videogames",
+    "prompt": "In the 'Yu-Gi-Oh!' manga and trading card game, what iconic 3,000-attack-point dragon is Seto Kaiba's prized signature monster?",
+    "options": [
+      "Red-Eyes Black Dragon",
+      "Blue-Eyes White Dragon",
+      "Exodia",
+      "Dark Magician"
+    ],
+    "correctIndex": 1,
+    "funFact": "Creator Kazuki Takahashi originally wrote 'Yu-Gi-Oh!' about a different deadly game every chapter before fans fell so hard for the card duel that it took over the entire series.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-175",
+    "category": "videogames",
+    "prompt": "In Alan R. Moon's railroad-building board game 'Ticket to Ride', players collect colored train cards to connect cities across what continent in the original 2004 edition?",
+    "options": [
+      "Europe",
+      "North America",
+      "Asia",
+      "South America"
+    ],
+    "correctIndex": 1,
+    "funFact": "Ticket to Ride won Germany's prestigious Spiel des Jahres ('Game of the Year') award in 2004 and has sold more than 18 million copies worldwide.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-176",
+    "category": "videogames",
+    "prompt": "In 'Dungeons & Dragons', what deceptive monster disguises itself as an ordinary wooden treasure chest until a greedy adventurer tries to pry it open?",
+    "options": [
+      "Doppleganger",
+      "Mimic",
+      "Kobold",
+      "Gargoyle"
+    ],
+    "correctIndex": 1,
+    "funFact": "Invented by Gary Gygax in 1977, mimics have trained generations of RPG players to poke every single suspicious chest with a ten-foot pole first.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-177",
+    "category": "videogames",
+    "prompt": "Which two Wisconsin wargaming friends co-created 'Dungeons & Dragons' in 1974, inventing the modern tabletop role-playing game?",
+    "options": [
+      "Ed Greenwood and Tracy Hickman",
+      "Richard Garfield and Peter Adkison",
+      "Gary Gygax and Dave Arneson",
+      "Steve Jackson and Ian Livingstone"
+    ],
+    "correctIndex": 2,
+    "funFact": "The earliest D&D sessions grew out of miniature medieval battlefield rules called 'Chainmail', zoomed down to individual heroes crawling through Arneson's 'Blackmoor' dungeon.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-178",
+    "category": "videogames",
+    "prompt": "Which grimdark tabletop miniature wargame from Britain's Games Workshop opens every rulebook with the line 'In the grim darkness of the far future, there is only war'?",
+    "options": [
+      "Warhammer 40,000",
+      "Warmachine",
+      "BattleTech",
+      "Star Wars: Legion"
+    ],
+    "correctIndex": 0,
+    "funFact": "Warhammer 40,000's Space Marines and Tyranids heavily influenced the visual aesthetic of Blizzard's 'StarCraft' and decades of sci-fi gaming.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-179",
+    "category": "videogames",
+    "prompt": "Which hit web series—led by Dungeon Master Matthew Mercer and a cast of veteran voice actors—helped ignite the modern 'Dungeons & Dragons' renaissance?",
+    "options": [
+      "Acquisitions Incorporated",
+      "Dimension 20",
+      "The Adventure Zone",
+      "Critical Role"
+    ],
+    "correctIndex": 3,
+    "funFact": "Critical Role began as a private home birthday game in 2012 before a 2019 Kickstarter for its animated series 'The Legend of Vox Machina' raised over $11.3 million.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-180",
+    "category": "videogames",
+    "prompt": "In Matt Leacock's cooperative board game 'Pandemic', players work together as specialists trying to cure how many global diseases before outbreaks overwhelm the world?",
+    "options": [
+      "Three",
+      "Four",
+      "Five",
+      "Six"
+    ],
+    "correctIndex": 1,
+    "funFact": "Pandemic's 2015 'Legacy' edition revolutionized tabletop gaming by asking players to permanently rip up cards and place stickers onto the board as the campaign evolved.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-181",
+    "category": "videogames",
+    "prompt": "Long before Parker Brothers sold 'Monopoly', progressive inventor Elizabeth Magie patented what 1904 anti-monopolist precursor board game?",
+    "options": [
+      "The Banker's Folly",
+      "Atlantic Trade",
+      "The Landlord's Game",
+      "Capitalist's Ruin"
+    ],
+    "correctIndex": 2,
+    "funFact": "Magie designed two rule sets—one cooperative and one ruthless—specifically to prove how unchecked land monopolies crush ordinary tenants.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-182",
+    "category": "videogames",
+    "prompt": "Which serene 2019 engine-building board game designed by Elizabeth Hargrave lets players attract over 170 real North American bird species to wildlife preserves?",
+    "options": [
+      "Everdell",
+      "Photosynthesis",
+      "Wingspan",
+      "Cascadia"
+    ],
+    "correctIndex": 2,
+    "funFact": "Wingspan ships with a miniature birdhouse dice tower and pastel plastic eggs, becoming a crossover smash that won the Kennerspiel des Jahres.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-183",
+    "category": "videogames",
+    "prompt": "Which iconic Base Set 1999 holographic Pokémon trading card—depicting a fire-breathing Kanto starter evolution—regularly fetches hundreds of thousands of dollars in PSA 10 mint grade?",
+    "options": [
+      "Charizard",
+      "Blastoise",
+      "Pikachu",
+      "Dragonite"
+    ],
+    "correctIndex": 0,
+    "funFact": "A first-edition shadowless holographic Charizard famously sold for $420,000 at auction in 2022, making it the crown jewel of childhood binders everywhere.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-184",
+    "category": "videogames",
+    "prompt": "In the medieval tile-laying board game 'Carcassonne', what adorable wooden human-shaped game pieces—coined by a Boston player in 2000—do you place as knights, monks, and farmers?",
+    "options": [
+      "Pawns",
+      "Standees",
+      "Meeples",
+      "Chits"
+    ],
+    "correctIndex": 2,
+    "funFact": "Gamer Alison Hansel blended 'my' and 'people' into 'meeple' during a single game night—and the word was officially added to the Oxford English Dictionary in 2015.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-185",
+    "category": "videogames",
+    "prompt": "Which Lovecraftian 1981 tabletop RPG published by Chaosium replaced heroic monster-slaying with fragile investigators risking their 'Sanity' score against cosmic horrors?",
+    "options": [
+      "Vampire: The Masquerade",
+      "Shadowrun",
+      "GURPS",
+      "Call of Cthulhu"
+    ],
+    "correctIndex": 3,
+    "funFact": "Call of Cthulhu is actually more popular than Dungeons & Dragons in Japan, where massive replay videos on YouTube draw millions of viewers.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-186",
+    "category": "videogames",
+    "prompt": "Created by Paizo Publishing in 2009 when many players wanted an alternative to D&D 4th Edition, what fantasy tabletop RPG is set in the world of Golarion?",
+    "options": [
+      "Pathfinder",
+      "Warhammer Fantasy",
+      "Dungeon World",
+      "13th Age"
+    ],
+    "correctIndex": 0,
+    "funFact": "Pathfinder grew directly out of Dungeons & Dragons 3.5's Open Game License, earning fans' affectionate nickname 'D&D 3.75'.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-187",
+    "category": "videogames",
+    "prompt": "What is the name of the famous 'Dungeons & Dragons' campaign setting created by Canadian librarian Ed Greenwood, home to Baldur's Gate and Waterdeep?",
+    "options": [
+      "Forgotten Realms",
+      "Greyhawk",
+      "Dragonlance",
+      "Eberron"
+    ],
+    "correctIndex": 0,
+    "funFact": "Greenwood began dreaming up the Forgotten Realms as a child in 1967, years before Dungeons & Dragons was even invented.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-188",
+    "category": "videogames",
+    "prompt": "Which British musician invented the murder-mystery board game 'Cluedo' (known as 'Clue' in North America) during World War II blackouts in Birmingham?",
+    "options": [
+      "Anthony E. Pratt",
+      "Charles Darrow",
+      "Alfred Mosher Butts",
+      "Albert Lamorisse"
+    ],
+    "correctIndex": 0,
+    "funFact": "Originally titled 'Murder!', Pratt designed the game to entertain neighbors during long evenings in air-raid shelters before its 1949 debut.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-189",
+    "category": "videogames",
+    "prompt": "What classic two-player ancient strategy board game—played with black and white stones on a 19×19 grid—has more legal board positions than atoms in the observable universe?",
+    "options": [
+      "Go",
+      "Shogi",
+      "Mancala",
+      "Xiangqi"
+    ],
+    "correctIndex": 0,
+    "funFact": "Originating in China over 2,500 years ago as Weiqi, Go was long considered the ultimate grand challenge for artificial intelligence until AlphaGo's 2016 breakthrough.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-190",
+    "category": "videogames",
+    "prompt": "In 'Doctor Who', what does the acronym 'TARDIS'—the Doctor's blue police-box time machine that is bigger on the inside—stand for?",
+    "options": [
+      "Travel And Return Device In Space",
+      "Time-Adjusting Relay Drive In Space",
+      "Temporal And Relative Dimensional Ion Ship",
+      "Time And Relative Dimension In Space"
+    ],
+    "correctIndex": 3,
+    "funFact": "Its faulty 'Chameleon Circuit' got stuck disguised as a 1960s London police box during the very first episode in 1963—and the Doctor decided to leave it that way.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-191",
+    "category": "videogames",
+    "prompt": "In Douglas Adams's sci-fi comedy 'The Hitchhiker's Guide to the Galaxy', supercomputer Deep Thought spends 7.5 million years calculating what ultimate answer to life, the universe, and everything?",
+    "options": [
+      "108",
+      "7",
+      "3.14",
+      "42"
+    ],
+    "correctIndex": 3,
+    "funFact": "Adams insisted there was no hidden mathematical joke behind 42—he simply stared out into his garden and picked an ordinary, slightly funny-sounding number.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-192",
+    "category": "videogames",
+    "prompt": "In 'Star Wars', what desert planet with twin suns is the childhood home of both Anakin and Luke Skywalker?",
+    "options": [
+      "Naboo",
+      "Coruscant",
+      "Jakku",
+      "Tatooine"
+    ],
+    "correctIndex": 3,
+    "funFact": "George Lucas named the planet after Tataouine, a real town in southern Tunisia near where the original 1977 desert scenes were filmed.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-193",
+    "category": "videogames",
+    "prompt": "In 'Star Trek', what famous non-interference rule forbids Starfleet officers from meddling in the natural development of pre-warp alien civilizations?",
+    "options": [
+      "The Prime Directive",
+      "The Omega Protocol",
+      "The Federation Charter",
+      "The Vulcan Mandate"
+    ],
+    "correctIndex": 0,
+    "funFact": "Despite being Starfleet's highest law, Captain James T. Kirk famously bent or outright broke the Prime Directive in well over a dozen episodes.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-194",
+    "category": "videogames",
+    "prompt": "In Marvel Comics, what ultra-rare shock-absorbing metal found almost exclusively in Wakanda forms Captain America's iconic circular shield?",
+    "options": [
+      "Vibranium",
+      "Adamantium",
+      "Uru",
+      "Mithril"
+    ],
+    "correctIndex": 0,
+    "funFact": "In the main Marvel comic continuity, Captain America's shield is actually a unique Vibranium-steel alloy—whereas Wolverine's claws are bonded with indestructible Adamantium.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-195",
+    "category": "videogames",
+    "prompt": "In 'Teenage Mutant Ninja Turtles', all four pizza-loving reptiles—Leonardo, Donatello, Michelangelo, and Raphael—are named after famous artists from what historical era?",
+    "options": [
+      "Impressionism",
+      "The Baroque era",
+      "Romanticism",
+      "The Italian Renaissance"
+    ],
+    "correctIndex": 3,
+    "funFact": "Creators Kevin Eastman and Peter Laird launched the turtles in 1984 as a gritty black-and-white parody of Frank Miller's 'Daredevil' comics.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "vid-196",
+    "category": "videogames",
+    "prompt": "In August 1962, Spider-Man made his comic-book debut—created by Stan Lee and Steve Ditko—in the final issue of which anthology title?",
+    "options": [
+      "Strange Tales #110",
+      "Amazing Fantasy #15",
+      "Tales of Suspense",
+      "Journey into Mystery"
+    ],
+    "correctIndex": 1,
+    "funFact": "Publisher Martin Goodman originally feared a teenage hero named after a creepy spider would flop, so he tucked the story into a dying magazine about to be canceled.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-197",
+    "category": "videogames",
+    "prompt": "In 'Star Wars', what Force-attuned crystals harvested on frozen worlds like Ilum power and determine the blade color of a Jedi's lightsaber?",
+    "options": [
+      "Kryptonite shards",
+      "Dilithium crystals",
+      "Kyber crystals",
+      "Tiberium crystals"
+    ],
+    "correctIndex": 2,
+    "funFact": "Sith lords historically earn their crimson blades by 'bleeding' a captured kyber crystal with dark-side rage.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-198",
+    "category": "videogames",
+    "prompt": "In Frank Herbert's sci-fi epic 'Dune', what desert planet is the sole known source of the priceless consciousness-expanding spice melange?",
+    "options": [
+      "Giedi Prime",
+      "Trantor",
+      "Arrakis",
+      "Caladan"
+    ],
+    "correctIndex": 2,
+    "funFact": "Herbert was inspired to write 'Dune' after researching a U.S. Department of Agriculture project using beach grass to stabilize shifting sand dunes in Oregon.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-199",
+    "category": "videogames",
+    "prompt": "Which iconic 1986 DC Comics limited series by writer Alan Moore and artist Dave Gibbons deconstructed superhero tropes through antiheroes like Rorschach and Dr. Manhattan?",
+    "options": [
+      "V for Vendetta",
+      "Watchmen",
+      "The Dark Knight Returns",
+      "Sandman"
+    ],
+    "correctIndex": 1,
+    "funFact": "Watchmen became the only graphic novel included on Time magazine's 2005 list of the 100 greatest English-language novels since 1923.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-200",
+    "category": "videogames",
+    "prompt": "What real-world Jewish priestly blessing gesture inspired actor Leonard Nimoy to invent Spock's iconic split-fingered Vulcan salute?",
+    "options": [
+      "The Torah lift",
+      "The Kohanim blessing",
+      "The Shabbat wave",
+      "The Havdalah sign"
+    ],
+    "correctIndex": 1,
+    "funFact": "As a boy in Boston, Nimoy peeked during synagogue services when the Kohanim raised their hands in the shape of the Hebrew letter Shin—and brought it to Star Trek decades later.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-201",
+    "category": "videogames",
+    "prompt": "Which landmark 1988 Japanese cyberpunk anime film by Katsuhiro Otomo—set in Neo-Tokyo—inspired one of pop culture's most homaged motorcycle-slide shots?",
+    "options": [
+      "Akira",
+      "Ghost in the Shell",
+      "Cowboy Bebop",
+      "Paprika"
+    ],
+    "correctIndex": 0,
+    "funFact": "Kaneda's red motorcycle power-slide in 'Akira' has been lovingly recreated in dozens of cartoons, movies, and games—from 'Batman: The Animated Series' to 'Nope' and 'Cyberpunk 2077'.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vid-202",
+    "category": "videogames",
+    "prompt": "In 1939's 'Detective Comics #27', Batman made his debut—for decades credited solely to Bob Kane until DC officially recognized which co-creator in 2015?",
+    "options": [
+      "Jack Kirby",
+      "Joe Shuster",
+      "Jerry Robinson",
+      "Bill Finger"
+    ],
+    "correctIndex": 3,
+    "funFact": "Bill Finger contributed Batman's cowl, cape, gray-and-black costume, Gotham City, Robin, the Batmobile, and Bruce Wayne's tragic origin story.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-203",
+    "category": "videogames",
+    "prompt": "In 'Star Trek', what is the famous starship registry number painted across the hull of Captain Kirk's original USS Enterprise?",
+    "options": [
+      "NCC-1701-D",
+      "NCC-1701",
+      "NX-01",
+      "NCC-74656"
+    ],
+    "correctIndex": 1,
+    "funFact": "Art director Matt Jefferies chose '1701' because the clean numbers were easy to read on blurry 1960s cathode-ray TV screens—and 'NC' came from classic U.S. civil aircraft codes.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-204",
+    "category": "videogames",
+    "prompt": "In 1938's 'Action Comics #1'—the issue that launched the entire superhero genre—what iconic cover feat is Superman performing?",
+    "options": [
+      "Leaping over the Daily Planet",
+      "Stopping a speeding locomotive",
+      "Smashing a green sedan into a boulder",
+      "Punching a giant robot"
+    ],
+    "correctIndex": 2,
+    "funFact": "A pristine copy of Action Comics #1—which originally cost just 10 cents on newsstands—sold for a record $6 million at auction in 2024.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-205",
+    "category": "videogames",
+    "prompt": "Which sprawling Japanese pirate manga created by Eiichiro Oda in 1997 holds the Guinness World Record for the most copies published of a single-author comic series?",
+    "options": [
+      "Attack on Titan",
+      "Bleach",
+      "Naruto",
+      "One Piece"
+    ],
+    "correctIndex": 3,
+    "funFact": "With over 500 million tankōbon volumes in circulation worldwide, One Piece follows Monkey D. Luffy's quest to become King of the Pirates.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-206",
+    "category": "videogames",
+    "prompt": "In 'Doctor Who', what is the name of the Doctor's home planet—home to the Time Lords—located in the constellation of Kasterborous?",
+    "options": [
+      "Trenzalore",
+      "Skaro",
+      "Gallifrey",
+      "Mondas"
+    ],
+    "correctIndex": 2,
+    "funFact": "Although 'Doctor Who' began in 1963, the name Gallifrey wasn't spoken on screen until over ten years later in the 1973 serial 'The Time Warrior'.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-207",
+    "category": "videogames",
+    "prompt": "In 'Transformers' lore, what metallic home planet do the heroic Autobots and villainous Decepticons battle over for millions of years?",
+    "options": [
+      "Unicron",
+      "Cybertron",
+      "Quintessa",
+      "Velocitron"
+    ],
+    "correctIndex": 1,
+    "funFact": "Marvel Comics writer Bob Budiansky named nearly all the original 1984 Transformers—including Megatron, Starscream, and Bumblebee—over a single frantic Thanksgiving weekend.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "vid-208",
+    "category": "videogames",
+    "prompt": "Which groundbreaking 1995 Japanese mecha anime directed by Hideaki Anno—set in Tokyo-3—deconstructed giant-robot tropes through teenage pilot Shinji Ikari?",
+    "options": [
+      "Gurren Lagann",
+      "Neon Genesis Evangelion",
+      "Mobile Suit Gundam",
+      "Code Geass"
+    ],
+    "correctIndex": 1,
+    "funFact": "Evangelion's intense psychological storytelling and haunting opening anthem 'A Cruel Angel's Thesis' reshaped anime culture for generations.",
+    "difficulty": "hard"
+  }
+]

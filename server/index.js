@@ -21,7 +21,12 @@ export function createAppServer(options = {}) {
     pingTimeout: 10_000,
   });
 
-  const game = new GameManager((roomCode) => broadcastRoom(roomCode), options);
+  const game = new GameManager((roomCode) => broadcastRoom(roomCode), {
+    ...options,
+    onEmote: (roomCode, payload) => {
+      io.to(`room:${roomCode}`).emit('studio:emote', payload);
+    },
+  });
 
   function broadcastRoom(roomCode) {
     const room = game.rooms.get(roomCode);
@@ -247,6 +252,30 @@ export function createAppServer(options = {}) {
       if (activeRole !== 'player' || !activeRoomCode || !activePlayerId) return;
       const result = game.submitWager(activeRoomCode, activePlayerId, amount);
       if (typeof ack === 'function') ack(result.error ? { ok: false, error: result.error } : { ok: true, wager: result.wager });
+    });
+
+    socket.on('player:updateSettings', (settings = {}, ack) => {
+      if (activeRole !== 'player' || !activeRoomCode || !activePlayerId) return;
+      const result = game.updateSettings(activeRoomCode, settings, activePlayerId);
+      if (typeof ack === 'function') ack(result.error ? { ok: false, error: result.error } : { ok: true });
+    });
+
+    socket.on('player:submitLineup', ({ multipliers } = {}, ack) => {
+      if (activeRole !== 'player' || !activeRoomCode || !activePlayerId) return;
+      const result = game.submitLineup(activeRoomCode, activePlayerId, multipliers);
+      if (typeof ack === 'function') ack(result.error ? { ok: false, error: result.error } : { ok: true });
+    });
+
+    socket.on('player:submitCrownStride', ({ direction, strideRisk } = {}, ack) => {
+      if (activeRole !== 'player' || !activeRoomCode || !activePlayerId) return;
+      const result = game.submitCrownStride(activeRoomCode, activePlayerId, { direction, strideRisk });
+      if (typeof ack === 'function') ack(result.error ? { ok: false, error: result.error } : { ok: true });
+    });
+
+    socket.on('player:emote', ({ emoteId } = {}, ack) => {
+      if (activeRole !== 'player' || !activeRoomCode || !activePlayerId) return;
+      const result = game.triggerEmote(activeRoomCode, activePlayerId, emoteId);
+      if (typeof ack === 'function') ack(result.error ? { ok: false, error: result.error } : { ok: true });
     });
 
     socket.on('player:nextPhase', (ack) => {

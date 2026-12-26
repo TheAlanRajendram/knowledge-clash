@@ -1,0 +1,2914 @@
+[
+  {
+    "id": "sci-1",
+    "category": "science",
+    "prompt": "What is the chemical symbol for gold?",
+    "options": [
+      "Gd",
+      "Go",
+      "Ag",
+      "Au"
+    ],
+    "correctIndex": 3,
+    "funFact": "“Au” comes from the Latin word aurum, meaning “shining dawn.”",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-2",
+    "category": "science",
+    "prompt": "Which planet in our solar system rotates on its side?",
+    "options": [
+      "Neptune",
+      "Uranus",
+      "Saturn",
+      "Venus"
+    ],
+    "correctIndex": 1,
+    "funFact": "Uranus tilts at about 98 degrees, likely from a colossal collision billions of years ago.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-3",
+    "category": "science",
+    "prompt": "How many bones does an adult human skeleton typically have?",
+    "options": [
+      "186",
+      "206",
+      "224",
+      "256"
+    ],
+    "correctIndex": 1,
+    "funFact": "Babies are born with around 300 bones, many of which fuse together as they grow.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-4",
+    "category": "science",
+    "prompt": "Which gas makes up roughly 78% of Earth’s atmosphere?",
+    "options": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Argon",
+      "Nitrogen"
+    ],
+    "correctIndex": 3,
+    "funFact": "Oxygen only accounts for about 21% of the air we breathe.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-5",
+    "category": "science",
+    "prompt": "What is the hardest naturally occurring mineral on the Mohs scale?",
+    "options": [
+      "Quartz",
+      "Topaz",
+      "Diamond",
+      "Corundum"
+    ],
+    "correctIndex": 2,
+    "funFact": "Diamonds score a 10 on the Mohs scale, made from pure carbon arranged in a crystal lattice.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-6",
+    "category": "science",
+    "prompt": "Which organ in the human body produces insulin?",
+    "options": [
+      "Liver",
+      "Pancreas",
+      "Kidney",
+      "Spleen"
+    ],
+    "correctIndex": 1,
+    "funFact": "Specialized cell clusters in the pancreas called islets of Langerhans regulate blood sugar.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-7",
+    "category": "science",
+    "prompt": "At what temperature are Celsius and Fahrenheit equal?",
+    "options": [
+      "-40°",
+      "0°",
+      "-32°",
+      "32°"
+    ],
+    "correctIndex": 0,
+    "funFact": "Minus 40 degrees feels equally freezing on both temperature scales.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-8",
+    "category": "science",
+    "prompt": "What type of bond is formed when atoms share electrons?",
+    "options": [
+      "Ionic bond",
+      "Metallic bond",
+      "Covalent bond",
+      "Hydrogen bond"
+    ],
+    "correctIndex": 2,
+    "funFact": "Water molecules hold together using strong covalent bonds between hydrogen and oxygen.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-9",
+    "category": "science",
+    "prompt": "Approximately how long does sunlight take to reach Earth?",
+    "options": [
+      "8 seconds",
+      "8 minutes",
+      "24 minutes",
+      "1 hour"
+    ],
+    "correctIndex": 1,
+    "funFact": "Light travels about 300,000 kilometers per second, covering 150 million km in 8 minutes 20 seconds.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-10",
+    "category": "science",
+    "prompt": "Which blood type is known as the universal red-blood-cell donor?",
+    "options": [
+      "AB positive",
+      "AB negative",
+      "O positive",
+      "O negative"
+    ],
+    "correctIndex": 3,
+    "funFact": "Only about 7% of people have O negative blood, making it always in high demand.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-11",
+    "category": "science",
+    "prompt": "What is the powerhouse organelle responsible for producing ATP in cells?",
+    "options": [
+      "Nucleus",
+      "Ribosome",
+      "Mitochondrion",
+      "Golgi apparatus"
+    ],
+    "correctIndex": 2,
+    "funFact": "Mitochondria even carry their own tiny loop of DNA separate from the cell nucleus.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-12",
+    "category": "science",
+    "prompt": "Which element has the atomic number 1?",
+    "options": [
+      "Helium",
+      "Hydrogen",
+      "Lithium",
+      "Carbon"
+    ],
+    "correctIndex": 1,
+    "funFact": "Hydrogen is the most abundant chemical element in the observable universe.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-13",
+    "category": "science",
+    "prompt": "What phenomenon causes a spoon in a glass of water to look bent?",
+    "options": [
+      "Diffraction",
+      "Refraction",
+      "Polarization",
+      "Reflection"
+    ],
+    "correctIndex": 1,
+    "funFact": "Light slows down and bends when passing between air and water, shifting where the spoon appears.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-14",
+    "category": "science",
+    "prompt": "Which force keeps planets in orbit around the Sun and pulls dropped objects toward Earth?",
+    "options": [
+      "Tension",
+      "Gravity",
+      "Friction",
+      "Magnetism"
+    ],
+    "correctIndex": 1,
+    "funFact": "Even astronauts floating on the International Space Station still experience about 90% of Earth's surface gravity—they are in constant free fall.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-15",
+    "category": "science",
+    "prompt": "What SI unit is used to measure electrical resistance?",
+    "options": [
+      "Ohm",
+      "Ampere",
+      "Watt",
+      "Volt"
+    ],
+    "correctIndex": 0,
+    "funFact": "The unit is named after German physicist Georg Simon Ohm, who published his famous law of electrical circuits in 1827.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-16",
+    "category": "science",
+    "prompt": "Which state of matter consists of superheated, electrically charged gas found in stars and lightning?",
+    "options": [
+      "Superfluid",
+      "Liquid crystal",
+      "Plasma",
+      "Bose-Einstein condensate"
+    ],
+    "correctIndex": 2,
+    "funFact": "Plasma makes up more than 99% of the visible matter in the universe, though it is rare in everyday life on Earth.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-17",
+    "category": "science",
+    "prompt": "According to Newton's first law, what property causes an object at rest to stay at rest unless acted on by a force?",
+    "options": [
+      "Torque",
+      "Impulse",
+      "Momentum",
+      "Inertia"
+    ],
+    "correctIndex": 3,
+    "funFact": "Seat belts exist primarily to counteract your body's inertia when a moving car suddenly stops.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-18",
+    "category": "science",
+    "prompt": "What is the freezing point of pure water at standard atmospheric pressure on the Kelvin scale?",
+    "options": [
+      "0 K",
+      "100 K",
+      "273.15 K",
+      "373.15 K"
+    ],
+    "correctIndex": 2,
+    "funFact": "Zero Kelvin—absolute zero—sits at -273.15°C, the theoretical point where thermal motion reaches its minimum.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-19",
+    "category": "science",
+    "prompt": "Which simple machine consists of a rigid bar pivoting around a fixed point called a fulcrum?",
+    "options": [
+      "Wedge",
+      "Pulley",
+      "Lever",
+      "Inclined plane"
+    ],
+    "correctIndex": 2,
+    "funFact": "Archimedes reportedly boasted that with a long enough lever and a place to stand, he could move the Earth.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-20",
+    "category": "science",
+    "prompt": "What term describes the speed of an object combined with its direction of motion?",
+    "options": [
+      "Velocity",
+      "Scalar",
+      "Displacement",
+      "Acceleration"
+    ],
+    "correctIndex": 0,
+    "funFact": "A car driving in a circle at a steady 60 km/h has constant speed, yet its velocity changes every instant because its direction shifts.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-21",
+    "category": "science",
+    "prompt": "Which ancient Greek principle explains why a steel ship floats by equating buoyant force to the weight of displaced fluid?",
+    "options": [
+      "Bernoulli's principle",
+      "Torricelli's law",
+      "Archimedes' principle",
+      "Pascal's principle"
+    ],
+    "correctIndex": 2,
+    "funFact": "Legend says Archimedes leaped from his bath shouting 'Eureka!' after realizing how water displacement could test a king's gold crown.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-22",
+    "category": "science",
+    "prompt": "What happens to the pressure of a moving fluid when its speed increases, according to Bernoulli's principle?",
+    "options": [
+      "It fluctuates randomly",
+      "It doubles",
+      "It stays constant",
+      "It decreases"
+    ],
+    "correctIndex": 3,
+    "funFact": "This drop in pressure helps airplane wings generate lift and explains why shower curtains billow inward when hot water runs.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-23",
+    "category": "science",
+    "prompt": "What is the maximum constant speed a falling object reaches when air drag equals the pull of gravity?",
+    "options": [
+      "Escape velocity",
+      "Orbital velocity",
+      "Terminal velocity",
+      "Mach speed"
+    ],
+    "correctIndex": 2,
+    "funFact": "A belly-down skydiver reaches a terminal velocity near 200 km/h, whereas a tiny ant falls so slowly it can survive any drop unharmed.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-24",
+    "category": "science",
+    "prompt": "Which law of thermodynamics states that the total entropy of an isolated system never decreases over time?",
+    "options": [
+      "Zeroth law",
+      "First law",
+      "Second law",
+      "Third law"
+    ],
+    "correctIndex": 2,
+    "funFact": "Entropy gives time its familiar arrow—it explains why scrambled eggs never spontaneously unscramble themselves.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-25",
+    "category": "science",
+    "prompt": "What type of heat transfer carries warmth from the Sun through the vacuum of space to Earth?",
+    "options": [
+      "Convection",
+      "Advection",
+      "Conduction",
+      "Radiation"
+    ],
+    "correctIndex": 3,
+    "funFact": "Unlike conduction and convection, thermal radiation travels as electromagnetic waves and needs no air or solid medium.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-26",
+    "category": "science",
+    "prompt": "Which apparent force deflects moving air to the right in the Northern Hemisphere due to Earth's rotation?",
+    "options": [
+      "Centripetal force",
+      "Lorentz force",
+      "Coriolis effect",
+      "Magnus effect"
+    ],
+    "correctIndex": 2,
+    "funFact": "The Coriolis effect shapes massive hurricanes, though it is far too weak to decide which way your bathroom sink drains.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-27",
+    "category": "science",
+    "prompt": "What name is given to the time required for half of the atoms in a radioactive sample to decay?",
+    "options": [
+      "Mean lifetime",
+      "Half-life",
+      "Decay constant",
+      "Fission span"
+    ],
+    "correctIndex": 1,
+    "funFact": "Carbon-14 has a half-life of about 5,730 years, making it ideal for dating ancient wood, textiles, and bones.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-28",
+    "category": "science",
+    "prompt": "In a hydraulic car lift, pressure applied to a confined liquid transmits equally everywhere thanks to whose law?",
+    "options": [
+      "Hooke's law",
+      "Coulomb's law",
+      "Boyle's law",
+      "Pascal's law"
+    ],
+    "correctIndex": 3,
+    "funFact": "Blaise Pascal demonstrated fluid pressure in 1646 by bursting a stout wooden barrel using only a narrow vertical tube of water.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-29",
+    "category": "science",
+    "prompt": "What phenomenon allows certain cooled materials to conduct electricity with literally zero resistance?",
+    "options": [
+      "Thermionic emission",
+      "Superconductivity",
+      "Ferromagnetism",
+      "Piezoelectricity"
+    ],
+    "correctIndex": 1,
+    "funFact": "Superconductors also expel magnetic fields via the Meissner effect, allowing magnets to levitate effortlessly above them.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-30",
+    "category": "science",
+    "prompt": "Which fundamental particle gives other elementary particles mass through its interaction with an all-pervading quantum field?",
+    "options": [
+      "Higgs boson",
+      "Muon",
+      "Gluon",
+      "Neutrino"
+    ],
+    "correctIndex": 0,
+    "funFact": "Confirmed at CERN's Large Hadron Collider in 2012, the Higgs boson was predicted nearly half a century earlier in 1964.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-31",
+    "category": "science",
+    "prompt": "Whose uncertainty principle states that you cannot simultaneously know a particle's exact position and momentum?",
+    "options": [
+      "Paul Dirac",
+      "Wolfgang Pauli",
+      "Werner Heisenberg",
+      "Erwin Schrödinger"
+    ],
+    "correctIndex": 2,
+    "funFact": "Heisenberg's limit is not a flaw in our instruments—it is woven into the wave-like nature of quantum matter itself.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-32",
+    "category": "science",
+    "prompt": "Which of the four fundamental forces holds protons and neutrons tightly together inside an atomic nucleus?",
+    "options": [
+      "Gravitational force",
+      "Electromagnetic force",
+      "Weak nuclear force",
+      "Strong nuclear force"
+    ],
+    "correctIndex": 3,
+    "funFact": "Though roughly 100 times stronger than electromagnetism at nuclear scales, the strong force drops off to almost nothing beyond a nucleus.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-33",
+    "category": "science",
+    "prompt": "What curve-ball phenomenon makes a spinning soccer ball or baseball swerve sideways through the air?",
+    "options": [
+      "Venturi effect",
+      "Casimir effect",
+      "Magnus effect",
+      "Zeeman effect"
+    ],
+    "correctIndex": 2,
+    "funFact": "Roberto Carlos's famous 1997 banana free kick relied heavily on the Magnus effect to bend sharply around the defensive wall.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-34",
+    "category": "science",
+    "prompt": "According to Hooke's law, the force needed to stretch an ideal spring is directly proportional to what?",
+    "options": [
+      "Its extension distance",
+      "Its temperature",
+      "Its mass",
+      "Its surface area"
+    ],
+    "correctIndex": 0,
+    "funFact": "Robert Hooke first published the law in 1676 as a Latin anagram—'ceiiinosssttuv'—to protect his priority before revealing the formula.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-35",
+    "category": "science",
+    "prompt": "What eerie blue glow appears in nuclear reactor water when charged particles travel faster than light moves through water?",
+    "options": [
+      "Bremsstrahlung",
+      "Cherenkov radiation",
+      "Synchrotron radiation",
+      "Hawking radiation"
+    ],
+    "correctIndex": 1,
+    "funFact": "Cherenkov radiation is essentially the optical equivalent of a sonic boom, though nothing exceeds the speed of light in a vacuum.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-36",
+    "category": "science",
+    "prompt": "Which metallic element is liquid at standard room temperature?",
+    "options": [
+      "Mercury",
+      "Lead",
+      "Sodium",
+      "Gallium"
+    ],
+    "correctIndex": 0,
+    "funFact": "Mercury stays liquid down to -38.8°C, earning it the old nickname 'quicksilver.'",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-37",
+    "category": "science",
+    "prompt": "What common household substance has the chemical formula NaCl?",
+    "options": [
+      "Vinegar",
+      "Bleach",
+      "Baking soda",
+      "Table salt"
+    ],
+    "correctIndex": 3,
+    "funFact": "Both pure sodium metal and chlorine gas are hazardous on their own, yet combined they form an essential nutrient.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-38",
+    "category": "science",
+    "prompt": "On the pH scale, what number represents a completely neutral solution such as pure water?",
+    "options": [
+      "0",
+      "5",
+      "7",
+      "14"
+    ],
+    "correctIndex": 2,
+    "funFact": "Each whole-number step on the pH scale represents a tenfold change in hydrogen ion concentration.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-39",
+    "category": "science",
+    "prompt": "Which gas makes balloons float and is the second lightest element on the periodic table?",
+    "options": [
+      "Helium",
+      "Neon",
+      "Methane",
+      "Argon"
+    ],
+    "correctIndex": 0,
+    "funFact": "Helium was spotted in the Sun's spectrum in 1868—nearly 30 years before anyone isolated it on Earth.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-40",
+    "category": "science",
+    "prompt": "Dry ice is the solid form of which chemical compound?",
+    "options": [
+      "Sulfur dioxide",
+      "Ammonia",
+      "Carbon dioxide",
+      "Nitrogen"
+    ],
+    "correctIndex": 2,
+    "funFact": "At normal air pressure, dry ice skips the liquid phase altogether and sublimates straight from solid to gas at -78.5°C.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-41",
+    "category": "science",
+    "prompt": "Which noble gas fills bright red-orange glowing storefront signs?",
+    "options": [
+      "Neon",
+      "Krypton",
+      "Xenon",
+      "Radon"
+    ],
+    "correctIndex": 0,
+    "funFact": "True neon signs only glow reddish-orange; other colors come from argon, mercury vapor, or fluorescent coatings inside the glass.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-42",
+    "category": "science",
+    "prompt": "Rust forms when iron reacts with water and which gas in the air?",
+    "options": [
+      "Oxygen",
+      "Hydrogen",
+      "Nitrogen",
+      "Carbon monoxide"
+    ],
+    "correctIndex": 0,
+    "funFact": "Mars owes its signature rusty-red complexion to iron oxide dust blanketing its surface.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-43",
+    "category": "science",
+    "prompt": "What alloy is traditionally made by combining copper and tin?",
+    "options": [
+      "Steel",
+      "Bronze",
+      "Pewter",
+      "Brass"
+    ],
+    "correctIndex": 1,
+    "funFact": "The invention of bronze around 3300 BCE revolutionized tools and weaponry so thoroughly it gave an entire historical era its name.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-44",
+    "category": "science",
+    "prompt": "Which nonmetal is the only one on the periodic table that is liquid at room temperature?",
+    "options": [
+      "Bromine",
+      "Phosphorus",
+      "Iodine",
+      "Chlorine"
+    ],
+    "correctIndex": 0,
+    "funFact": "Bromine takes its name from the Greek word bromos, meaning 'stench,' because of its sharp, pungent reddish-brown vapor.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-45",
+    "category": "science",
+    "prompt": "What term describes a substance that speeds up a chemical reaction without being consumed in the process?",
+    "options": [
+      "Precipitate",
+      "Isomer",
+      "Catalyst",
+      "Solvent"
+    ],
+    "correctIndex": 2,
+    "funFact": "Car catalytic converters use tiny amounts of platinum, palladium, and rhodium to turn toxic exhaust gases into safer emissions.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-46",
+    "category": "science",
+    "prompt": "Atoms of the same element that carry different numbers of neutrons are called what?",
+    "options": [
+      "Isotopes",
+      "Polymers",
+      "Ions",
+      "Allotropes"
+    ],
+    "correctIndex": 0,
+    "funFact": "Heavy water uses deuterium—a hydrogen isotope with one extra neutron—making ice cubes made from it sink in regular water.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-47",
+    "category": "science",
+    "prompt": "Which element has the highest melting point of any pure metal, making it ideal for incandescent light bulb filaments?",
+    "options": [
+      "Titanium",
+      "Platinum",
+      "Tungsten",
+      "Chromium"
+    ],
+    "correctIndex": 2,
+    "funFact": "Tungsten does not melt until 3,422°C, and its symbol 'W' comes from the mineral wolframite.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-48",
+    "category": "science",
+    "prompt": "What chemical reaction type releases heat to its surroundings, such as burning wood or hand warmers?",
+    "options": [
+      "Exothermic",
+      "Hydrolysis",
+      "Sublimation",
+      "Endothermic"
+    ],
+    "correctIndex": 0,
+    "funFact": "Instant cold packs work in reverse—dissolving ammonium nitrate in water is endothermic, absorbing heat from your skin.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-49",
+    "category": "science",
+    "prompt": "Graphite, diamond, and buckminsterfullerene are all distinct structural forms—or allotropes—of which element?",
+    "options": [
+      "Carbon",
+      "Sulfur",
+      "Boron",
+      "Silicon"
+    ],
+    "correctIndex": 0,
+    "funFact": "Soft pencil lead and brilliant diamonds are chemically identical; only the way their carbon atoms link together differs.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-50",
+    "category": "science",
+    "prompt": "Which group of elements in the far-right column of the periodic table is famous for being largely unreactive?",
+    "options": [
+      "Alkali metals",
+      "Lanthanides",
+      "Halogens",
+      "Noble gases"
+    ],
+    "correctIndex": 3,
+    "funFact": "Because their outer electron shells are already full, noble gases rarely form compounds under everyday conditions.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-51",
+    "category": "science",
+    "prompt": "What process uses an electric current to split water molecules into hydrogen and oxygen gas?",
+    "options": [
+      "Fermentation",
+      "Osmosis",
+      "Electrolysis",
+      "Distillation"
+    ],
+    "correctIndex": 2,
+    "funFact": "Submarines and the International Space Station use electrolysis to generate breathable oxygen directly from water.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-52",
+    "category": "science",
+    "prompt": "Approximately how many particles are in one mole of a substance, known as Avogadro's constant?",
+    "options": [
+      "1.60 × 10¹⁹",
+      "6.02 × 10²³",
+      "9.81 × 10²⁰",
+      "3.14 × 10¹⁸"
+    ],
+    "correctIndex": 1,
+    "funFact": "One mole of standard marbles would cover the entire surface of the Earth to a depth of roughly 80 kilometers.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-53",
+    "category": "science",
+    "prompt": "Which industrial breakthrough synthesizes ammonia from atmospheric nitrogen and hydrogen to produce global fertilizers?",
+    "options": [
+      "Ostwald process",
+      "Hall-Héroult process",
+      "Haber-Bosch process",
+      "Bessemer process"
+    ],
+    "correctIndex": 2,
+    "funFact": "Nearly half of the nitrogen atoms inside human bodies today passed through a Haber-Bosch fertilizer plant at some point.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-54",
+    "category": "science",
+    "prompt": "What acid-base indicator turns bright magenta-pink in basic solutions while remaining colorless in acidic ones?",
+    "options": [
+      "Methyl orange",
+      "Phenolphthalein",
+      "Congo red",
+      "Bromothymol blue"
+    ],
+    "correctIndex": 1,
+    "funFact": "Phenolphthalein is a classic high-school titration favorite because its sudden color switch marks the endpoint cleanly.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-55",
+    "category": "science",
+    "prompt": "Which metal melts right in the palm of a warm human hand at just 29.8°C?",
+    "options": [
+      "Gallium",
+      "Bismuth",
+      "Indium",
+      "Tin"
+    ],
+    "correctIndex": 0,
+    "funFact": "Prankster chemists love molding spoons out of gallium so they mysteriously melt when stirred into a mug of hot tea.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-56",
+    "category": "science",
+    "prompt": "What property measures an atom's tendency to attract shared electrons in a chemical bond, peaking with fluorine?",
+    "options": [
+      "Atomic radius",
+      "Ionization energy",
+      "Electronegativity",
+      "Molarity"
+    ],
+    "correctIndex": 2,
+    "funFact": "Linus Pauling created the standard electronegativity scale, giving fluorine the top score of 3.98.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-57",
+    "category": "science",
+    "prompt": "Which element's chemical symbol 'Sb' derives from its ancient Latin name stibium?",
+    "options": [
+      "Strontium",
+      "Tin",
+      "Seaborgium",
+      "Antimony"
+    ],
+    "correctIndex": 3,
+    "funFact": "Ancient Egyptians ground antimony sulfide into kohl eyeliner, and modern manufacturers use antimony in flame retardants.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-58",
+    "category": "science",
+    "prompt": "What is the largest organ of the human body by both surface area and weight?",
+    "options": [
+      "Lungs",
+      "Small intestine",
+      "Skin",
+      "Liver"
+    ],
+    "correctIndex": 2,
+    "funFact": "An adult's skin covers roughly two square meters and completely renews its outer layer about once every month.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-59",
+    "category": "science",
+    "prompt": "Which bone is the longest and strongest in the human skeleton?",
+    "options": [
+      "Femur",
+      "Tibia",
+      "Humerus",
+      "Pelvis"
+    ],
+    "correctIndex": 0,
+    "funFact": "An adult femur can withstand compressive loads of several thousand newtons—roughly equivalent to supporting a small car.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-60",
+    "category": "science",
+    "prompt": "How many chambers make up a normal human heart?",
+    "options": [
+      "Two",
+      "Three",
+      "Four",
+      "Six"
+    ],
+    "correctIndex": 2,
+    "funFact": "Two upper atria receive incoming blood while two muscular lower ventricles pump it to the lungs and body.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-61",
+    "category": "science",
+    "prompt": "Which protein inside red blood cells binds oxygen and gives blood its crimson color?",
+    "options": [
+      "Keratin",
+      "Fibrin",
+      "Collagen",
+      "Hemoglobin"
+    ],
+    "correctIndex": 3,
+    "funFact": "Each red blood cell packs around 270 million hemoglobin molecules, and each molecule can carry four oxygen atoms.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-62",
+    "category": "science",
+    "prompt": "A deficiency of which vitamin famously caused sailors to develop scurvy on long ocean voyages?",
+    "options": [
+      "Vitamin C",
+      "Vitamin B12",
+      "Vitamin A",
+      "Vitamin D"
+    ],
+    "correctIndex": 0,
+    "funFact": "British Royal Navy sailors earned the nickname 'limeys' after citrus juice rations stamped out scurvy at sea.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-63",
+    "category": "science",
+    "prompt": "Which part of the human eye controls how much light enters by expanding or shrinking the pupil?",
+    "options": [
+      "Iris",
+      "Cornea",
+      "Retina",
+      "Lens"
+    ],
+    "correctIndex": 0,
+    "funFact": "No two people—not even identical twins—share the exact same intricate pattern of fibers in their irises.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-64",
+    "category": "science",
+    "prompt": "What blood components clump together to form clots and stop bleeding from a cut?",
+    "options": [
+      "Platelets",
+      "Lymphocytes",
+      "Macrophages",
+      "Plasma cells"
+    ],
+    "correctIndex": 0,
+    "funFact": "Platelets aren't full cells at all—they are tiny cell fragments pinched off from giant megakaryocytes in bone marrow.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-65",
+    "category": "science",
+    "prompt": "Which organ filters waste from the blood to produce urine?",
+    "options": [
+      "Thyroid",
+      "Kidney",
+      "Gallbladder",
+      "Spleen"
+    ],
+    "correctIndex": 1,
+    "funFact": "Your two kidneys filter roughly 180 liters of fluid every day, though 99% of it is reabsorbed back into the bloodstream.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-66",
+    "category": "science",
+    "prompt": "Where in the human body is the smallest bone, the stapes, located?",
+    "options": [
+      "Middle ear",
+      "Pinky toe",
+      "Tip of the nose",
+      "Voice box"
+    ],
+    "correctIndex": 0,
+    "funFact": "Shaped like a tiny horse stirrup, the stapes measures only about 3 millimeters long and conducts sound vibrations.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-67",
+    "category": "science",
+    "prompt": "Which brain region sits at the back of the skull and coordinates balance, posture, and fine motor movement?",
+    "options": [
+      "Amygdala",
+      "Thalamus",
+      "Hypothalamus",
+      "Cerebellum"
+    ],
+    "correctIndex": 3,
+    "funFact": "Although the cerebellum makes up only 10% of the brain's volume, it contains more than half of all its neurons.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-68",
+    "category": "science",
+    "prompt": "What tiny balloon-like air sacs inside the lungs are the site where oxygen enters the bloodstream?",
+    "options": [
+      "Villi",
+      "Alveoli",
+      "Nephrons",
+      "Bronchioles"
+    ],
+    "correctIndex": 1,
+    "funFact": "Unfolded flat, the roughly 480 million alveoli in adult human lungs would blanket half a tennis court.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-69",
+    "category": "science",
+    "prompt": "Which hormone produced by the pineal gland helps signal to your body that it is time to sleep?",
+    "options": [
+      "Oxytocin",
+      "Melatonin",
+      "Cortisol",
+      "Adrenaline"
+    ],
+    "correctIndex": 1,
+    "funFact": "Bright blue light from screens suppresses melatonin release, tricking the brain into thinking daytime has not ended.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-70",
+    "category": "science",
+    "prompt": "Which digestive fluid is produced by the liver and stored in the gallbladder to help break down fats?",
+    "options": [
+      "Pepsin",
+      "Amylase",
+      "Lipase",
+      "Bile"
+    ],
+    "correctIndex": 3,
+    "funFact": "Bile acts like biological dish soap, emulsifying large fat droplets into tiny micelles that enzymes can digest.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-71",
+    "category": "science",
+    "prompt": "In a standard blood pressure reading of 120/80 mmHg, what does the top systolic number measure?",
+    "options": [
+      "Venous oxygen saturation",
+      "Pressure when the heart contracts",
+      "Resting heart rate",
+      "Pressure when the heart rests"
+    ],
+    "correctIndex": 1,
+    "funFact": "The bottom diastolic number reflects the baseline pressure remaining in your arteries between heartbeats.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-72",
+    "category": "science",
+    "prompt": "Which photoreceptor cells in the human retina specialize in detecting color under bright light?",
+    "options": [
+      "Rods",
+      "Ganglion cells",
+      "Cones",
+      "Bipolar cells"
+    ],
+    "correctIndex": 2,
+    "funFact": "Most humans have three types of cone cells tuned to red, green, and blue light, whereas rods handle dim night vision.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-73",
+    "category": "science",
+    "prompt": "What tough connective tissue attaches skeletal muscle to bone?",
+    "options": [
+      "Fascia",
+      "Tendon",
+      "Cartilage",
+      "Ligament"
+    ],
+    "correctIndex": 1,
+    "funFact": "The Achilles tendon is the strongest tendon in the body, enduring forces up to ten times your body weight while sprinting.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-74",
+    "category": "science",
+    "prompt": "What microscopic gap separates two neurons where chemical neurotransmitters carry a nerve signal across?",
+    "options": [
+      "Node of Ranvier",
+      "Myelin sheath",
+      "Axon hillock",
+      "Synapse"
+    ],
+    "correctIndex": 3,
+    "funFact": "A single human brain holds an estimated 100 trillion synaptic connections constantly strengthening and rewiring.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-75",
+    "category": "science",
+    "prompt": "Which seahorse-shaped structure deep in the brain's temporal lobe is vital for converting short-term memories into long-term ones?",
+    "options": [
+      "Corpus callosum",
+      "Medulla oblongata",
+      "Pons",
+      "Hippocampus"
+    ],
+    "correctIndex": 3,
+    "funFact": "Studies showed London taxi drivers who memorized 25,000 streets for 'The Knowledge' actually grew measurably larger hippocampi.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-76",
+    "category": "science",
+    "prompt": "What is the only living human tissue that contains no blood vessels, receiving oxygen directly from air and tears?",
+    "options": [
+      "Enamel",
+      "Cornea",
+      "Eardrum",
+      "Iris"
+    ],
+    "correctIndex": 1,
+    "funFact": "Because the cornea lacks blood vessels, it stays crystal clear and has a remarkably low rejection rate in transplant surgery.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-77",
+    "category": "science",
+    "prompt": "Which cranial nerve is the longest, running from the brainstem to the heart, lungs, and digestive tract?",
+    "options": [
+      "Vagus nerve",
+      "Sciatic nerve",
+      "Optic nerve",
+      "Trigeminal nerve"
+    ],
+    "correctIndex": 0,
+    "funFact": "Its name comes from the Latin word for 'wandering,' reflecting its sprawling parasympathetic route through the torso.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-78",
+    "category": "science",
+    "prompt": "What name is given to the roughly one million microscopic filtering units inside each human kidney?",
+    "options": [
+      "Nephrons",
+      "Alveoli",
+      "Sarcomeres",
+      "Osteons"
+    ],
+    "correctIndex": 0,
+    "funFact": "Each nephron contains a tiny tangle of capillaries called a glomerulus that acts like a high-pressure molecular sieve.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-79",
+    "category": "science",
+    "prompt": "Which imaging technology aligns hydrogen protons inside the body using powerful magnets and radio waves rather than ionizing radiation?",
+    "options": [
+      "PET scan",
+      "CT scan",
+      "MRI",
+      "Fluoroscopy"
+    ],
+    "correctIndex": 2,
+    "funFact": "Clinical MRI magnets can reach 3 Tesla—roughly 60,000 times stronger than Earth's natural magnetic field.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-80",
+    "category": "science",
+    "prompt": "How many chromosomes are normally found in a single human body cell?",
+    "options": [
+      "23",
+      "46",
+      "48",
+      "64"
+    ],
+    "correctIndex": 1,
+    "funFact": "Humans inherit 23 chromosomes from each parent, forming 23 matching pairs inside nearly every nucleated cell.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-81",
+    "category": "science",
+    "prompt": "What twisted ladder shape describes the molecular structure of DNA?",
+    "options": [
+      "Beta sheet",
+      "Triple coil",
+      "Hexagonal ring",
+      "Double helix"
+    ],
+    "correctIndex": 3,
+    "funFact": "If you uncoiled all the DNA in one adult human body and laid it end to end, it would stretch beyond Pluto and back.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-82",
+    "category": "science",
+    "prompt": "Which type of biological agent causes COVID-19, influenza, and the common cold?",
+    "options": [
+      "Fungus",
+      "Bacterium",
+      "Virus",
+      "Protozoan"
+    ],
+    "correctIndex": 2,
+    "funFact": "Antibiotics do not cure viral infections because viruses lack the cellular walls and machinery that antibiotics target.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-83",
+    "category": "science",
+    "prompt": "In DNA base pairing, which nitrogenous base always pairs with adenine (A)?",
+    "options": [
+      "Cytosine",
+      "Guanine",
+      "Thymine",
+      "Uracil"
+    ],
+    "correctIndex": 2,
+    "funFact": "Cytosine and guanine form the other complementary pair, giving DNA a built-in template for copying itself.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-84",
+    "category": "science",
+    "prompt": "Which green cellular organelles allow plants and algae to convert sunlight into chemical energy?",
+    "options": [
+      "Peroxisomes",
+      "Lysosomes",
+      "Vacuoles",
+      "Chloroplasts"
+    ],
+    "correctIndex": 3,
+    "funFact": "Like mitochondria, chloroplasts contain their own DNA, evidence they descended from ancient free-living cyanobacteria.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-85",
+    "category": "science",
+    "prompt": "What is the movement of water molecules across a semipermeable membrane from lower to higher solute concentration?",
+    "options": [
+      "Endocytosis",
+      "Active transport",
+      "Phagocytosis",
+      "Osmosis"
+    ],
+    "correctIndex": 3,
+    "funFact": "Osmosis explains why limp celery crisps back up in cold water and why drinking salty seawater actually dehydrates you.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-86",
+    "category": "science",
+    "prompt": "What type of cell division produces gametes—sperm and egg cells—with half the usual chromosome count?",
+    "options": [
+      "Budding",
+      "Mitosis",
+      "Meiosis",
+      "Binary fission"
+    ],
+    "correctIndex": 2,
+    "funFact": "Meiosis shuffles parental genes through crossing over, ensuring siblings (except identical twins) are genetically unique.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-87",
+    "category": "science",
+    "prompt": "In RNA molecules, which nitrogenous base takes the place of thymine?",
+    "options": [
+      "Cytosine",
+      "Uracil",
+      "Inosine",
+      "Guanine"
+    ],
+    "correctIndex": 1,
+    "funFact": "Uracil costs cells slightly less energy to manufacture than thymine, making it well suited for short-lived RNA messages.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-88",
+    "category": "science",
+    "prompt": "Which microscopic cellular factories read messenger RNA instructions to assemble proteins?",
+    "options": [
+      "Chromatids",
+      "Ribosomes",
+      "Lysosomes",
+      "Centrioles"
+    ],
+    "correctIndex": 1,
+    "funFact": "A rapidly growing bacterial cell can contain tens of thousands of ribosomes churning out proteins at 20 amino acids per second.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-89",
+    "category": "science",
+    "prompt": "What distinguishes eukaryotic cells from prokaryotic cells such as bacteria?",
+    "options": [
+      "Presence of DNA",
+      "A membrane-bound nucleus",
+      "Ability to reproduce",
+      "Cell membranes"
+    ],
+    "correctIndex": 1,
+    "funFact": "The word eukaryote literally means 'true kernel,' referring to the protective nuclear envelope surrounding its genome.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-90",
+    "category": "science",
+    "prompt": "Which organelle serves as a cell's recycling center, using digestive enzymes to break down worn-out parts?",
+    "options": [
+      "Lysosome",
+      "Endoplasmic reticulum",
+      "Golgi apparatus",
+      "Centrosome"
+    ],
+    "correctIndex": 0,
+    "funFact": "Lysosomes maintain an acidic interior around pH 4.5 to 5.0 so their powerful enzymes only activate safely inside the sac.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-91",
+    "category": "science",
+    "prompt": "What revolutionary gene-editing toolkit was adapted from an ancient bacterial immune defense against viruses?",
+    "options": [
+      "PCR",
+      "Gel electrophoresis",
+      "CRISPR-Cas9",
+      "Southern blot"
+    ],
+    "correctIndex": 2,
+    "funFact": "CRISPR acts like programmable molecular scissors guided by a short RNA address tag to snip exact spots in DNA.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-92",
+    "category": "science",
+    "prompt": "What name is given to viruses that specifically infect and replicate inside bacteria?",
+    "options": [
+      "Plasmids",
+      "Viroids",
+      "Retroviruses",
+      "Bacteriophages"
+    ],
+    "correctIndex": 3,
+    "funFact": "With an estimated 10³¹ bacteriophages on Earth, they outnumber every other organism on the planet combined—including bacteria.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-93",
+    "category": "science",
+    "prompt": "Which heat-treatment process developed in the 1860s kills harmful microbes in milk and juice without boiling them?",
+    "options": [
+      "Homogenization",
+      "Pasteurization",
+      "Lyophilization",
+      "Sterilization"
+    ],
+    "correctIndex": 1,
+    "funFact": "Louis Pasteur originally invented the gentle heating method to keep French wine and beer from turning sour.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-94",
+    "category": "science",
+    "prompt": "What infectious agents consisting purely of misfolded proteins—with no DNA or RNA—cause mad cow disease?",
+    "options": [
+      "Plasmids",
+      "Prions",
+      "Capsids",
+      "Viroids"
+    ],
+    "correctIndex": 1,
+    "funFact": "Prions trigger normal brain proteins to refold into the same toxic shape, resisting heat and disinfectants that destroy ordinary germs.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-95",
+    "category": "science",
+    "prompt": "What protective repetitive DNA caps sit at the ends of chromosomes and shorten slightly each time a cell divides?",
+    "options": [
+      "Telomeres",
+      "Introns",
+      "Codons",
+      "Centromeres"
+    ],
+    "correctIndex": 0,
+    "funFact": "Biologists often compare telomeres to the plastic aglets on shoelace tips that stop chromosomes from fraying.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-96",
+    "category": "science",
+    "prompt": "Which laboratory staining technique classifies bacteria as positive or negative based on their peptidoglycan cell wall thickness?",
+    "options": [
+      "Giemsa stain",
+      "Gram stain",
+      "Silver stain",
+      "Ziehl-Neelsen stain"
+    ],
+    "correctIndex": 1,
+    "funFact": "Invented by Danish bacteriologist Hans Christian Gram in 1884, Gram-positive bacteria retain purple dye while Gram-negative ones turn pink.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-97",
+    "category": "science",
+    "prompt": "What branch of biology studies heritable changes in gene activity that occur without altering the underlying DNA sequence?",
+    "options": [
+      "Proteomics",
+      "Phylogenetics",
+      "Metabolomics",
+      "Epigenetics"
+    ],
+    "correctIndex": 3,
+    "funFact": "Chemical tags like methyl groups act like dimmer switches on genes, explaining how a skin cell and a neuron share identical DNA yet behave differently.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-98",
+    "category": "science",
+    "prompt": "Which single-celled domain of life—distinct from bacteria—includes many extremophiles thriving in boiling hydrothermal vents?",
+    "options": [
+      "Fungi",
+      "Protista",
+      "Archaea",
+      "Chromista"
+    ],
+    "correctIndex": 2,
+    "funFact": "Biologist Carl Woese shocked microbiology in 1977 when ribosomal RNA comparisons revealed archaea were as different from bacteria as we are.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-99",
+    "category": "science",
+    "prompt": "Which enzyme copies a DNA strand into a complementary messenger RNA strand during transcription?",
+    "options": [
+      "RNA polymerase",
+      "DNA ligase",
+      "Reverse transcriptase",
+      "Helicase"
+    ],
+    "correctIndex": 0,
+    "funFact": "RNA polymerase unzips a small bubble of DNA as it glides along, stitching together thousands of RNA letters per minute.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-100",
+    "category": "science",
+    "prompt": "What is molten rock called while it is still beneath Earth's surface?",
+    "options": [
+      "Magma",
+      "Basalt",
+      "Pumice",
+      "Lava"
+    ],
+    "correctIndex": 0,
+    "funFact": "The exact same molten rock changes its name to lava the moment it erupts onto Earth's surface.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-101",
+    "category": "science",
+    "prompt": "Which of the three main rock types forms from cooled magma or lava?",
+    "options": [
+      "Igneous",
+      "Clastic",
+      "Sedimentary",
+      "Metamorphic"
+    ],
+    "correctIndex": 0,
+    "funFact": "Its name comes from the Latin word ignis, meaning 'fire,' and includes everyday rocks like granite and basalt.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-102",
+    "category": "science",
+    "prompt": "What name did scientists give the giant supercontinent that broke apart roughly 200 million years ago?",
+    "options": [
+      "Rodinia",
+      "Pangaea",
+      "Gondwana",
+      "Laurasia"
+    ],
+    "correctIndex": 1,
+    "funFact": "Pangaea means 'all Earth' in Greek, and matching coastlines plus shared fossils on distant continents helped prove it once existed.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-103",
+    "category": "science",
+    "prompt": "Which lightweight volcanic rock is so full of trapped gas bubbles that it can float on water?",
+    "options": [
+      "Pumice",
+      "Obsidian",
+      "Slate",
+      "Quartzite"
+    ],
+    "correctIndex": 0,
+    "funFact": "Massive floating rafts of pumice from underwater eruptions can drift across entire oceans for years.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-104",
+    "category": "science",
+    "prompt": "What icicle-shaped cave mineral formations hang down from the ceiling of a limestone cavern?",
+    "options": [
+      "Fumaroles",
+      "Stalactites",
+      "Stalagmites",
+      "Geodes"
+    ],
+    "correctIndex": 1,
+    "funFact": "A classic memory trick: stalactites hold 'tight' to the ceiling, while stalagmites 'might' reach the top from the floor.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-105",
+    "category": "science",
+    "prompt": "Which horseshoe-shaped zone around the Pacific Ocean accounts for roughly 75% of the world's active volcanoes?",
+    "options": [
+      "Mid-Atlantic Ridge",
+      "Ring of Fire",
+      "Alpine-Himalayan Belt",
+      "Great Rift Valley"
+    ],
+    "correctIndex": 1,
+    "funFact": "Around 90% of Earth's earthquakes also rumble along the tectonic plate boundaries of the Ring of Fire.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-106",
+    "category": "science",
+    "prompt": "What shiny, jet-black volcanic glass forms when silica-rich lava cools so fast that crystals cannot grow?",
+    "options": [
+      "Granite",
+      "Shale",
+      "Obsidian",
+      "Marble"
+    ],
+    "correctIndex": 2,
+    "funFact": "Freshly fractured obsidian edges can be sharper than surgical steel scalpels down to the nanometer level.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-107",
+    "category": "science",
+    "prompt": "Which layer of Earth lies directly beneath the crust and makes up about 84% of our planet's volume?",
+    "options": [
+      "Lithosphere",
+      "Outer core",
+      "Inner core",
+      "Mantle"
+    ],
+    "correctIndex": 3,
+    "funFact": "Despite temperatures reaching thousands of degrees, intense pressure keeps most of the mantle solid rock that creeps slowly like warm taffy.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-108",
+    "category": "science",
+    "prompt": "What geological process occurs when one tectonic plate dives beneath another into the mantle?",
+    "options": [
+      "Lithification",
+      "Rifting",
+      "Subduction",
+      "Exfoliation"
+    ],
+    "correctIndex": 2,
+    "funFact": "Subduction carved the Mariana Trench—the deepest gash in Earth's oceans—and fuels explosive volcanoes like Mount Fuji.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-109",
+    "category": "science",
+    "prompt": "Which rock is transformed into marble when subjected to intense heat and pressure underground?",
+    "options": [
+      "Sandstone",
+      "Granite",
+      "Limestone",
+      "Basalt"
+    ],
+    "correctIndex": 2,
+    "funFact": "Heat recrystallizes limestone's calcite grains into interlocking crystals, giving marble the smooth glow prized by sculptors.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-110",
+    "category": "science",
+    "prompt": "Which German meteorologist proposed the theory of continental drift in 1912, decades before plate tectonics vindicated him?",
+    "options": [
+      "Charles Lyell",
+      "Alfred Wegener",
+      "James Hutton",
+      "Harry Hess"
+    ],
+    "correctIndex": 1,
+    "funFact": "Geologists mocked Wegener for decades because he could not yet explain the mechanism moving continents—seafloor spreading.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-111",
+    "category": "science",
+    "prompt": "What type of fault boundary is California's San Andreas Fault, where two plates slide horizontally past each other?",
+    "options": [
+      "Divergent boundary",
+      "Convergent boundary",
+      "Passive margin",
+      "Transform boundary"
+    ],
+    "correctIndex": 3,
+    "funFact": "Because the Pacific Plate glides northwest past the North American Plate, Los Angeles creeps a few centimeters closer to San Francisco each year.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-112",
+    "category": "science",
+    "prompt": "Which seismic waves arrive first at a monitoring station because they compress rock and travel fastest?",
+    "options": [
+      "P-waves",
+      "Love waves",
+      "S-waves",
+      "Rayleigh waves"
+    ],
+    "correctIndex": 0,
+    "funFact": "Early earthquake warning systems detect faster, milder P-waves to send alerts seconds before destructive S-waves hit.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-113",
+    "category": "science",
+    "prompt": "What fossilized tree resin sometimes preserves ancient insects, feathers, and lizards in near-perfect three-dimensional detail?",
+    "options": [
+      "Amber",
+      "Jet",
+      "Malachite",
+      "Opal"
+    ],
+    "correctIndex": 0,
+    "funFact": "Though real amber preserves exquisite anatomy, DNA degrades far too quickly over millions of years to clone dinosaurs from it.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-114",
+    "category": "science",
+    "prompt": "Which softest mineral sits at the very bottom of the Mohs hardness scale with a rating of 1?",
+    "options": [
+      "Calcite",
+      "Talc",
+      "Fluorite",
+      "Gypsum"
+    ],
+    "correctIndex": 1,
+    "funFact": "Talc is so soft you can scratch it effortlessly with a human fingernail, which scores about 2.5 on the Mohs scale.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-115",
+    "category": "science",
+    "prompt": "Why do seismologists know that Earth's outer core is liquid iron and nickel?",
+    "options": [
+      "Gravity disappears at the equator",
+      "Deep boreholes reached it",
+      "S-waves cannot travel through liquids",
+      "Volcanoes erupt liquid iron"
+    ],
+    "correctIndex": 2,
+    "funFact": "Seismic shadow zones on the far side of Earth reveal where shear S-waves vanish upon hitting the molten outer core.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-116",
+    "category": "science",
+    "prompt": "What boundary separates Earth's rocky crust from the denser mantle beneath it?",
+    "options": [
+      "Mohorovičić discontinuity",
+      "Roche limit",
+      "Kármán line",
+      "Gutenberg discontinuity"
+    ],
+    "correctIndex": 0,
+    "funFact": "Usually nicknamed the 'Moho,' it was discovered in 1909 by Croatian seismologist Andrija Mohorovičić after noticing abrupt seismic speedups.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-117",
+    "category": "science",
+    "prompt": "Which modern earthquake scale replaced the classic Richter scale for large quakes by measuring total fault slip energy?",
+    "options": [
+      "Fujita scale",
+      "Mercalli scale",
+      "Moment magnitude scale",
+      "Torino scale"
+    ],
+    "correctIndex": 2,
+    "funFact": "The Richter scale 'saturated' on megaquakes above magnitude 8, whereas the moment magnitude scale accurately captures giants like 1960's 9.5 Chile quake.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-118",
+    "category": "science",
+    "prompt": "What porous landscape of sinkholes, disappearing rivers, and caves develops where acidic rainwater dissolves soluble bedrock?",
+    "options": [
+      "Alluvial plain",
+      "Shield volcano",
+      "Moraine",
+      "Karst topography"
+    ],
+    "correctIndex": 3,
+    "funFact": "The term comes from the Kras plateau on the Slovenia-Italy border, and karst terrains supply drinking water for nearly a quarter of humanity.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-119",
+    "category": "science",
+    "prompt": "Which radioactive isotope pair is commonly used by geologists to date volcanic rocks billions of years old?",
+    "options": [
+      "Carbon-14 to Nitrogen-14",
+      "Uranium-238 to Lead-206",
+      "Tritium to Helium-3",
+      "Iodine-131 to Xenon-131"
+    ],
+    "correctIndex": 1,
+    "funFact": "Because uranium-238 has a 4.5-billion-year half-life, tiny zircon crystals dated this way pinned Earth's age at 4.54 billion years.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-120",
+    "category": "science",
+    "prompt": "Which lowest layer of Earth's atmosphere is where nearly all weather, clouds, and rain occur?",
+    "options": [
+      "Thermosphere",
+      "Troposphere",
+      "Stratosphere",
+      "Mesosphere"
+    ],
+    "correctIndex": 1,
+    "funFact": "Even though it is the thinnest atmospheric layer, the troposphere contains about 75% to 80% of the atmosphere's total mass.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-121",
+    "category": "science",
+    "prompt": "What meteorological instrument measures atmospheric pressure to help forecast approaching storms?",
+    "options": [
+      "Anemometer",
+      "Hygrometer",
+      "Seismograph",
+      "Barometer"
+    ],
+    "correctIndex": 3,
+    "funFact": "A sudden drop in barometric pressure warns forecasters that rising air and stormy low-pressure weather are moving in.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-122",
+    "category": "science",
+    "prompt": "Which towering, anvil-topped cloud type produces thunderstorms, hail, and tornadoes?",
+    "options": [
+      "Altocumulus",
+      "Stratus",
+      "Cumulonimbus",
+      "Cirrus"
+    ],
+    "correctIndex": 2,
+    "funFact": "A single cumulonimbus storm cloud can tower over 15 kilometers high and hold hundreds of thousands of tons of water droplets.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-123",
+    "category": "science",
+    "prompt": "Why do we almost always see a flash of lightning before hearing the rumble of thunder?",
+    "options": [
+      "Sound cools in rain",
+      "Thunder forms minutes later",
+      "Light travels vastly faster than sound",
+      "Clouds absorb radio waves"
+    ],
+    "correctIndex": 2,
+    "funFact": "Counting the seconds between flash and thunder and dividing by three gives the storm's approximate distance in kilometers.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-124",
+    "category": "science",
+    "prompt": "Which atmospheric layer houses the protective ozone layer that absorbs harmful ultraviolet sunlight?",
+    "options": [
+      "Troposphere",
+      "Mesosphere",
+      "Stratosphere",
+      "Exosphere"
+    ],
+    "correctIndex": 2,
+    "funFact": "Thanks to the 1987 Montreal Protocol banning CFCs, the Antarctic ozone hole is slowly healing and projected to recover mid-century.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-125",
+    "category": "science",
+    "prompt": "What scale from Category 1 to Category 5 rates Atlantic and eastern Pacific hurricanes by sustained wind speed?",
+    "options": [
+      "Enhanced Fujita scale",
+      "Saffir-Simpson scale",
+      "Richter scale",
+      "Beaufort scale"
+    ],
+    "correctIndex": 1,
+    "funFact": "A hurricane reaches Category 5 once its sustained winds exceed 252 km/h (157 mph), capable of catastrophic structural damage.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-126",
+    "category": "science",
+    "prompt": "What temperature must air be cooled to for water vapor to saturate and begin condensing into droplets?",
+    "options": [
+      "Flash point",
+      "Wet-bulb point",
+      "Triple point",
+      "Dew point"
+    ],
+    "correctIndex": 3,
+    "funFact": "Meteorologists often prefer dew point over relative humidity because a dew point above 21°C (70°F) feels oppressively muggy at any air temperature.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-127",
+    "category": "science",
+    "prompt": "Which dry region forms on the sheltered downwind side of a mountain range after moist air dumps rain climbing the peaks?",
+    "options": [
+      "Thermal inversion",
+      "Monsoon trough",
+      "Doldrums",
+      "Rain shadow"
+    ],
+    "correctIndex": 3,
+    "funFact": "Death Valley and Chile's Atacama Desert sit in dramatic rain shadows carved by towering coastal mountains.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-128",
+    "category": "science",
+    "prompt": "What climate phenomenon features unusually warm surface waters across the central and eastern tropical Pacific Ocean?",
+    "options": [
+      "North Atlantic Drift",
+      "La Niña",
+      "El Niño",
+      "Arctic Oscillation"
+    ],
+    "correctIndex": 2,
+    "funFact": "Peruvian fishermen named it El Niño—'the Christ Child'—because the warm current often peaked around Christmas.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-129",
+    "category": "science",
+    "prompt": "Which fast-flowing ribbons of high-altitude wind steer storm systems and speed up eastbound transatlantic flights?",
+    "options": [
+      "Trade winds",
+      "Chinook winds",
+      "Horse latitudes",
+      "Jet streams"
+    ],
+    "correctIndex": 3,
+    "funFact": "Pilots riding a winter polar jet stream can enjoy tailwinds exceeding 320 km/h, shaving over an hour off flight times.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-130",
+    "category": "science",
+    "prompt": "What scientific term describes the fraction of incoming sunlight that a surface like snow or ocean water reflects back into space?",
+    "options": [
+      "Albedo",
+      "Emissivity",
+      "Luminosity",
+      "Insolation"
+    ],
+    "correctIndex": 0,
+    "funFact": "Fresh snow has an albedo near 0.85—reflecting most sunlight—whereas dark open ocean absorbs over 90%, amplifying polar warming.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-131",
+    "category": "science",
+    "prompt": "Which wind scale originally devised for sailors in 1805 runs from 0 (calm) to 12 (hurricane-force)?",
+    "options": [
+      "Enhanced Fujita scale",
+      "Beaufort scale",
+      "Scoville scale",
+      "Kelvin scale"
+    ],
+    "correctIndex": 1,
+    "funFact": "Rear Admiral Francis Beaufort first defined each wind force by how much canvas sail a full-rigged Royal Navy frigate could carry.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-132",
+    "category": "science",
+    "prompt": "What instrument uses spinning cups or ultrasonic pulses to measure wind speed?",
+    "options": [
+      "Ceilometer",
+      "Pyranometer",
+      "Barometer",
+      "Anemometer"
+    ],
+    "correctIndex": 3,
+    "funFact": "The strongest non-tornadic surface wind gust ever measured by an anemometer hit 408 km/h during Cyclone Olivia in Australia in 1996.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-133",
+    "category": "science",
+    "prompt": "What ghostly meteorological term describes streaks of rain or snow that evaporate completely before hitting the ground?",
+    "options": [
+      "Rime",
+      "Virga",
+      "Graupel",
+      "Sleet"
+    ],
+    "correctIndex": 1,
+    "funFact": "Virga is common over dry deserts and can trigger dangerous downward bursts of chilled air called microbursts beneath clouds.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-134",
+    "category": "science",
+    "prompt": "In which atmospheric layer do most meteors burn up into shooting stars due to friction with cold, thin air?",
+    "options": [
+      "Troposphere",
+      "Stratosphere",
+      "Thermosphere",
+      "Mesosphere"
+    ],
+    "correctIndex": 3,
+    "funFact": "The top of the mesosphere—around 85 km up—is the coldest spot in Earth's atmosphere, dipping below -90°C.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-135",
+    "category": "science",
+    "prompt": "What is the name for soft, crumbly ice pellets formed when supercooled water droplets freeze onto falling snowflakes?",
+    "options": [
+      "Graupel",
+      "Hail",
+      "Hoarfrost",
+      "Glaze"
+    ],
+    "correctIndex": 0,
+    "funFact": "Unlike hard hailstones forged in summer thunderstorms, graupel—often called 'snow pellets'—feels like tiny Styrofoam beads.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-136",
+    "category": "science",
+    "prompt": "Which atmospheric phenomenon traps cool air beneath a layer of warmer air above, often locking smog over cities?",
+    "options": [
+      "Ekman spiral",
+      "Adiabatic lapse",
+      "Temperature inversion",
+      "Foehn effect"
+    ],
+    "correctIndex": 2,
+    "funFact": "Los Angeles and Salt Lake City experience frequent winter inversions because surrounding mountains act like a bowl holding cold air in place.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-137",
+    "category": "science",
+    "prompt": "Approximately how hot does the air channel inside a bolt of lightning get—hotter than the surface of the Sun?",
+    "options": [
+      "About 3,000°C",
+      "About 10,000°C",
+      "About 30,000°C",
+      "About 150,000°C"
+    ],
+    "correctIndex": 2,
+    "funFact": "Heating air to 30,000°C in a fraction of a millisecond causes it to expand explosively, creating the shockwave we hear as thunder.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-138",
+    "category": "science",
+    "prompt": "Which green pigment absorbs sunlight to power photosynthesis in plant leaves?",
+    "options": [
+      "Carotene",
+      "Melanin",
+      "Chlorophyll",
+      "Anthocyanin"
+    ],
+    "correctIndex": 2,
+    "funFact": "Chlorophyll absorbs red and blue wavelengths strongly while reflecting green light, which is why most foliage looks green to us.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-139",
+    "category": "science",
+    "prompt": "What microscopic pores on the underside of leaves open and close to exchange carbon dioxide, oxygen, and water vapor?",
+    "options": [
+      "Stomata",
+      "Rhizomes",
+      "Spores",
+      "Pistils"
+    ],
+    "correctIndex": 0,
+    "funFact": "Each stoma is flanked by two inflatable guard cells that slam the pore shut during drought to prevent deadly water loss.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-140",
+    "category": "science",
+    "prompt": "What process describes plants releasing water vapor into the atmosphere through their leaves?",
+    "options": [
+      "Fermentation",
+      "Germination",
+      "Pollination",
+      "Transpiration"
+    ],
+    "correctIndex": 3,
+    "funFact": "A single large oak tree can transpire more than 400 liters of water into the air on a warm summer day.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-141",
+    "category": "science",
+    "prompt": "Which carnivorous plant snaps shut in a fraction of a second when an insect brushes its trigger hairs twice?",
+    "options": [
+      "Venus flytrap",
+      "Bladderwort",
+      "Pitcher plant",
+      "Sundew"
+    ],
+    "correctIndex": 0,
+    "funFact": "Requiring two touches within about 20 seconds stops the Venus flytrap from wasting energy closing on stray raindrops.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-142",
+    "category": "science",
+    "prompt": "Are mushrooms classified scientifically as plants, animals, or their own kingdom of fungi?",
+    "options": [
+      "Plants",
+      "Animals",
+      "Fungi",
+      "Protists"
+    ],
+    "correctIndex": 2,
+    "funFact": "Genetically, fungi are actually closer cousins to animals than to plants—and their cell walls are built from chitin, like crab shells.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-143",
+    "category": "science",
+    "prompt": "What type of trees—such as oaks and maples—shed their broad leaves annually before winter?",
+    "options": [
+      "Epiphytic",
+      "Deciduous",
+      "Succulent",
+      "Coniferous"
+    ],
+    "correctIndex": 1,
+    "funFact": "Autumn foliage turns gold and crimson when trees pull green chlorophyll back into their branches, revealing hidden yellow and red pigments.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-144",
+    "category": "science",
+    "prompt": "Which vascular plant tissue transports water and dissolved minerals upward from the roots to the leaves?",
+    "options": [
+      "Cortex",
+      "Xylem",
+      "Phloem",
+      "Cambium"
+    ],
+    "correctIndex": 1,
+    "funFact": "Wood itself is mostly ancient xylem tubes; phloem carries sugary sap down and around the plant.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-145",
+    "category": "science",
+    "prompt": "What name is given to flowering plants whose seeds develop enclosed inside a fruit?",
+    "options": [
+      "Pteridophytes",
+      "Bryophytes",
+      "Gymnosperms",
+      "Angiosperms"
+    ],
+    "correctIndex": 3,
+    "funFact": "Angiosperms account for roughly 80% of all living green plant species, from roses and grasses to mighty oak trees.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-146",
+    "category": "science",
+    "prompt": "A lichen growing on a rock or tree bark is a symbiotic partnership between a fungus and which other organism?",
+    "options": [
+      "A moss",
+      "A tiny fern",
+      "A soil nematode",
+      "An alga or cyanobacterium"
+    ],
+    "correctIndex": 3,
+    "funFact": "The photosynthetic partner supplies sugars while the fungus builds a tough shelter capable of surviving Arctic tundra and even open space.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-147",
+    "category": "science",
+    "prompt": "Why do farmers rotate crops with legumes like soybeans, clover, or peas to naturally enrich soil?",
+    "options": [
+      "Root bacteria fix nitrogen",
+      "Leaves block soil erosion",
+      "Stems neutralize acid",
+      "They repel crop pests"
+    ],
+    "correctIndex": 0,
+    "funFact": "Rhizobium bacteria living in legume root nodules convert inert nitrogen gas from air into plant-ready ammonia.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-148",
+    "category": "science",
+    "prompt": "What growth response causes a houseplant's stems to bend toward a sunny window?",
+    "options": [
+      "Phototropism",
+      "Gravitropism",
+      "Thigmotropism",
+      "Hydrotropism"
+    ],
+    "correctIndex": 0,
+    "funFact": "The plant hormone auxin accumulates on the shaded side of the stem, stretching those cells longer so the shoot curves toward light.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-149",
+    "category": "science",
+    "prompt": "What term describes a species—like sea otters or wolves—whose presence disproportionately holds an entire ecosystem together?",
+    "options": [
+      "Invasive species",
+      "Indicator species",
+      "Pioneer species",
+      "Keystone species"
+    ],
+    "correctIndex": 3,
+    "funFact": "When wolves returned to Yellowstone in 1995, curbing elk overgrazing helped riverside willows, beavers, and songbirds rebound.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-150",
+    "category": "science",
+    "prompt": "What underground web of symbiotic fungal threads connects forest tree roots, trading nutrients and chemical warnings?",
+    "options": [
+      "Tapetum",
+      "Rhizosphere crust",
+      "Taproot lattice",
+      "Mycorrhizal network"
+    ],
+    "correctIndex": 3,
+    "funFact": "Nicknamed the 'Wood Wide Web,' mycorrhizal fungi help over 90% of land plants absorb phosphorus and water in exchange for sugars.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-151",
+    "category": "science",
+    "prompt": "Which massive honey fungus (Armillaria ostoyae) in Oregon is widely recognized as Earth's largest living organism by area?",
+    "options": [
+      "Great Barrier Reef coral",
+      "Pando aspen clone",
+      "Giant sequoia General Sherman",
+      "Humongous Fungus"
+    ],
+    "correctIndex": 3,
+    "funFact": "Hidden mostly underground as a single clonal mycelium, the Oregon honey fungus spans nearly 9 square kilometers and is thousands of years old.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-152",
+    "category": "science",
+    "prompt": "What ecological process occurs when excess fertilizer runoff triggers explosive algae blooms that strip oxygen from lakes?",
+    "options": [
+      "Desertification",
+      "Eutrophication",
+      "Salinization",
+      "Bioremediation"
+    ],
+    "correctIndex": 1,
+    "funFact": "When massive algae blooms die and decompose, bacteria consume dissolved oxygen, creating aquatic 'dead zones' where fish suffocate.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-153",
+    "category": "science",
+    "prompt": "Which ancient seedless vascular plants—relatives of ferns—were the dominant giants of Carboniferous coal-forming swamps?",
+    "options": [
+      "Cycads",
+      "Clubmosses and horsetails",
+      "Ginkgoes",
+      "Conifers"
+    ],
+    "correctIndex": 1,
+    "funFact": "Tree-sized scale trees like Lepidodendron towered over 30 meters high before their buried remains compressed into much of today's coal.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-154",
+    "category": "science",
+    "prompt": "What biochemical pathway lets cacti and pineapples open their stomata only at cool nighttimes to conserve desert water?",
+    "options": [
+      "Chemosynthesis",
+      "CAM photosynthesis",
+      "C3 photosynthesis",
+      "Calvin bypass"
+    ],
+    "correctIndex": 1,
+    "funFact": "Crassulacean Acid Metabolism (CAM) stores nighttime carbon dioxide as malic acid until sunrise provides energy to turn it into sugar.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-155",
+    "category": "science",
+    "prompt": "What term describes the increasing concentration of persistent toxins like mercury as they move up a food chain?",
+    "options": [
+      "Biofiltration",
+      "Biodegradation",
+      "Biomagnification",
+      "Biosynthesis"
+    ],
+    "correctIndex": 2,
+    "funFact": "Because top predators eat many contaminated prey over a lifetime, tuna and swordfish accumulate far more mercury than tiny plankton.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-156",
+    "category": "science",
+    "prompt": "What optical phenomenon splits white sunlight into a rainbow of colors as it passes through a glass prism?",
+    "options": [
+      "Absorption",
+      "Polarization",
+      "Dispersion",
+      "Fluorescence"
+    ],
+    "correctIndex": 2,
+    "funFact": "Violet light bends slightly more than red light inside glass, fanning white sunlight out into the visible spectrum.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-157",
+    "category": "science",
+    "prompt": "Why does an ambulance siren sound higher-pitched as it races toward you and lower as it speeds away?",
+    "options": [
+      "Doppler effect",
+      "Resonance",
+      "Acoustic shielding",
+      "Echo cancellation"
+    ],
+    "correctIndex": 0,
+    "funFact": "Astronomers use the exact same Doppler effect on starlight to tell whether distant galaxies are moving away from Earth.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-158",
+    "category": "science",
+    "prompt": "What logarithmic unit is used to measure the intensity or loudness of sound?",
+    "options": [
+      "Tesla",
+      "Candela",
+      "Decibel",
+      "Hertz"
+    ],
+    "correctIndex": 2,
+    "funFact": "Every increase of 10 decibels represents ten times more sound intensity and sounds roughly twice as loud to human ears.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-159",
+    "category": "science",
+    "prompt": "Which type of electromagnetic radiation lies just beyond the violet end of visible light and causes sunburns?",
+    "options": [
+      "Ultraviolet",
+      "Microwave",
+      "Infrared",
+      "Radio wave"
+    ],
+    "correctIndex": 0,
+    "funFact": "Honeybees and many birds can actually see ultraviolet patterns on flower petals that are completely invisible to human eyes.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-160",
+    "category": "science",
+    "prompt": "Does sound travel faster through dry air, liquid water, or solid steel?",
+    "options": [
+      "Dry air",
+      "All travel at the same speed",
+      "Solid steel",
+      "Liquid water"
+    ],
+    "correctIndex": 2,
+    "funFact": "Because molecules in steel are packed tightly and spring back rapidly, sound races through steel at nearly 6,000 meters per second—17 times faster than in air.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-161",
+    "category": "science",
+    "prompt": "What physical quantity of a sound wave determines whether we hear a high pitch or a low pitch?",
+    "options": [
+      "Amplitude",
+      "Frequency",
+      "Velocity",
+      "Phase"
+    ],
+    "correctIndex": 1,
+    "funFact": "Healthy young human ears generally hear frequencies from about 20 Hertz up to 20,000 Hertz.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-162",
+    "category": "science",
+    "prompt": "Which scientist's law relates voltage, electric current, and resistance in the equation V = I × R?",
+    "options": [
+      "Alessandro Volta",
+      "Georg Ohm",
+      "André-Marie Ampère",
+      "Michael Faraday"
+    ],
+    "correctIndex": 1,
+    "funFact": "Ohm's simple triangle of voltage, current, and resistance remains the first formula every electronics student learns.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-163",
+    "category": "science",
+    "prompt": "Which light-scattering effect explains why Earth's daytime sky looks blue while sunsets glow fiery red?",
+    "options": [
+      "Raman scattering",
+      "Rayleigh scattering",
+      "Compton scattering",
+      "Tyndall effect"
+    ],
+    "correctIndex": 1,
+    "funFact": "Air molecules scatter short blue wavelengths far more effectively than red; at sunset, light travels through extra atmosphere, leaving mostly reds and oranges.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-164",
+    "category": "science",
+    "prompt": "What optical principle traps light pulses inside flexible glass fiber-optic cables even when the cable bends?",
+    "options": [
+      "Total internal reflection",
+      "Diffraction",
+      "Chromatic aberration",
+      "Birefringence"
+    ],
+    "correctIndex": 0,
+    "funFact": "Undersea fiber-optic cables using total internal reflection carry more than 95% of all intercontinental internet traffic.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-165",
+    "category": "science",
+    "prompt": "What does the acronym LASER stand for?",
+    "options": [
+      "Light Amplification by Stimulated Emission of Radiation",
+      "Light Absorption via Synchronized Electron Refraction",
+      "Localized Acoustic Signal Energy Resonance",
+      "Linear Atomic Spectrum Energy Ray"
+    ],
+    "correctIndex": 0,
+    "funFact": "Unlike a flashlight whose light waves scatter chaotically, laser photons march in lockstep with a single wavelength and direction.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-166",
+    "category": "science",
+    "prompt": "How do polarized sunglasses dramatically cut blinding glare bouncing off water or wet roads?",
+    "options": [
+      "They block horizontally oriented light waves",
+      "They reflect all blue light",
+      "They convert glare into infrared",
+      "They double the lens thickness"
+    ],
+    "correctIndex": 0,
+    "funFact": "Light reflecting off flat surfaces becomes mostly horizontally polarized, so a vertical filter slices away glare without darkening everything.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-167",
+    "category": "science",
+    "prompt": "Which type of electrical current reverses direction periodically—50 or 60 times a second—in household wall outlets?",
+    "options": [
+      "Eddy current",
+      "Direct current (DC)",
+      "Static current",
+      "Alternating current (AC)"
+    ],
+    "correctIndex": 3,
+    "funFact": "Nikola Tesla and George Westinghouse championed AC because transformers can easily step its voltage up for low-loss long-distance transmission.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-168",
+    "category": "science",
+    "prompt": "What term describes sound waves with frequencies below 20 Hz, too low for humans to hear yet felt by elephants and volcanoes?",
+    "options": [
+      "Ultrasound",
+      "Infrasound",
+      "Supersonic",
+      "Hypersonic"
+    ],
+    "correctIndex": 1,
+    "funFact": "Global infrasound listening stations originally built to detect nuclear tests also track volcanic eruptions and exploding meteors.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-169",
+    "category": "science",
+    "prompt": "Moving a magnet back and forth inside a coil of wire generates an electric current through which discovery by Michael Faraday?",
+    "options": [
+      "Photoelectric effect",
+      "Hall effect",
+      "Electromagnetic induction",
+      "Thermoelectric effect"
+    ],
+    "correctIndex": 2,
+    "funFact": "Nearly every power plant on Earth—from wind turbines to hydroelectric dams—relies on Faraday's induction to generate electricity.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-170",
+    "category": "science",
+    "prompt": "Albert Einstein won the 1921 Nobel Prize in Physics not for relativity, but for explaining which phenomenon?",
+    "options": [
+      "Bose-Einstein condensation",
+      "Brownian motion",
+      "Gravitational lensing",
+      "The photoelectric effect"
+    ],
+    "correctIndex": 3,
+    "funFact": "By showing light knocks electrons off metal only in discrete energy packets called photons, Einstein helped launch quantum mechanics.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-171",
+    "category": "science",
+    "prompt": "Which mathematical law predicts the exact angle at which a light ray bends when crossing from air into glass or water?",
+    "options": [
+      "Brewster's law",
+      "Wien's law",
+      "Beer-Lambert law",
+      "Snell's law"
+    ],
+    "correctIndex": 3,
+    "funFact": "Though named after Dutch astronomer Willebrord Snellius, the Persian scholar Ibn Sahl actually wrote the same refraction law over 600 years earlier.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-172",
+    "category": "science",
+    "prompt": "What creates the shimmering rainbow swirls on a soap bubble or an oil slick floating on water?",
+    "options": [
+      "Fluorescence",
+      "Refraction through droplets",
+      "Phosphorescence",
+      "Thin-film interference"
+    ],
+    "correctIndex": 3,
+    "funFact": "Light waves bouncing off the top and bottom of the ultra-thin film reinforce some colors and cancel others depending on exact thickness.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-173",
+    "category": "science",
+    "prompt": "Whose four celebrated 1860s equations unified electricity, magnetism, and light as aspects of a single electromagnetic field?",
+    "options": [
+      "James Clerk Maxwell",
+      "Hans Christian Ørsted",
+      "Heinrich Hertz",
+      "Carl Friedrich Gauss"
+    ],
+    "correctIndex": 0,
+    "funFact": "When Maxwell calculated the speed of electromagnetic waves from his equations, it matched the measured speed of light—proving light itself is an electromagnetic wave.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-174",
+    "category": "science",
+    "prompt": "What is the name of the swirling electric currents induced inside solid metal conductors when exposed to changing magnetic fields?",
+    "options": [
+      "Eddy currents",
+      "Leakage currents",
+      "Displacement currents",
+      "Drift currents"
+    ],
+    "correctIndex": 0,
+    "funFact": "Roller coasters and high-speed trains use eddy current brakes to slow down smoothly with magnets and zero mechanical friction wear.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-175",
+    "category": "science",
+    "prompt": "Which Scottish bacteriologist accidentally discovered penicillin in 1928 after mold contaminated a Petri dish?",
+    "options": [
+      "Louis Pasteur",
+      "Joseph Lister",
+      "Alexander Fleming",
+      "Robert Koch"
+    ],
+    "correctIndex": 2,
+    "funFact": "Fleming noticed a clear ring around the green Penicillium mold where deadly staph bacteria had dissolved—ushering in the antibiotic age.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-176",
+    "category": "science",
+    "prompt": "Which pioneering scientist became the first person to win two Nobel Prizes, claiming honors in both Physics and Chemistry?",
+    "options": [
+      "Marie Curie",
+      "Linus Pauling",
+      "Albert Einstein",
+      "Dorothy Hodgkin"
+    ],
+    "correctIndex": 0,
+    "funFact": "Marie Curie's laboratory notebooks from the 1890s remain so radioactive they are still kept in lead-lined boxes in Paris.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-177",
+    "category": "science",
+    "prompt": "Which Russian chemist arranged elements by atomic weight in 1869 and boldly left gaps for undiscovered elements?",
+    "options": [
+      "John Dalton",
+      "Robert Boyle",
+      "Dmitri Mendeleev",
+      "Antoine Lavoisier"
+    ],
+    "correctIndex": 2,
+    "funFact": "Mendeleev predicted the exact density and melting point of gallium and germanium years before chemists ever found them.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-178",
+    "category": "science",
+    "prompt": "Which 19th-century naturalist sailed aboard HMS Beagle before publishing 'On the Origin of Species'?",
+    "options": [
+      "Charles Darwin",
+      "Carl Linnaeus",
+      "Alfred Russel Wallace",
+      "Jean-Baptiste Lamarck"
+    ],
+    "correctIndex": 0,
+    "funFact": "Darwin spent more than 20 years quietly gathering evidence and only rushed to publish after Wallace independently conceived natural selection.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-179",
+    "category": "science",
+    "prompt": "Which Moravian friar uncovered the fundamental laws of genetic inheritance by crossbreeding thousands of garden pea plants?",
+    "options": [
+      "Francis Galton",
+      "Gregor Mendel",
+      "Thomas Hunt Morgan",
+      "Hugo de Vries"
+    ],
+    "correctIndex": 1,
+    "funFact": "Mendel grew roughly 28,000 pea plants over eight years, yet his 1866 paper sat largely ignored until three botanists rediscovered it in 1900.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-180",
+    "category": "science",
+    "prompt": "Which German physicist discovered X-rays in 1895 and captured the first ghostly radiograph of his wife's ringed hand?",
+    "options": [
+      "Heinrich Hertz",
+      "Max Planck",
+      "Ernest Rutherford",
+      "Wilhelm Röntgen"
+    ],
+    "correctIndex": 3,
+    "funFact": "Röntgen named them 'X-rays' for the mathematical unknown and refused to patent the discovery so doctors worldwide could use it freely.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-181",
+    "category": "science",
+    "prompt": "Which English physician pioneered the world's first successful vaccine in 1796 by using mild cowpox to protect against smallpox?",
+    "options": [
+      "John Snow",
+      "William Harvey",
+      "Edward Jenner",
+      "Jonas Salk"
+    ],
+    "correctIndex": 2,
+    "funFact": "The word 'vaccine' itself comes from vacca, the Latin word for cow, honoring Jenner's cowpox breakthrough.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-182",
+    "category": "science",
+    "prompt": "Which British X-ray crystallographer captured 'Photo 51,' the decisive image revealing DNA's helical geometry?",
+    "options": [
+      "Jocelyn Bell Burnell",
+      "Ada Lovelace",
+      "Rosalind Franklin",
+      "Rita Levi-Montalcini"
+    ],
+    "correctIndex": 2,
+    "funFact": "Franklin also pioneered groundbreaking structural studies of the tobacco mosaic and polio viruses before her early death at age 37.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-183",
+    "category": "science",
+    "prompt": "Which American virologist developed the first safe, effective injected polio vaccine in 1955 and famously declined to patent it?",
+    "options": [
+      "Maurice Hilleman",
+      "Albert Sabin",
+      "Katalin Karikó",
+      "Jonas Salk"
+    ],
+    "correctIndex": 3,
+    "funFact": "When asked who owned the vaccine's patent, Salk famously replied, 'Well, the people, I would say. Could you patent the sun?'",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-184",
+    "category": "science",
+    "prompt": "Which New Zealand-born physicist discovered the tiny, dense atomic nucleus through his 1909 gold-foil experiment?",
+    "options": [
+      "Niels Bohr",
+      "James Chadwick",
+      "J.J. Thomson",
+      "Ernest Rutherford"
+    ],
+    "correctIndex": 3,
+    "funFact": "Seeing alpha particles bounce straight back off thin gold leaf stunned Rutherford—he likened it to firing a cannon shell at tissue paper and having it rebound.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-185",
+    "category": "science",
+    "prompt": "Which two scientists shared the 2020 Nobel Prize in Chemistry for developing CRISPR-Cas9 gene editing?",
+    "options": [
+      "Jennifer Doudna & Emmanuelle Charpentier",
+      "Katalin Karikó & Drew Weissman",
+      "Elizabeth Blackburn & Carol Greider",
+      "Frances Arnold & George Smith"
+    ],
+    "correctIndex": 0,
+    "funFact": "It marked the first time in Nobel history that a science prize was awarded jointly to two women without a male co-recipient.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-186",
+    "category": "science",
+    "prompt": "Which French chemist is hailed as the 'father of modern chemistry' for establishing conservation of mass and naming oxygen?",
+    "options": [
+      "Antoine Lavoisier",
+      "Joseph Priestley",
+      "Amedeo Avogadro",
+      "Louis Gay-Lussac"
+    ],
+    "correctIndex": 0,
+    "funFact": "Tragically, Lavoisier was guillotined during the French Revolution's Reign of Terror in 1794; mathematician Lagrange mourned that it took a moment to sever a head a century could not replace.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-187",
+    "category": "science",
+    "prompt": "Which Victorian physician traced London's deadly 1854 cholera outbreak to a contaminated Broad Street water pump, founding epidemiology?",
+    "options": [
+      "Ignaz Semmelweis",
+      "Joseph Lister",
+      "Florence Nightingale",
+      "John Snow"
+    ],
+    "correctIndex": 3,
+    "funFact": "By plotting deaths on a neighborhood dot map and persuading officials to remove the pump handle, Snow proved cholera spread through water rather than 'bad air.'",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-188",
+    "category": "science",
+    "prompt": "Which Austrian-Swedish physicist first explained the theoretical mechanism of nuclear fission in 1938 yet was overlooked by the Nobel committee?",
+    "options": [
+      "Chien-Shiung Wu",
+      "Emmy Noether",
+      "Maria Goeppert Mayer",
+      "Lise Meitner"
+    ],
+    "correctIndex": 3,
+    "funFact": "Element 109 on the periodic table—meitnerium (Mt)—was named in her honor in 1997, securing her lasting legacy.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-189",
+    "category": "science",
+    "prompt": "Which American geneticist won an unshared 1983 Nobel Prize for discovering 'jumping genes' (transposons) in multicolored maize?",
+    "options": [
+      "Barbara McClintock",
+      "Nettie Stevens",
+      "Christiane Nüsslein-Volhard",
+      "Lynn Margulis"
+    ],
+    "correctIndex": 0,
+    "funFact": "Her peers dismissed her transposon findings for nearly two decades before molecular biology confirmed mobile DNA exists in humans too.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-190",
+    "category": "science",
+    "prompt": "Which biochemist invented the polymerase chain reaction (PCR) in 1983, letting labs copy a single snippet of DNA billions of times?",
+    "options": [
+      "Kary Mullis",
+      "Frederick Sanger",
+      "Craig Venter",
+      "Paul Berg"
+    ],
+    "correctIndex": 0,
+    "funFact": "PCR relies on a heat-proof enzyme harvested from Thermus aquaticus, a microbe discovered thriving in Yellowstone's boiling hot springs.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-191",
+    "category": "science",
+    "prompt": "Which Hungarian obstetrician was ridiculed in the 1840s for proving that doctors washing hands in chlorinated lime slashed childbirth fever deaths?",
+    "options": [
+      "Theodor Billroth",
+      "Ignaz Semmelweis",
+      "Paul Ehrlich",
+      "Rudolf Virchow"
+    ],
+    "correctIndex": 1,
+    "funFact": "Today the 'Semmelweis reflex' describes the human tendency to reject solid new evidence simply because it clashes with entrenched habits.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-192",
+    "category": "science",
+    "prompt": "Which 2023 Nobel laureate overcame decades of grant rejections to make modified mRNA safe for human vaccines?",
+    "options": [
+      "Donna Strickland",
+      "Katalin Karikó",
+      "Tu Youyou",
+      "May-Britt Moser"
+    ],
+    "correctIndex": 1,
+    "funFact": "Replacing uridine with pseudouridine stopped the human immune system from attacking synthetic mRNA, paving the way for COVID-19 vaccines.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-193",
+    "category": "science",
+    "prompt": "Why does solid ice float on top of liquid water instead of sinking like almost every other solid?",
+    "options": [
+      "Ice has lower gravity",
+      "Water pushes cold objects up",
+      "Trapped air pockets",
+      "Ice expands into a less dense crystal lattice"
+    ],
+    "correctIndex": 3,
+    "funFact": "Because ice floats and insulates water underneath, fish and aquatic life can survive freezing winters in lakes and oceans.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-194",
+    "category": "science",
+    "prompt": "Which gas creates the fizzy volcano foam when you mix baking soda with vinegar?",
+    "options": [
+      "Nitrogen",
+      "Oxygen",
+      "Hydrogen",
+      "Carbon dioxide"
+    ],
+    "correctIndex": 3,
+    "funFact": "The acid-base reaction between acetic acid and sodium bicarbonate instantly releases carbon dioxide bubbles, water, and sodium acetate.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-195",
+    "category": "science",
+    "prompt": "Why do road crews spread salt on icy streets during winter storms?",
+    "options": [
+      "Salt absorbs moisture into vapor",
+      "Salt generates chemical heat",
+      "Salt makes tires stickier",
+      "Salt lowers the freezing point of water"
+    ],
+    "correctIndex": 3,
+    "funFact": "Dissolved salt ions interfere with water molecules locking into ice crystals, dropping the freezing point as low as -21°C for saturated brine.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-196",
+    "category": "science",
+    "prompt": "What invisible force pulls water molecules tightly together at the surface, letting water strider insects skate across ponds?",
+    "options": [
+      "Buoyancy",
+      "Surface tension",
+      "Viscosity",
+      "Capillary action"
+    ],
+    "correctIndex": 1,
+    "funFact": "Hydrogen bonds give water unusually high surface tension—strong enough to support a gently placed steel paperclip.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-197",
+    "category": "science",
+    "prompt": "How does a vacuum thermos flask keep hot coffee steaming or iced water chilled for hours?",
+    "options": [
+      "An airless gap blocks conduction and convection",
+      "Mirrored copper absorbs heat",
+      "Special foam generates cold",
+      "Pressurized nitrogen slows boiling"
+    ],
+    "correctIndex": 0,
+    "funFact": "Scottish scientist James Dewar invented the vacuum flask in 1892 to store liquid gases—not realizing he had also created a picnic staple.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sci-198",
+    "category": "science",
+    "prompt": "Why do pressure cookers cook tough beans and stews much faster than an open pot?",
+    "options": [
+      "Aluminum conducts faster under pressure",
+      "High pressure breaks proteins mechanically",
+      "Water evaporates faster",
+      "Trapped steam raises water's boiling point"
+    ],
+    "correctIndex": 3,
+    "funFact": "At roughly twice normal atmospheric pressure, water boils near 121°C instead of 100°C, accelerating cooking reactions dramatically.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-199",
+    "category": "science",
+    "prompt": "Which chemical reaction between amino acids and sugars gives seared steaks, toasted bread, and roasted coffee their rich brown flavor?",
+    "options": [
+      "Maillard reaction",
+      "Saponification",
+      "Oxidation",
+      "Caramelization"
+    ],
+    "correctIndex": 0,
+    "funFact": "Named after French chemist Louis-Camille Maillard, the reaction kicks into high gear above 140°C—which is why boiled food rarely browns.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-200",
+    "category": "science",
+    "prompt": "Why do water droplets skitter and dance across a sizzling-hot skillet instead of boiling away instantly?",
+    "options": [
+      "Bernoulli effect",
+      "Marangoni effect",
+      "Venturi effect",
+      "Leidenfrost effect"
+    ],
+    "correctIndex": 3,
+    "funFact": "A thin cushion of insulating steam forms beneath each droplet, lifting it off the hot pan and slowing down heat transfer.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-201",
+    "category": "science",
+    "prompt": "How do soap molecules lift greasy oil stains off your hands so water can rinse them away?",
+    "options": [
+      "By trapping oil inside micelles",
+      "By bleaching lipid molecules",
+      "By evaporating grease rapidly",
+      "By raising water temperature"
+    ],
+    "correctIndex": 0,
+    "funFact": "Each soap molecule has an oil-loving tail and water-loving head—the same structure that bursts the fatty outer envelopes of many viruses.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-202",
+    "category": "science",
+    "prompt": "What causes the shimmering puddle-like 'mirage' you see on a sun-baked highway in summer?",
+    "options": [
+      "Humidity condensing on pavement",
+      "Heat waves creating static electricity",
+      "Light bending upward through hot air near the road",
+      "Evaporating asphalt oil"
+    ],
+    "correctIndex": 2,
+    "funFact": "Hot air right above the blacktop is less dense than cooler air above it, refracting blue sky light upward so it looks like water.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-203",
+    "category": "science",
+    "prompt": "Why does slicing a raw onion trigger stinging eyes and tears?",
+    "options": [
+      "Starch particles scratch the cornea",
+      "Damaged cells release a volatile sulfur gas",
+      "Citric acid sprays outward",
+      "Onion sap evaporates potassium"
+    ],
+    "correctIndex": 1,
+    "funFact": "Chilling an onion before chopping slows the enzymes that produce syn-propanethial-S-oxide, cutting down on kitchen tears.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-204",
+    "category": "science",
+    "prompt": "How does a microwave oven heat food so quickly without heating a dry ceramic plate much?",
+    "options": [
+      "By inducing electric sparks in salt",
+      "By rapidly flipping polar water molecules back and forth",
+      "By compressing air inside the chamber",
+      "By blasting food with infrared beams"
+    ],
+    "correctIndex": 1,
+    "funFact": "At 2.45 billion cycles per second, oscillating electric fields jostle water molecules into molecular friction that turns straight into heat.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sci-205",
+    "category": "science",
+    "prompt": "Which gas law explains why popping open a cold soda can releases bubbles as dissolved carbon dioxide rushes out of solution?",
+    "options": [
+      "Graham's law",
+      "Henry's law",
+      "Charles's law",
+      "Dalton's law"
+    ],
+    "correctIndex": 1,
+    "funFact": "Henry's law also explains decompression sickness ('the bends'), when nitrogen dissolved under deep-sea pressure bubbles out if a diver ascends too fast.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-206",
+    "category": "science",
+    "prompt": "What causes the shock you get touching a metal doorknob after shuffling across a carpet in dry winter air?",
+    "options": [
+      "Piezoelectric discharge",
+      "Magnetic induction",
+      "Galvanic corrosion",
+      "Triboelectric charging"
+    ],
+    "correctIndex": 3,
+    "funFact": "Friction strips electrons from one material onto another—a tiny carpet zap can pack over 10,000 volts, though harmlessly minuscule current.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-207",
+    "category": "science",
+    "prompt": "Which enzyme causes freshly sliced apples to turn brown when exposed to oxygen in the air?",
+    "options": [
+      "Catalase",
+      "Amylase",
+      "Pepsin",
+      "Polyphenol oxidase"
+    ],
+    "correctIndex": 3,
+    "funFact": "A squeeze of lemon juice slows browning because its acidity disables polyphenol oxidase while vitamin C acts as an antioxidant.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sci-208",
+    "category": "science",
+    "prompt": "What is the scientific term for the pleasant earthy scent released when rain falls on dry soil after a warm spell?",
+    "options": [
+      "Aerosolization",
+      "Sublimation",
+      "Petrichor",
+      "Efflorescence"
+    ],
+    "correctIndex": 2,
+    "funFact": "Coined by two Australian scientists in 1964, petrichor combines plant oils with geosmin—a molecule produced by soil bacteria that humans can detect at parts per trillion.",
+    "difficulty": "hard"
+  }
+]
