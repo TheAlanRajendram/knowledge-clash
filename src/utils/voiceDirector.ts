@@ -289,15 +289,27 @@ class VoiceDirector {
 
   private poolHistory = new Map<string, string[]>();
 
+  private resolveLocalizedId(clipId: string): string {
+    if (this.language === 'da' && VOICE_CLIPS[`da_${clipId}`]) {
+      return `da_${clipId}`;
+    }
+    return clipId;
+  }
+
   /**
    * Picks a fresh clip from a pool without repeating recent lines back-to-back.
+   * When playing in Danish, prefers pool entries that have a synthesized da_* clip.
    */
   pickFreshClip(clipIds: string[], poolKey?: string): string | null {
-    const valid = clipIds.filter((id) => Boolean(VOICE_CLIPS[id]));
+    let valid = clipIds.filter((id) => Boolean(VOICE_CLIPS[this.resolveLocalizedId(id)]));
+    if (this.language === 'da') {
+      const daValid = valid.filter((id) => Boolean(VOICE_CLIPS[`da_${id}`]));
+      if (daValid.length > 0) valid = daValid;
+    }
     if (valid.length === 0) return null;
     if (valid.length === 1) return valid[0];
 
-    const key = poolKey || valid.join(',');
+    const key = `${this.language}:${poolKey || valid.join(',')}`;
     let used = this.poolHistory.get(key) || [];
     let candidates = valid.filter((id) => !used.includes(id));
     if (candidates.length === 0) {
@@ -323,7 +335,9 @@ class VoiceDirector {
    * Seamlessly stitches multiple clips back-to-back (e.g., character reaction + Rex quip).
    */
   playSequence(clipIds: string[], opts?: { interrupt?: boolean; cooldownMs?: number }) {
-    const valid = clipIds.filter((id) => Boolean(VOICE_CLIPS[id]));
+    const valid = clipIds
+      .map((id) => this.resolveLocalizedId(id))
+      .filter((id) => Boolean(VOICE_CLIPS[id]));
     if (valid.length === 0) return;
     this.playClip(valid[0], { interrupt: opts?.interrupt, cooldownMs: opts?.cooldownMs });
     for (let i = 1; i < valid.length; i += 1) {

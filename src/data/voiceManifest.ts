@@ -537,6 +537,517 @@ export const VOICE_CLIPS: Record<string, VoiceClipMeta> = {
     "text": "Whoa there! This ain't my first rodeo, get it off me!",
     "url": "/audio/voices/char_cactus_panic.mp3"
   },
+  "ann_lineup": {
+    "id": "ann_lineup",
+    "speaker": "announcer",
+    "mood": "hype",
+    "text": "Next up! The Lineup! Four categories! One-X through Four-X gold chips! Bet on your own brain!",
+    "url": "/audio/voices/ann_lineup.mp3"
+  },
+  "ann_crown": {
+    "id": "ann_crown",
+    "speaker": "announcer",
+    "mood": "finale",
+    "text": "Welcome to Crown Quest! Light up the studio ring, choose your stride, and forge the Knowledge Crown!",
+    "url": "/audio/voices/ann_crown.mp3"
+  },
+  "host_lineup_open": {
+    "id": "host_lineup_open",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "Four gorgeous category cards on your phones! Slap that four-X multiplier on your dream topic, and hide the one-X where nobody can see it!",
+    "url": "/audio/voices/host_lineup_open.mp3"
+  },
+  "host_crown_stride": {
+    "id": "host_crown_stride",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "Pick your direction around the Studio Ring and choose your Stride Risk! Play it safe for one step, or leap three spaces straight into a Crown Hub!",
+    "url": "/audio/voices/host_crown_stride.mp3"
+  },
+  "host_crown_move": {
+    "id": "host_crown_move",
+    "speaker": "host",
+    "mood": "celebrate",
+    "text": "Look at those challengers flying around the broadcast ring! That's how you hunt a Knowledge Crown!",
+    "url": "/audio/voices/host_crown_move.mp3"
+  },
+  "story_shardforged": {
+    "id": "story_shardforged",
+    "speaker": "host",
+    "mood": "celebrate",
+    "text": "Boom! A gleaming Knowledge Crown Shard forged live in Studio One!",
+    "url": "/audio/voices/story_shardforged.mp3"
+  },
+  "story_crownmatchpoint": {
+    "id": "story_crownmatchpoint",
+    "speaker": "host",
+    "mood": "shock",
+    "text": "Match point in the studio! One more Crown Shard and we are heading straight to the Center Summit Finale!",
+    "url": "/audio/voices/story_crownmatchpoint.mp3"
+  },
+  "story_lineup4xhit": {
+    "id": "story_lineup4xhit",
+    "speaker": "host",
+    "mood": "celebrate",
+    "text": "Absolute masterstroke! That four-X multiplier just detonated the scoreboard!",
+    "url": "/audio/voices/story_lineup4xhit.mp3"
+  },
+  "story_lineup4xbust": {
+    "id": "story_lineup4xbust",
+    "speaker": "host",
+    "mood": "roast",
+    "text": "Ooh, tragic! A four-X gold chip goes straight up in smoke!",
+    "url": "/audio/voices/story_lineup4xbust.mp3"
+  },
+  "story_leadchange": {
+    "id": "story_leadchange",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "Stop the presses! We have a brand-new leader sitting at the top of Studio One!",
+    "url": "/audio/voices/story_leadchange.mp3"
+  },
+  "story_hugecomeback": {
+    "id": "story_hugecomeback",
+    "speaker": "host",
+    "mood": "celebrate",
+    "text": "What a rocket-powered comeback! Look at that climb up the leaderboard!",
+    "url": "/audio/voices/story_hugecomeback.mp3"
+  },
+  "story_photofinish": {
+    "id": "story_photofinish",
+    "speaker": "host",
+    "mood": "finale",
+    "text": "A razor-thin photo finish at the summit! Every millisecond counted tonight!",
+    "url": "/audio/voices/story_photofinish.mp3"
+  },
+  "story_allinwin": {
+    "id": "story_allinwin",
+    "speaker": "host",
+    "mood": "celebrate",
+    "text": "Ice in their veins! Went ALL IN at the vault and doubled the fortune!",
+    "url": "/audio/voices/story_allinwin.mp3"
+  },
+  "story_allinbust": {
+    "id": "story_allinbust",
+    "speaker": "host",
+    "mood": "shock",
+    "text": "Heartbreak at the gold vault! Risked everything and watched it vanish!",
+    "url": "/audio/voices/story_allinbust.mp3"
+  },
+  "cat_geography": {
+    "id": "cat_geography",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "Pack your passports \u2014 it's World Geography!",
+    "url": "/audio/voices/cat_geography.mp3"
+  },
+  "cat_science": {
+    "id": "cat_science",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "Safety goggles on \u2014 it's Science and Nature!",
+    "url": "/audio/voices/cat_science.mp3"
+  },
+  "cat_movies": {
+    "id": "cat_movies",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "Lights, camera, action \u2014 Movies and TV!",
+    "url": "/audio/voices/cat_movies.mp3"
+  },
+  "cat_music": {
+    "id": "cat_music",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "Crank up the studio speakers \u2014 Music and Pop Culture!",
+    "url": "/audio/voices/cat_music.mp3"
+  },
+  "cat_history": {
+    "id": "cat_history",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "Fire up the time machine \u2014 History and Myths!",
+    "url": "/audio/voices/cat_history.mp3"
+  },
+  "cat_food": {
+    "id": "cat_food",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "Hope you brought an appetite \u2014 Food and Drink!",
+    "url": "/audio/voices/cat_food.mp3"
+  },
+  "cat_sports": {
+    "id": "cat_sports",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "Game on in the arena \u2014 Sports and Games!",
+    "url": "/audio/voices/cat_sports.mp3"
+  },
+  "cat_tech": {
+    "id": "cat_tech",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "Powering up the mainframe \u2014 Tech and Inventions!",
+    "url": "/audio/voices/cat_tech.mp3"
+  },
+  "cat_animals": {
+    "id": "cat_animals",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "Unleash the wild side \u2014 Animals and Wildlife!",
+    "url": "/audio/voices/cat_animals.mp3"
+  },
+  "cat_literature": {
+    "id": "cat_literature",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "Masterpieces and page-turners \u2014 Art and Literature!",
+    "url": "/audio/voices/cat_literature.mp3"
+  },
+  "cat_videogames": {
+    "id": "cat_videogames",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "Press start, gamers \u2014 Video Games and Geek Culture!",
+    "url": "/audio/voices/cat_videogames.mp3"
+  },
+  "cat_space": {
+    "id": "cat_space",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "Three, two, one, liftoff \u2014 Space and Cosmos!",
+    "url": "/audio/voices/cat_space.mp3"
+  },
+  "host_crown_chest": {
+    "id": "host_crown_chest",
+    "speaker": "host",
+    "mood": "suspense",
+    "text": "A golden Treasure Chest right on the studio ring! Bank the safe loot, or risk it all on a bonus question?",
+    "url": "/audio/voices/host_crown_chest.mp3"
+  },
+  "host_crown_portal": {
+    "id": "host_crown_portal",
+    "speaker": "host",
+    "mood": "shock",
+    "text": "Warp Portal activated! Straight across the studio board in the blink of an eye!",
+    "url": "/audio/voices/host_crown_portal.mp3"
+  },
+  "host_crown_event": {
+    "id": "host_crown_event",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "Studio Event triggered! Next turn just got a brand-new twist for everybody on the ring!",
+    "url": "/audio/voices/host_crown_event.mp3"
+  },
+  "host_crown_crystal": {
+    "id": "host_crown_crystal",
+    "speaker": "host",
+    "mood": "celebrate",
+    "text": "They snagged the Roaming Golden Crystal! Bonus points and a fresh Tactical Movement Card!",
+    "url": "/audio/voices/host_crown_crystal.mp3"
+  },
+  "host_crown_missions": {
+    "id": "host_crown_missions",
+    "speaker": "host",
+    "mood": "finale",
+    "text": "Before we storm the Pyramid Summit, let's reveal those Secret Mission Cards!",
+    "url": "/audio/voices/host_crown_missions.mp3"
+  },
+  "da_ann_welcome": {
+    "id": "da_ann_welcome",
+    "speaker": "announcer",
+    "mood": "welcome",
+    "text": "Direkte fra Studie Et! Lysene t\u00e6nder, knapperne er klar! Dette... er Knowledge Clash!",
+    "url": "/audio/voices/da_ann_welcome.mp3"
+  },
+  "da_ann_act1": {
+    "id": "da_ann_act1",
+    "speaker": "announcer",
+    "mood": "hype",
+    "text": "F\u00f8rste akt! Pointjagt! Stem p\u00e5 kategorien, svar hurtigt og byg din stime op!",
+    "url": "/audio/voices/da_ann_act1.mp3"
+  },
+  "da_ann_act2": {
+    "id": "da_ann_act2",
+    "speaker": "announcer",
+    "mood": "steal",
+    "text": "Anden akt! Pointtyven! Fingrene p\u00e5 den r\u00f8de knap! Svar rigtigt og stj\u00e6l point fra rivalerne!",
+    "url": "/audio/voices/da_ann_act2.mp3"
+  },
+  "da_ann_act3": {
+    "id": "da_ann_act3",
+    "speaker": "announcer",
+    "mood": "bomb",
+    "text": "Tredje akt! Kast Bomben! Lunten br\u00e6nder! Svar rigtigt og kast den videre, f\u00f8r den springer!",
+    "url": "/audio/voices/da_ann_act3.mp3"
+  },
+  "da_ann_act4": {
+    "id": "da_ann_act4",
+    "speaker": "announcer",
+    "mood": "suspense",
+    "text": "Fjerde akt! H\u00f8jt Spil! Sats dine point, f\u00f8r du overhovedet ser sp\u00f8rgsm\u00e5let!",
+    "url": "/audio/voices/da_ann_act4.mp3"
+  },
+  "da_ann_act5": {
+    "id": "da_ann_act5",
+    "speaker": "announcer",
+    "mood": "finale",
+    "text": "Den store finale! Videnspyramiden! Ti trin til toppen! F\u00f8rst i m\u00e5l vinder kronen!",
+    "url": "/audio/voices/da_ann_act5.mp3"
+  },
+  "da_ann_lineup": {
+    "id": "da_ann_lineup",
+    "speaker": "announcer",
+    "mood": "hype",
+    "text": "N\u00e6ste akt! Opstillingen! Fire kategorier! Fordel dine et-til-fire-gange jetons!",
+    "url": "/audio/voices/da_ann_lineup.mp3"
+  },
+  "da_ann_crown": {
+    "id": "da_ann_crown",
+    "speaker": "announcer",
+    "mood": "finale",
+    "text": "Velkommen til Kronejagten! Lys br\u00e6ttet op, spil dine taktikkort og smed Videnskronen!",
+    "url": "/audio/voices/da_ann_crown.mp3"
+  },
+  "da_host_lobby_1": {
+    "id": "da_host_lobby_1",
+    "speaker": "host",
+    "mood": "welcome",
+    "text": "Velkommen i studiet, quiz-legender! Frem med mobilerne, scan sk\u00e6rmen og indtag jeres podier!",
+    "url": "/audio/voices/da_host_lobby_1.mp3"
+  },
+  "da_host_lobby_2": {
+    "id": "da_host_lobby_2",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "Studielamperne str\u00e5ler og publikum er elektriske! Tag plads i rampelyset, nu laver vi fjernsyn!",
+    "url": "/audio/voices/da_host_lobby_2.mp3"
+  },
+  "da_host_join_1": {
+    "id": "da_host_join_1",
+    "speaker": "host",
+    "mood": "welcome",
+    "text": "Se lige hvem der tr\u00e5dte ind p\u00e5 scenen! Velkommen i arenaen!",
+    "url": "/audio/voices/da_host_join_1.mp3"
+  },
+  "da_host_show_start": {
+    "id": "da_host_show_start",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "Podierne er l\u00e5st! Kameraerne ruller! Vi s\u00e6tter gang i Knowledge Clash!",
+    "url": "/audio/voices/da_host_show_start.mp3"
+  },
+  "da_host_vote_open": {
+    "id": "da_host_vote_open",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "Fire hemmelige kategorid\u00f8re st\u00e5r foran jer! Afgiv jeres stemme p\u00e5 mobilen nu!",
+    "url": "/audio/voices/da_host_vote_open.mp3"
+  },
+  "da_host_q_start_1": {
+    "id": "da_host_q_start_1",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "\u00d8jnene p\u00e5 storsk\u00e6rmen! Hurtigste rigtige svar snupper hastighedsbonussen!",
+    "url": "/audio/voices/da_host_q_start_1.mp3"
+  },
+  "da_host_q_start_2": {
+    "id": "da_host_q_start_2",
+    "speaker": "host",
+    "mood": "suspense",
+    "text": "Her kommer n\u00e6ste hjernevridder! Stol p\u00e5 mavefornemmelsen og tryk ind!",
+    "url": "/audio/voices/da_host_q_start_2.mp3"
+  },
+  "da_host_reveal_all": {
+    "id": "da_host_reveal_all",
+    "speaker": "host",
+    "mood": "celebrate",
+    "text": "Utroligt! Hver eneste deltager ramte plet! Giv jer selv en k\u00e6mpe h\u00e5nd!",
+    "url": "/audio/voices/da_host_reveal_all.mp3"
+  },
+  "da_host_reveal_good_1": {
+    "id": "da_host_reveal_good_1",
+    "speaker": "host",
+    "mood": "celebrate",
+    "text": "St\u00e6rkt! Pointene flyver ind p\u00e5 tavlen! S\u00e5dan spiller man Knowledge Clash!",
+    "url": "/audio/voices/da_host_reveal_good_1.mp3"
+  },
+  "da_host_reveal_none_1": {
+    "id": "da_host_reveal_none_1",
+    "speaker": "host",
+    "mood": "roast",
+    "text": "\u00c5h nej! Ingen ramte rigtigt! Glemte I alle sammen hjernerne ude i garderoben?",
+    "url": "/audio/voices/da_host_reveal_none_1.mp3"
+  },
+  "da_host_stealer_open": {
+    "id": "da_host_stealer_open",
+    "speaker": "host",
+    "mood": "steal",
+    "text": "Knapperne er live! Tryk f\u00f8rst for at svare og stj\u00e6le seks hundrede point!",
+    "url": "/audio/voices/da_host_stealer_open.mp3"
+  },
+  "da_host_stealer_stolen_1": {
+    "id": "da_host_stealer_stolen_1",
+    "speaker": "host",
+    "mood": "steal",
+    "text": "Av, n\u00e5desl\u00f8st! Seks hundrede point revet lige v\u00e6k fra podiet!",
+    "url": "/audio/voices/da_host_stealer_stolen_1.mp3"
+  },
+  "da_host_bomb_start": {
+    "id": "da_host_bomb_start",
+    "speaker": "host",
+    "mood": "bomb",
+    "text": "Lunten er t\u00e6ndt og den hv\u00e6ser! Svar rigtigt og kast bomben videre f\u00f8r det siger bang!",
+    "url": "/audio/voices/da_host_bomb_start.mp3"
+  },
+  "da_host_bomb_boom_1": {
+    "id": "da_host_bomb_boom_1",
+    "speaker": "host",
+    "mood": "shock",
+    "text": "Ka-boom! Fanget med bomben i h\u00e5nden! Det g\u00f8r ondt p\u00e5 pointtavlen!",
+    "url": "/audio/voices/da_host_bomb_boom_1.mp3"
+  },
+  "da_host_wager_open": {
+    "id": "da_host_wager_open",
+    "speaker": "host",
+    "mood": "suspense",
+    "text": "Se p\u00e5 kategorien og v\u00e6lg din indsats! Spiller du sikkert, eller g\u00e5r du all in?",
+    "url": "/audio/voices/da_host_wager_open.mp3"
+  },
+  "da_host_crown_stride": {
+    "id": "da_host_crown_stride",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "V\u00e6lg retning p\u00e5 br\u00e6ttet, v\u00e6lg dit skridt og spil et taktikkort hvis du vil!",
+    "url": "/audio/voices/da_host_crown_stride.mp3"
+  },
+  "da_host_crown_chest": {
+    "id": "da_host_crown_chest",
+    "speaker": "host",
+    "mood": "suspense",
+    "text": "En gylden Skattekiste! Gem det sikre bytte, eller sats alt p\u00e5 et sv\u00e6rt bonussp\u00f8rgsm\u00e5l?",
+    "url": "/audio/voices/da_host_crown_chest.mp3"
+  },
+  "da_host_crown_missions": {
+    "id": "da_host_crown_missions",
+    "speaker": "host",
+    "mood": "finale",
+    "text": "F\u00f8r vi stormer Videnspyramiden, afsl\u00f8rer vi de Hemmelige Missioner!",
+    "url": "/audio/voices/da_host_crown_missions.mp3"
+  },
+  "da_host_pyramid_intro": {
+    "id": "da_host_pyramid_intro",
+    "speaker": "host",
+    "mood": "finale",
+    "text": "Her er Videnspyramiden! Dine point giver dit forspring! Hurtigste svar tager tre k\u00e6mpe skridt!",
+    "url": "/audio/voices/da_host_pyramid_intro.mp3"
+  },
+  "da_host_podium_win": {
+    "id": "da_host_podium_win",
+    "speaker": "host",
+    "mood": "finale",
+    "text": "Pop champagnen og slip konfettien l\u00f8s! Op p\u00e5 guldpodiet til aftenens ubestridte mester!",
+    "url": "/audio/voices/da_host_podium_win.mp3"
+  },
+  "da_story_shardforged": {
+    "id": "da_story_shardforged",
+    "speaker": "host",
+    "mood": "celebrate",
+    "text": "S\u00e5dan! En str\u00e5lende Krone-krystal smedet direkte i Studie Et!",
+    "url": "/audio/voices/da_story_shardforged.mp3"
+  },
+  "da_story_leadchange": {
+    "id": "da_story_leadchange",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "Stop pressen! Vi har en helt ny f\u00f8rer i toppen af Studie Et!",
+    "url": "/audio/voices/da_story_leadchange.mp3"
+  },
+  "da_cat_geography": {
+    "id": "da_cat_geography",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "Frem med passet \u2014 det er Verdensgeografi!",
+    "url": "/audio/voices/da_cat_geography.mp3"
+  },
+  "da_cat_science": {
+    "id": "da_cat_science",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "Sikkerhedsbriller p\u00e5 \u2014 det er Videnskab og Natur!",
+    "url": "/audio/voices/da_cat_science.mp3"
+  },
+  "da_cat_movies": {
+    "id": "da_cat_movies",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "Lys, kamera, v\u00e6rsgo \u2014 Film og TV!",
+    "url": "/audio/voices/da_cat_movies.mp3"
+  },
+  "da_cat_music": {
+    "id": "da_cat_music",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "Skru op for anl\u00e6gget \u2014 Musik og Popkultur!",
+    "url": "/audio/voices/da_cat_music.mp3"
+  },
+  "da_cat_history": {
+    "id": "da_cat_history",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "Start tidsmaskinen \u2014 Historie og Myter!",
+    "url": "/audio/voices/da_cat_history.mp3"
+  },
+  "da_cat_food": {
+    "id": "da_cat_food",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "H\u00e5ber I er sultne \u2014 Mad og Drikke!",
+    "url": "/audio/voices/da_cat_food.mp3"
+  },
+  "da_cat_sports": {
+    "id": "da_cat_sports",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "Klar til kamp \u2014 Sport og Spil!",
+    "url": "/audio/voices/da_cat_sports.mp3"
+  },
+  "da_cat_tech": {
+    "id": "da_cat_tech",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "Str\u00f8m p\u00e5 maskinen \u2014 Teknologi og Opfindelser!",
+    "url": "/audio/voices/da_cat_tech.mp3"
+  },
+  "da_cat_animals": {
+    "id": "da_cat_animals",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "Slip vildskaben l\u00f8s \u2014 Dyr og Dyreliv!",
+    "url": "/audio/voices/da_cat_animals.mp3"
+  },
+  "da_cat_literature": {
+    "id": "da_cat_literature",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "Mesterv\u00e6rker og klassikere \u2014 Kunst og Litteratur!",
+    "url": "/audio/voices/da_cat_literature.mp3"
+  },
+  "da_cat_videogames": {
+    "id": "da_cat_videogames",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "Tryk start, gamere \u2014 Videospil og N\u00f8rdekultur!",
+    "url": "/audio/voices/da_cat_videogames.mp3"
+  },
+  "da_cat_space": {
+    "id": "da_cat_space",
+    "speaker": "host",
+    "mood": "hype",
+    "text": "Tre, to, en, affyring \u2014 Rummet og Kosmos!",
+    "url": "/audio/voices/da_cat_space.mp3"
+  },
   "q_geo_1": {
     "id": "q_geo_1",
     "speaker": "host",
