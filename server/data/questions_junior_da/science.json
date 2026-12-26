@@ -1,0 +1,452 @@
+[
+  {
+    "id": "jsci-1",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Hvilken luftart i luften skal mennesker indånde for at overleve?",
+    "options": ["Ilt", "Helium", "Brint", "Neon"],
+    "correctIndex": 0,
+    "funFact": "Hver gang du trækker vejret, sender dine lunger ilt ud i blodet for at give energi til kroppens celler."
+  },
+  {
+    "id": "jsci-2",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Ved hvilken temperatur koger rent vand ved havets overflade?",
+    "options": ["50 °C", "75 °C", "100 °C", "150 °C"],
+    "correctIndex": 2,
+    "funFact": "Højt oppe på bjerge som Mount Everest koger vand faktisk ved en langt lavere temperatur, fordi lufttrykket er lavere."
+  },
+  {
+    "id": "jsci-3",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Hvilken usynlig kraft trækker alting ned mod Jordens midte?",
+    "options": ["Magnetisme", "Tyngdekraften", "Friktion", "Elektricitet"],
+    "correctIndex": 1,
+    "funFact": "Tyngdekraften er også det, der holder Månen i kredsløb om Jorden og Jorden i kredsløb om Solen."
+  },
+  {
+    "id": "jsci-4",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Hvad hedder den proces, som grønne planter bruger til at omdanne sollys til næring?",
+    "options": ["Vinterhi", "Fordampning", "Fordøjelse", "Fotosyntese"],
+    "correctIndex": 3,
+    "funFact": "Under fotosyntesen optager planter kuldioxid og sender frisk ilt tilbage ud i luften."
+  },
+  {
+    "id": "jsci-5",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Hvilket muskuløst organ pumper blod rundt i hele kroppen?",
+    "options": ["Hjertet", "Maven", "Leveren", "Nyren"],
+    "correctIndex": 0,
+    "funFact": "Et barns hjerte slår omkring 100.000 gange hver eneste dag uden nogensinde at holde pause."
+  },
+  {
+    "id": "jsci-6",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Hvad er de tre klassiske tilstandsformer, vi møder i hverdagen?",
+    "options": ["Varm, lunken og kold", "Lys, lyd og varme", "Fast, flydende og gas", "Sten, vand og ild"],
+    "correctIndex": 2,
+    "funFact": "Vand er et af de få stoffer, vi jævnligt oplever i alle tre former: is, flydende vand og damp."
+  },
+  {
+    "id": "jsci-7",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Hvilket af disse materialer bliver kraftigt tiltrukket af en magnet?",
+    "options": ["Plastik", "Jern", "Glas", "Træ"],
+    "correctIndex": 1,
+    "funFact": "Jorden selv fungerer som en kæmpe stangmagnet, hvilket er grunden til, at en kompasnål altid peger mod nord."
+  },
+  {
+    "id": "jsci-8",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Hvad er den berømte kemiske formel for vand?",
+    "options": ["CO2", "O2", "NaCl", "H2O"],
+    "correctIndex": 3,
+    "funFact": "Formlen H2O betyder, at hvert eneste vandmolekyle består af to brintatomer bundet til ét iltatom."
+  },
+  {
+    "id": "jsci-9",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Hvad sker der, når du holder nordpolerne på to magneter tæt mod hinanden?",
+    "options": ["De frastøder hinanden", "De klikker stramt sammen", "De smelter", "De mister al magnetisme"],
+    "correctIndex": 0,
+    "funFact": "I magnetisme tiltrækker modsatte poler hinanden, mens ens poler altid skubber hinanden væk."
+  },
+  {
+    "id": "jsci-10",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Hvilket organ hjælper dig både med at høre lyde og holde balancen?",
+    "options": ["Næsen", "Tungen", "Øret", "Halsen"],
+    "correctIndex": 2,
+    "funFact": "Væskefyldte buegange dybt inde i det indre øre fortæller hjernen, hvad der er op og ned, selv når du lukker øjnene."
+  },
+  {
+    "id": "jsci-11",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Hvad er det hårdeste naturligt forekommende mineral på Jorden?",
+    "options": ["Kvarts", "Diamant", "Guld", "Smaragd"],
+    "correctIndex": 1,
+    "funFact": "Diamanter består af rent kulstof, som er presset sammen under ekstrem varme og tryk dybt nede i jorden."
+  },
+  {
+    "id": "jsci-12",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Hvad er årsagen til, at Jorden har dag og nat hvert døgn?",
+    "options": ["Månen blokerer for Solen", "Skyer dækker himlen", "Jorden flytter sig tættere på Solen", "Jorden drejer rundt om sin egen akse"],
+    "correctIndex": 3,
+    "funFact": "Jorden drejer med cirka 1.670 kilometer i timen ved Ækvator, selvom vi slet ikke kan mærke farten."
+  },
+  {
+    "id": "jsci-13",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Hvad er menneskekroppens største organ?",
+    "options": ["Huden", "Hjernen", "Lungerne", "Maven"],
+    "correctIndex": 0,
+    "funFact": "Din hud fornyer sit yderste lag fuldstændigt cirka én gang om måneden."
+  },
+  {
+    "id": "jsci-14",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Hvilken form for energi opfanger solceller for at lave elektricitet?",
+    "options": ["Vindenergi", "Lydenergi", "Sollys", "Havbølger"],
+    "correctIndex": 2,
+    "funFact": "Solceller giver endda strøm til Den Internationale Rumstation hundredvis af kilometer over Jorden."
+  },
+  {
+    "id": "jsci-15",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Hvad kaldes det, når flydende vand bliver varmet op og bliver til vanddamp?",
+    "options": ["Frysning", "Fordampning", "Smeltning", "Erosion"],
+    "correctIndex": 1,
+    "funFact": "Fordampning er grunden til, at vandpytter forsvinder i solskin, og at sved køler huden ned."
+  },
+  {
+    "id": "jsci-16",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Hvilken af disse farver er IKKE en af regnbuens syv traditionelle farver?",
+    "options": ["Indigo", "Orange", "Violet", "Lyserød"],
+    "correctIndex": 3,
+    "funFact": "Regnbuens syv klassiske farver i rækkefølge er rød, orange, gul, grøn, blå, indigo og violet."
+  },
+  {
+    "id": "jsci-17",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Hvilken del af en plante suger vand og mineraler op fra jorden?",
+    "options": ["Rødderne", "Kronbladene", "Frøene", "Barken"],
+    "correctIndex": 0,
+    "funFact": "Et enkelt stort egetræ kan have hundredvis af kilometer små rodgrene spredt nede under jorden."
+  },
+  {
+    "id": "jsci-18",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Hvad bevæger sig hurtigst gennem luften: lys eller lyd?",
+    "options": ["Lyd", "De bevæger sig lige hurtigt", "Lys", "Ingen af dem kan bevæge sig gennem luft"],
+    "correctIndex": 2,
+    "funFact": "Fordi lys bevæger sig næsten en million gange hurtigere end lyd, ser man altid lynet, før man hører tordenen."
+  },
+  {
+    "id": "jsci-19",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Hvad kaldes smeltet klippe, mens det stadig befinder sig under Jordens overflade?",
+    "options": ["Aske", "Magma", "Granit", "Obsidian"],
+    "correctIndex": 1,
+    "funFact": "Så snart magma bryder ud af en vulkan på Jordens overflade, kalder forskere det i stedet lava."
+  },
+  {
+    "id": "jsci-20",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Hvilken stærk knoglestruktur fungerer som en hjelm, der beskytter hjernen?",
+    "options": ["Brystkassen", "Rygsøjlen", "Bækkenet", "Kraniet"],
+    "correctIndex": 3,
+    "funFact": "Menneskets kranium består faktisk af 22 forskellige knogler, der er vokset fast sammen — undtagen den bevægelige underkæbe."
+  },
+  {
+    "id": "jsci-21",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Hvilken luftart danner brus og bobler i sodavand og danskvand?",
+    "options": ["Kuldioxid", "Ilt", "Kvælstof", "Helium"],
+    "correctIndex": 0,
+    "funFact": "Kuldioxid presses ind i drikken under tryk, så når du åbner låget, slipper gassen ud som brusende bobler."
+  },
+  {
+    "id": "jsci-22",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Hvilket måleinstrument bruges til at måle temperatur?",
+    "options": ["Kompas", "Barometer", "Termometer", "Teleskop"],
+    "correctIndex": 2,
+    "funFact": "Klassiske glastermometre virker, fordi væsken indeni udvider sig og stiger op gennem røret, når det bliver varmere."
+  },
+  {
+    "id": "jsci-23",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Hvor mange knogler har et typisk voksent menneskeskelet?",
+    "options": ["106", "206", "306", "406"],
+    "correctIndex": 1,
+    "funFact": "Babyer fødes faktisk med omkring 270 bløde knogler, hvoraf mange vokser sammen, mens de vokser op."
+  },
+  {
+    "id": "jsci-24",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Hvilken luftart udgør omkring 78 % af Jordens atmosfære?",
+    "options": ["Ilt", "Kuldioxid", "Argon", "Kvælstof"],
+    "correctIndex": 3,
+    "funFact": "Selvom vi indånder kvælstof i hvert eneste åndedrag, bruger kroppen mest ilten og puster kvælstoffet ud igen."
+  },
+  {
+    "id": "jsci-25",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Hvad hedder det grønne farvestof i blade, der opsuger sollys til planterne?",
+    "options": ["Klorofyl", "Hæmoglobin", "Melanin", "Keratin"],
+    "correctIndex": 0,
+    "funFact": "Om efteråret stopper træerne med at danne grønt klorofyl, så de skjulte gule og orange farver i bladene kommer frem."
+  },
+  {
+    "id": "jsci-26",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Hvilken type bjergart dannes, når varm magma eller lava køler af og størkner?",
+    "options": ["Sedimentær bjergart", "Metamorf bjergart", "Magmatisk bjergart", "Kalksten"],
+    "correctIndex": 2,
+    "funFact": "Pimpsten er en magmatisk vulkansk sten, der er så fuld af luftbobler, at den kan flyde på vand."
+  },
+  {
+    "id": "jsci-27",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Hvad skaber det høje brag af torden under et uvejr?",
+    "options": ["Skyer, der støder sammen", "Luft, der lynhurtigt opvarmes og udvider sig om lynet", "Kraftig regn, der rammer jorden", "Hård vind, der snurrer i cirkler"],
+    "correctIndex": 1,
+    "funFact": "Et lyn kan opvarme luften omkring sig til omkring 30.000 °C — fem gange varmere end Solens overflade."
+  },
+  {
+    "id": "jsci-28",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Hvad kaldes den tætte midte af et atom?",
+    "options": ["Skal", "Bane", "Kappe", "Atomkerne"],
+    "correctIndex": 3,
+    "funFact": "En atomkerne består af protoner og neutroner og rummer næsten hele atomets masse, selvom den er ufatteligt lille."
+  },
+  {
+    "id": "jsci-29",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Hvilke celler i blodet transporterer ilt fra lungerne ud til musklerne?",
+    "options": ["Røde blodlegemer", "Hvide blodlegemer", "Hudceller", "Nerveceller"],
+    "correctIndex": 0,
+    "funFact": "En enkelt dråbe menneskeblod indeholder millioner af skiveformede røde blodlegemer."
+  },
+  {
+    "id": "jsci-30",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Hvilken kraft bremser en rullende fodbold på græsset?",
+    "options": ["Opdrift", "Magnetisme", "Friktion", "Statisk ladning"],
+    "correctIndex": 2,
+    "funFact": "Uden friktion mellem dine sko og gulvet ville du glide rundt overalt som på helt glat is."
+  },
+  {
+    "id": "jsci-31",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Hvilket videnskabeligt redskab bruger buede linser til at se bittesmå celler og bakterier?",
+    "options": ["Periskop", "Mikroskop", "Stetoskop", "Kalejdoskop"],
+    "correctIndex": 1,
+    "funFact": "I 1600-tallet kiggede Robert Hooke på kork i et mikroskop og kaldte de små kasseformede rum for 'celler'."
+  },
+  {
+    "id": "jsci-32",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Hvad kaldes det trin i vandets kredsløb, hvor vanddamp køles ned og danner bittesmå skydråber?",
+    "options": ["Nedbør", "Fordampning", "Filtrering", "Kondensation"],
+    "correctIndex": 3,
+    "funFact": "Kondensation er også det, der skaber små vanddråber på ydersiden af et iskoldt glas på en varm sommerdag."
+  },
+  {
+    "id": "jsci-33",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Hvilket metal er en skinnende væske ved normal stuetemperatur?",
+    "options": ["Kviksølv", "Aluminium", "Sølv", "Kobber"],
+    "correctIndex": 0,
+    "funFact": "Kviksølv fik sit navn, fordi dets sølvskinnende dråber ruller så levende og hurtigt rundt."
+  },
+  {
+    "id": "jsci-34",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Hvad sker der, når en stråle hvidt sollys skinner gennem et glasprisme?",
+    "options": ["Det bliver kulsort", "Det stopper med at bevæge sig", "Det spaltes i en regnbue af farver", "Det kastes kun lige tilbage"],
+    "correctIndex": 2,
+    "funFact": "Hvidt lys er faktisk en blanding af alle regnbuens farver, og hver farve brydes i en lidt forskellig vinkel."
+  },
+  {
+    "id": "jsci-35",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Hvilket tykt lag i Jorden ligger lige under den yderste jordskorpe?",
+    "options": ["Den indre kerne", "Kappen", "Atmosfæren", "Ozonlaget"],
+    "correctIndex": 1,
+    "funFact": "Jordens kappe udgør mere end 80 % af hele planetens rumfang og bevæger sig meget langsomt som sejt modellervoks."
+  },
+  {
+    "id": "jsci-36",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Hvilken elektrisk ladning har en elektron?",
+    "options": ["Positiv", "Neutral", "Dobbelt positiv", "Negativ"],
+    "correctIndex": 3,
+    "funFact": "Når du gnider en ballon mod dit hår, hopper bittesmå negative elektroner over og skaber statisk elektricitet."
+  },
+  {
+    "id": "jsci-37",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Hvad kaldes de enorme bevægelige plader i Jordens skorpe, som skaber jordskælv?",
+    "options": ["Tektoniske plader", "Isbjerge", "Magmaringe", "Brudlinjer"],
+    "correctIndex": 0,
+    "funFact": "Jordens tektoniske plader flytter sig med omtrent samme fart, som dine fingernegle vokser."
+  },
+  {
+    "id": "jsci-38",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Hvilket af disse materialer er en rigtig god leder af elektricitet og bruges inde i ledninger?",
+    "options": ["Gummi", "Tørt træ", "Kobber", "Plastik"],
+    "correctIndex": 2,
+    "funFact": "Kobber leder strøm så effektivt og er så let at bøje, at det bruges i kabler over hele dit hus."
+  },
+  {
+    "id": "jsci-39",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Hvad er det kemiske symbol for guld i det periodiske system?",
+    "options": ["Gd", "Au", "Go", "Ag"],
+    "correctIndex": 1,
+    "funFact": "Guldets symbol Au kommer fra det gamle latinske ord 'aurum', som betyder strålende daggry."
+  },
+  {
+    "id": "jsci-40",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Hvilket vitamin danner din hud helt naturligt, når den får sollys?",
+    "options": ["A-vitamin", "B12-vitamin", "C-vitamin", "D-vitamin"],
+    "correctIndex": 3,
+    "funFact": "D-vitamin hjælper kroppen med at optage kalk, så dine knogler og tænder holder sig stærke."
+  },
+  {
+    "id": "jsci-41",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Hvorfor flyder isterninger oven på et glas vand?",
+    "options": ["Is har lavere massefylde end flydende vand", "Is er tungere end vand", "Is indeholder fanget damp", "Vand frastøder kolde ting"],
+    "correctIndex": 0,
+    "funFact": "Når vand fryser til is, sætter molekylerne sig i et åbent krystalmønster, der fylder mere end flydende vand."
+  },
+  {
+    "id": "jsci-42",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Hvad er hovedårsagen til, at Jorden har forår, sommer, efterår og vinter?",
+    "options": ["Jorden sætter farten op i juli", "Månen trækker varm luft væk", "Jordens hældende akse, mens den kredser om Solen", "Solen bliver skiftevis varmere og koldere"],
+    "correctIndex": 2,
+    "funFact": "Fordi Jorden hælder 23,5 grader, er det vinter på den sydlige halvkugle, når det er sommer på den nordlige."
+  },
+  {
+    "id": "jsci-43",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "Hvilke bittesmå strukturer inde i cellerne kaldes 'cellens kraftværker'?",
+    "options": ["Ribosomer", "Mitokondrier", "Vakuoler", "Membraner"],
+    "correctIndex": 1,
+    "funFact": "Aktive muskelceller i dine ben og dit hjerte indeholder tusindvis af mitokondrier for at give dig energi."
+  },
+  {
+    "id": "jsci-44",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "Hvilken talskala bruger forskere til at måle, hvor sur eller basisk en væske er?",
+    "options": ["Richterskalaen", "Mohs' skala", "Celsiusskalaen", "pH-skalaen"],
+    "correctIndex": 3,
+    "funFact": "Rent vand ligger lige i midten på pH 7, mens sur citronsaft ligger helt nede omkring pH 2."
+  },
+  {
+    "id": "jsci-45",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "Hvad er det letteste og mest udbredte grundstof i hele universet?",
+    "options": ["Brint (hydrogen)", "Helium", "Ilt", "Kulstof"],
+    "correctIndex": 0,
+    "funFact": "Brint er nummer 1 i det periodiske system og er det vigtigste brændstof, der får stjerner til at lyse."
+  },
+  {
+    "id": "jsci-46",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "Hvilken berømt forsker formulerede de tre bevægelseslove og forklarede tyngdekraften?",
+    "options": ["Charles Darwin", "Louis Pasteur", "Isaac Newton", "Alexander Fleming"],
+    "correctIndex": 2,
+    "funFact": "Isaac Newton fortalte, at synet af et æble, der faldt lige ned fra et træ, satte gang i hans tanker om tyngdekraften."
+  },
+  {
+    "id": "jsci-47",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "Hvad kalder forskere et materiale som gummi, der forhindrer elektricitet i at løbe igennem?",
+    "options": ["En leder", "En isolator", "En generator", "Et kredsløb"],
+    "correctIndex": 1,
+    "funFact": "Strømkabler er pakket ind i plastik eller gummi som isolatorer, så strømmen bliver sikkert inde i metaltrådene."
+  },
+  {
+    "id": "jsci-48",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "Hvilket spiralformet molekyle rummer den genetiske opskrift i levende væsener?",
+    "options": ["ATP", "CO2", "RNA", "DNA"],
+    "correctIndex": 3,
+    "funFact": "Hvis man strakte alt DNA'et fra én menneskekrop ud i forlængelse af hinanden, kunne det nå forbi Solen og tilbage mange gange."
+  },
+  {
+    "id": "jsci-49",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "Hvorfor kan astronauter IKKE høre hinanden direkte ude i det tomme rum uden radioer?",
+    "options": ["Lydbølger skal bruge stof som luft for at bevæge sig", "Rummet er for lyst til lyd", "Tyngdekraften trækker lyden væk", "Lyd fryser til fast is"],
+    "correctIndex": 0,
+    "funFact": "I modsætning til lysbølger bevæger lyd sig ved at få partikler til at vibrere — så i rummets vakuum er der helt stille."
+  },
+  {
+    "id": "jsci-50",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "Hvad kaldes det, når tøris går direkte fra fast form til gas uden at smelte først?",
+    "options": ["Kondensation", "Fordampning", "Sublimation", "Forbrænding"],
+    "correctIndex": 2,
+    "funFact": "Tøris er frossen kuldioxid ved minus 78,5 °C, og dens hvide tåge bruges ofte til seje videnskabsforsøg og filmeffekter."
+  }
+]

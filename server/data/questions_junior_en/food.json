@@ -1,0 +1,452 @@
+[
+  {
+    "id": "jfood-1",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Which country is famous for inventing pizza and spaghetti?",
+    "options": ["Italy", "France", "Spain", "Greece"],
+    "correctIndex": 0,
+    "funFact": "Modern Margherita pizza was created in Naples with red tomato, white mozzarella, and green basil — the colors of the Italian flag!"
+  },
+  {
+    "id": "jfood-2",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "What is the main fruit used to make guacamole?",
+    "options": ["Mango", "Avocado", "Lime", "Cucumber"],
+    "correctIndex": 1,
+    "funFact": "Avocados are actually giant single-seeded berries that were first grown in Mexico thousands of years ago."
+  },
+  {
+    "id": "jfood-3",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Which insect makes honey from flower nectar?",
+    "options": ["Butterflies", "Ants", "Honeybees", "Ladybugs"],
+    "correctIndex": 2,
+    "funFact": "A single honeybee produces only about one-twelfth of a teaspoon of honey in its entire life!"
+  },
+  {
+    "id": "jfood-4",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Chocolate is made from roasted beans that grow inside pods on which tropical tree?",
+    "options": ["Coffee tree", "Coconut palm", "Vanilla vine", "Cacao tree"],
+    "correctIndex": 3,
+    "funFact": "Ancient Maya and Aztec people enjoyed chocolate as a frothy drink long before chocolate bars existed."
+  },
+  {
+    "id": "jfood-5",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "What are dried grapes called?",
+    "options": ["Raisins", "Prunes", "Dates", "Figs"],
+    "correctIndex": 0,
+    "funFact": "Sun-drying grapes removes most of their water and concentrates their natural fruit sugars."
+  },
+  {
+    "id": "jfood-6",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Which country is sushi originally associated with?",
+    "options": ["Thailand", "Japan", "Vietnam", "South Korea"],
+    "correctIndex": 1,
+    "funFact": "The word 'sushi' actually refers to the vinegared rice, not the raw fish!"
+  },
+  {
+    "id": "jfood-7",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "What vegetable is used to make French fries and potato chips?",
+    "options": ["Turnip", "Parsnip", "Potato", "Yam"],
+    "correctIndex": 2,
+    "funFact": "Potatoes were first grown in the Andes Mountains of Peru and Bolivia over 7,000 years ago."
+  },
+  {
+    "id": "jfood-8",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Which sweet syrup is made from the sap of maple trees and famously poured on pancakes?",
+    "options": ["Agave syrup", "Golden syrup", "Corn syrup", "Maple syrup"],
+    "correctIndex": 3,
+    "funFact": "It takes about 40 liters of tree sap boiled down to make just 1 liter of pure maple syrup!"
+  },
+  {
+    "id": "jfood-9",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Which crispy yellow snack pops open when the tiny drop of water inside each kernel turns to steam?",
+    "options": ["Popcorn", "Pretzels", "Nachos", "Crackers"],
+    "correctIndex": 0,
+    "funFact": "Popcorn kernels burst open when heated to about 180 degrees Celsius."
+  },
+  {
+    "id": "jfood-10",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "What dairy product is made by churning cream until it becomes thick and spreadable?",
+    "options": ["Yogurt", "Butter", "Cottage cheese", "Ice cream"],
+    "correctIndex": 1,
+    "funFact": "You can actually make real butter at home simply by shaking heavy cream in a sealed jar!"
+  },
+  {
+    "id": "jfood-11",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Which crescent-shaped flaky pastry is a classic French breakfast treat?",
+    "options": ["Churro", "Pretzel", "Croissant", "Bagel"],
+    "correctIndex": 2,
+    "funFact": "Bakers fold butter into croissant dough over and over to create dozens of paper-thin flaky layers."
+  },
+  {
+    "id": "jfood-12",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Which orange root vegetable is famous for helping your eyes stay healthy thanks to Vitamin A?",
+    "options": ["Radish", "Beetroot", "Celery", "Carrot"],
+    "correctIndex": 3,
+    "funFact": "Hundreds of years ago, most carrots were actually purple or yellow before orange ones became popular in the Netherlands!"
+  },
+  {
+    "id": "jfood-13",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "What ingredient makes bread dough rise and become fluffy by releasing tiny gas bubbles?",
+    "options": ["Yeast", "Salt", "Olive oil", "Cinnamon"],
+    "correctIndex": 0,
+    "funFact": "Baker's yeast is a living microscopic fungus that feeds on sugar and puffs out carbon dioxide."
+  },
+  {
+    "id": "jfood-14",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Which Mexican dish consists of a folded tortilla filled with meat, beans, cheese, or veggies?",
+    "options": ["Paella", "Taco", "Gnocchi", "Falafel"],
+    "correctIndex": 1,
+    "funFact": "Corn tortillas have been a staple food in Mexico for thousands of years."
+  },
+  {
+    "id": "jfood-15",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Which bright yellow citrus fruit is famous for its sour juice used in summer lemonade?",
+    "options": ["Grapefruit", "Mandarin", "Lemon", "Clementine"],
+    "correctIndex": 2,
+    "funFact": "Lemons contain lots of Vitamin C, which once helped sailors stay healthy on long ocean voyages."
+  },
+  {
+    "id": "jfood-16",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "What traditional Danish open-faced sandwich is served on dark rye bread with tasty toppings?",
+    "options": ["Bruschetta", "Panini", "Baguette", "Smørrebrød"],
+    "correctIndex": 3,
+    "funFact": "The Danish word 'smørrebrød' literally means 'butter and bread', though modern versions are piled high like edible art!"
+  },
+  {
+    "id": "jfood-17",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Which popular red fruit has all of its tiny seeds on the outside?",
+    "options": ["Strawberry", "Raspberry", "Cherry", "Pomegranate"],
+    "correctIndex": 0,
+    "funFact": "An average strawberry has around 200 tiny yellow seeds dotted across its skin."
+  },
+  {
+    "id": "jfood-18",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Which spice comes from the dried inner bark of a tropical tree and tastes delicious on rolls and oatmeal?",
+    "options": ["Pepper", "Cinnamon", "Paprika", "Oregano"],
+    "correctIndex": 1,
+    "funFact": "When cinnamon bark dries, it naturally curls up into the famous cinnamon sticks you see in kitchens."
+  },
+  {
+    "id": "jfood-19",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "What are the thin wooden sticks used for eating meals across East Asia called?",
+    "options": ["Skewers", "Ladles", "Chopsticks", "Tongs"],
+    "correctIndex": 2,
+    "funFact": "Chopsticks were invented in China more than 3,000 years ago — originally as cooking tools for stirring pots!"
+  },
+  {
+    "id": "jfood-20",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Which sweet spread is made mostly from roasted peanuts?",
+    "options": ["Hummus", "Nutella", "Tahini", "Peanut butter"],
+    "correctIndex": 3,
+    "funFact": "Despite their name, peanuts aren't true tree nuts — they are legumes that grow underground like peas!"
+  },
+  {
+    "id": "jfood-21",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Which large green summer fruit is over 90 percent water and has pink flesh inside?",
+    "options": ["Watermelon", "Honeydew", "Papaya", "Jackfruit"],
+    "correctIndex": 0,
+    "funFact": "In Japan, some farmers grow cube-shaped watermelons inside glass boxes so they stack neatly in fridges!"
+  },
+  {
+    "id": "jfood-22",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "What cold dessert is churned from milk, cream, and sugar and served in cones or bowls?",
+    "options": ["Pudding", "Ice cream", "Custard", "Meringue"],
+    "correctIndex": 1,
+    "funFact": "Waffle ice cream cones became a huge hit at the 1904 World's Fair in St. Louis."
+  },
+  {
+    "id": "jfood-23",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "What is the main ingredient in hummus, a creamy Middle Eastern dip?",
+    "options": ["Black beans", "Lentils", "Chickpeas", "Green peas"],
+    "correctIndex": 2,
+    "funFact": "Hummus blends cooked chickpeas with tahini (sesame paste), lemon juice, garlic, and olive oil."
+  },
+  {
+    "id": "jfood-24",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Which Italian word describes pasta cooked so that it is still slightly firm when you bite it?",
+    "options": ["Risotto", "Bolognese", "Gelato", "Al dente"],
+    "correctIndex": 3,
+    "funFact": "'Al dente' literally translates from Italian as 'to the tooth'!"
+  },
+  {
+    "id": "jfood-25",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Which tangy white cheese is traditionally crumbled over a Greek salad?",
+    "options": ["Feta", "Cheddar", "Brie", "Gouda"],
+    "correctIndex": 0,
+    "funFact": "Authentic Greek feta cheese is made from sheep's milk or a mix of sheep's and goat's milk."
+  },
+  {
+    "id": "jfood-26",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Which popular vegetable makes your eyes water when you chop it because it releases a mild stinging gas?",
+    "options": ["Garlic", "Onion", "Leek", "Ginger"],
+    "correctIndex": 1,
+    "funFact": "Chilling an onion in the fridge before chopping slows down the chemical reaction that triggers tears."
+  },
+  {
+    "id": "jfood-27",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Which fruit is dried to make prunes?",
+    "options": ["Apricots", "Peaches", "Plums", "Pears"],
+    "correctIndex": 2,
+    "funFact": "Not all plums make good prunes — only special sweet varieties dry neatly without spoiling around the pit."
+  },
+  {
+    "id": "jfood-28",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Which famous Indian flatbread is baked slapped against the hot clay wall of a tandoor oven?",
+    "options": ["Pita", "Focaccia", "Tortilla", "Naan"],
+    "correctIndex": 3,
+    "funFact": "A tandoor clay oven can reach over 400 degrees Celsius, puffing up naan bread in about a minute!"
+  },
+  {
+    "id": "jfood-29",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "What are the thin crispy seaweed sheets wrapped around sushi rolls called in Japanese?",
+    "options": ["Nori", "Tofu", "Miso", "Wasabi"],
+    "correctIndex": 0,
+    "funFact": "Nori is made by shredding edible red algae, pressing it into thin sheets like paper, and toasting it."
+  },
+  {
+    "id": "jfood-30",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Which green sauce from Italy is made by blending fresh basil leaves, pine nuts, garlic, Parmesan, and olive oil?",
+    "options": ["Marinara", "Pesto", "Alfredo", "Salsa verde"],
+    "correctIndex": 1,
+    "funFact": "The name 'pesto' comes from the Italian word for pounding or crushing ingredients with a pestle."
+  },
+  {
+    "id": "jfood-31",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Which food is scientifically a fruit even though almost everyone uses it like a vegetable in salads and ketchup?",
+    "options": ["Broccoli", "Spinach", "Tomato", "Celery"],
+    "correctIndex": 2,
+    "funFact": "Botanically, any part of a plant that develops from a flower and holds seeds — including tomatoes and cucumbers — is a fruit!"
+  },
+  {
+    "id": "jfood-32",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "What is the famous Japanese noodle soup served in a rich savory broth with toppings like egg and seaweed?",
+    "options": ["Pho", "Pad Thai", "Laksa", "Ramen"],
+    "correctIndex": 3,
+    "funFact": "Instant ramen was invented by Momofuku Ando in Japan in 1958 and even traveled into space with astronauts!"
+  },
+  {
+    "id": "jfood-33",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Which country is famous for inventing waffles and rich dark chocolate pralines?",
+    "options": ["Belgium", "Austria", "Portugal", "Sweden"],
+    "correctIndex": 0,
+    "funFact": "Belgium has two famous waffle styles: light, crisp Brussels waffles and sweet, caramelized Liege waffles."
+  },
+  {
+    "id": "jfood-34",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "What plant-based protein block is made by curdling soy milk, much like making cheese?",
+    "options": ["Tempeh", "Tofu", "Seitan", "Paneer"],
+    "correctIndex": 1,
+    "funFact": "Tofu has been eaten in China for more than 2,000 years and soaks up whatever sauce or spice you cook it with."
+  },
+  {
+    "id": "jfood-35",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Which baked Spanish rice dish is cooked in a wide shallow pan and colored golden with saffron?",
+    "options": ["Risotto", "Biryani", "Paella", "Jambalaya"],
+    "correctIndex": 2,
+    "funFact": "Traditional paella comes from Valencia in Spain, where the crispy toasted rice at the bottom is the tastiest prize!"
+  },
+  {
+    "id": "jfood-36",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "What sweet, crunchy dough rings are fried and rolled in cinnamon sugar in Spain and Mexico?",
+    "options": ["Macarons", "Eclairs", "Baklava", "Churros"],
+    "correctIndex": 3,
+    "funFact": "In Spain, churros are traditionally dipped into a thick, warm mug of hot chocolate!"
+  },
+  {
+    "id": "jfood-37",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Which tiny seeds are the main flavor in classic vanilla ice cream, coming from a tropical orchid?",
+    "options": ["Vanilla beans", "Cardamom pods", "Poppy seeds", "Sesame seeds"],
+    "correctIndex": 0,
+    "funFact": "Vanilla is the only edible fruit produced by the huge orchid flower family."
+  },
+  {
+    "id": "jfood-38",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Which grain is cooked to make traditional Scottish porridge and chewy oatmeal cookies?",
+    "options": ["Barley", "Oats", "Millet", "Quinoa"],
+    "correctIndex": 1,
+    "funFact": "Oats are packed with soluble fiber that gives steady energy for school and sports."
+  },
+  {
+    "id": "jfood-39",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "What is the name of the spicy Korean side dish made from fermented cabbage and chili?",
+    "options": ["Sauerkraut", "Pickles", "Kimchi", "Chutney"],
+    "correctIndex": 2,
+    "funFact": "There are hundreds of varieties of kimchi in South Korea, made with cabbage, radish, or cucumber."
+  },
+  {
+    "id": "jfood-40",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Which Italian layered dessert is made with coffee-soaked ladyfingers and sweet mascarpone cream?",
+    "options": ["Panna cotta", "Cannoli", "Gelato", "Tiramisu"],
+    "correctIndex": 3,
+    "funFact": "In Italian, 'tiramisu' literally means 'pick me up' or 'cheer me up'!"
+  },
+  {
+    "id": "jfood-41",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Which tropical fruit has tough spiky brown skin outside and sweet bright yellow rings inside?",
+    "options": ["Pineapple", "Coconut", "Kiwi", "Lychee"],
+    "correctIndex": 0,
+    "funFact": "A pineapple isn't one single fruit — it's dozens of individual berry-like flowers fused together!"
+  },
+  {
+    "id": "jfood-42",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "What are the five basic tastes your tongue can detect: sweet, sour, salty, bitter, and what savory fifth taste?",
+    "options": ["Spicy", "Umami", "Minty", "Tangy"],
+    "correctIndex": 1,
+    "funFact": "'Umami' is a Japanese word meaning 'pleasant savory taste' — found in tomatoes, cheese, mushrooms, and soy sauce."
+  },
+  {
+    "id": "jfood-43",
+    "category": "food",
+    "difficulty": "hard",
+    "prompt": "Which bright red spice made from hand-picked crocus flower threads is the most expensive spice in the world by weight?",
+    "options": ["Turmeric", "Cardamom", "Saffron", "Nutmeg"],
+    "correctIndex": 2,
+    "funFact": "It takes roughly 75,000 purple crocus flowers to harvest just half a kilogram of saffron threads!"
+  },
+  {
+    "id": "jfood-44",
+    "category": "food",
+    "difficulty": "hard",
+    "prompt": "Which chemical gives chili peppers their fiery heat and is measured on the Scoville scale?",
+    "options": ["Caffeine", "Gluten", "Lactose", "Capsaicin"],
+    "correctIndex": 3,
+    "funFact": "Drinking milk cools spicy food much better than water because milk fats dissolve capsaicin!"
+  },
+  {
+    "id": "jfood-45",
+    "category": "food",
+    "difficulty": "hard",
+    "prompt": "Which natural food found in ancient Egyptian tombs is famous for almost never spoiling if kept sealed?",
+    "options": ["Honey", "Olive oil", "Dried figs", "Cheese"],
+    "correctIndex": 0,
+    "funFact": "Honey has very little water and natural acidity, making it impossible for spoiling bacteria to grow inside."
+  },
+  {
+    "id": "jfood-46",
+    "category": "food",
+    "difficulty": "hard",
+    "prompt": "What delicate French sandwich cookie is made from almond flour, whipped egg whites, and colorful filling?",
+    "options": ["Madeleine", "Macaron", "Meringue", "Brioche"],
+    "correctIndex": 1,
+    "funFact": "Don't confuse French macarons (almond cookies) with macaroons (chewy shredded coconut mounds)!"
+  },
+  {
+    "id": "jfood-47",
+    "category": "food",
+    "difficulty": "hard",
+    "prompt": "Which famous soft cheese from France has a white rind and was named after a region near Paris?",
+    "options": ["Mozzarella", "Parmesan", "Brie", "Halloumi"],
+    "correctIndex": 2,
+    "funFact": "Brie is nicknamed 'The Queen of Cheeses' and has been enjoyed in France for more than a thousand years."
+  },
+  {
+    "id": "jfood-48",
+    "category": "food",
+    "difficulty": "hard",
+    "prompt": "Which fruit grows upside down in giant bunches called 'hands' on giant herb plants rather than woody trees?",
+    "options": ["Mango", "Papaya", "Guava", "Banana"],
+    "correctIndex": 3,
+    "funFact": "Even though banana plants grow as tall as trees, their 'trunks' are actually tightly wrapped leaves!"
+  },
+  {
+    "id": "jfood-49",
+    "category": "food",
+    "difficulty": "hard",
+    "prompt": "Which chewy Japanese rice cake treat is made by pounding sweet glutinous rice into a smooth dough?",
+    "options": ["Mochi", "Gyoza", "Tempura", "Onigiri"],
+    "correctIndex": 0,
+    "funFact": "Mochi is traditionally enjoyed in Japan to celebrate the New Year and is often filled with sweet red bean paste or ice cream."
+  },
+  {
+    "id": "jfood-50",
+    "category": "food",
+    "difficulty": "hard",
+    "prompt": "Which famous yellow spice comes from a root related to ginger and gives many curries their golden color?",
+    "options": ["Cumin", "Turmeric", "Coriander", "Cloves"],
+    "correctIndex": 1,
+    "funFact": "Turmeric is so brightly yellow that it has also been used for centuries as a natural fabric dye!"
+  }
+]

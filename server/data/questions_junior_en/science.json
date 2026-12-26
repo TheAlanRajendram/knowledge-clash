@@ -1,0 +1,702 @@
+[
+  {
+    "id": "jsci-1",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Which gas in the air do humans need to breathe in to survive?",
+    "options": [
+      "Oxygen",
+      "Helium",
+      "Hydrogen",
+      "Neon"
+    ],
+    "correctIndex": 0,
+    "funFact": "Every time you take a breath, your lungs pass oxygen into your bloodstream to fuel your cells."
+  },
+  {
+    "id": "jsci-2",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "At what temperature does pure water boil at sea level?",
+    "options": [
+      "50°C",
+      "75°C",
+      "100°C",
+      "150°C"
+    ],
+    "correctIndex": 2,
+    "funFact": "High up on tall mountains like Mount Everest, water actually boils at a much lower temperature because air pressure is lower."
+  },
+  {
+    "id": "jsci-3",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Which invisible force pulls everything down toward the center of Earth?",
+    "options": [
+      "Magnetism",
+      "Gravity",
+      "Friction",
+      "Electricity"
+    ],
+    "correctIndex": 1,
+    "funFact": "Gravity is also what keeps the Moon orbiting Earth and keeps Earth orbiting the Sun."
+  },
+  {
+    "id": "jsci-4",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "What is the process green plants use to turn sunlight into food?",
+    "options": [
+      "Hibernation",
+      "Evaporation",
+      "Digestion",
+      "Photosynthesis"
+    ],
+    "correctIndex": 3,
+    "funFact": "During photosynthesis, plants take in carbon dioxide and release fresh oxygen back into the air."
+  },
+  {
+    "id": "jsci-5",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Which muscular organ pumps blood throughout your entire body?",
+    "options": [
+      "Heart",
+      "Stomach",
+      "Liver",
+      "Kidney"
+    ],
+    "correctIndex": 0,
+    "funFact": "A kid's heart beats around 100,000 times every single day without ever taking a break."
+  },
+  {
+    "id": "jsci-6",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "What are the three classic states of matter found in everyday life?",
+    "options": [
+      "Hot, warm, and cold",
+      "Light, sound, and heat",
+      "Solid, liquid, and gas",
+      "Rock, water, and fire"
+    ],
+    "correctIndex": 2,
+    "funFact": "Water is one of the few substances we regularly see in all three states: ice, liquid water, and steam."
+  },
+  {
+    "id": "jsci-7",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Which of these materials is strongly attracted to a magnet?",
+    "options": [
+      "Plastic",
+      "Iron",
+      "Glass",
+      "Wood"
+    ],
+    "correctIndex": 1,
+    "funFact": "Earth itself acts like a giant bar magnet, which is why a compass needle always points north."
+  },
+  {
+    "id": "jsci-8",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "What is the famous chemical formula for water?",
+    "options": [
+      "CO2",
+      "O2",
+      "NaCl",
+      "H2O"
+    ],
+    "correctIndex": 3,
+    "funFact": "The formula H2O means every single water molecule is made of two hydrogen atoms joined to one oxygen atom."
+  },
+  {
+    "id": "jsci-9",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "What happens when you bring the north poles of two magnets close together?",
+    "options": [
+      "They push each other away",
+      "They snap tightly together",
+      "They melt",
+      "They lose all magnetism"
+    ],
+    "correctIndex": 0,
+    "funFact": "In magnetism, opposite poles attract each other while matching poles always repel."
+  },
+  {
+    "id": "jsci-10",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Which organ helps you hear sounds and also keeps your body balanced?",
+    "options": [
+      "The nose",
+      "The tongue",
+      "The ear",
+      "The throat"
+    ],
+    "correctIndex": 2,
+    "funFact": "Fluid-filled loops deep inside your inner ear tell your brain which way is up, even with your eyes closed."
+  },
+  {
+    "id": "jsci-11",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "What is the hardest naturally occurring mineral on Earth?",
+    "options": [
+      "Quartz",
+      "Diamond",
+      "Gold",
+      "Emerald"
+    ],
+    "correctIndex": 1,
+    "funFact": "Diamonds are made of pure carbon atoms squeezed together under extreme heat and pressure deep underground."
+  },
+  {
+    "id": "jsci-12",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "What causes Earth to have day and night every 24 hours?",
+    "options": [
+      "The Moon blocking the Sun",
+      "Clouds covering the sky",
+      "Earth moving closer to the Sun",
+      "Earth spinning on its axis"
+    ],
+    "correctIndex": 3,
+    "funFact": "Earth spins at roughly 1,670 kilometers per hour at the Equator, though we cannot feel the motion."
+  },
+  {
+    "id": "jsci-13",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "What is the largest organ of the human body?",
+    "options": [
+      "Skin",
+      "Brain",
+      "Lungs",
+      "Stomach"
+    ],
+    "correctIndex": 0,
+    "funFact": "Your skin completely renews its outer layer roughly once every month."
+  },
+  {
+    "id": "jsci-14",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "What type of energy do solar panels capture to generate electricity?",
+    "options": [
+      "Wind energy",
+      "Sound energy",
+      "Sunlight",
+      "Ocean waves"
+    ],
+    "correctIndex": 2,
+    "funFact": "Solar panels even power the International Space Station as it orbits hundreds of kilometers above Earth."
+  },
+  {
+    "id": "jsci-15",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "What is it called when liquid water warms up and turns into water vapor?",
+    "options": [
+      "Freezing",
+      "Evaporation",
+      "Melting",
+      "Erosion"
+    ],
+    "correctIndex": 1,
+    "funFact": "Evaporation is why puddles disappear on a sunny day and why sweat cools your skin down."
+  },
+  {
+    "id": "jsci-16",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Which of these colors is NOT one of the seven traditional colors of a rainbow?",
+    "options": [
+      "Indigo",
+      "Orange",
+      "Violet",
+      "Pink"
+    ],
+    "correctIndex": 3,
+    "funFact": "Many people remember the rainbow order—Red, Orange, Yellow, Green, Blue, Indigo, Violet—using the name ROY G. BIV."
+  },
+  {
+    "id": "jsci-17",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Which part of a plant absorbs water and minerals from the soil?",
+    "options": [
+      "Roots",
+      "Petals",
+      "Seeds",
+      "Bark"
+    ],
+    "correctIndex": 0,
+    "funFact": "A single large oak tree can have hundreds of kilometers of tiny root branches spreading underground."
+  },
+  {
+    "id": "jsci-18",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Which travels faster through the air: light or sound?",
+    "options": [
+      "Sound",
+      "They travel at the same speed",
+      "Light",
+      "Neither travels through air"
+    ],
+    "correctIndex": 2,
+    "funFact": "Because light travels nearly a million times faster than sound, you always see a flash of lightning before you hear thunder."
+  },
+  {
+    "id": "jsci-19",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "What is melted rock called while it is still underground beneath Earth's surface?",
+    "options": [
+      "Ash",
+      "Magma",
+      "Granite",
+      "Obsidian"
+    ],
+    "correctIndex": 1,
+    "funFact": "Once magma erupts out of a volcano onto Earth's surface, scientists call it lava instead."
+  },
+  {
+    "id": "jsci-20",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Which strong bony structure acts like a helmet to protect your brain?",
+    "options": [
+      "The rib cage",
+      "The spine",
+      "The pelvis",
+      "The skull"
+    ],
+    "correctIndex": 3,
+    "funFact": "The human skull is actually made of 22 different bones fused tightly together, except for the movable lower jaw."
+  },
+  {
+    "id": "jsci-21",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "Which gas creates the fizzy bubbles in soda and sparkling water?",
+    "options": [
+      "Carbon dioxide",
+      "Oxygen",
+      "Nitrogen",
+      "Helium"
+    ],
+    "correctIndex": 0,
+    "funFact": "Carbon dioxide is dissolved into drinks under pressure, so opening the cap lets the gas escape as fizzy bubbles."
+  },
+  {
+    "id": "jsci-22",
+    "category": "science",
+    "difficulty": "easy",
+    "prompt": "What scientific instrument is used to measure temperature?",
+    "options": [
+      "Compass",
+      "Barometer",
+      "Thermometer",
+      "Telescope"
+    ],
+    "correctIndex": 2,
+    "funFact": "Traditional glass thermometers work because the liquid inside expands and rises up the tube as it gets warmer."
+  },
+  {
+    "id": "jsci-23",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "How many bones does a typical adult human skeleton have?",
+    "options": [
+      "106",
+      "206",
+      "306",
+      "406"
+    ],
+    "correctIndex": 1,
+    "funFact": "Babies are actually born with around 270 soft bones, many of which fuse together as they grow up."
+  },
+  {
+    "id": "jsci-24",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which gas makes up about 78% of Earth's atmosphere?",
+    "options": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Argon",
+      "Nitrogen"
+    ],
+    "correctIndex": 3,
+    "funFact": "Even though we breathe in nitrogen with every breath, our bodies mostly use oxygen and breathe the nitrogen right back out."
+  },
+  {
+    "id": "jsci-25",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "What is the green pigment in leaves that absorbs sunlight for plants?",
+    "options": [
+      "Chlorophyll",
+      "Hemoglobin",
+      "Melanin",
+      "Keratin"
+    ],
+    "correctIndex": 0,
+    "funFact": "In autumn, trees stop making green chlorophyll, revealing the hidden yellows and oranges already inside their leaves."
+  },
+  {
+    "id": "jsci-26",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which type of rock forms when hot magma or lava cools and hardens?",
+    "options": [
+      "Sedimentary rock",
+      "Metamorphic rock",
+      "Igneous rock",
+      "Limestone"
+    ],
+    "correctIndex": 2,
+    "funFact": "The word igneous comes from the Latin word for fire, and pumice is an igneous rock so airy it can float on water."
+  },
+  {
+    "id": "jsci-27",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "What creates the booming sound of thunder during a storm?",
+    "options": [
+      "Clouds crashing together",
+      "Air rapidly heating and expanding around lightning",
+      "Heavy rain hitting the ground",
+      "Strong wind spinning in circles"
+    ],
+    "correctIndex": 1,
+    "funFact": "A bolt of lightning can heat the surrounding air to around 30,000°C—five times hotter than the surface of the Sun."
+  },
+  {
+    "id": "jsci-28",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "What is the dense center of an atom called?",
+    "options": [
+      "Shell",
+      "Orbit",
+      "Core",
+      "Nucleus"
+    ],
+    "correctIndex": 3,
+    "funFact": "An atom's nucleus contains protons and neutrons and holds almost all of the atom's mass, even though it is tiny."
+  },
+  {
+    "id": "jsci-29",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which cells in your blood carry oxygen from your lungs to your muscles?",
+    "options": [
+      "Red blood cells",
+      "White blood cells",
+      "Skin cells",
+      "Nerve cells"
+    ],
+    "correctIndex": 0,
+    "funFact": "A single drop of human blood contains millions of disc-shaped red blood cells."
+  },
+  {
+    "id": "jsci-30",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which force slows down a rolling soccer ball across the grass?",
+    "options": [
+      "Buoyancy",
+      "Magnetism",
+      "Friction",
+      "Static charge"
+    ],
+    "correctIndex": 2,
+    "funFact": "Without friction between your shoes and the floor, you would slip and slide everywhere as if walking on smooth ice."
+  },
+  {
+    "id": "jsci-31",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which scientific tool uses curved lenses to view tiny cells and bacteria?",
+    "options": [
+      "Periscope",
+      "Microscope",
+      "Stethoscope",
+      "Kaleidoscope"
+    ],
+    "correctIndex": 1,
+    "funFact": "In the 1600s, Robert Hooke looked at cork under a microscope and named the tiny box-like chambers 'cells'."
+  },
+  {
+    "id": "jsci-32",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "What is the water-cycle step when water vapor cools and forms tiny cloud droplets?",
+    "options": [
+      "Precipitation",
+      "Evaporation",
+      "Filtration",
+      "Condensation"
+    ],
+    "correctIndex": 3,
+    "funFact": "Condensation is also what creates tiny water droplets on the outside of an ice-cold drink glass on a warm day."
+  },
+  {
+    "id": "jsci-33",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which metal is a shiny liquid at normal room temperature?",
+    "options": [
+      "Mercury",
+      "Aluminum",
+      "Silver",
+      "Copper"
+    ],
+    "correctIndex": 0,
+    "funFact": "Mercury was nicknamed 'quicksilver' because its silvery droplets roll around so rapidly."
+  },
+  {
+    "id": "jsci-34",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "What happens when a beam of white sunlight shines through a glass prism?",
+    "options": [
+      "It turns pitch black",
+      "It stops moving",
+      "It splits into a rainbow of colors",
+      "It bounces only backward"
+    ],
+    "correctIndex": 2,
+    "funFact": "White light is actually a mixture of every color in the rainbow, and each color bends at a slightly different angle."
+  },
+  {
+    "id": "jsci-35",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which thick layer of Earth lies directly beneath the outer crust?",
+    "options": [
+      "The inner core",
+      "The mantle",
+      "The atmosphere",
+      "The ozone layer"
+    ],
+    "correctIndex": 1,
+    "funFact": "Earth's mantle makes up more than 80% of our planet's total volume and flows very slowly like super-thick putty."
+  },
+  {
+    "id": "jsci-36",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "What type of electrical charge does an electron have?",
+    "options": [
+      "Positive",
+      "Neutral",
+      "Double positive",
+      "Negative"
+    ],
+    "correctIndex": 3,
+    "funFact": "When you rub a balloon on your hair, tiny negative electrons jump over and create static electricity."
+  },
+  {
+    "id": "jsci-37",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "What are the giant moving slabs of Earth's crust that cause earthquakes called?",
+    "options": [
+      "Tectonic plates",
+      "Ice shelves",
+      "Magma rings",
+      "Fault lines"
+    ],
+    "correctIndex": 0,
+    "funFact": "Earth's tectonic plates creep along at roughly the same speed that your fingernails grow."
+  },
+  {
+    "id": "jsci-38",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which of these materials is a great conductor of electricity used inside wires?",
+    "options": [
+      "Rubber",
+      "Dry wood",
+      "Copper",
+      "Plastic"
+    ],
+    "correctIndex": 2,
+    "funFact": "Copper conducts electricity so efficiently and bends so easily that it is used in cables all around your house."
+  },
+  {
+    "id": "jsci-39",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "What is the chemical symbol for gold on the periodic table?",
+    "options": [
+      "Gd",
+      "Au",
+      "Go",
+      "Ag"
+    ],
+    "correctIndex": 1,
+    "funFact": "Gold's symbol Au comes from its ancient Latin name 'aurum', which means shining dawn."
+  },
+  {
+    "id": "jsci-40",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Which vitamin does your skin naturally make when exposed to sunlight?",
+    "options": [
+      "Vitamin A",
+      "Vitamin B12",
+      "Vitamin C",
+      "Vitamin D"
+    ],
+    "correctIndex": 3,
+    "funFact": "Vitamin D helps your body absorb calcium so your bones and teeth stay strong."
+  },
+  {
+    "id": "jsci-41",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "Why do ice cubes float on top of a glass of water?",
+    "options": [
+      "Ice is less dense than liquid water",
+      "Ice is heavier than water",
+      "Ice contains trapped steam",
+      "Water repels cold objects"
+    ],
+    "correctIndex": 0,
+    "funFact": "When water freezes, its molecules arrange into an open crystal pattern that takes up more space than liquid water."
+  },
+  {
+    "id": "jsci-42",
+    "category": "science",
+    "difficulty": "medium",
+    "prompt": "What is the main reason Earth experiences spring, summer, autumn, and winter?",
+    "options": [
+      "Earth speeds up in July",
+      "The Moon pulls warm air away",
+      "Earth's tilted axis as it orbits the Sun",
+      "The Sun gets hotter and cooler"
+    ],
+    "correctIndex": 2,
+    "funFact": "Because Earth tilts at 23.5 degrees, when it is summer in the Northern Hemisphere it is winter in the Southern Hemisphere."
+  },
+  {
+    "id": "jsci-43",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "Which tiny structures inside cells are nicknamed the 'powerhouses of the cell'?",
+    "options": [
+      "Ribosomes",
+      "Mitochondria",
+      "Vacuoles",
+      "Membranes"
+    ],
+    "correctIndex": 1,
+    "funFact": "Active muscle cells in your legs and heart contain thousands of mitochondria to keep you energized."
+  },
+  {
+    "id": "jsci-44",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "Which numbered scale do scientists use to measure how acidic or basic a liquid is?",
+    "options": [
+      "Richter scale",
+      "Mohs scale",
+      "Celsius scale",
+      "pH scale"
+    ],
+    "correctIndex": 3,
+    "funFact": "Pure water sits right in the middle at pH 7, while sour lemon juice is acidic at around pH 2."
+  },
+  {
+    "id": "jsci-45",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "What is the lightest and most abundant chemical element in the universe?",
+    "options": [
+      "Hydrogen",
+      "Helium",
+      "Oxygen",
+      "Carbon"
+    ],
+    "correctIndex": 0,
+    "funFact": "Hydrogen is element number 1 on the periodic table and serves as the main fuel shining inside stars."
+  },
+  {
+    "id": "jsci-46",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "Which famous scientist wrote the three laws of motion and explained gravity?",
+    "options": [
+      "Charles Darwin",
+      "Louis Pasteur",
+      "Isaac Newton",
+      "Alexander Fleming"
+    ],
+    "correctIndex": 2,
+    "funFact": "Isaac Newton said watching an apple fall straight down from a tree sparked his thinking about gravity."
+  },
+  {
+    "id": "jsci-47",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "What do scientists call a material like rubber that blocks electricity from flowing?",
+    "options": [
+      "A conductor",
+      "An insulator",
+      "A generator",
+      "A circuit"
+    ],
+    "correctIndex": 1,
+    "funFact": "Power cords are wrapped in plastic or rubber insulators to keep electricity safely inside the metal wires."
+  },
+  {
+    "id": "jsci-48",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "What spiral-ladder molecule carries the genetic blueprint inside living things?",
+    "options": [
+      "ATP",
+      "CO2",
+      "RNA",
+      "DNA"
+    ],
+    "correctIndex": 3,
+    "funFact": "If you stretched out all the DNA inside a single human body end to end, it could reach past the Sun and back many times."
+  },
+  {
+    "id": "jsci-49",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "Why can astronauts NOT hear each other directly through empty outer space without radios?",
+    "options": [
+      "Sound waves need matter like air to travel",
+      "Space is too bright for sound",
+      "Gravity pulls sound away",
+      "Sound freezes into solid ice"
+    ],
+    "correctIndex": 0,
+    "funFact": "Unlike light waves, sound travels by vibrating particles—so in the empty vacuum of space, there is complete silence."
+  },
+  {
+    "id": "jsci-50",
+    "category": "science",
+    "difficulty": "hard",
+    "prompt": "What is it called when dry ice turns straight from a solid into a gas without melting?",
+    "options": [
+      "Condensation",
+      "Evaporation",
+      "Sublimation",
+      "Combustion"
+    ],
+    "correctIndex": 2,
+    "funFact": "Dry ice is frozen carbon dioxide at minus 78.5°C, and its swirling white fog is popular in science demos and movie effects."
+  }
+]

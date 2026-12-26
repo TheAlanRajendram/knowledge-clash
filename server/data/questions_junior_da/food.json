@@ -1,0 +1,452 @@
+[
+  {
+    "id": "jfood-1",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Hvilket land er berømt for at have opfundet pizza og spaghetti?",
+    "options": ["Italien", "Frankrig", "Spanien", "Grækenland"],
+    "correctIndex": 0,
+    "funFact": "Den moderne Margherita-pizza blev skabt i Napoli med rød tomat, hvid mozzarella og grøn basilikum — farverne i det italienske flag!"
+  },
+  {
+    "id": "jfood-2",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Hvilken frugt er hovedingrediensen i guacamole?",
+    "options": ["Mango", "Avocado", "Lime", "Agurk"],
+    "correctIndex": 1,
+    "funFact": "Avocadoer er faktisk kæmpestore bær med én kerne, som først blev dyrket i Mexico for tusindvis af år siden."
+  },
+  {
+    "id": "jfood-3",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Hvilket insekt laver honning ud af blomsternektar?",
+    "options": ["Sommerfugle", "Myrer", "Honningbier", "Mariehøns"],
+    "correctIndex": 2,
+    "funFact": "En enkelt honningbi laver kun omkring en tolvtedel teskefuld honning i løbet af hele sit liv!"
+  },
+  {
+    "id": "jfood-4",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Chokolade laves af ristede bønner, der vokser inde i bælge på hvilket tropisk træ?",
+    "options": ["Kaffetræ", "Kokospalme", "Vaniljeplante", "Kakaotræ"],
+    "correctIndex": 3,
+    "funFact": "Oldtidens mayaer og aztekere nød chokolade som en skummende drik længe før chokoladebarer fandtes."
+  },
+  {
+    "id": "jfood-5",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Hvad kaldes tørrede vindruer?",
+    "options": ["Rosiner", "Svesker", "Dadler", "Figner"],
+    "correctIndex": 0,
+    "funFact": "Når vindruer tørres i solen, forsvinder det meste af vandet, så deres naturlige frugtsukker bliver koncentreret."
+  },
+  {
+    "id": "jfood-6",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Hvilket land stammer sushi oprindeligt fra?",
+    "options": ["Thailand", "Japan", "Vietnam", "Sydkorea"],
+    "correctIndex": 1,
+    "funFact": "Ordet 'sushi' henviser faktisk til de syrnede ris — og ikke til den rå fisk!"
+  },
+  {
+    "id": "jfood-7",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Hvilken grøntsag bruges til at lave pommes frites og kartoffelchips?",
+    "options": ["Majroe", "Pastinak", "Kartoffel", "Yams"],
+    "correctIndex": 2,
+    "funFact": "Kartofler blev først dyrket i Andesbjergene i Peru og Bolivia for over 7.000 år siden."
+  },
+  {
+    "id": "jfood-8",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Hvilken sød sirup laves af saften fra ahorntræer og hældes berømt over pandekager?",
+    "options": ["Agavesirup", "Lys sirup", "Majssirup", "Ahornsirup"],
+    "correctIndex": 3,
+    "funFact": "Der skal koges omkring 40 liter træsaft ind for at lave bare 1 liter ren ahornsirup!"
+  },
+  {
+    "id": "jfood-9",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Hvilken sprød snack popper op, når den lille vanddråbe inde i hver kerne bliver til damp?",
+    "options": ["Popcorn", "Saltkringler", "Nachos", "Kiks"],
+    "correctIndex": 0,
+    "funFact": "Popcornkerner springer op, når de varmes op til cirka 180 grader."
+  },
+  {
+    "id": "jfood-10",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Hvilket mejeriprodukt fremstilles ved at kærne fløde, indtil det bliver tykt og smørbart?",
+    "options": ["Yoghurt", "Smør", "Hytteost", "Is"],
+    "correctIndex": 1,
+    "funFact": "Du kan faktisk lave ægte smør derhjemme blot ved at ryste piskefløde kraftigt i et lukket glas!"
+  },
+  {
+    "id": "jfood-11",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Hvilket halvmåneformet, sprødt bagværk er en klassisk fransk morgenmad?",
+    "options": ["Churro", "Kringle", "Croissant", "Bagel"],
+    "correctIndex": 2,
+    "funFact": "Bagere folder smør ind i croissantdejen igen og igen for at skabe snesevis af papirtynde sprøde lag."
+  },
+  {
+    "id": "jfood-12",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Hvilken orange rodfrugt er berømt for at holde øjnene sunde takket være A-vitamin?",
+    "options": ["Radise", "Rødbede", "Selleri", "Gulerod"],
+    "correctIndex": 3,
+    "funFact": "For hundredvis af år siden var de fleste gulerødder faktisk lilla eller gule, før orange gulerødder blev populære i Holland!"
+  },
+  {
+    "id": "jfood-13",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Hvilken ingrediens får brøddej til at hæve og blive luftig ved at danne bittesmå gasbobler?",
+    "options": ["Gær", "Salt", "Olivenolie", "Kanel"],
+    "correctIndex": 0,
+    "funFact": "Bagegær er en levende mikroskopisk svamp, der spiser sukker og puster kuldioxid ud."
+  },
+  {
+    "id": "jfood-14",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Hvilken mexicansk ret består af en foldet tortilla fyldt med kød, bønner, ost eller grøntsager?",
+    "options": ["Paella", "Taco", "Gnocchi", "Falafel"],
+    "correctIndex": 1,
+    "funFact": "Majstortillas har været en fast del af kosten i Mexico i tusindvis af år."
+  },
+  {
+    "id": "jfood-15",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Hvilken knaldgul citrusfrugt er berømt for sin sure saft i sommerlig limonade?",
+    "options": ["Grapefrugt", "Mandarin", "Citron", "Klementin"],
+    "correctIndex": 2,
+    "funFact": "Citroner er fyldt med C-vitamin, som engang hjalp søfolk med at holde sig raske på lange sørejser."
+  },
+  {
+    "id": "jfood-16",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Hvad hedder den traditionelle danske ret med mørkt rugbrød og lækkert pålæg?",
+    "options": ["Bruschetta", "Panini", "Baguette", "Smørrebrød"],
+    "correctIndex": 3,
+    "funFact": "Ordet 'smørrebrød' betyder oprindeligt bare smør og brød, men moderne højtbelagt smørrebrød ligner små spiselige kunstværker!"
+  },
+  {
+    "id": "jfood-17",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Hvilket populært rødt bær har alle sine bittesmå kerner siddende udenpå?",
+    "options": ["Jordbær", "Hindbær", "Kirsebær", "Granatæble"],
+    "correctIndex": 0,
+    "funFact": "Et almindeligt jordbær har omkring 200 bittesmå gule nødder (frø) siddende på ydersiden."
+  },
+  {
+    "id": "jfood-18",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Hvilket krydderi kommer fra den tørrede indre bark af et tropisk træ og smager skønt på snegle og risengrød?",
+    "options": ["Peber", "Kanel", "Paprika", "Oregano"],
+    "correctIndex": 1,
+    "funFact": "Når kanelbark tørrer, ruller den helt naturligt sammen til de berømte kanelstænger, vi kender fra køkkenet."
+  },
+  {
+    "id": "jfood-19",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Hvad hedder de tynde træpinde, man bruger til at spise måltider med i Østasien?",
+    "options": ["Grillspyd", "Øseskeer", "Spisepinde", "Tænger"],
+    "correctIndex": 2,
+    "funFact": "Spisepinde blev opfundet i Kina for over 3.000 år siden — oprindeligt som køkkenredskaber til at røre i gryder!"
+  },
+  {
+    "id": "jfood-20",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Hvilket cremet smørepålæg laves hovedsageligt af ristede jordnødder?",
+    "options": ["Hummus", "Nutella", "Tahin", "Peanutbutter"],
+    "correctIndex": 3,
+    "funFact": "Trods navnet er jordnødder (peanuts) faktisk slet ikke ægte nødder — de er bælgfrugter ligesom ærter og vokser under jorden!"
+  },
+  {
+    "id": "jfood-21",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Hvilken stor grøn sommerfrugt består af over 90 procent vand og har lyserødt frugtkød indeni?",
+    "options": ["Vandmelon", "Honningmelon", "Papaya", "Jackfrugt"],
+    "correctIndex": 0,
+    "funFact": "I Japan dyrker nogle landmænd firkantede vandmeloner inde i glaskasser, så de er lette at stable i køleskabe!"
+  },
+  {
+    "id": "jfood-22",
+    "category": "food",
+    "difficulty": "easy",
+    "prompt": "Hvilken kold dessert laves af mælk, fløde og sukker og serveres i vafler eller bægre?",
+    "options": ["Budding", "Is", "Kagecreme", "Marengs"],
+    "correctIndex": 1,
+    "funFact": "Is i vaffelkræmmerhus blev et kæmpe hit ved verdensudstillingen i St. Louis i 1904."
+  },
+  {
+    "id": "jfood-23",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Hvad er hovedingrediensen i hummus, den cremede mellemøstlige dip?",
+    "options": ["Sorte bønner", "Linser", "Kikærter", "Grønne ærter"],
+    "correctIndex": 2,
+    "funFact": "Hummus laves ved at blende kogte kikærter med tahin (sesampasta), citronsaft, hvidløg og olivenolie."
+  },
+  {
+    "id": "jfood-24",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Hvilket italiensk udtryk beskriver pasta, der er kogt, så den stadig har en anelse bid?",
+    "options": ["Risotto", "Bolognese", "Gelato", "Al dente"],
+    "correctIndex": 3,
+    "funFact": "'Al dente' oversættes bogstaveligt talt fra italiensk som 'til tanden'!"
+  },
+  {
+    "id": "jfood-25",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Hvilken frisk og let salt hvid ost smuldres traditionelt over en græsk salat?",
+    "options": ["Feta", "Cheddar", "Brie", "Gouda"],
+    "correctIndex": 0,
+    "funFact": "Ægte græsk fetaost laves af fåremælk eller en blanding af fåre- og gedemælk."
+  },
+  {
+    "id": "jfood-26",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Hvilken almindelig grøntsag får øjnene til at løbe i vand, når man hakker den, fordi den frigiver en svagt sviende gas?",
+    "options": ["Hvidløg", "Løg", "Porre", "Ingefær"],
+    "correctIndex": 1,
+    "funFact": "Hvis man køler et løg i køleskabet før man hakker det, bremses den kemiske reaktion, der giver tårer."
+  },
+  {
+    "id": "jfood-27",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Hvilken frugt tørres for at lave svesker?",
+    "options": ["Abrikoser", "Ferskner", "Blommer", "Pærer"],
+    "correctIndex": 2,
+    "funFact": "Ikke alle blommer egner sig til svesker — kun særlige søde sorter kan tørres helt uden at blive dårlige om stenen."
+  },
+  {
+    "id": "jfood-28",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Hvilket berømt indisk fladbrød bages klasket direkte op ad den glohede lervæg i en tandoor-ovn?",
+    "options": ["Pitabrød", "Focaccia", "Tortilla", "Naan"],
+    "correctIndex": 3,
+    "funFact": "En tandoor-lerovn kan nå over 400 grader, så et naanbrød puster op og bliver færdigt på omkring ét minut!"
+  },
+  {
+    "id": "jfood-29",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Hvad hedder de tynde, sprøde tangplader omkring sushiruller på japansk?",
+    "options": ["Nori", "Tofu", "Miso", "Wasabi"],
+    "correctIndex": 0,
+    "funFact": "Nori laves ved at hakke spiselige rødalger, presse dem til tynde ark ligesom papir og riste dem."
+  },
+  {
+    "id": "jfood-30",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Hvilken grøn italiensk sauce laves ved at blende frisk basilikum, pinjekerner, hvidløg, parmesan og olivenolie?",
+    "options": ["Marinara", "Pesto", "Alfredo", "Salsa verde"],
+    "correctIndex": 1,
+    "funFact": "Navnet 'pesto' kommer fra det italienske ord for at støde eller knuse ingredienser i en morter."
+  },
+  {
+    "id": "jfood-31",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Hvilken fødevare er botanisk set en frugt, selvom næsten alle bruger den som en grøntsag i salater og ketchup?",
+    "options": ["Broccoli", "Spinat", "Tomat", "Selleri"],
+    "correctIndex": 2,
+    "funFact": "Botanisk set er enhver plantedel, der vokser ud fra en blomst og rummer frø — også tomater og agurker — en frugt!"
+  },
+  {
+    "id": "jfood-32",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Hvad hedder den berømte japanske nudelsuppe serveret i kraftig bouillon med fyld som æg og tang?",
+    "options": ["Pho", "Pad Thai", "Laksa", "Ramen"],
+    "correctIndex": 3,
+    "funFact": "Kopnudler med ramen blev opfundet af Momofuku Ando i Japan i 1958 og har endda været med astronauter ude i rummet!"
+  },
+  {
+    "id": "jfood-33",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Hvilket land er berømt for sine sprøde vafler og fyldte chokoladepraliner?",
+    "options": ["Belgien", "Østrig", "Portugal", "Sverige"],
+    "correctIndex": 0,
+    "funFact": "Belgien har to berømte slags vafler: de lette, sprøde Bruxelles-vafler og de søde, karamelliserede Liège-vafler."
+  },
+  {
+    "id": "jfood-34",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Hvilken plantebaseret proteinblok laves ved at få sojamælk til at stivne — lidt ligesom når man laver ost?",
+    "options": ["Tempeh", "Tofu", "Seitan", "Paneer"],
+    "correctIndex": 1,
+    "funFact": "Tofu har været spist i Kina i mere end 2.000 år og suger smag til sig fra enhver sauce eller krydderi."
+  },
+  {
+    "id": "jfood-35",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Hvilken spansk risret tilberedes i en stor, flad pande og farves gylden med safran?",
+    "options": ["Risotto", "Biryani", "Paella", "Jambalaya"],
+    "correctIndex": 2,
+    "funFact": "Traditionel paella stammer fra Valencia i Spanien, hvor de sprøde, ristede ris i bunden af panden regnes for den største delikatesse!"
+  },
+  {
+    "id": "jfood-36",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Hvad hedder de sprøde friturestegte dejstænger, som vendes i kanelsukker i Spanien og Mexico?",
+    "options": ["Macarons", "Éclairs", "Baklava", "Churros"],
+    "correctIndex": 3,
+    "funFact": "I Spanien dypper man traditionelt churros i en tyk, varm kop smeltet chokolade!"
+  },
+  {
+    "id": "jfood-37",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Hvilke bittesmå korn giver smag til klassisk vaniljeis og kommer fra en tropisk orkidé?",
+    "options": ["Vaniljestænger (vaniljekorn)", "Kardemommekapsler", "Birkes", "Sesamfrø"],
+    "correctIndex": 0,
+    "funFact": "Vanilje er den eneste spiselige frugt fra den enorme orkidéfamilie."
+  },
+  {
+    "id": "jfood-38",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Hvilken kornsort koger man til klassisk havregrød og bruger i sprøde havregrynskager?",
+    "options": ["Byg", "Havre", "Hirse", "Quinoa"],
+    "correctIndex": 1,
+    "funFact": "Havre er fyldt med sunde kostfibre, som giver god og stabil energi til både skole og sport."
+  },
+  {
+    "id": "jfood-39",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Hvad hedder den stærke koreanske tilbehørsret lavet af fermenteret kål og chili?",
+    "options": ["Surkål", "Syltede agurker", "Kimchi", "Chutney"],
+    "correctIndex": 2,
+    "funFact": "Der findes hundredvis af varianter af kimchi i Sydkorea lavet med både kål, radise og agurk."
+  },
+  {
+    "id": "jfood-40",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Hvilken italiensk lagkagedessert laves med kaffedyppede ladyfingers og sød mascarponecreme?",
+    "options": ["Panna cotta", "Cannoli", "Gelato", "Tiramisu"],
+    "correctIndex": 3,
+    "funFact": "På italiensk betyder 'tiramisu' bogstaveligt talt 'løft mig op' eller 'muntre mig op'!"
+  },
+  {
+    "id": "jfood-41",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Hvilken tropisk frugt har hård, pigget brun skræl udenpå og sødt knaldgult frugtkød indeni?",
+    "options": ["Ananas", "Kokosnød", "Kiwi", "Litchi"],
+    "correctIndex": 0,
+    "funFact": "En ananas er faktisk ikke én enkelt frugt — den består af snesevis af små bærblomster, der er vokset sammen!"
+  },
+  {
+    "id": "jfood-42",
+    "category": "food",
+    "difficulty": "medium",
+    "prompt": "Tungen kan smage fem grundsmage: sødt, surt, salt, bittert — og hvad hedder den femte fyldige smag?",
+    "options": ["Stærk", "Umami", "Mynte", "Syrlig"],
+    "correctIndex": 1,
+    "funFact": "'Umami' er et japansk ord for 'velsmagende fylde' og findes i tomater, lagret ost, svampe og sojasauce."
+  },
+  {
+    "id": "jfood-43",
+    "category": "food",
+    "difficulty": "hard",
+    "prompt": "Hvilket knaldrødt krydderi lavet af håndplukkede støvfang fra krokusblomster er verdens dyreste krydderi målt pr. kilo?",
+    "options": ["Gurkemeje", "Kardemomme", "Safran", "Muskatnød"],
+    "correctIndex": 2,
+    "funFact": "Der skal omkring 75.000 lilla krokusblomster til at høste bare et halvt kilo safrantråde!"
+  },
+  {
+    "id": "jfood-44",
+    "category": "food",
+    "difficulty": "hard",
+    "prompt": "Hvilket stof giver chilipebre deres brændende styrke og måles på Scoville-skalaen?",
+    "options": ["Koffein", "Gluten", "Laktose", "Capsaicin"],
+    "correctIndex": 3,
+    "funFact": "Mælk dæmper stærk mad langt bedre end vand, fordi fedtet i mælk opløser capsaicin!"
+  },
+  {
+    "id": "jfood-45",
+    "category": "food",
+    "difficulty": "hard",
+    "prompt": "Hvilken naturlig fødevare fundet i oldtidens egyptiske grave er berømt for næsten aldrig at blive for gammel, hvis den holdes lukket?",
+    "options": ["Honning", "Olivenolie", "Tørrede figner", "Ost"],
+    "correctIndex": 0,
+    "funFact": "Honning har næsten intet vandindhold og naturlig syre, så fordærvende bakterier ikke kan vokse i den."
+  },
+  {
+    "id": "jfood-46",
+    "category": "food",
+    "difficulty": "hard",
+    "prompt": "Hvad hedder den fine franske småkage lavet af mandelmel, piskede æggehvider og farverigt fyld mellem to bunde?",
+    "options": ["Madeleine", "Macaron", "Marengs", "Brioche"],
+    "correctIndex": 1,
+    "funFact": "Franske macarons er sprøde udenpå og bløde indeni og kan fås i næsten enhver farve og smag!"
+  },
+  {
+    "id": "jfood-47",
+    "category": "food",
+    "difficulty": "hard",
+    "prompt": "Hvilken berømt blød ost fra Frankrig har hvid skimmel skorpe og er opkaldt efter et område nær Paris?",
+    "options": ["Mozzarella", "Parmesan", "Brie", "Halloumi"],
+    "correctIndex": 2,
+    "funFact": "Brie har fået tilnavnet 'Ostenes Dronning' og har været nydt i Frankrig i over tusind år."
+  },
+  {
+    "id": "jfood-48",
+    "category": "food",
+    "difficulty": "hard",
+    "prompt": "Hvilken frugt vokser på hovedet i store klaser på kæmpe urteplanter frem for rigtige træer af træ?",
+    "options": ["Mango", "Papaya", "Guava", "Banan"],
+    "correctIndex": 3,
+    "funFact": "Selvom bananplanter bliver lige så høje som træer, er deres 'stammer' i virkeligheden tæt sammenrullede blade!"
+  },
+  {
+    "id": "jfood-49",
+    "category": "food",
+    "difficulty": "hard",
+    "prompt": "Hvad hedder den seje japanske riskage-godbid lavet ved at banke søde klæberis til en glat dej?",
+    "options": ["Mochi", "Gyoza", "Tempura", "Onigiri"],
+    "correctIndex": 0,
+    "funFact": "Mochi spises traditionelt i Japan til nytår og fyldes ofte med sød rød bønnepasta eller is."
+  },
+  {
+    "id": "jfood-50",
+    "category": "food",
+    "difficulty": "hard",
+    "prompt": "Hvilket berømt gult krydderi kommer fra en rod i familie med ingefær og giver mange karryretter deres gyldne farve?",
+    "options": ["Spidskommen", "Gurkemeje", "Koriander", "Nelliker"],
+    "correctIndex": 1,
+    "funFact": "Gurkemeje har så kraftig gul farve, at den i århundreder også er blevet brugt til at farve tekstiler!"
+  }
+]

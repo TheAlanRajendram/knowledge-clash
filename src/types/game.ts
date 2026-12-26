@@ -6,6 +6,9 @@ export type GamePhase =
   | 'CROWN_STRIDE'
   | 'CROWN_QUESTION'
   | 'CROWN_MOVE'
+  | 'CROWN_CHEST'
+  | 'CROWN_CHEST_QUESTION'
+  | 'CROWN_MISSION_REVEAL'
   | 'QUESTION_ACTIVE'
   | 'ANSWER_REVEAL'
   | 'ROUND_STANDINGS'
@@ -22,6 +25,8 @@ export type GamePhase =
   | 'PYRAMID_CLIMB'
   | 'PODIUM';
 
+export type Language = 'en' | 'da';
+export type PlayerTier = 'standard' | 'junior';
 export type GameMode = 'gameshow' | 'crown' | 'classic';
 export type ShowLength = 'full' | 'lineup' | 'quick';
 export type DifficultyMix = 'mix' | 'casual' | 'brainiac';
@@ -29,6 +34,22 @@ export type BombIntensity = 'calm' | 'warm' | 'frantic';
 export type EmoteId = 'cheer' | 'laugh' | 'applause' | 'airhorn' | 'flex';
 export type CrownDirection = 'cw' | 'ccw';
 export type CrownStrideRisk = 1 | 2 | 3;
+export type CrownTileType = 'hub' | 'step' | 'portal' | 'chest' | 'event';
+export type TacticalCardId = 'turbo' | 'portal' | 'shield' | 'prism';
+export type StudioEventId =
+  | 'lightning'
+  | 'tailwind'
+  | 'meteor'
+  | 'doubleVault'
+  | 'polarity'
+  | 'jackpot';
+export type SecretMissionId =
+  | 'cosmic'
+  | 'popIcon'
+  | 'fullOrbit'
+  | 'daredevil'
+  | 'lightning'
+  | 'treasure';
 
 export type AvatarId =
   | 'nova'
@@ -42,6 +63,7 @@ export type AvatarId =
 
 export interface GameSettings {
   mode: GameMode;
+  language: Language;
   showLength: ShowLength;
   crownTargetShards: 4 | 6;
   totalRounds: 2 | 3;
@@ -99,10 +121,17 @@ export interface EmoteEvent {
   ts: number;
 }
 
+export interface SecretMissionInfo {
+  id: SecretMissionId;
+  completed: boolean;
+  progressText: string;
+}
+
 export interface PlayerSummary {
   id: string;
   name: string;
   avatarId: AvatarId;
+  tier: PlayerTier;
   score: number;
   streak: number;
   bestStreak: number;
@@ -114,6 +143,7 @@ export interface PlayerSummary {
   bestMultiplierHit: number;
   crownShards: string[];
   crownPos: number;
+  tacticalHand: TacticalCardId[];
   pyramidStep: number;
   avgResponseMs: number | null;
   fastestResponseMs: number | null;
@@ -136,6 +166,7 @@ export interface RivalSummary {
   id: string;
   name: string;
   avatarId: AvatarId;
+  tier: PlayerTier;
   score: number;
   rank: number;
   crownShards: string[];
@@ -145,15 +176,24 @@ export interface RivalSummary {
 export interface ActiveQuestion {
   id: string;
   category: string;
+  tier?: PlayerTier;
   difficulty?: 'easy' | 'medium' | 'hard';
   prompt: string;
   options: [string, string, string, string];
+}
+
+export interface JuniorRevealSummary {
+  prompt: string;
+  correctIndex: number;
+  correctOption: string;
+  funFact: string;
 }
 
 export interface PlayerRevealResult {
   optionIndex: number | null;
   responseMs: number | null;
   correct: boolean;
+  tier?: PlayerTier;
   pointsEarned: number;
   basePoints: number;
   speedBonus: number;
@@ -172,6 +212,7 @@ export interface TvRevealData {
   fastestPlayerId: string | null;
   isHighStakes?: boolean;
   isLineup?: boolean;
+  juniorSummary?: JuniorRevealSummary | null;
   results: Record<string, PlayerRevealResult>;
 }
 
@@ -190,6 +231,8 @@ export interface CrownSpace {
   categoryIcon: string;
   color: string;
   isHub: boolean;
+  tileType: CrownTileType;
+  portalTarget?: number | null;
 }
 
 export interface CrownMoveResult {
@@ -197,11 +240,28 @@ export interface CrownMoveResult {
   correct: boolean;
   direction: CrownDirection;
   strideRisk: CrownStrideRisk;
+  tacticalCardUsed?: TacticalCardId | null;
   prevPos: number;
   newPos: number;
   stepsMoved: number;
   pointsEarned: number;
   shardForged: string | null;
+  warpedTo?: number | null;
+  grabbedCrystal?: boolean;
+  landedChest?: boolean;
+  triggeredEvent?: StudioEventId | null;
+  cardEarned?: TacticalCardId | null;
+}
+
+export interface MissionRevealEntry {
+  playerId: string;
+  playerName: string;
+  avatarId: AvatarId;
+  missionId: SecretMissionId;
+  completed: boolean;
+  bonusPoints: number;
+  bonusSteps: number;
+  progressText: string;
 }
 
 export interface TvCrownState {
@@ -210,12 +270,19 @@ export interface TvCrownState {
   turnNumber: number;
   hubCategories: CategoryInfo[];
   activeCategory: CategoryInfo | null;
+  roamingCrystalPos: number;
+  activeStudioEvent: StudioEventId | null;
+  nextStudioEvent: StudioEventId | null;
   chosenPlayerIds: string[];
+  chestPlayerIds: string[];
+  chestChoices: Record<string, 'bank' | 'risk'>;
   moveReveal: {
     correctIndex: number;
     funFact: string;
+    juniorSummary?: JuniorRevealSummary | null;
     results: Record<string, CrownMoveResult>;
   } | null;
+  missionReveal: MissionRevealEntry[] | null;
 }
 
 export interface PhoneCrownState {
@@ -224,9 +291,20 @@ export interface PhoneCrownState {
   turnNumber: number;
   myPos: number;
   myShards: string[];
-  myChoice: { direction: CrownDirection; strideRisk: CrownStrideRisk } | null;
+  myHand: TacticalCardId[];
+  myMission: SecretMissionInfo | null;
+  roamingCrystalPos: number;
+  activeStudioEvent: StudioEventId | null;
+  myChoice: {
+    direction: CrownDirection;
+    strideRisk: CrownStrideRisk;
+    tacticalCard?: TacticalCardId | null;
+  } | null;
+  inChestPhase: boolean;
+  myChestChoice: 'bank' | 'risk' | null;
   activeCategory: CategoryInfo | null;
   myMove: (CrownMoveResult & { correctIndex: number; funFact: string }) | null;
+  missionReveal: MissionRevealEntry[] | null;
 }
 
 export interface StealerResult {
@@ -321,6 +399,7 @@ export interface TvPyramidClimb {
   correctIndex: number;
   funFact: string;
   winnerId: string | null;
+  juniorSummary?: JuniorRevealSummary | null;
   results: Record<string, PyramidPlayerClimb>;
 }
 
@@ -352,6 +431,7 @@ export interface TvState {
   roomCode: string;
   phase: GamePhase;
   settings: GameSettings;
+  hasJuniorPlayers: boolean;
   allCategories: CategoryInfo[];
   categoryPresets: CategoryPreset[];
   totalQuestionsInBank: number;
@@ -397,6 +477,7 @@ export interface LeaderboardRow {
   id: string;
   name: string;
   avatarId: AvatarId;
+  tier: PlayerTier;
   score: number;
   pyramidStep: number;
   crownShards: string[];

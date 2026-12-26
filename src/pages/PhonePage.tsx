@@ -6,15 +6,19 @@ import {
   Check,
   Coins,
   Crown,
+  Eye,
   Flame,
+  Gem,
   Layers,
   LogOut,
   Mountain,
   Play,
   RotateCcw,
   RotateCw,
+  Shield,
   SkipForward,
   Sparkles,
+  Target,
   Trophy,
   Volume2,
   VolumeX,
@@ -27,22 +31,26 @@ import type {
   CrownDirection,
   CrownStrideRisk,
   EmoteId,
+  Language,
   PlayerState,
+  PlayerTier,
+  TacticalCardId,
 } from '../types/game';
 import { getSocket } from '../utils/socket';
 import { useWakeLock } from '../utils/wakeLock';
 import { AVATAR_LIST, Avatar } from '../components/Avatars';
 import { CategoryIcon, OPTION_META, OptionShape } from '../components/Icons';
 import { TimerBar } from '../components/TimerBar';
+import { fmt, getTranslations, readSavedLanguage, saveLanguage } from '../i18n';
 
 const SESSION_KEY = 'kc_player_session';
 
-const EMOTE_BUTTONS: Array<{ id: EmoteId; emoji: string; label: string }> = [
-  { id: 'cheer', emoji: '🙌', label: 'Cheer' },
-  { id: 'laugh', emoji: '😂', label: 'Laugh' },
-  { id: 'applause', emoji: '👏', label: 'Clap' },
-  { id: 'airhorn', emoji: '📯', label: 'Horn' },
-  { id: 'flex', emoji: '💪', label: 'Flex' },
+const EMOTE_BUTTONS: Array<{ id: EmoteId; emoji: string }> = [
+  { id: 'cheer', emoji: '🙌' },
+  { id: 'laugh', emoji: '😂' },
+  { id: 'applause', emoji: '👏' },
+  { id: 'airhorn', emoji: '📯' },
+  { id: 'flex', emoji: '💪' },
 ];
 
 interface SavedSession {
@@ -106,6 +114,8 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
   const [roomCode, setRoomCode] = useState(initialRoom.slice(0, 4));
   const [name, setName] = useState('');
   const [avatarId, setAvatarId] = useState<AvatarId>(AVATAR_LIST[0].id);
+  const [joinTier, setJoinTier] = useState<PlayerTier>('standard');
+  const [localLang, setLocalLang] = useState<Language>(() => readSavedLanguage());
   const [joining, setJoining] = useState(false);
   const [rejoining, setRejoining] = useState(false);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
@@ -113,17 +123,23 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
   const [sfxOn, setSfxOn] = useState(true);
   const [emoteCooldown, setEmoteCooldown] = useState(false);
 
-  // The Lineup local draft state (ordered category IDs -> 4x, 3x, 2x, 1x or map)
+  // The Lineup local draft state
   const [draftMults, setDraftMults] = useState<Record<string, number>>({});
   const [swapPickCatId, setSwapPickCatId] = useState<string | null>(null);
 
-  // Crown Quest local steering state
+  // Crown Quest 2.0 local steering, Tactical Card & Secret Mission state
   const [crownDir, setCrownDir] = useState<CrownDirection>('cw');
+  const [selectedTacticalCard, setSelectedTacticalCard] = useState<TacticalCardId | null>(null);
+  const [missionOpen, setMissionOpen] = useState(false);
 
   const prevBombHolderRef = useRef<boolean>(false);
   const lastDraftKeyRef = useRef<string>('');
+  const lastCrownTurnRef = useRef<number>(0);
 
   useWakeLock(Boolean(state));
+
+  const lang: Language = state?.settings.language || localLang;
+  const t = getTranslations(lang);
 
   const tapFeedback = (vibe: number | number[] = 20, freq = 620, slide = 820) => {
     navigator.vibrate?.(vibe);
@@ -181,6 +197,15 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
     };
   }, [initialRoom]);
 
+  // Reset selected Tactical Card each new Crown turn
+  useEffect(() => {
+    const turn = state?.crown?.turnNumber || 0;
+    if (turn !== lastCrownTurnRef.current) {
+      lastCrownTurnRef.current = turn;
+      setSelectedTacticalCard(null);
+    }
+  }, [state?.crown?.turnNumber]);
+
   // Initialize Lineup draft map cleanly whenever a new LINEUP_DRAFT starts
   useEffect(() => {
     if (state?.phase === 'LINEUP_DRAFT' && state.lineup?.categories) {
@@ -219,16 +244,29 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [state?.phase, state?.bomb?.isHolder]);
 
+  const handleLocalLanguage = (next: Language) => {
+    setLocalLang(next);
+    saveLanguage(next);
+  };
+
   const handleJoin = (e: FormEvent) => {
     e.preventDefault();
     const cleanCode = roomCode.trim().toUpperCase();
     const cleanName = name.trim();
     if (cleanCode.length !== 4) {
-      setErrorMsg('Enter the 4-letter room code shown on the TV.');
+      setErrorMsg(
+        lang === 'da'
+          ? 'Indtast den 4-bogstavs rumkode fra TV-skærmen.'
+          : 'Enter the 4-letter room code shown on the TV.',
+      );
       return;
     }
     if (!cleanName) {
-      setErrorMsg('Pick a nickname so everyone knows it’s you!');
+      setErrorMsg(
+        lang === 'da'
+          ? 'Vælg et kaldenavn så alle ved hvem du er!'
+          : 'Pick a nickname so everyone knows it’s you!',
+      );
       return;
     }
 
@@ -237,7 +275,7 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
     setErrorMsg(null);
     getSocket().emit(
       'player:joinRoom',
-      { roomCode: cleanCode, name: cleanName, avatarId },
+      { roomCode: cleanCode, name: cleanName, avatarId, tier: joinTier },
       (res?: {
         ok: boolean;
         error?: string;
@@ -254,6 +292,11 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
         }
       },
     );
+  };
+
+  const handleToggleMyTier = (nextTier: PlayerTier) => {
+    tapFeedback(16, 580, 800);
+    getSocket().emit('player:setTier', { tier: nextTier });
   };
 
   const handleLeave = () => {
@@ -297,7 +340,17 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
   const handleChooseStride = (strideRisk: CrownStrideRisk) => {
     if (!state || state.phase !== 'CROWN_STRIDE') return;
     tapFeedback(24, 580 + strideRisk * 95, 860 + strideRisk * 110);
-    getSocket().emit('player:submitCrownStride', { direction: crownDir, strideRisk });
+    getSocket().emit('player:submitCrownStride', {
+      direction: crownDir,
+      strideRisk,
+      tacticalCard: selectedTacticalCard,
+    });
+  };
+
+  const handleSubmitChestChoice = (choice: 'bank' | 'risk') => {
+    if (!state || state.phase !== 'CROWN_CHEST') return;
+    tapFeedback(choice === 'risk' ? [25, 30, 45] : 24, choice === 'risk' ? 780 : 580, 1080);
+    getSocket().emit('player:submitCrownChest', { choice });
   };
 
   const handleAnswer = (optionIndex: number) => {
@@ -305,7 +358,8 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
     if (
       (state.phase === 'QUESTION_ACTIVE' ||
         state.phase === 'PYRAMID_QUESTION' ||
-        state.phase === 'CROWN_QUESTION') &&
+        state.phase === 'CROWN_QUESTION' ||
+        state.phase === 'CROWN_CHEST_QUESTION') &&
       state.myAnswer
     ) {
       return;
@@ -356,24 +410,42 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
     getSocket().emit('player:playAgain');
   };
 
-  // Helper: compute preview destination space for Crown Quest Stride cards
+  // Helper: compute preview destination space (24-space Crown Quest 2.0 + Tactical Card boost!)
   const crownStridePreviews = useMemo(() => {
     if (!state?.crown) return null;
     const spaces = state.crown.boardSpaces;
-    const total = spaces.length || 18;
+    const total = spaces.length || 24;
     const dirSign = crownDir === 'cw' ? 1 : -1;
-    const out: Record<CrownStrideRisk, { spaceLabel: string; spaceColor: string; hitsNewHub: boolean }> = {
-      1: { spaceLabel: '', spaceColor: '#38bdf8', hitsNewHub: false },
-      2: { spaceLabel: '', spaceColor: '#38bdf8', hitsNewHub: false },
-      3: { spaceLabel: '', spaceColor: '#f59e0b', hitsNewHub: false },
+    const extraSteps =
+      (selectedTacticalCard === 'turbo' ? 2 : 0) +
+      (state.crown.activeStudioEvent === 'tailwind' ? 1 : 0) +
+      (state.crown.activeStudioEvent === 'polarity' && crownDir === 'ccw' ? 1 : 0);
+
+    const out: Record<
+      CrownStrideRisk,
+      {
+        spaceLabel: string;
+        spaceColor: string;
+        hitsNewHub: boolean;
+        tileType: string;
+        hitsCrystal: boolean;
+      }
+    > = {
+      1: { spaceLabel: '', spaceColor: '#38bdf8', hitsNewHub: false, tileType: 'step', hitsCrystal: false },
+      2: { spaceLabel: '', spaceColor: '#38bdf8', hitsNewHub: false, tileType: 'step', hitsCrystal: false },
+      3: { spaceLabel: '', spaceColor: '#f59e0b', hitsNewHub: false, tileType: 'step', hitsCrystal: false },
     };
+
     ([1, 2, 3] as CrownStrideRisk[]).forEach((risk) => {
       let cur = state.crown!.myPos;
       let hitsNewHub = false;
-      for (let s = 1; s <= risk; s += 1) {
+      let hitsCrystal = false;
+      const totalSteps = risk + extraSteps;
+      for (let s = 1; s <= totalSteps; s += 1) {
         cur = (cur + dirSign + total) % total;
         const sp = spaces[cur];
-        if (sp?.isHub && !state.crown!.myShards.includes(sp.categoryId)) {
+        if (cur === state.crown!.roamingCrystalPos) hitsCrystal = true;
+        if (sp?.isHub && (!state.crown!.myShards.includes(sp.categoryId) || selectedTacticalCard === 'prism')) {
           hitsNewHub = true;
         }
       }
@@ -382,12 +454,14 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
         spaceLabel: dest ? dest.categoryLabel : 'Ring',
         spaceColor: dest ? dest.color : '#38bdf8',
         hitsNewHub,
+        tileType: dest?.tileType || 'step',
+        hitsCrystal,
       };
     });
     return out;
-  }, [state?.crown, crownDir]);
+  }, [state?.crown, crownDir, selectedTacticalCard]);
 
-  // === JOIN VIEW (COLLECTIBLE CHARACTER SELECT TRADING CARDS!) ===
+  // === JOIN VIEW (COLLECTIBLE CHARACTER SELECT TRADING CARDS + JUNIOR TIER + EN/DA!) ===
   if (!state) {
     return (
       <main className="phone-shell scrollable">
@@ -403,31 +477,47 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
             <span className="brand-crest" style={{ width: '2rem', height: '2rem' }}>
               <Sparkles size={16} strokeWidth={2.5} />
             </span>
-            <span>Knowledge Clash</span>
+            <span>{t.appName}</span>
           </a>
-          {!connected && (
-            <div className="conn-banner">
-              <WifiOff size={14} /> Offline
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
+            <div className="lang-toggle-group compact" role="group" aria-label={t.languageLabel}>
+              <button
+                type="button"
+                className={`lang-toggle-btn ${localLang === 'en' ? 'active' : ''}`}
+                onClick={() => handleLocalLanguage('en')}
+              >
+                EN
+              </button>
+              <button
+                type="button"
+                className={`lang-toggle-btn ${localLang === 'da' ? 'active' : ''}`}
+                onClick={() => handleLocalLanguage('da')}
+              >
+                DA
+              </button>
             </div>
-          )}
+            {!connected && (
+              <div className="conn-banner">
+                <WifiOff size={14} /> Offline
+              </div>
+            )}
+          </div>
         </div>
 
         <form className="phone-join-card phone-foil-panel animate-pop" onSubmit={handleJoin}>
           <div className="phone-join-head">
-            <span className="phone-studio-eyebrow">STUDIO ONE · PLAYER CONTROLLER</span>
-            <h1 className="phone-join-title">Claim Your Podium</h1>
+            <span className="phone-studio-eyebrow">{t.studioController}</span>
+            <h1 className="phone-join-title">{t.claimPodium}</h1>
           </div>
 
-          {rejoining && (
-            <p className="phone-rejoin-note">Reconnecting to your last room…</p>
-          )}
+          {rejoining && <p className="phone-rejoin-note">{t.reconnectingRoom}</p>}
 
           {errorMsg && <div className="phone-error">{errorMsg}</div>}
 
           <div className="phone-input-row">
             <div className="phone-field">
               <label className="phone-label" htmlFor="join-code">
-                Room Code
+                {t.roomCodeLabel}
               </label>
               <input
                 id="join-code"
@@ -445,22 +535,53 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
 
             <div className="phone-field">
               <label className="phone-label" htmlFor="join-name">
-                Nickname
+                {t.nicknameLabel}
               </label>
               <input
                 id="join-name"
                 className="phone-input"
                 type="text"
                 maxLength={16}
-                placeholder="Your name"
+                placeholder={t.nicknamePlaceholder}
                 value={name}
                 onChange={(e) => setName(e.target.value)}
               />
             </div>
           </div>
 
+          {/* Player Tier Selector: Standard vs Junior (10–13) */}
           <div className="phone-field">
-            <span className="phone-label">Select Contestant Trading Card</span>
+            <span className="phone-label">{t.questionLevelLabel}</span>
+            <div className="phone-tier-grid">
+              <button
+                id="join-tier-standard"
+                type="button"
+                className={`phone-tier-btn ${joinTier === 'standard' ? 'active' : ''}`}
+                onClick={() => {
+                  tapFeedback(14, 520, 700);
+                  setJoinTier('standard');
+                }}
+              >
+                <strong>{t.tierStandard}</strong>
+                <span>{t.tierStandardSub}</span>
+              </button>
+              <button
+                id="join-tier-junior"
+                type="button"
+                className={`phone-tier-btn junior ${joinTier === 'junior' ? 'active' : ''}`}
+                onClick={() => {
+                  tapFeedback(14, 680, 920);
+                  setJoinTier('junior');
+                }}
+              >
+                <strong>✨ {t.tierJunior}</strong>
+                <span>{t.tierJuniorSub}</span>
+              </button>
+            </div>
+          </div>
+
+          <div className="phone-field">
+            <span className="phone-label">{t.selectTradingCard}</span>
             <div className="phone-trading-grid">
               {AVATAR_LIST.map((a) => {
                 const selected = avatarId === a.id;
@@ -489,7 +610,7 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
                     <Avatar id={a.id} size={46} />
                     <div className="phone-trading-meta">
                       <strong>{a.name}</strong>
-                      <span>{a.tagline}</span>
+                      <span>{t.avatarTaglines[a.id] || a.tagline}</span>
                     </div>
                   </button>
                 );
@@ -498,7 +619,7 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
           </div>
 
           <button id="join-submit-btn" type="submit" className="btn-primary phone-join-cta" disabled={joining}>
-            {joining ? 'Entering Studio…' : 'Enter Studio One'}
+            {joining ? t.enteringStudio : t.enterStudioOne}
           </button>
         </form>
       </main>
@@ -517,6 +638,9 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
   const accuracyPct =
     me.answeredCount > 0 ? Math.round((me.correctCount / me.answeredCount) * 100) : 0;
   const mySuperlative = state.superlatives?.find((s) => s.playerId === me.id) || null;
+  const myMissionSpec = state.crown?.myMission
+    ? t.missions[state.crown.myMission.id] || { title: state.crown.myMission.id, desc: '' }
+    : null;
 
   return (
     <main className={`phone-shell ${bombShellClass}`}>
@@ -526,6 +650,7 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
           <div style={{ minWidth: 0 }}>
             <div className="phone-identity-name">
               {me.name}
+              {me.tier === 'junior' && <span className="phone-junior-pill">{t.juniorBadge}</span>}
               {me.isVip && (
                 <span className="vip-crown" style={{ marginLeft: 5 }}>
                   <Crown size={10} /> VIP
@@ -550,6 +675,19 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
           </div>
         </div>
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
+          {state.crown?.myMission && state.phase.startsWith('CROWN') && (
+            <button
+              id="phone-mission-btn"
+              type="button"
+              className={`icon-btn phone-mission-trigger ${state.crown.myMission.completed ? 'done' : ''}`}
+              style={{ width: '2rem', height: '2rem' }}
+              onClick={() => setMissionOpen((v) => !v)}
+              title={t.secretMissionBtn}
+              aria-label={t.secretMissionBtn}
+            >
+              <Target size={15} />
+            </button>
+          )}
           <button
             className="icon-btn"
             style={{ width: '2rem', height: '2rem' }}
@@ -565,7 +703,7 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
               className="icon-btn"
               style={{ width: '2rem', height: '2rem' }}
               onClick={handleLeave}
-              aria-label="Leave room"
+              aria-label={lang === 'da' ? 'Forlad rummet' : 'Leave room'}
             >
               <LogOut size={15} />
             </button>
@@ -573,27 +711,73 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
         </div>
       </header>
 
+      {/* Peekable Secret Mission Drawer (Crown Quest 2.0) */}
+      {missionOpen && state.crown?.myMission && myMissionSpec && (
+        <div className="phone-mission-drawer animate-pop">
+          <div className="phone-mission-drawer-head">
+            <span>
+              <Eye size={13} /> {t.secretMissionTitle}
+            </span>
+            <button
+              type="button"
+              className="phone-mission-close"
+              onClick={() => setMissionOpen(false)}
+              aria-label={lang === 'da' ? 'Luk mission' : 'Close mission'}
+            >
+              <X size={14} />
+            </button>
+          </div>
+          <strong>{myMissionSpec.title}</strong>
+          <p>{myMissionSpec.desc}</p>
+          <div className="phone-mission-footer">
+            <span className={`phone-mission-status ${state.crown.myMission.completed ? 'done' : ''}`}>
+              {state.crown.myMission.completed
+                ? `✓ ${t.secretMissionDone}`
+                : `${t.secretMissionProgress}: ${state.crown.myMission.progressText}`}
+            </span>
+            <span>{lang === 'da' ? '+1.500 point & +1 Toptrin' : '+1,500 pts & +1 Summit'}</span>
+          </div>
+        </div>
+      )}
+
       {!connected && (
         <div className="conn-banner" style={{ alignSelf: 'center' }}>
-          <WifiOff size={14} /> Reconnecting…
+          <WifiOff size={14} /> {t.reconnecting}
         </div>
       )}
       {errorMsg && <div className="phone-error">{errorMsg}</div>}
 
       <section className="phone-body">
-        {/* === LOBBY + LIVE STUDIO EMOTE SOUNDBOARD === */}
+        {/* === LOBBY + TIER SWITCH + LIVE STUDIO EMOTE SOUNDBOARD === */}
         {state.phase === 'LOBBY' && (
           <div className="phone-panel phone-foil-panel animate-pop">
             <Avatar id={me.avatarId} size={86} />
-            <h2>You&apos;re On Stage!</h2>
+            <h2>{t.youreOnStage}</h2>
             <p>
-              Look up at the TV screen. Waiting for{' '}
-              {me.isVip ? 'you to start' : 'the host or VIP to start'} ({state.playerCount} joined).
+              {fmt(me.isVip ? t.waitingVip : t.waitingHost, { n: state.playerCount })}
             </p>
+
+            {/* Quick Tier Switch in Lobby */}
+            <div className="phone-tier-grid compact" style={{ width: '100%' }}>
+              <button
+                type="button"
+                className={`phone-tier-btn ${me.tier === 'standard' ? 'active' : ''}`}
+                onClick={() => handleToggleMyTier('standard')}
+              >
+                <strong>{t.tierStandard}</strong>
+              </button>
+              <button
+                type="button"
+                className={`phone-tier-btn junior ${me.tier === 'junior' ? 'active' : ''}`}
+                onClick={() => handleToggleMyTier('junior')}
+              >
+                <strong>✨ {t.tierJunior}</strong>
+              </button>
+            </div>
 
             {/* Live Emote Reaction Pad */}
             <div className="phone-emote-tray">
-              <span className="phone-emote-label">LIVE STAGE REACTIONS</span>
+              <span className="phone-emote-label">{t.liveReactions}</span>
               <div className="phone-emote-row">
                 {EMOTE_BUTTONS.map((em) => (
                   <button
@@ -604,7 +788,7 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
                     onClick={() => handleEmote(em.id)}
                   >
                     <span className="phone-emote-emoji">{em.emoji}</span>
-                    <span>{em.label}</span>
+                    <span>{t.emotes[em.id] || em.id}</span>
                   </button>
                 ))}
               </div>
@@ -620,8 +804,8 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
               >
                 <Play size={20} fill="currentColor" />
                 {state.playerCount < state.minPlayers
-                  ? `Waiting for ${state.minPlayers}+ players`
-                  : 'Start Show'}
+                  ? fmt(t.needPlayers, { n: state.minPlayers })
+                  : t.startShow}
               </button>
             )}
           </div>
@@ -637,7 +821,7 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
             <p>{state.intro.subtitle}</p>
             {me.isVip && (
               <button className="btn-primary" style={{ width: '100%' }} onClick={handleNextPhase}>
-                <SkipForward size={18} /> Let&apos;s Go
+                <SkipForward size={18} /> {t.letsGo}
               </button>
             )}
           </div>
@@ -647,8 +831,8 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
         {state.phase === 'CATEGORY_VOTE' && (
           <>
             <div className="phone-phase-head">
-              <h2>Choose a Studio Door</h2>
-              <span>Tap your favorite category card</span>
+              <h2>{t.phoneDoorTitle}</h2>
+              <span>{t.phoneDoorSub}</span>
             </div>
             <TimerBar
               phaseEndsAt={state.phaseEndsAt}
@@ -678,7 +862,7 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
                       <span className="phone-door-num">DOOR 0{idx + 1}</span>
                       {shardNeeded && (
                         <span className="phone-shard-needed">
-                          <Crown size={10} /> SHARD
+                          <Crown size={10} /> {t.shardBadge}
                         </span>
                       )}
                     </div>
@@ -692,14 +876,14 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
                       <CategoryIcon icon={cat.icon} size={30} />
                     </div>
                     <span className="phone-door-label">{cat.label}</span>
-                    {picked && <span className="phone-locked-stamp">LOCKED IN</span>}
+                    {picked && <span className="phone-locked-stamp">{t.lockedIn}</span>}
                   </button>
                 );
               })}
             </div>
             {state.myVote && (
               <div className="phone-locked-note animate-pop">
-                <Check size={18} strokeWidth={3} /> Door locked! Watch the TV.
+                <Check size={18} strokeWidth={3} /> {t.doorLocked}
               </div>
             )}
           </>
@@ -711,14 +895,14 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
             <div className="phone-phase-head">
               <h2>
                 <Layers size={18} style={{ verticalAlign: '-3px', marginRight: 6 }} />
-                Stack Your 1x – 4x Chips
+                {t.lineupPhoneTitle}
               </h2>
               <span>
                 {state.lineup.myMultipliers
-                  ? 'Lineup locked! Watch the TV.'
+                  ? t.lineupLocked
                   : swapPickCatId
-                    ? 'Tap another card to SWAP their multiplier chips!'
-                    : 'Tap any two category cards to swap their multipliers'}
+                    ? t.lineupTapTarget
+                    : t.lineupTapSwap}
               </span>
             </div>
             <TimerBar
@@ -755,31 +939,34 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
             </div>
             {state.lineup.myMultipliers ? (
               <div className="phone-locked-note animate-pop">
-                <Check size={18} strokeWidth={3} /> Multipliers locked! Ready for the gauntlet!
+                <Check size={18} strokeWidth={3} /> {t.lineupLocked}
               </div>
             ) : (
               <button id="phone-lock-lineup-btn" className="btn-primary" onClick={handleLockLineup}>
-                <Check size={20} strokeWidth={3} /> Lock My Lineup
+                <Check size={20} strokeWidth={3} /> {t.lockLineupBtn}
               </button>
             )}
           </>
         )}
 
-        {/* === CROWN QUEST: COMPASS STEERING & STRIDE RISK CARDS === */}
+        {/* === CROWN QUEST 2.0: COMPASS STEERING, TACTICAL CARDS & STRIDE RISK === */}
         {state.phase === 'CROWN_STRIDE' && state.crown && (
           <>
             <div className="phone-phase-head">
               <h2>
                 <Crown size={18} color="#FFCB62" style={{ verticalAlign: '-3px', marginRight: 6 }} />
-                Steer &amp; Pick Your Stride
+                {t.crownStrideTitle}
               </h2>
               <span>
-                Shards: {state.crown.myShards.length}/{state.crown.targetShards} · Choose direction &amp; risk
+                {t.shardsLabel}: {state.crown.myShards.length}/{state.crown.targetShards}
+                {state.crown.activeStudioEvent && t.studioEvents[state.crown.activeStudioEvent]
+                  ? ` · ${t.studioEvents[state.crown.activeStudioEvent].title}`
+                  : ''}
               </span>
             </div>
             <TimerBar
               phaseEndsAt={state.phaseEndsAt}
-              durationMs={11_000}
+              durationMs={12_000}
               serverTime={state.serverTime}
             />
 
@@ -794,7 +981,7 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
                   setCrownDir('ccw');
                 }}
               >
-                <RotateCcw size={18} /> Counter-Clockwise
+                <RotateCcw size={17} /> {t.crownCounterClockwise}
               </button>
               <button
                 type="button"
@@ -805,17 +992,49 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
                   setCrownDir('cw');
                 }}
               >
-                Clockwise <RotateCw size={18} />
+                {t.crownClockwise} <RotateCw size={17} />
               </button>
             </div>
+
+            {/* Personal Tactical Movement Card Hand (Optional Self-Buff!) */}
+            {state.crown.myHand && state.crown.myHand.length > 0 && (
+              <div className="phone-tactical-hand">
+                <span className="phone-tactical-label">{t.tacticalHandTitle}</span>
+                <div className="phone-tactical-row">
+                  {state.crown.myHand.map((cardId, idx) => {
+                    const spec = t.tacticalCards[cardId] || { name: cardId, desc: '' };
+                    const active =
+                      (state.crown?.myChoice?.tacticalCard ?? selectedTacticalCard) === cardId;
+                    return (
+                      <button
+                        key={`${cardId}-${idx}`}
+                        type="button"
+                        className={`phone-tactical-chip ${cardId} ${active ? 'selected' : ''}`}
+                        disabled={Boolean(state.crown?.myChoice)}
+                        onClick={() => {
+                          tapFeedback(16, 680, 920);
+                          setSelectedTacticalCard((prev) => (prev === cardId ? null : cardId));
+                        }}
+                      >
+                        <strong>
+                          {cardId === 'shield' ? <Shield size={12} /> : <Zap size={12} />}{' '}
+                          {spec.name}
+                        </strong>
+                        <span>{spec.desc}</span>
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+            )}
 
             {/* 3 Foil Stride Risk Cards */}
             <div className="phone-stride-stack">
               {(
                 [
-                  { risk: 1 as CrownStrideRisk, tier: 'STEADY', pts: '+350 pts', cls: 'bronze' },
-                  { risk: 2 as CrownStrideRisk, tier: 'SPRINT', pts: '+600 pts', cls: 'silver' },
-                  { risk: 3 as CrownStrideRisk, tier: 'VAULT LEAP', pts: '+1,000 pts', cls: 'gold' },
+                  { risk: 1 as CrownStrideRisk, tier: t.strideSteady, pts: '+350 pts', cls: 'bronze' },
+                  { risk: 2 as CrownStrideRisk, tier: t.strideSprint, pts: '+600 pts', cls: 'silver' },
+                  { risk: 3 as CrownStrideRisk, tier: t.strideVault, pts: '+1,000 pts', cls: 'gold' },
                 ] as const
               ).map(({ risk, tier, pts, cls }) => {
                 const picked = state.crown?.myChoice?.strideRisk === risk;
@@ -831,27 +1050,113 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
                   >
                     <div className="phone-card-sheen" aria-hidden="true" />
                     <div className="phone-stride-left">
-                      <span className="phone-stride-step">+{risk}</span>
+                      <span className="phone-stride-step">
+                        +{risk + (selectedTacticalCard === 'turbo' ? 2 : 0)}
+                      </span>
                       <div>
                         <div className="phone-stride-title">{tier}</div>
                         <div className="phone-stride-dest">
-                          Lands on <strong>{prev?.spaceLabel || 'Ring'}</strong> · {pts}
+                          {t.landsOn} <strong>{prev?.spaceLabel || 'Ring'}</strong> · {pts}
                         </div>
                       </div>
                     </div>
                     <div className="phone-stride-right">
+                      {prev?.tileType === 'portal' && (
+                        <span className="phone-special-badge portal">{t.portalAhead}</span>
+                      )}
+                      {prev?.tileType === 'chest' && (
+                        <span className="phone-special-badge chest">{t.chestAhead}</span>
+                      )}
+                      {prev?.tileType === 'event' && (
+                        <span className="phone-special-badge event">{t.eventAhead}</span>
+                      )}
+                      {prev?.hitsCrystal && (
+                        <span className="phone-special-badge crystal">{t.crystalAhead}</span>
+                      )}
                       {(prev?.hitsNewHub || risk === 3) && (
                         <span className="phone-shard-needed">
-                          <Crown size={11} /> SHARD CHANCE
+                          <Crown size={11} /> {t.shardChance}
                         </span>
                       )}
-                      {picked && <span className="phone-locked-stamp inline">LOCKED</span>}
+                      {picked && <span className="phone-locked-stamp inline">{t.crownLocked}</span>}
                     </div>
                   </button>
                 );
               })}
             </div>
           </>
+        )}
+
+        {/* === CROWN QUEST 2.0: PUSH-YOUR-LUCK TREASURE CHEST === */}
+        {state.phase === 'CROWN_CHEST' && state.crown && (
+          state.crown.inChestPhase ? (
+            <div className="phone-panel phone-foil-panel animate-pop">
+              <Gem size={52} color="#FFCB62" />
+              <h2>{t.crownChestTitle}</h2>
+              <p>{t.chestSub}</p>
+              <TimerBar
+                phaseEndsAt={state.phaseEndsAt}
+                durationMs={11_000}
+                serverTime={state.serverTime}
+              />
+              <div className="phone-chest-actions">
+                <button
+                  id="phone-chest-bank-btn"
+                  type="button"
+                  className={`phone-chest-btn bank ${state.crown.myChestChoice === 'bank' ? 'picked' : ''}`}
+                  disabled={Boolean(state.crown.myChestChoice)}
+                  onClick={() => handleSubmitChestChoice('bank')}
+                >
+                  <Shield size={20} />
+                  <span>{t.chestBankBtn}</span>
+                </button>
+                <button
+                  id="phone-chest-risk-btn"
+                  type="button"
+                  className={`phone-chest-btn risk ${state.crown.myChestChoice === 'risk' ? 'picked' : ''}`}
+                  disabled={Boolean(state.crown.myChestChoice)}
+                  onClick={() => handleSubmitChestChoice('risk')}
+                >
+                  <Sparkles size={20} />
+                  <span>{t.chestRiskBtn}</span>
+                </button>
+              </div>
+              {state.crown.myChestChoice && (
+                <div className="phone-locked-note animate-pop">
+                  <Check size={16} strokeWidth={3} /> {t.lockedIn}
+                </div>
+              )}
+            </div>
+          ) : (
+            <div className="phone-panel phone-foil-panel animate-pop">
+              <Gem size={50} color="#FFCB62" />
+              <h2>{t.crownChestTitle}</h2>
+              <p>{t.chestWaiting}</p>
+            </div>
+          )
+        )}
+
+        {/* === CROWN QUEST 2.0: SECRET MISSION REVEAL === */}
+        {state.phase === 'CROWN_MISSION_REVEAL' && state.crown?.missionReveal && (
+          (() => {
+            const mine = state.crown.missionReveal.find((m) => m.playerId === me.id);
+            const spec = mine ? t.missions[mine.missionId] : null;
+            return (
+              <div className={`phone-reveal-card animate-pop ${mine?.completed ? 'correct' : 'gold'}`}>
+                <Target size={48} color={mine?.completed ? '#86efac' : '#FFCB62'} />
+                <h2>{spec?.title || t.crownMissionRevealTitle}</h2>
+                <p style={{ margin: 0, opacity: 0.9 }}>{spec?.desc}</p>
+                <div className="phone-reveal-pts">
+                  {mine?.completed ? '+1,500 pts & +1 Summit!' : mine?.progressText || '0 pts'}
+                </div>
+                {me.isVip && (
+                  <button className="btn-secondary" style={{ width: '100%' }} onClick={handleNextPhase}>
+                    <SkipForward size={18} /> {t.continueBtn}
+                  </button>
+                )}
+              </div>
+            );
+          })()
         )}
 
         {/* === CROWN QUEST MOVE REVEAL === */}
@@ -862,24 +1167,46 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
             }`}
           >
             <Crown size={46} color={state.crown.myMove.shardForged ? '#FFE066' : '#ffffff'} />
-            <h2 style={{ fontSize: '1.7rem', fontWeight: 900 }}>
+            <h2 style={{ fontSize: '1.65rem', fontWeight: 900 }}>
               {state.crown.myMove.shardForged
-                ? 'CROWN SHARD FORGED!'
+                ? t.crownShardForged
                 : state.crown.myMove.correct
-                  ? `Marched +${state.crown.myMove.stepsMoved} Spaces!`
-                  : 'Held Position!'}
+                  ? lang === 'da'
+                    ? `Rykkede +${state.crown.myMove.stepsMoved} felter!`
+                    : `Marched +${state.crown.myMove.stepsMoved} Spaces!`
+                  : state.crown.myMove.stepsMoved > 0
+                    ? lang === 'da'
+                      ? 'Sikkerhedsnet reddede dig (+1)!'
+                      : 'Safety Net saved you (+1)!'
+                    : lang === 'da'
+                      ? 'Holdt positionen!'
+                      : 'Held Position!'}
             </h2>
             <div className="phone-reveal-pts">
               {state.crown.myMove.pointsEarned > 0
                 ? `+${state.crown.myMove.pointsEarned.toLocaleString()} pts`
                 : '0 pts'}
             </div>
+            {(state.crown.myMove.warpedTo != null ||
+              state.crown.myMove.grabbedCrystal ||
+              state.crown.myMove.cardEarned) && (
+              <div className="phone-breakdown">
+                {state.crown.myMove.warpedTo != null && <span>🌀 WARP PORTAL!</span>}
+                {state.crown.myMove.grabbedCrystal && <span>✨ CRYSTAL +500</span>}
+                {state.crown.myMove.cardEarned && (
+                  <span>
+                    🃏 +{t.tacticalCards[state.crown.myMove.cardEarned]?.name || 'Card'}
+                  </span>
+                )}
+              </div>
+            )}
             <div className="phone-answer-note">
-              Answer: <strong>{state.question.options[state.crown.myMove.correctIndex]}</strong>
+              {lang === 'da' ? 'Svar:' : 'Answer:'}{' '}
+              <strong>{state.question.options[state.crown.myMove.correctIndex]}</strong>
             </div>
             {me.isVip && (
               <button className="btn-secondary" style={{ width: '100%' }} onClick={handleNextPhase}>
-                <SkipForward size={18} /> Next Turn
+                <SkipForward size={18} /> {t.crownNextTurn}
               </button>
             )}
           </div>
@@ -1225,10 +1552,11 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
           </div>
         )}
 
-        {/* === STANDARD, LINEUP, CROWN QUEST, HIGH STAKES & PYRAMID QUESTIONS (GLOSSY KEYCAPS!) === */}
+        {/* === STANDARD, LINEUP, CROWN QUEST, CHEST BONUS, HIGH STAKES & PYRAMID QUESTIONS (GLOSSY KEYCAPS!) === */}
         {(state.phase === 'QUESTION_ACTIVE' ||
           state.phase === 'PYRAMID_QUESTION' ||
-          state.phase === 'CROWN_QUESTION') &&
+          state.phase === 'CROWN_QUESTION' ||
+          (state.phase === 'CROWN_CHEST_QUESTION' && state.crown?.inChestPhase)) &&
           state.question && (
             <>
               <TimerBar
@@ -1236,23 +1564,32 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
                 durationMs={state.questionDurationMs}
                 serverTime={state.serverTime}
                 label={
-                  state.phase === 'PYRAMID_QUESTION' && state.pyramid
-                    ? `Step ${state.pyramid.myStep}/${state.pyramid.summit}`
-                    : state.phase === 'CROWN_QUESTION' && state.crown?.myChoice
-                      ? `Stride +${state.crown.myChoice.strideRisk}`
-                      : state.isLineup && me.activeMultiplier
-                        ? `${me.activeMultiplier}x MULTIPLIER`
-                        : state.isHighStakes && state.myWager !== null
-                          ? `Betting ${state.myWager} pts`
-                          : `Q${state.questionInRound}/${state.questionsPerRound}`
+                  state.phase === 'CROWN_CHEST_QUESTION'
+                    ? lang === 'da'
+                      ? '💎 SKATTEKISTE-PRØVE'
+                      : '💎 CHEST TRIAL'
+                    : state.phase === 'PYRAMID_QUESTION' && state.pyramid
+                      ? `${lang === 'da' ? 'Trin' : 'Step'} ${state.pyramid.myStep}/${state.pyramid.summit}`
+                      : state.phase === 'CROWN_QUESTION' && state.crown?.myChoice
+                        ? `${lang === 'da' ? 'Skridt' : 'Stride'} +${state.crown.myChoice.strideRisk}`
+                        : state.isLineup && me.activeMultiplier
+                          ? `${me.activeMultiplier}x ${lang === 'da' ? 'MULTIPLIKATOR' : 'MULTIPLIER'}`
+                          : state.isHighStakes && state.myWager !== null
+                            ? `${lang === 'da' ? 'Indsats' : 'Betting'} ${state.myWager} ${lang === 'da' ? 'point' : 'pts'}`
+                            : `${lang === 'da' ? 'Spm' : 'Q'}${state.questionInRound}/${state.questionsPerRound}`
                 }
               />
               <div className="phone-question-box">
-                {state.isLineup && me.activeMultiplier && (
-                  <span className={`phone-q-mult-pill chip-${me.activeMultiplier}`}>
-                    {me.activeMultiplier}x ACTIVE
-                  </span>
-                )}
+                <div className="phone-q-badges-row">
+                  {state.question.tier === 'junior' && (
+                    <span className="phone-junior-q-pill">✨ {t.juniorQuestionBadge}</span>
+                  )}
+                  {state.isLineup && me.activeMultiplier && (
+                    <span className={`phone-q-mult-pill chip-${me.activeMultiplier}`}>
+                      {me.activeMultiplier}x ACTIVE
+                    </span>
+                  )}
+                </div>
                 <span>{state.question.prompt}</span>
               </div>
               <div className="phone-options">
@@ -1288,11 +1625,20 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
               {state.myAnswer && (
                 <div className="phone-locked-note animate-pop">
                   <Check size={18} strokeWidth={3} />
-                  Locked in ({(state.myAnswer.responseMs / 1000).toFixed(1)}s)
+                  {t.lockedIn} ({(state.myAnswer.responseMs / 1000).toFixed(1)}s)
                 </div>
               )}
             </>
           )}
+
+        {/* Spectator view when another player is taking a Chest Push-Your-Luck bonus question */}
+        {state.phase === 'CROWN_CHEST_QUESTION' && !state.crown?.inChestPhase && (
+          <div className="phone-panel phone-foil-panel animate-pop">
+            <Gem size={50} color="#FFCB62" />
+            <h2>{t.crownChestTitle}</h2>
+            <p>{t.chestWaiting}</p>
+          </div>
+        )}
 
         {/* === PYRAMID CLIMB FEEDBACK === */}
         {state.phase === 'PYRAMID_CLIMB' && state.pyramid?.myClimb && state.question && (
@@ -1304,21 +1650,25 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
             <Mountain size={46} />
             <h2 style={{ fontSize: '1.75rem', fontWeight: 900 }}>
               {state.pyramid.myClimb.correct
-                ? `Climbed +${state.pyramid.myClimb.stepsGained} ${
-                    state.pyramid.myClimb.stepsGained === 1 ? 'Step' : 'Steps'
-                  }!`
-                : 'No Climb!'}
+                ? lang === 'da'
+                  ? `Klatrede +${state.pyramid.myClimb.stepsGained} trin!`
+                  : `Climbed +${state.pyramid.myClimb.stepsGained} ${
+                      state.pyramid.myClimb.stepsGained === 1 ? 'Step' : 'Steps'
+                    }!`
+                : lang === 'da'
+                  ? 'Ingen fremgang!'
+                  : 'No Climb!'}
             </h2>
             <div className="phone-reveal-pts">
               Step {state.pyramid.myClimb.newStep} / {state.pyramid.summit}
             </div>
             <div className="phone-answer-note">
-              Answer:{' '}
+              {lang === 'da' ? 'Svar:' : 'Answer:'}{' '}
               <strong>{state.question.options[state.pyramid.myClimb.correctIndex]}</strong>
             </div>
             {me.isVip && (
               <button className="btn-secondary" style={{ width: '100%' }} onClick={handleNextPhase}>
-                <SkipForward size={18} /> Continue
+                <SkipForward size={18} /> {t.continueBtn}
               </button>
             )}
           </div>
@@ -1338,12 +1688,12 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
             )}
             <h2 style={{ fontSize: '1.8rem', fontWeight: 900 }}>
               {state.myReveal.shardForged
-                ? 'Correct + Shard Forged!'
+                ? t.shardForged
                 : state.myReveal.correct
-                  ? 'Correct!'
+                  ? t.correct
                   : state.myReveal.optionIndex === null
-                    ? 'Time’s up!'
-                    : 'Not quite!'}
+                    ? t.timesUp
+                    : t.notQuite}
             </h2>
             <div className="phone-reveal-pts">
               {state.myReveal.pointsEarned >= 0
@@ -1362,29 +1712,28 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
                 )}
                 {state.myReveal.multiplier && state.myReveal.multiplier > 1 && (
                   <span style={{ background: 'rgba(255,203,98,0.28)', color: '#fde68a' }}>
-                    {state.myReveal.multiplier}x LINEUP
+                    {state.myReveal.multiplier}x
                   </span>
                 )}
                 {state.myReveal.isFastest && (
                   <span>
-                    <Zap size={12} style={{ verticalAlign: '-1px' }} /> Fastest +
-                    {state.myReveal.fastestBonus}
+                    <Zap size={12} style={{ verticalAlign: '-1px' }} /> +{state.myReveal.fastestBonus}
                   </span>
                 )}
                 {state.myReveal.streakBonus > 0 && (
                   <span>
-                    <Flame size={12} style={{ verticalAlign: '-1px' }} /> Streak +
-                    {state.myReveal.streakBonus}
+                    <Flame size={12} style={{ verticalAlign: '-1px' }} /> +{state.myReveal.streakBonus}
                   </span>
                 )}
               </div>
             )}
             <div className="phone-answer-note">
-              Answer: <strong>{state.question.options[state.myReveal.correctIndex]}</strong>
+              {lang === 'da' ? 'Svar:' : 'Answer:'}{' '}
+              <strong>{state.question.options[state.myReveal.correctIndex]}</strong>
             </div>
             {me.isVip && (
               <button className="btn-secondary" style={{ width: '100%' }} onClick={handleNextPhase}>
-                <SkipForward size={18} /> Continue
+                <SkipForward size={18} /> {t.continueBtn}
               </button>
             )}
           </div>
@@ -1395,8 +1744,8 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
           <div className="phone-panel phone-foil-panel animate-pop">
             <h2>
               {state.settings.mode === 'gameshow'
-                ? `After Act ${state.act}`
-                : `After Round ${state.round}`}
+                ? `${lang === 'da' ? 'Efter Akt' : 'After Act'} ${state.act}`
+                : `${lang === 'da' ? 'Efter Runde' : 'After Round'} ${state.round}`}
             </h2>
             <div className="phone-mini-board">
               {state.leaderboardTop.map((row) => (
@@ -1412,7 +1761,7 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
             </div>
 
             <div className="phone-emote-tray">
-              <span className="phone-emote-label">REACT ON TV</span>
+              <span className="phone-emote-label">{t.reactOnTv}</span>
               <div className="phone-emote-row">
                 {EMOTE_BUTTONS.map((em) => (
                   <button
@@ -1423,7 +1772,7 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
                     onClick={() => handleEmote(em.id)}
                   >
                     <span className="phone-emote-emoji">{em.emoji}</span>
-                    <span>{em.label}</span>
+                    <span>{t.emotes[em.id] || em.id}</span>
                   </button>
                 ))}
               </div>
@@ -1431,7 +1780,7 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
 
             {me.isVip && (
               <button className="btn-primary" style={{ width: '100%' }} onClick={handleNextPhase}>
-                <SkipForward size={18} /> Continue
+                <SkipForward size={18} /> {t.continueBtn}
               </button>
             )}
           </div>
@@ -1446,7 +1795,9 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
               <div className="phone-stat-hero">
                 <Avatar id={me.avatarId} size={64} />
                 <div>
-                  <h2>{me.rank === 1 ? 'GRAND CHAMPION!' : `Finished #${me.rank}`}</h2>
+                  <h2>
+                    {me.rank === 1 ? t.grandChampion : fmt(t.finishedRank, { n: me.rank })}
+                  </h2>
                   <p>
                     {me.name} · <strong>{me.score.toLocaleString()} pts</strong>
                   </p>
@@ -1457,29 +1808,29 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
 
             <div className="phone-stat-grid">
               <div className="phone-stat-cell">
-                <span>ACCURACY</span>
+                <span>{t.accuracy}</span>
                 <strong>{accuracyPct}%</strong>
                 <small>
-                  {me.correctCount}/{Math.max(me.correctCount, me.answeredCount)} right
+                  {me.correctCount}/{Math.max(me.correctCount, me.answeredCount)}
                 </small>
               </div>
               <div className="phone-stat-cell">
-                <span>FASTEST</span>
+                <span>{t.fastest}</span>
                 <strong>
                   {me.fastestResponseMs ? `${(me.fastestResponseMs / 1000).toFixed(1)}s` : '—'}
                 </strong>
-                <small>{me.fastestCount} speed wins</small>
+                <small>{me.fastestCount}×</small>
               </div>
               <div className="phone-stat-cell">
-                <span>CROWN SHARDS</span>
+                <span>{t.crownShards}</span>
                 <strong>{me.crownShards.length}</strong>
-                <small>forged tonight</small>
+                <small>{t.shardsLabel}</small>
               </div>
               <div className="phone-stat-cell">
-                <span>BEST STREAK</span>
+                <span>{t.bestStreak}</span>
                 <strong>{me.bestStreak}</strong>
                 <small>
-                  {me.bestMultiplierHit > 1 ? `Best ${me.bestMultiplierHit}x hit` : `${me.stealsCount} steals`}
+                  {me.bestMultiplierHit > 1 ? `${me.bestMultiplierHit}x` : `${me.stealsCount}`}
                 </small>
               </div>
             </div>
@@ -1488,14 +1839,14 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
               <div className="phone-superlative-pill">
                 <Award size={18} color="#FFE066" />
                 <span>
-                  Award Won: <strong>{mySuperlative.title}</strong> ({mySuperlative.detail})
+                  {t.awardWon} <strong>{mySuperlative.title}</strong> ({mySuperlative.detail})
                 </span>
               </div>
             )}
 
             {me.isVip && (
               <button className="btn-primary" style={{ width: '100%' }} onClick={handlePlayAgain}>
-                <RotateCcw size={18} /> Play Again
+                <RotateCcw size={18} /> {t.playAgainBtn}
               </button>
             )}
           </div>

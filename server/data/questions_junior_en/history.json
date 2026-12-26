@@ -1,0 +1,452 @@
+[
+  {
+    "id": "jhis-1",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Which ancient civilization built the Great Pyramid of Giza?",
+    "options": ["Ancient Egyptians", "Ancient Greeks", "Vikings", "Romans"],
+    "correctIndex": 0,
+    "funFact": "The Great Pyramid of Giza was built over 4,500 years ago as a royal tomb for Pharaoh Khufu."
+  },
+  {
+    "id": "jhis-2",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Who was the first person to walk on the Moon in 1969?",
+    "options": ["Buzz Aldrin", "Neil Armstrong", "Yuri Gagarin", "John Glenn"],
+    "correctIndex": 1,
+    "funFact": "Neil Armstrong stepped onto the lunar surface during the Apollo 11 mission on July 20, 1969."
+  },
+  {
+    "id": "jhis-3",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Which famous ship sank in the North Atlantic in 1912 after hitting an iceberg?",
+    "options": ["The Mayflower", "The Santa Maria", "The Titanic", "The Lusitania"],
+    "correctIndex": 2,
+    "funFact": "RMS Titanic was the largest passenger ship afloat when it set sail from Southampton."
+  },
+  {
+    "id": "jhis-4",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "In Greek mythology, who is the king of the gods and ruler of Mount Olympus?",
+    "options": ["Poseidon", "Hades", "Apollo", "Zeus"],
+    "correctIndex": 3,
+    "funFact": "Zeus was the god of the sky and thunder, and his famous symbol was the lightning bolt."
+  },
+  {
+    "id": "jhis-5",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Which Norse god carries the magical hammer Mjolnir?",
+    "options": ["Thor", "Loki", "Odin", "Freyr"],
+    "correctIndex": 0,
+    "funFact": "Thursday is named after Thor — literally meaning 'Thor's Day'!"
+  },
+  {
+    "id": "jhis-6",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "What giant wooden animal did the Greeks use to sneak into the city of Troy?",
+    "options": ["A giant lion", "A giant horse", "A giant bull", "A giant eagle"],
+    "correctIndex": 1,
+    "funFact": "Today, a 'Trojan horse' is also the name for a sneaky computer program disguised as something harmless."
+  },
+  {
+    "id": "jhis-7",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Which country built the Great Wall to help protect its northern borders?",
+    "options": ["Japan", "India", "China", "Egypt"],
+    "correctIndex": 2,
+    "funFact": "The Great Wall of China stretches more than 21,000 kilometers across mountains and deserts."
+  },
+  {
+    "id": "jhis-8",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Who were the fierce seafaring warriors and explorers from Scandinavia?",
+    "options": ["Samurai", "Spartans", "Gladiators", "Vikings"],
+    "correctIndex": 3,
+    "funFact": "Vikings sailed sleek longships that could travel across open oceans and up shallow rivers."
+  },
+  {
+    "id": "jhis-9",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Which famous arena in Rome hosted gladiator contests in ancient times?",
+    "options": ["The Colosseum", "The Parthenon", "Stonehenge", "The Taj Mahal"],
+    "correctIndex": 0,
+    "funFact": "The Roman Colosseum could seat over 50,000 spectators — like a modern football stadium!"
+  },
+  {
+    "id": "jhis-10",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "What were the ancient rulers of Egypt called?",
+    "options": ["Emperors", "Pharaohs", "Shoguns", "Sultans"],
+    "correctIndex": 1,
+    "funFact": "The word 'pharaoh' originally meant 'great house', referring to the royal palace."
+  },
+  {
+    "id": "jhis-11",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Which famous scientist developed the laws of gravity after watching an apple fall?",
+    "options": ["Albert Einstein", "Galileo Galilei", "Isaac Newton", "Thomas Edison"],
+    "correctIndex": 2,
+    "funFact": "Isaac Newton published his famous laws of motion and gravity in 1687."
+  },
+  {
+    "id": "jhis-12",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "In ancient Greece, which major sporting event began in Olympia nearly 3,000 years ago?",
+    "options": ["The World Cup", "The Tour de France", "The Commonwealth Games", "The Olympic Games"],
+    "correctIndex": 3,
+    "funFact": "Ancient Greek Olympic winners received a simple wreath of olive branches instead of gold medals."
+  },
+  {
+    "id": "jhis-13",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Which two brothers flew the first powered airplane in 1903?",
+    "options": ["The Wright brothers", "The Grimm brothers", "The Lumiere brothers", "The Marx brothers"],
+    "correctIndex": 0,
+    "funFact": "Orville and Wilbur Wright's very first flight at Kitty Hawk lasted only 12 seconds!"
+  },
+  {
+    "id": "jhis-14",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Who was the famous boy pharaoh whose golden tomb was discovered in 1922?",
+    "options": ["Ramses II", "Tutankhamun", "Khufu", "Akhenaten"],
+    "correctIndex": 1,
+    "funFact": "King Tut became pharaoh when he was only about nine years old."
+  },
+  {
+    "id": "jhis-15",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "In Greek mythology, who was the god of the sea who carried a trident?",
+    "options": ["Hermes", "Ares", "Poseidon", "Hephaestus"],
+    "correctIndex": 2,
+    "funFact": "Ancient sailors prayed to Poseidon for calm seas and safe journeys."
+  },
+  {
+    "id": "jhis-16",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "What kind of writing did the ancient Egyptians carve using pictures and symbols?",
+    "options": ["Runes", "Cuneiform", "Morse code", "Hieroglyphics"],
+    "correctIndex": 3,
+    "funFact": "The Rosetta Stone helped historians crack the secret code of Egyptian hieroglyphics in 1822."
+  },
+  {
+    "id": "jhis-17",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Who was the first President of the United States?",
+    "options": ["George Washington", "Abraham Lincoln", "Thomas Jefferson", "Benjamin Franklin"],
+    "correctIndex": 0,
+    "funFact": "George Washington is the only U.S. president who never lived in the White House — it was built later!"
+  },
+  {
+    "id": "jhis-18",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Which famous Japanese warriors followed a strict code of honor and used katana swords?",
+    "options": ["Knights", "Samurai", "Vikings", "Legionnaires"],
+    "correctIndex": 1,
+    "funFact": "The samurai code of honor, bravery, and loyalty was known as Bushido."
+  },
+  {
+    "id": "jhis-19",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "In medieval times, what was a heavily armored soldier who rode a horse and served a king called?",
+    "options": ["A squire", "A bard", "A knight", "A scribe"],
+    "correctIndex": 2,
+    "funFact": "A full suit of medieval plate armor weighed around 20 to 25 kilograms, yet knights could still run and climb in it."
+  },
+  {
+    "id": "jhis-20",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Which famous civil rights leader gave the 'I Have a Dream' speech in 1963?",
+    "options": ["Nelson Mandela", "Mahatma Gandhi", "Frederick Douglass", "Martin Luther King Jr."],
+    "correctIndex": 3,
+    "funFact": "More than 250,000 people gathered in Washington, D.C. to hear Martin Luther King Jr. speak."
+  },
+  {
+    "id": "jhis-21",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Which ancient Roman city was buried by ash when Mount Vesuvius erupted in 79 AD?",
+    "options": ["Pompeii", "Athens", "Carthage", "Sparta"],
+    "correctIndex": 0,
+    "funFact": "The thick layer of ash preserved Pompeii's streets, bakeries, and mosaics like a time capsule."
+  },
+  {
+    "id": "jhis-22",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "In Norse mythology, what is the name of the great rainbow bridge connecting Earth to Asgard?",
+    "options": ["Valhalla", "Bifrost", "Midgard", "Yggdrasil"],
+    "correctIndex": 1,
+    "funFact": "In Norse myth, the sharp-eyed god Heimdall guards the Bifrost bridge day and night."
+  },
+  {
+    "id": "jhis-23",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Which famous explorer sailed across the Atlantic in 1492 looking for a western route to Asia?",
+    "options": ["Marco Polo", "Vasco da Gama", "Christopher Columbus", "James Cook"],
+    "correctIndex": 2,
+    "funFact": "Columbus sailed with three ships: the Nina, the Pinta, and the Santa Maria."
+  },
+  {
+    "id": "jhis-24",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Which Viking explorer is believed to have reached North America around the year 1000?",
+    "options": ["Ragnar Lothbrok", "Harald Bluetooth", "Erik the Red", "Leif Erikson"],
+    "correctIndex": 3,
+    "funFact": "Leif Erikson called the lush land he discovered 'Vinland', and Viking ruins were found in Newfoundland."
+  },
+  {
+    "id": "jhis-25",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Who was the legendary Queen of Egypt known for her intelligence and alliances with Julius Caesar and Mark Antony?",
+    "options": ["Cleopatra", "Nefertiti", "Hatshepsut", "Boudica"],
+    "correctIndex": 0,
+    "funFact": "Cleopatra spoke at least nine languages and was the first ruler in her family to learn Egyptian."
+  },
+  {
+    "id": "jhis-26",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "In Greek mythology, which hero had to complete Twelve Labors, including defeating the Nemean Lion?",
+    "options": ["Perseus", "Hercules", "Odysseus", "Theseus"],
+    "correctIndex": 1,
+    "funFact": "In Greek his name was Heracles, while 'Hercules' is the Roman version of his name."
+  },
+  {
+    "id": "jhis-27",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Which German inventor created the movable-type printing press in Europe around 1440?",
+    "options": ["Leonardo da Vinci", "Nikola Tesla", "Johannes Gutenberg", "Galileo Galilei"],
+    "correctIndex": 2,
+    "funFact": "Gutenberg's printing press made books far cheaper and helped spread reading across the world."
+  },
+  {
+    "id": "jhis-28",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Which ancient South American empire built the mountaintop city of Machu Picchu?",
+    "options": ["The Aztecs", "The Maya", "The Olmecs", "The Inca"],
+    "correctIndex": 3,
+    "funFact": "Inca builders carved stones so precisely that they fit together tightly without any mortar!"
+  },
+  {
+    "id": "jhis-29",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Who was the first woman to fly solo across the Atlantic Ocean in 1932?",
+    "options": ["Amelia Earhart", "Marie Curie", "Sally Ride", "Florence Nightingale"],
+    "correctIndex": 0,
+    "funFact": "Amelia Earhart's nonstop flight from Newfoundland to Northern Ireland took just under 15 hours."
+  },
+  {
+    "id": "jhis-30",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Which Greek mythological creature had the head of a bull and the body of a man and lived in a labyrinth?",
+    "options": ["The Centaur", "The Minotaur", "The Griffin", "The Cyclops"],
+    "correctIndex": 1,
+    "funFact": "In the myth, Theseus used a ball of golden thread from Ariadne to find his way back out of the maze."
+  },
+  {
+    "id": "jhis-31",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Which Danish Viking king united Denmark and inspired the name of modern Bluetooth wireless technology?",
+    "options": ["Canute the Great", "Sweyn Forkbeard", "Harald Bluetooth", "Gorm the Old"],
+    "correctIndex": 2,
+    "funFact": "The Bluetooth logo is actually a combination of the Nordic runes for H and B — Harald Bluetooth's initials!"
+  },
+  {
+    "id": "jhis-32",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "In which European city did the famous wall dividing East and West fall in November 1989?",
+    "options": ["Vienna", "Warsaw", "Prague", "Berlin"],
+    "correctIndex": 3,
+    "funFact": "The Berlin Wall stood for 28 years before cheering crowds began tearing it down in 1989."
+  },
+  {
+    "id": "jhis-33",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Who was the famous scientist who won TWO Nobel Prizes for her discoveries in radioactivity?",
+    "options": ["Marie Curie", "Rosalind Franklin", "Ada Lovelace", "Jane Goodall"],
+    "correctIndex": 0,
+    "funFact": "Marie Curie is still the only person in history to win Nobel Prizes in two different sciences: physics and chemistry."
+  },
+  {
+    "id": "jhis-34",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "In ancient Rome, what were the grand stone bridges that carried fresh water into cities called?",
+    "options": ["Catacombs", "Aqueducts", "Obelisks", "Forums"],
+    "correctIndex": 1,
+    "funFact": "Roman aqueducts used gravity alone to bring millions of liters of fresh water to fountains and public baths."
+  },
+  {
+    "id": "jhis-35",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Which teenage French heroine led troops to lift the siege of Orleans during the Hundred Years' War?",
+    "options": ["Queen Elizabeth I", "Marie Antoinette", "Joan of Arc", "Eleanor of Aquitaine"],
+    "correctIndex": 2,
+    "funFact": "Joan of Arc was only 17 years old when she rode in armor to help crown King Charles VII."
+  },
+  {
+    "id": "jhis-36",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "What ancient stone circle in England is aligned with the sunrise on the summer solstice?",
+    "options": ["Hadrian's Wall", "The Giant's Causeway", "Carnac Stones", "Stonehenge"],
+    "correctIndex": 3,
+    "funFact": "Some of Stonehenge's massive stones were hauled from quarries more than 200 kilometers away in Wales!"
+  },
+  {
+    "id": "jhis-37",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "In Norse mythology, what is the name of the giant cosmic ash tree that connects the Nine Worlds?",
+    "options": ["Yggdrasil", "Asgard", "Jotunheim", "Ragnarok"],
+    "correctIndex": 0,
+    "funFact": "According to Norse legend, a mischievous squirrel named Ratatoskr scurries up and down Yggdrasil carrying messages."
+  },
+  {
+    "id": "jhis-38",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Which famous ancient Greek storyteller is credited with fables like 'The Tortoise and the Hare'?",
+    "options": ["Homer", "Aesop", "Plato", "Socrates"],
+    "correctIndex": 1,
+    "funFact": "Aesop's fables have been told to children around the world for more than 2,500 years."
+  },
+  {
+    "id": "jhis-39",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Which brave woman helped ignite the American civil rights movement by refusing to give up her bus seat in 1955?",
+    "options": ["Harriet Tubman", "Sojourner Truth", "Rosa Parks", "Eleanor Roosevelt"],
+    "correctIndex": 2,
+    "funFact": "Rosa Parks's quiet courage led to the Montgomery Bus Boycott and helped end bus segregation."
+  },
+  {
+    "id": "jhis-40",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Who was the famous South African leader who spent 27 years in prison before becoming his country's president?",
+    "options": ["Desmond Tutu", "Kwame Nkrumah", "Kofi Annan", "Nelson Mandela"],
+    "correctIndex": 3,
+    "funFact": "Nelson Mandela won the Nobel Peace Prize in 1993 for helping peacefully end apartheid."
+  },
+  {
+    "id": "jhis-41",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "In Greek mythology, who was the gorgon with snakes for hair whose gaze turned people to stone?",
+    "options": ["Medusa", "Athena", "Artemis", "Hera"],
+    "correctIndex": 0,
+    "funFact": "The hero Perseus defeated Medusa by looking at her reflection in a polished bronze shield."
+  },
+  {
+    "id": "jhis-42",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "What ancient trade network linked China with the Mediterranean world and was named after a prized fabric?",
+    "options": ["The Amber Trail", "The Silk Road", "The Spice Canal", "The Gold Highway"],
+    "correctIndex": 1,
+    "funFact": "Besides silk and spices, travelers along the Silk Road shared paper, compasses, music, and ideas."
+  },
+  {
+    "id": "jhis-43",
+    "category": "history",
+    "difficulty": "hard",
+    "prompt": "Which young Macedonian king created one of the largest empires of the ancient world before turning 33?",
+    "options": ["Julius Caesar", "Hannibal Barca", "Alexander the Great", "Cyrus the Great"],
+    "correctIndex": 2,
+    "funFact": "Alexander the Great was tutored as a teenager by the famous Greek philosopher Aristotle."
+  },
+  {
+    "id": "jhis-44",
+    "category": "history",
+    "difficulty": "hard",
+    "prompt": "What famous English charter signed by King John in 1215 limited the power of the king?",
+    "options": ["The Domesday Book", "The Treaty of Versailles", "The Bill of Exchange", "Magna Carta"],
+    "correctIndex": 3,
+    "funFact": "Magna Carta means 'Great Charter' in Latin and inspired modern ideas of fairness and human rights."
+  },
+  {
+    "id": "jhis-45",
+    "category": "history",
+    "difficulty": "hard",
+    "prompt": "Which ancient army of thousands of life-sized clay soldiers was buried to guard China's first emperor?",
+    "options": ["The Terracotta Army", "The Jade Guard", "The Bronze Legion", "The Dragon Battalion"],
+    "correctIndex": 0,
+    "funFact": "Farmers digging a well in 1974 accidentally discovered the Terracotta Army — and every statue has a unique face!"
+  },
+  {
+    "id": "jhis-46",
+    "category": "history",
+    "difficulty": "hard",
+    "prompt": "Which famous Carthaginian general marched war elephants across the snowy Alps to attack Rome?",
+    "options": ["Spartacus", "Hannibal", "Scipio", "Nero"],
+    "correctIndex": 1,
+    "funFact": "Hannibal led roughly 37 war elephants over freezing mountain passes in 218 BC."
+  },
+  {
+    "id": "jhis-47",
+    "category": "history",
+    "difficulty": "hard",
+    "prompt": "In ancient Egypt, what tall reed plant growing along the Nile was pressed into early sheets of paper?",
+    "options": ["Bamboo", "Flax", "Papyrus", "Lotus"],
+    "correctIndex": 2,
+    "funFact": "The English word 'paper' actually comes from the ancient word 'papyrus'!"
+  },
+  {
+    "id": "jhis-48",
+    "category": "history",
+    "difficulty": "hard",
+    "prompt": "Which English queen ruled for 63 years during the 1800s and gave her name to an entire era of inventions?",
+    "options": ["Queen Anne", "Queen Mary", "Queen Elizabeth I", "Queen Victoria"],
+    "correctIndex": 3,
+    "funFact": "During Queen Victoria's reign, steam trains, photography, telephones, and postage stamps changed everyday life."
+  },
+  {
+    "id": "jhis-49",
+    "category": "history",
+    "difficulty": "hard",
+    "prompt": "Which ancient Greek mathematician ran through the streets shouting 'Eureka!' after solving a water puzzle in the bath?",
+    "options": ["Archimedes", "Pythagoras", "Euclid", "Hippocrates"],
+    "correctIndex": 0,
+    "funFact": "'Eureka' means 'I have found it!' in Greek — Archimedes discovered how to measure volume using water displacement."
+  },
+  {
+    "id": "jhis-50",
+    "category": "history",
+    "difficulty": "hard",
+    "prompt": "Which famous Venetian merchant traveled along the Silk Road to China in the 1200s and wrote a book about his adventures?",
+    "options": ["Ferdinand Magellan", "Marco Polo", "Amerigo Vespucci", "Francis Drake"],
+    "correctIndex": 1,
+    "funFact": "Marco Polo spent 24 years traveling across Asia before returning home to Venice with incredible tales."
+  }
+]

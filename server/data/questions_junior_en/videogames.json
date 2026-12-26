@@ -1,0 +1,452 @@
+[
+  {
+    "id": "jvid-1",
+    "category": "videogames",
+    "difficulty": "easy",
+    "prompt": "In Minecraft, which green monster silently sneaks up behind players and explodes with a hiss?",
+    "options": ["Creeper", "Enderman", "Skeleton", "Zombie"],
+    "correctIndex": 0,
+    "funFact": "The Creeper was actually invented by accident when creator Notch mixed up the height and width of a pig model!"
+  },
+  {
+    "id": "jvid-2",
+    "category": "videogames",
+    "difficulty": "easy",
+    "prompt": "What is the name of Mario's taller brother who wears a green cap and overalls?",
+    "options": ["Wario", "Luigi", "Toad", "Yoshi"],
+    "correctIndex": 1,
+    "funFact": "Luigi first appeared in the 1983 arcade game Mario Bros. and later got his own ghost-hunting series, Luigi's Mansion!"
+  },
+  {
+    "id": "jvid-3",
+    "category": "videogames",
+    "difficulty": "easy",
+    "prompt": "Which bright yellow Electric-type Pokemon is Ash Ketchum's famous best friend?",
+    "options": ["Charmander", "Eevee", "Pikachu", "Jigglypuff"],
+    "correctIndex": 2,
+    "funFact": "Pikachu's name comes from two Japanese words: 'pika' (the sound of an electric spark) and 'chu' (the squeak of a mouse)."
+  },
+  {
+    "id": "jvid-4",
+    "category": "videogames",
+    "difficulty": "easy",
+    "prompt": "Which super-fast blue video game hedgehog collects shiny gold rings?",
+    "options": ["Crash Bandicoot", "Spyro", "Kirby", "Sonic"],
+    "correctIndex": 3,
+    "funFact": "Sonic the Hedgehog first zoomed onto the Sega Genesis in 1991 and has starred in dozens of games and blockbuster movies."
+  },
+  {
+    "id": "jvid-5",
+    "category": "videogames",
+    "difficulty": "easy",
+    "prompt": "In the classic arcade game Pac-Man, what color are the tiny dots Pac-Man gobbles up while dodging ghosts?",
+    "options": ["Yellow/white pellets", "Green gems", "Red cherries only", "Blue coins"],
+    "correctIndex": 0,
+    "funFact": "Pac-Man's shape was inspired by a pizza with one missing slice!"
+  },
+  {
+    "id": "jvid-6",
+    "category": "videogames",
+    "difficulty": "easy",
+    "prompt": "Which popular online platform lets kids and creators build and play millions of user-made 3D games using Robux?",
+    "options": ["Scratch", "Roblox", "Steam", "Twitch"],
+    "correctIndex": 1,
+    "funFact": "Roblox was named by blending the two words 'Robots' and 'Blocks'!"
+  },
+  {
+    "id": "jvid-7",
+    "category": "videogames",
+    "difficulty": "easy",
+    "prompt": "In Minecraft, what material do you need to craft the strongest classic blue tools and armor before Netherite?",
+    "options": ["Iron", "Gold", "Diamond", "Emerald"],
+    "correctIndex": 2,
+    "funFact": "Diamonds are usually found deep underground near the very bottom layers of the Minecraft Overworld."
+  },
+  {
+    "id": "jvid-8",
+    "category": "videogames",
+    "difficulty": "easy",
+    "prompt": "In Fortnite, what flying vehicle drops all 100 players onto the island at the start of a match?",
+    "options": ["The Sky Train", "The Jet Blimp", "The Space Pod", "The Battle Bus"],
+    "correctIndex": 3,
+    "funFact": "You can even press a button in Fortnite to thank the Battle Bus driver before jumping out!"
+  },
+  {
+    "id": "jvid-9",
+    "category": "videogames",
+    "difficulty": "easy",
+    "prompt": "In Mario Kart, which spiky blue item flies all the way to the front to hit the racer in 1st place?",
+    "options": ["Spiny Blue Shell", "Green Shell", "Banana Peel", "Super Mushroom"],
+    "correctIndex": 0,
+    "funFact": "The Blue Shell first appeared in Mario Kart 64 and has been breaking living-room friendships ever since!"
+  },
+  {
+    "id": "jvid-10",
+    "category": "videogames",
+    "difficulty": "easy",
+    "prompt": "Which Nintendo hero in a green tunic rescues Princess Zelda and wields the Master Sword?",
+    "options": ["Zelda", "Link", "Ganondorf", "Samus"],
+    "correctIndex": 1,
+    "funFact": "Many newcomers think the hero is named Zelda, but Zelda is actually the princess — the hero is Link!"
+  },
+  {
+    "id": "jvid-11",
+    "category": "videogames",
+    "difficulty": "easy",
+    "prompt": "In Among Us, what are the sneaky players trying to sabotage the spaceship without getting caught called?",
+    "options": ["Crewmates", "Hackers", "Impostors", "Bandits"],
+    "correctIndex": 2,
+    "funFact": "Among Us actually launched quietly in 2018 before exploding into a worldwide phenomenon two years later in 2020!"
+  },
+  {
+    "id": "jvid-12",
+    "category": "videogames",
+    "difficulty": "easy",
+    "prompt": "Which classic puzzle game challenges you to rotate and stack falling four-block shapes called Tetriminos?",
+    "options": ["Bejeweled", "Candy Crush", "Minesweeper", "Tetris"],
+    "correctIndex": 3,
+    "funFact": "Tetris was created in 1984 by Alexey Pajitnov and gets its name from the Greek word 'tetra' meaning four."
+  },
+  {
+    "id": "jvid-13",
+    "category": "videogames",
+    "difficulty": "easy",
+    "prompt": "Which round, pink Nintendo character can inhale enemies and copy their special powers?",
+    "options": ["Kirby", "Jigglypuff", "Yoshi", "Toad"],
+    "correctIndex": 0,
+    "funFact": "Kirby first appeared on the original Game Boy in 1992 — where he looked white because the screen had no color!"
+  },
+  {
+    "id": "jvid-14",
+    "category": "videogames",
+    "difficulty": "easy",
+    "prompt": "What are the three classic starter Pokemon types players usually pick from at the start of a Pokemon game?",
+    "options": ["Rock, Ice, and Flying", "Grass, Fire, and Water", "Steel, Ghost, and Dark", "Psychic, Bug, and Poison"],
+    "correctIndex": 1,
+    "funFact": "Grass beats Water, Water beats Fire, and Fire beats Grass — just like Rock-Paper-Scissors!"
+  },
+  {
+    "id": "jvid-15",
+    "category": "videogames",
+    "difficulty": "easy",
+    "prompt": "Which company created the PlayStation game consoles?",
+    "options": ["Nintendo", "Microsoft", "Sony", "Sega"],
+    "correctIndex": 2,
+    "funFact": "The PlayStation 2 is still one of the best-selling video game consoles of all time, with over 155 million units sold!"
+  },
+  {
+    "id": "jvid-16",
+    "category": "videogames",
+    "difficulty": "easy",
+    "prompt": "In Minecraft, what glowing purple portal takes you to a fiery dimension filled with lava, Ghasts, and Piglins?",
+    "options": ["The End Portal", "The Sky Portal", "The Ocean Portal", "The Nether Portal"],
+    "correctIndex": 3,
+    "funFact": "Traveling just 1 block in the Nether moves you 8 full blocks in the Overworld — great for fast travel!"
+  },
+  {
+    "id": "jvid-17",
+    "category": "videogames",
+    "difficulty": "easy",
+    "prompt": "Which Nintendo console can be played both docked to a TV and as a handheld portable device?",
+    "options": ["Nintendo Switch", "Nintendo 64", "GameCube", "Wii U"],
+    "correctIndex": 0,
+    "funFact": "The Nintendo Switch launched in 2017 with detachable controllers called Joy-Con."
+  },
+  {
+    "id": "jvid-18",
+    "category": "videogames",
+    "difficulty": "easy",
+    "prompt": "In Super Mario games, what friendly green dinosaur lets Mario ride on his back and eats enemies with his long tongue?",
+    "options": ["Bowser", "Yoshi", "Koopa", "Donkey Kong"],
+    "correctIndex": 1,
+    "funFact": "Yoshi's first big appearance was in Super Mario World in 1990!"
+  },
+  {
+    "id": "jvid-19",
+    "category": "videogames",
+    "difficulty": "easy",
+    "prompt": "Which cozy life-simulation game lets you build an island village full of talking animal neighbors and pay loans to Tom Nook?",
+    "options": ["Stardew Valley", "The Sims", "Animal Crossing", "Harvest Moon"],
+    "correctIndex": 2,
+    "funFact": "Animal Crossing runs in real time, so the weather, seasons, and time of day match your real clock!"
+  },
+  {
+    "id": "jvid-20",
+    "category": "videogames",
+    "difficulty": "easy",
+    "prompt": "Which company makes the Xbox gaming consoles?",
+    "options": ["Apple", "Sony", "Nintendo", "Microsoft"],
+    "correctIndex": 3,
+    "funFact": "The very first Xbox launched in 2001 alongside the sci-fi hit Halo: Combat Evolved."
+  },
+  {
+    "id": "jvid-21",
+    "category": "videogames",
+    "difficulty": "easy",
+    "prompt": "In Rocket League, what do players drive around an arena to score goals with a giant ball?",
+    "options": ["Rocket-powered cars", "Hoverboards", "Giant robots", "Monster trucks only"],
+    "correctIndex": 0,
+    "funFact": "Rocket League mixes high-speed racing with football so players can fly through the air for trick shots!"
+  },
+  {
+    "id": "jvid-22",
+    "category": "videogames",
+    "difficulty": "easy",
+    "prompt": "In the Super Mario series, who is the giant fire-breathing turtle king who is Mario's main villain?",
+    "options": ["Waluigi", "Bowser", "King Boo", "Donkey Kong"],
+    "correctIndex": 1,
+    "funFact": "In Japan, Bowser is called 'Koopa' — the leader of the Koopa Troop!"
+  },
+  {
+    "id": "jvid-23",
+    "category": "videogames",
+    "difficulty": "medium",
+    "prompt": "In Minecraft, what is the name of the giant winged final boss that lives in The End?",
+    "options": ["The Wither", "The Warden", "The Ender Dragon", "The Elder Guardian"],
+    "correctIndex": 2,
+    "funFact": "Defeating the Ender Dragon drops a rare Dragon Egg and opens the portal back home with the End Poem!"
+  },
+  {
+    "id": "jvid-24",
+    "category": "videogames",
+    "difficulty": "medium",
+    "prompt": "Which mobile game launched in 2016 had millions of people walking outside to catch Pokemon on real-world maps?",
+    "options": ["Pokemon Unite", "Pokemon Snap", "Pokemon Stadium", "Pokemon GO"],
+    "correctIndex": 3,
+    "funFact": "Pokemon GO uses your phone's GPS and camera to place virtual Pokemon onto real streets and parks."
+  },
+  {
+    "id": "jvid-25",
+    "category": "videogames",
+    "difficulty": "medium",
+    "prompt": "In Super Smash Bros., how do you knock an opponent out to win a stock?",
+    "options": ["Launch them off the stage", "Drain a health bar to zero", "Capture their flag", "Score 3 goals"],
+    "correctIndex": 0,
+    "funFact": "The higher a fighter's damage percentage climbs, the farther they fly when hit!"
+  },
+  {
+    "id": "jvid-26",
+    "category": "videogames",
+    "difficulty": "medium",
+    "prompt": "In Sonic the Hedgehog, who is Sonic's two-tailed orange fox best friend who can fly like a helicopter?",
+    "options": ["Knuckles", "Tails", "Shadow", "Silver"],
+    "correctIndex": 1,
+    "funFact": "Tails's real name is Miles Prower — a clever pun on 'miles per hour'!"
+  },
+  {
+    "id": "jvid-27",
+    "category": "videogames",
+    "difficulty": "medium",
+    "prompt": "Which brightly colored Nintendo team shooter lets squid-like kids called Inklings cover the arena in paint?",
+    "options": ["ARMS", "Overwatch", "Splatoon", "Brawl Stars"],
+    "correctIndex": 2,
+    "funFact": "In Splatoon's Turf War mode, the team that paints the largest percentage of the floor in 3 minutes wins!"
+  },
+  {
+    "id": "jvid-28",
+    "category": "videogames",
+    "difficulty": "medium",
+    "prompt": "In Minecraft, which tall black mob teleports away and gets angry if you stare straight into its eyes?",
+    "options": ["Skeleton", "Blaze", "Phantom", "Enderman"],
+    "correctIndex": 3,
+    "funFact": "Wearing a carved pumpkin on your head in Minecraft lets you look at Endermen safely without making them mad!"
+  },
+  {
+    "id": "jvid-29",
+    "category": "videogames",
+    "difficulty": "medium",
+    "prompt": "What are the famous four ghost colors chasing Pac-Man: red, pink, cyan, and what fourth color?",
+    "options": ["Orange", "Green", "Purple", "Yellow"],
+    "correctIndex": 0,
+    "funFact": "The four ghosts are named Blinky (red), Pinky (pink), Inky (cyan), and Clyde (orange) — and each has a different AI personality!"
+  },
+  {
+    "id": "jvid-30",
+    "category": "videogames",
+    "difficulty": "medium",
+    "prompt": "In Minecraft, what red glowing dust is used to wire up doors, traps, pistons, and even working computers?",
+    "options": ["Glowstone", "Redstone", "Blaze Powder", "Lapis Lazuli"],
+    "correctIndex": 1,
+    "funFact": "Players have used Minecraft Redstone to build working calculators, musical jukeboxes, and even playable mini-games!"
+  },
+  {
+    "id": "jvid-31",
+    "category": "videogames",
+    "difficulty": "medium",
+    "prompt": "Which video game developer from Sweden originally created Minecraft in 2009?",
+    "options": ["Epic Games", "Supercell", "Mojang", "Rovio"],
+    "correctIndex": 2,
+    "funFact": "Minecraft is the best-selling video game of all time, with over 300 million copies sold worldwide!"
+  },
+  {
+    "id": "jvid-32",
+    "category": "videogames",
+    "difficulty": "medium",
+    "prompt": "In Lego video games, what colorful little pieces do players collect everywhere to fill the 'True Jedi' or 'True Hero' meter?",
+    "options": ["Gold Coins", "Star Bits", "Rupees", "Studs"],
+    "correctIndex": 3,
+    "funFact": "Silver studs are worth 10, gold 100, blue 1,000, and rare purple studs are worth a whopping 10,000!"
+  },
+  {
+    "id": "jvid-33",
+    "category": "videogames",
+    "difficulty": "medium",
+    "prompt": "In The Legend of Zelda series, what are the shiny colorful gems used as money called?",
+    "options": ["Rupees", "V-Bucks", "Bells", "Gil"],
+    "correctIndex": 0,
+    "funFact": "Green Rupees are worth 1, blue are 5, red are 20, and players love smashing clay pots to find hidden ones!"
+  },
+  {
+    "id": "jvid-34",
+    "category": "videogames",
+    "difficulty": "medium",
+    "prompt": "Which famous Finnish studio created the hit mobile games Clash of Clans, Clash Royale, and Brawl Stars?",
+    "options": ["King", "Supercell", "Niantic", "Valve"],
+    "correctIndex": 1,
+    "funFact": "Supercell is based in Helsinki, Finland, and famously builds games in small independent teams called 'cells'."
+  },
+  {
+    "id": "jvid-35",
+    "category": "videogames",
+    "difficulty": "medium",
+    "prompt": "In the hit indie farming RPG Stardew Valley, what kind of family property do you inherit from your grandfather?",
+    "options": ["A spaceship", "A bakery", "An overgrown farm", "A castle"],
+    "correctIndex": 2,
+    "funFact": "Stardew Valley was built almost entirely by a single developer, Eric Barone — including all the art, code, and music!"
+  },
+  {
+    "id": "jvid-36",
+    "category": "videogames",
+    "difficulty": "medium",
+    "prompt": "What does the common gaming abbreviation 'NPC' stand for?",
+    "options": ["New Player Champion", "Next Power Combo", "National Play Club", "Non-Player Character"],
+    "correctIndex": 3,
+    "funFact": "Shopkeepers, villagers, and friendly quest-givers controlled by the game's computer are all NPCs."
+  },
+  {
+    "id": "jvid-37",
+    "category": "videogames",
+    "difficulty": "medium",
+    "prompt": "Which hilarious party game sends 40 to 60 jellybean-shaped contestants tumbling through giant obstacle courses to grab a crown?",
+    "options": ["Fall Guys", "Human: Fall Flat", "Gang Beasts", "Overcooked"],
+    "correctIndex": 0,
+    "funFact": "Fall Guys was inspired by classic wipeout-style TV game shows like Takeshi's Castle!"
+  },
+  {
+    "id": "jvid-38",
+    "category": "videogames",
+    "difficulty": "medium",
+    "prompt": "Which popular rhythm game lets players slice glowing blocks in time with music using VR light sabers?",
+    "options": ["Just Dance", "Beat Saber", "Guitar Hero", "Geometry Dash"],
+    "correctIndex": 1,
+    "funFact": "Beat Saber became one of the very first virtual reality games to sell millions of copies worldwide."
+  },
+  {
+    "id": "jvid-39",
+    "category": "videogames",
+    "difficulty": "medium",
+    "prompt": "In Subway Surfers — one of the most downloaded mobile games ever — which Danish city is the home of its creators, SYBO and Kiloo?",
+    "options": ["Odense", "Aalborg", "Copenhagen", "Roskilde"],
+    "correctIndex": 2,
+    "funFact": "Subway Surfers was created in Denmark and became the first mobile game to pass 1 billion downloads on Google Play!"
+  },
+  {
+    "id": "jvid-40",
+    "category": "videogames",
+    "difficulty": "medium",
+    "prompt": "In Mario games, what power-up lets Mario throw bouncing fireballs at enemies?",
+    "options": ["Super Star", "Tanooki Leaf", "Ice Mushroom", "Fire Flower"],
+    "correctIndex": 3,
+    "funFact": "Mario's outfit flips to white overalls and a red shirt whenever he grabs a Fire Flower!"
+  },
+  {
+    "id": "jvid-41",
+    "category": "videogames",
+    "difficulty": "medium",
+    "prompt": "What are the tiny golden triangles that form the sacred relic in The Legend of Zelda called?",
+    "options": ["The Triforce", "The Chaos Emeralds", "The Power Stars", "The Soul Gems"],
+    "correctIndex": 0,
+    "funFact": "The three pieces of the Triforce stand for Power, Wisdom, and Courage!"
+  },
+  {
+    "id": "jvid-42",
+    "category": "videogames",
+    "difficulty": "medium",
+    "prompt": "Which chaotic cooking party game forces teams to chop, fry, and wash dishes inside moving trucks and pirate ships?",
+    "options": ["Cooking Mama", "Overcooked", "Diner Dash", "PlateUp"],
+    "correctIndex": 1,
+    "funFact": "Overcooked is famous for making friends shout 'ONION SOUP!' at the top of their lungs!"
+  },
+  {
+    "id": "jvid-43",
+    "category": "videogames",
+    "difficulty": "hard",
+    "prompt": "What was Mario's original nickname when he first jumped over barrels in the 1981 Donkey Kong arcade game?",
+    "options": ["Super Plumber", "Red Cap", "Jumpman", "Mr. Video"],
+    "correctIndex": 2,
+    "funFact": "Mario was later named after Mario Segale, the landlord of Nintendo of America's warehouse!"
+  },
+  {
+    "id": "jvid-44",
+    "category": "videogames",
+    "difficulty": "hard",
+    "prompt": "What is the famous secret cheat code that starts with 'Up, Up, Down, Down, Left, Right, Left, Right, B, A'?",
+    "options": ["The Arcade Code", "The Pixel Code", "The Nintendo Code", "The Konami Code"],
+    "correctIndex": 3,
+    "funFact": "Developer Kazuhisa Hashimoto originally added the Konami Code to help himself test the tough shooter game Gradius!"
+  },
+  {
+    "id": "jvid-45",
+    "category": "videogames",
+    "difficulty": "hard",
+    "prompt": "Which legendary Japanese game designer created Mario, The Legend of Zelda, and Donkey Kong?",
+    "options": ["Shigeru Miyamoto", "Hideo Kojima", "Satoshi Tajiri", "Masahiro Sakurai"],
+    "correctIndex": 0,
+    "funFact": "Shigeru Miyamoto drew inspiration for The Legend of Zelda from exploring caves and forests around Kyoto as a kid!"
+  },
+  {
+    "id": "jvid-46",
+    "category": "videogames",
+    "difficulty": "hard",
+    "prompt": "Which 1972 Atari arcade hit featuring two white paddles and a bouncing square ball helped launch the video game industry?",
+    "options": ["Space Invaders", "Pong", "Breakout", "Asteroids"],
+    "correctIndex": 1,
+    "funFact": "The very first Pong test machine broke down in a cafe only because its coin box overflowed with quarters!"
+  },
+  {
+    "id": "jvid-47",
+    "category": "videogames",
+    "difficulty": "hard",
+    "prompt": "In Minecraft, which rare deep-dark underground monster is completely blind and hunts players by sound and vibrations?",
+    "options": ["The Ravager", "The Piglin Brute", "The Warden", "The Shulker"],
+    "correctIndex": 2,
+    "funFact": "Sneaking on wool blocks helps muffle your footsteps so the Warden cannot hear where you are!"
+  },
+  {
+    "id": "jvid-48",
+    "category": "videogames",
+    "difficulty": "hard",
+    "prompt": "Which 2017 Nintendo Switch launch adventure let Link climb almost any mountain and glide across an open-world Hyrule?",
+    "options": ["Ocarina of Time", "Twilight Princess", "Wind Waker", "Breath of the Wild"],
+    "correctIndex": 3,
+    "funFact": "In Breath of the Wild, you can even surf down snowy slopes standing on top of your shield!"
+  },
+  {
+    "id": "jvid-49",
+    "category": "videogames",
+    "difficulty": "hard",
+    "prompt": "What are the tiny squares of color that make up every digital game image on a screen called?",
+    "options": ["Pixels", "Voxels", "Sprites", "Frames"],
+    "correctIndex": 0,
+    "funFact": "The word 'pixel' is short for 'picture element' — while a 3D cube like in Minecraft is called a 'voxel'!"
+  },
+  {
+    "id": "jvid-50",
+    "category": "videogames",
+    "difficulty": "hard",
+    "prompt": "In Pokemon, which Normal-type Pokemon is famous for being able to evolve into eight different forms like Vaporeon, Jolteon, and Umbreon?",
+    "options": ["Ditto", "Eevee", "Mew", "Snorlax"],
+    "correctIndex": 1,
+    "funFact": "Fans affectionately call all eight of Eevee's evolved forms the 'Eeveelutions'!"
+  }
+]

@@ -1,0 +1,452 @@
+[
+  {
+    "id": "jtch-1",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "Hvad står 'www' for i starten af mange hjemmesideadresser?",
+    "options": ["World Wide Web", "Wireless Web Window", "World Wi-Fi Wire", "Web Work World"],
+    "correctIndex": 0,
+    "funFact": "Verdens allerførste hjemmeside gik online i 1991 — og man kan stadig besøge en kopi af den i dag!"
+  },
+  {
+    "id": "jtch-2",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "Hvilken teknologivirksomhed laver iPhone, iPad og MacBook?",
+    "options": ["Samsung", "Apple", "Sony", "Microsoft"],
+    "correctIndex": 1,
+    "funFact": "Apple startede i en garage i Californien i 1976, da Steve Jobs og Steve Wozniak byggede deres første computer."
+  },
+  {
+    "id": "jtch-3",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "Hvilket håndholdt computertilbehør er opkaldt efter en lille gnaver?",
+    "options": ["Tastatur", "Trackpad", "Mus", "Stylus"],
+    "correctIndex": 2,
+    "funFact": "Opfinderen Douglas Engelbart kaldte den en mus, fordi ledningen ud bagpå lignede en lille hale!"
+  },
+  {
+    "id": "jtch-4",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "Hvilken videotjeneste har et rødt rektangel med en hvid afspilningstrekant som logo?",
+    "options": ["Twitch", "Netflix", "Vimeo", "YouTube"],
+    "correctIndex": 3,
+    "funFact": "Der bliver uploadet mere end 500 timers ny video til YouTube hvert eneste minut!"
+  },
+  {
+    "id": "jtch-5",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "Hvilken trådløs teknologi gør det muligt for bærbare og tablets at komme på internettet uden kabel?",
+    "options": ["Wi-Fi", "HDMI", "Ethernet", "Fiberoptik"],
+    "correctIndex": 0,
+    "funFact": "Wi-Fi sender internetdata gennem luften med usynlige radiobølger — ligesom en radiostation."
+  },
+  {
+    "id": "jtch-6",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "Hvilken børnevenlig kodeplatform bruger farverige træk-og-slip-klodser og en orange kat som maskot?",
+    "options": ["Java", "Scratch", "Linux", "Swift"],
+    "correctIndex": 1,
+    "funFact": "Scratch blev skabt på MIT, så unge kodere gratis kan bygge deres egne spil, animationer og historier."
+  },
+  {
+    "id": "jtch-7",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "Hvad kaldes de små digitale ikoner som smileyer og hjerter, vi bruger i sms'er og chat?",
+    "options": ["Widgets", "Avatarer", "Emojis", "Klistermærker"],
+    "correctIndex": 2,
+    "funFact": "Ordet 'emoji' kommer fra japanske ord for 'billede' og 'tegn' — ikke fra det engelske ord 'emotion'!"
+  },
+  {
+    "id": "jtch-8",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "Hvilke to cifre udgør den binære kode, som computere bruger til at gemme alle data?",
+    "options": ["1 og 2", "0 og 9", "2 og 4", "0 og 1"],
+    "correctIndex": 3,
+    "funFact": "Inde i en computerchip slår milliarder af mikroskopiske kontakter til (1) og fra (0) hvert sekund."
+  },
+  {
+    "id": "jtch-9",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "Hvordan bygger en 3D-printer en fast plastikgenstand?",
+    "options": ["Lag for lag", "Ved at udskære træ", "Ved at fryse vand", "Ved at hamre metal"],
+    "correctIndex": 0,
+    "funFact": "Kæmpe 3D-printere bliver i dag endda brugt til at printe betonvægge til rigtige huse!"
+  },
+  {
+    "id": "jtch-10",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "Hvilket firma står bag verdens mest populære søgemaskine og webbrowseren Chrome?",
+    "options": ["Amazon", "Google", "Meta", "Oracle"],
+    "correctIndex": 1,
+    "funFact": "Navnet Google er et ordspil på 'googol' — matematikordet for tallet 1 efterfulgt af 100 nuller."
+  },
+  {
+    "id": "jtch-11",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "Hvad står forkortelsen 'AI' for inden for moderne computere og robotter?",
+    "options": ["Automatisk Internet", "Aktiv Interface", "Kunstig Intelligens (Artificial Intelligence)", "Avanceret Input"],
+    "correctIndex": 2,
+    "funFact": "AI-programmer lærer mønstre fra enorme datamængder, så de kan genkende stemmer, oversætte sprog og spille skak."
+  },
+  {
+    "id": "jtch-12",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "Hvilken trådløs teknologi på kort afstand forbinder hovedtelefoner og højttalere til din mobil?",
+    "options": ["Infrarød", "Radar", "Satellit", "Bluetooth"],
+    "correctIndex": 3,
+    "funFact": "Bluetooth kan forbinde hovedtelefoner, tastaturer, controllere og smartwatches på op til cirka 10 meters afstand."
+  },
+  {
+    "id": "jtch-13",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "Hvilket firkantet sort-hvidt mønster kan man scanne med mobilkameraet for at åbne en hjemmeside?",
+    "options": ["En QR-kode", "En firewall", "En cookie", "En mikrochip"],
+    "correctIndex": 0,
+    "funFact": "QR-koder blev oprindeligt opfundet i Japan for hurtigt at holde styr på bildele på fabrikker."
+  },
+  {
+    "id": "jtch-14",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "Hvilken trebogstavsforkortelse er navnet på hovedprocessoren, der fungerer som computerens hjerne?",
+    "options": ["DVD", "CPU", "GPS", "MP3"],
+    "correctIndex": 1,
+    "funFact": "CPU står for Central Processing Unit, og en moderne CPU kan udføre milliarder af beregninger i sekundet."
+  },
+  {
+    "id": "jtch-15",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "Hvad står 'VR' for, når man taler om briller, der placerer dig midt i en digital 3D-verden?",
+    "options": ["Video Radio", "Visuel Radar", "Virtual Reality", "Voice Recorder"],
+    "correctIndex": 2,
+    "funFact": "Astronauter og piloter bruger VR-briller til sikkert at øve vanskelige rumvandringer og landinger på jorden."
+  },
+  {
+    "id": "jtch-16",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "Hvilken tastaturgenvej på en Windows-computer kopierer markeret tekst?",
+    "options": ["Ctrl + V", "Ctrl + X", "Ctrl + Z", "Ctrl + C"],
+    "correctIndex": 3,
+    "funFact": "Når du har trykket Ctrl + C for at kopiere, trykker du Ctrl + V for at indsætte — og Ctrl + Z for at fortryde!"
+  },
+  {
+    "id": "jtch-17",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "Hvad er en 'bug' inden for computere og programmering?",
+    "options": ["En fejl i et program", "Et computerkabel", "En hurtig internetforbindelse", "En touchskærmspen"],
+    "correctIndex": 0,
+    "funFact": "At finde og rette fejl i computerkode kaldes derfor på engelsk for 'debugging'."
+  },
+  {
+    "id": "jtch-18",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "Hvilket satellit-navigationssystem gør kort-apps i stand til at vise din præcise placering på Jorden?",
+    "options": ["USB", "GPS", "SIM", "VPN"],
+    "correctIndex": 1,
+    "funFact": "GPS står for Global Positioning System og bruger et netværk af satellitter højt over Jorden."
+  },
+  {
+    "id": "jtch-19",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "Hvad kalder man et ubemandet flyvende fartøj, der styres med fjernbetjening eller computer?",
+    "options": ["Et svævefly", "En rover", "En drone", "En ubåd"],
+    "correctIndex": 2,
+    "funFact": "Sværme af hundredvis af lysende droner bruges i dag til at lave kæmpe lysshows på nattehimlen."
+  },
+  {
+    "id": "jtch-20",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "Hvilket populært programmeringssprog deler navn med en kæmpeslange?",
+    "options": ["Cobra", "Viper", "Anaconda", "Python"],
+    "correctIndex": 3,
+    "funFact": "Python blev faktisk opkaldt efter den britiske komikergruppe Monty Python — ikke efter slangen!"
+  },
+  {
+    "id": "jtch-21",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "Hvad står ordet 'e-mail' for?",
+    "options": ["Elektronisk post", "Eksprespost", "Enkel post", "Krypteret post"],
+    "correctIndex": 0,
+    "funFact": "Ingeniøren Ray Tomlinson sendte den første netværks-email i 1971 og valgte @-tegnet til at skille navn og computer ad."
+  },
+  {
+    "id": "jtch-22",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "Hvilken type køretøj kører på genopladelige batterier i stedet for at brænde benzin?",
+    "options": ["En diesellastbil", "En elbil", "Et damplokomotiv", "Et jetfly"],
+    "correctIndex": 1,
+    "funFact": "Elbiler er så lydløse ved lav fart, at mange afspiller en svag brummelyd for at advare fodgængere."
+  },
+  {
+    "id": "jtch-23",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "Hvor mange bits går der på én byte i en computers hukommelse?",
+    "options": ["4", "6", "8", "16"],
+    "correctIndex": 2,
+    "funFact": "En enkelt byte på 8 bits er lige præcis nok hukommelse til at gemme ét bogstav, tal eller tegn."
+  },
+  {
+    "id": "jtch-24",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "Hvad står 'USB' for i kablerne, vi bruger til at oplade mobiler og tilslutte udstyr?",
+    "options": ["United System Battery", "Ultra Speed Bridge", "Universal Signal Box", "Universal Serial Bus"],
+    "correctIndex": 3,
+    "funFact": "USB-C-stikket blev lavet symmetrisk, så man ikke længere behøver vende stikket tre gange for at få det i!"
+  },
+  {
+    "id": "jtch-25",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "Hvilken virksomhed, som Bill Gates var med til at grundlægge, skabte styresystemet Windows?",
+    "options": ["Microsoft", "IBM", "Intel", "Dell"],
+    "correctIndex": 0,
+    "funFact": "Microsoft blev grundlagt i 1975, og navnet er sat sammen af ordene 'microcomputer' og 'software'."
+  },
+  {
+    "id": "jtch-26",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "Hvad kalder man i datalogi en trin-for-trin-opskrift til at løse et problem?",
+    "options": ["En server", "En algoritme", "En router", "Et modem"],
+    "correctIndex": 1,
+    "funFact": "Selv en opskrift på småkager eller en vejledning til at binde snørebånd fungerer præcis som en algoritme!"
+  },
+  {
+    "id": "jtch-27",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "Hvad kaldes de millioner af bittesmå lysende farveprikker, der danner billedet på en skærm?",
+    "options": ["Bytes", "Chips", "Pixels", "Noder"],
+    "correctIndex": 2,
+    "funFact": "Ordet 'pixel' er en forkortelse for 'picture element', og hver pixel blander rødt, grønt og blåt lys til millioner af farver."
+  },
+  {
+    "id": "jtch-28",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "Hvad står 'URL' for, når man taler om en hjemmesides adresse?",
+    "options": ["Universal Radio Link", "User Routing Line", "Unified Reference List", "Uniform Resource Locator"],
+    "correctIndex": 3,
+    "funFact": "En URL fungerer præcis som en gadeadresse, så din browser ved, hvilken side på internettet den skal hente."
+  },
+  {
+    "id": "jtch-29",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "Hvilket gratis online leksikon bliver skrevet og redigeret af frivillige verden over?",
+    "options": ["Wikipedia", "Britannica", "Reddit", "Pinterest"],
+    "correctIndex": 0,
+    "funFact": "Wikipedia gik i luften i 2001 og rummer i dag millioner af artikler på over 300 sprog."
+  },
+  {
+    "id": "jtch-30",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "Hvad betyder 'phishing' inden for internetsikkerhed?",
+    "options": ["At downloade store spil", "At narre folk til at udlevere adgangskoder", "At oplade mobilen for hurtigt", "At lukke gamle faner i browseren"],
+    "correctIndex": 1,
+    "funFact": "Phishing-svindlere sender falske mails eller beskeder, der ligner ægte — så tjek altid med en voksen før du klikker på mærkelige links."
+  },
+  {
+    "id": "jtch-31",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "Hvad hedder den mest udbredte bogstavrække på danske og engelske tastaturer?",
+    "options": ["ABCDEF", "AZERTY", "QWERTY", "DVORAK"],
+    "correctIndex": 2,
+    "funFact": "QWERTY-layoutet er opkaldt efter de første seks bogstaver i øverste række og blev opfundet til 1870'ernes skrivemaskiner."
+  },
+  {
+    "id": "jtch-32",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "Hvilket kodesprog bruges til at opbygge grundstrukturen på næsten alle hjemmesider?",
+    "options": ["SQL", "MP4", "JPEG", "HTML"],
+    "correctIndex": 3,
+    "funFact": "HTML står for HyperText Markup Language og bruger tags som <h1> og <p> til at styre overskrifter og tekst."
+  },
+  {
+    "id": "jtch-33",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "Hvad står 'RAM' for i en computer?",
+    "options": ["Random Access Memory", "Rapid Action Mode", "Read Always Memory", "Remote App Manager"],
+    "correctIndex": 0,
+    "funFact": "RAM er computerens hurtige korttidshukommelse — når du slukker computeren, forsvinder alt i RAM igen."
+  },
+  {
+    "id": "jtch-34",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "Hvilken NASA-robot landet på Mars i 2021 medbragte den lille flyvende helikopter Ingenuity?",
+    "options": ["Voyager", "Perseverance", "Spirit", "Viking"],
+    "correctIndex": 1,
+    "funFact": "Ingenuity gennemførte den første motordrevne flyvning på en anden planet og fløj hele 72 ture på Mars!"
+  },
+  {
+    "id": "jtch-35",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "Hvad står 'PDF' for i digitale dokumentfiler?",
+    "options": ["Personal Data Folder", "Printed Digital Form", "Portable Document Format", "Public Display File"],
+    "correctIndex": 2,
+    "funFact": "Adobe opfandt PDF-formatet i 1993, så dokumenter ser helt ens ud på enhver computer og printer."
+  },
+  {
+    "id": "jtch-36",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "I hvilket land blev de allerførste emojis opfundet i slutningen af 1990'erne?",
+    "options": ["USA", "Sydkorea", "Finland", "Japan"],
+    "correctIndex": 3,
+    "funFact": "De første japanske mobil-emojis blev tegnet på bittesmå gitterbilleder på 12×12 pixels — kun 144 små firkanter!"
+  },
+  {
+    "id": "jtch-37",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "Når du gemmer billeder i 'skyen', hvor er filerne så faktisk gemt?",
+    "options": ["På fjerne servere over internettet", "Inde i vejrsatellitter", "I din Wi-Fi-router derhjemme", "Inde i mobilskærmen"],
+    "correctIndex": 0,
+    "funFact": "Datacentre til skyen er kæmpestore bygninger fyldt med rækker af kraftige computere, der holdes afkølede døgnet rundt."
+  },
+  {
+    "id": "jtch-38",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "Hvilken genial opfinder af elektricitet fra 1800-tallet lagde navn til et berømt elbilmærke?",
+    "options": ["Thomas Edison", "Nikola Tesla", "Benjamin Franklin", "Isaac Newton"],
+    "correctIndex": 1,
+    "funFact": "Nikola Tesla var pioner bag vekselstrøm (AC) — det elektriske system, der giver strøm til næsten alle hjem i dag."
+  },
+  {
+    "id": "jtch-39",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "Hvad bruges en 'løkke' (loop) til i programmering?",
+    "options": ["At slukke computeren", "At slette alle gemte filer", "At gentage en række instruktioner", "At tilslutte en printer"],
+    "correctIndex": 2,
+    "funFact": "Med en løkke kan en programmør få computeren til at gentage den samme handling 1.000 gange med bare to linjer kode."
+  },
+  {
+    "id": "jtch-40",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "Hvad står 'LED' for i de kraftige, strømbesparende lysdioder i skærme og lamper?",
+    "options": ["Low Energy Display", "Laser Electric Device", "Linear Energy Disk", "Light-Emitting Diode"],
+    "correctIndex": 3,
+    "funFact": "LED-pærer bruger langt mindre strøm end gammeldags glødepærer og kan lyse i titusindvis af timer."
+  },
+  {
+    "id": "jtch-41",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "Hvad hedder Apples indbyggede stemmeassistent på iPhones og iPads?",
+    "options": ["Siri", "Alexa", "Cortana", "Bixby"],
+    "correctIndex": 0,
+    "funFact": "Siri udkom første gang på iPhone 4S i 2011 og kan sætte timere, svare på spørgsmål og endda fortælle dårlige vittigheder."
+  },
+  {
+    "id": "jtch-42",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "Hvad står bogstavet 's' for i slutningen af 'https://' i en hjemmesideadresse?",
+    "options": ["Speed (hurtig)", "Secure (sikker)", "Simple (enkel)", "Server"],
+    "correctIndex": 1,
+    "funFact": "Hjemmesider med HTTPS krypterer dine data undervejs, så fremmede på samme Wi-Fi ikke kan læse med."
+  },
+  {
+    "id": "jtch-43",
+    "category": "tech",
+    "difficulty": "hard",
+    "prompt": "Hvilken britisk datalog opfandt World Wide Web i 1989?",
+    "options": ["Alan Turing", "Steve Jobs", "Tim Berners-Lee", "Mark Zuckerberg"],
+    "correctIndex": 2,
+    "funFact": "Tim Berners-Lee gav World Wide Web gratis til hele verden i stedet for at tage patent på det!"
+  },
+  {
+    "id": "jtch-44",
+    "category": "tech",
+    "difficulty": "hard",
+    "prompt": "Den trådløse teknologi Bluetooth er opkaldt efter en vikingekonge fra 900-tallet fra hvilket land?",
+    "options": ["Island", "Sverige", "Finland", "Danmark"],
+    "correctIndex": 3,
+    "funFact": "Kong Harald Blåtand samlede Danmark og dele af Norge, og Bluetooth-logoet består af hans initialer skrevet med runer!"
+  },
+  {
+    "id": "jtch-45",
+    "category": "tech",
+    "difficulty": "hard",
+    "prompt": "Hvem hyldes som verdens første computerprogrammør for sin algoritme fra 1843 til en mekanisk regnemaskine?",
+    "options": ["Ada Lovelace", "Marie Curie", "Grace Hopper", "Katherine Johnson"],
+    "correctIndex": 0,
+    "funFact": "Ada Lovelace forestillede sig, at computere en dag ville kunne skabe musik og kunst — over 100 år før elektroniske computere fandtes."
+  },
+  {
+    "id": "jtch-46",
+    "category": "tech",
+    "difficulty": "hard",
+    "prompt": "Hvilket rigtigt insekt blev tapet ind i en logbog på Harvard i 1947 som den første ægte 'computer bug'?",
+    "options": ["En bille", "Et møl", "En fårekylling", "En myre"],
+    "correctIndex": 1,
+    "funFact": "Ingeniører fandt møllet klemt inde i et relæ i den rumstore Mark II-computer, og logbogssiden gemmes stadig på Smithsonian-museet!"
+  },
+  {
+    "id": "jtch-47",
+    "category": "tech",
+    "difficulty": "hard",
+    "prompt": "I hvilket år udkom den allerførste Apple iPhone?",
+    "options": ["2003", "2005", "2007", "2010"],
+    "correctIndex": 2,
+    "funFact": "Den allerførste iPhone fra 2007 havde endnu hverken en App Store eller et selfie-kamera på forsiden!"
+  },
+  {
+    "id": "jtch-48",
+    "category": "tech",
+    "difficulty": "hard",
+    "prompt": "Hvad var titlen på den allerførste YouTube-video, der blev uploadet i 2005?",
+    "options": ["Charlie Bit My Finger", "Hello Internet", "Skateboarding Dog", "Me at the zoo"],
+    "correctIndex": 3,
+    "funFact": "YouTube-medstifteren Jawed Karim filmede det 19 sekunder lange klip foran elefanterne i San Diego Zoo."
+  },
+  {
+    "id": "jtch-49",
+    "category": "tech",
+    "difficulty": "hard",
+    "prompt": "Hvilken opfinder fik det første amerikanske patent på telefonen i 1876?",
+    "options": ["Alexander Graham Bell", "Guglielmo Marconi", "Samuel Morse", "Brødrene Wright"],
+    "correctIndex": 0,
+    "funFact": "Bells første ord over den fungerende telefon gik til hans assistent: 'Mr. Watson — kom her — jeg vil gerne se Dem.'"
+  },
+  {
+    "id": "jtch-50",
+    "category": "tech",
+    "difficulty": "hard",
+    "prompt": "Hvad står bogstaverne 'QR' for i 'QR-kode'?",
+    "options": ["Quality Reader", "Quick Response", "Quantum Relay", "Query Record"],
+    "correctIndex": 1,
+    "funFact": "En QR-kode kan stadig scannes, selv hvis op til 30 procent af mønstret er snavset eller dækket til."
+  }
+]

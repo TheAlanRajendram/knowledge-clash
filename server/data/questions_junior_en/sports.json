@@ -1,0 +1,702 @@
+[
+  {
+    "id": "jspt-1",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "How many players from each team are on the field at once in a standard soccer match?",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "correctIndex": 2,
+    "funFact": "Each team starts with ten outfield players and one goalkeeper on the pitch."
+  },
+  {
+    "id": "jspt-2",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "How many interlocking rings make up the official Olympic Games logo?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "correctIndex": 1,
+    "funFact": "The five rings represent the five inhabited regions of the world united by the Games."
+  },
+  {
+    "id": "jspt-3",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "Which sport uses a feathered or plastic shuttlecock hit over a net with a racket?",
+    "options": [
+      "Badminton",
+      "Squash",
+      "Tennis",
+      "Pickleball"
+    ],
+    "correctIndex": 0,
+    "funFact": "Top badminton players can smash a shuttlecock faster than 300 miles per hour!"
+  },
+  {
+    "id": "jspt-4",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "In basketball, how many points is a shot made from behind the three-point line worth?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "3"
+    ],
+    "correctIndex": 3,
+    "funFact": "The NBA officially added the three-point line in 1979, changing basketball forever."
+  },
+  {
+    "id": "jspt-5",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "What color card does a soccer referee hold up to send a player off the field?",
+    "options": [
+      "Blue",
+      "Red",
+      "Yellow",
+      "Black"
+    ],
+    "correctIndex": 1,
+    "funFact": "Yellow and red cards were inspired by traffic lights so players from any country could understand them."
+  },
+  {
+    "id": "jspt-6",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "In baseball, how many strikes does it take for a batter to be called out?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "5"
+    ],
+    "correctIndex": 0,
+    "funFact": "The classic song 'Take Me Out to the Ball Game' even reminds fans: 'one, two, three strikes, you're out!'"
+  },
+  {
+    "id": "jspt-7",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "Which Argentine soccer superstar captained his country to victory at the 2022 World Cup?",
+    "options": [
+      "Neymar",
+      "Kylian Mbappé",
+      "Lionel Messi",
+      "Luka Modrić"
+    ],
+    "correctIndex": 2,
+    "funFact": "Lionel Messi has won a record eight Ballon d'Or awards as the world's best soccer player."
+  },
+  {
+    "id": "jspt-8",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "In bowling, what is it called when you knock down all ten pins on your very first roll?",
+    "options": [
+      "A spare",
+      "A split",
+      "A gutter",
+      "A strike"
+    ],
+    "correctIndex": 3,
+    "funFact": "Knocking down three strikes in a row in bowling is playfully called a 'turkey.'"
+  },
+  {
+    "id": "jspt-9",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "Which team sport is played on ice using curved sticks and a flat rubber puck?",
+    "options": [
+      "Ice hockey",
+      "Lacrosse",
+      "Field hockey",
+      "Curling"
+    ],
+    "correctIndex": 0,
+    "funFact": "Hockey pucks are frozen before professional games so they bounce less and slide smoothly across the ice."
+  },
+  {
+    "id": "jspt-10",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "In tennis, what surprising word is used to mean a score of zero?",
+    "options": [
+      "Duck",
+      "Love",
+      "Blank",
+      "Nil"
+    ],
+    "correctIndex": 1,
+    "funFact": "Many historians think 'love' comes from the French word 'l'oeuf,' meaning egg, because an egg looks like a zero."
+  },
+  {
+    "id": "jspt-11",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "How many players from one team are on the court at once in a standard basketball game?",
+    "options": [
+      "4",
+      "6",
+      "5",
+      "7"
+    ],
+    "correctIndex": 2,
+    "funFact": "A basketball lineup usually has two guards, two forwards, and one tall center."
+  },
+  {
+    "id": "jspt-12",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "Which American swimmer holds the all-time record for the most Olympic gold medals?",
+    "options": [
+      "Katie Ledecky",
+      "Ryan Lochte",
+      "Caeleb Dressel",
+      "Michael Phelps"
+    ],
+    "correctIndex": 3,
+    "funFact": "Michael Phelps won 23 Olympic gold medals—more than many entire countries have ever won!"
+  },
+  {
+    "id": "jspt-13",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "In soccer and hockey, what is it called when one player scores three goals in a single game?",
+    "options": [
+      "A grand slam",
+      "A hat-trick",
+      "A triple crown",
+      "A clean sheet"
+    ],
+    "correctIndex": 1,
+    "funFact": "When a hockey player scores a hat-trick, excited fans often toss real hats onto the ice!"
+  },
+  {
+    "id": "jspt-14",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "Which medal is awarded to the first-place winner of an Olympic event?",
+    "options": [
+      "Gold",
+      "Platinum",
+      "Silver",
+      "Bronze"
+    ],
+    "correctIndex": 0,
+    "funFact": "Modern Olympic gold medals are actually made mostly of silver coated with pure gold!"
+  },
+  {
+    "id": "jspt-15",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "In American football, how many points is a touchdown worth before the extra point?",
+    "options": [
+      "3",
+      "5",
+      "6",
+      "7"
+    ],
+    "correctIndex": 2,
+    "funFact": "After scoring a touchdown, teams can kick for 1 extra point or try a play into the end zone for 2."
+  },
+  {
+    "id": "jspt-16",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "Which action sport features tricks called the 'ollie' and the 'kickflip'?",
+    "options": [
+      "Surfing",
+      "BMX racing",
+      "Snowboarding",
+      "Skateboarding"
+    ],
+    "correctIndex": 3,
+    "funFact": "Skateboarding made its Olympic debut at the Tokyo 2020 Games, where teenagers won several medals."
+  },
+  {
+    "id": "jspt-17",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "In golf, what is the small peg called that holds the ball up for the first shot on a hole?",
+    "options": [
+      "A tee",
+      "A pin",
+      "A wedge",
+      "A divot"
+    ],
+    "correctIndex": 0,
+    "funFact": "Before wooden tees were invented, golfers used to build tiny mounds of wet sand to prop up their balls."
+  },
+  {
+    "id": "jspt-18",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "Which country is home to the NBA's Toronto Raptors?",
+    "options": [
+      "United States",
+      "Canada",
+      "United Kingdom",
+      "Mexico"
+    ],
+    "correctIndex": 1,
+    "funFact": "The Toronto Raptors were named in 1994 after a fan contest inspired by the movie Jurassic Park."
+  },
+  {
+    "id": "jspt-19",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "In volleyball, what is the maximum number of hits a team may use to return the ball over the net?",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "5"
+    ],
+    "correctIndex": 2,
+    "funFact": "Volleyball teams usually use a three-hit rhythm called 'bump, set, spike.'"
+  },
+  {
+    "id": "jspt-20",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "Which Jamaican sprinter holds the world record in the 100-meter dash and is famous for his lightning pose?",
+    "options": [
+      "Carl Lewis",
+      "Noah Lyles",
+      "Jesse Owens",
+      "Usain Bolt"
+    ],
+    "correctIndex": 3,
+    "funFact": "Usain Bolt ran 100 meters in just 9.58 seconds—reaching a top speed of nearly 28 miles per hour!"
+  },
+  {
+    "id": "jspt-21",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "Which Japanese martial art has a name that literally means 'empty hand'?",
+    "options": [
+      "Karate",
+      "Judo",
+      "Taekwondo",
+      "Kung fu"
+    ],
+    "correctIndex": 0,
+    "funFact": "Karate originated on the island of Okinawa and focuses on punches, kicks, blocks, and discipline."
+  },
+  {
+    "id": "jspt-22",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "How often are the Summer Olympic Games normally held?",
+    "options": [
+      "Every 2 years",
+      "Every 4 years",
+      "Every 5 years",
+      "Every 6 years"
+    ],
+    "correctIndex": 1,
+    "funFact": "Since 1994, the Winter and Summer Olympics alternate every two years so fans never wait long for Olympic action."
+  },
+  {
+    "id": "jspt-23",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "How many holes are played in a standard full round of golf?",
+    "options": [
+      "9",
+      "12",
+      "18",
+      "24"
+    ],
+    "correctIndex": 2,
+    "funFact": "The famous Old Course at St Andrews in Scotland helped make 18 holes the worldwide standard in 1764."
+  },
+  {
+    "id": "jspt-24",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "Which country has won the most FIFA Men's World Cup championships?",
+    "options": [
+      "Germany",
+      "Argentina",
+      "Italy",
+      "Brazil"
+    ],
+    "correctIndex": 3,
+    "funFact": "Brazil has lifted the Men's World Cup trophy five times and is the only nation to play in every tournament."
+  },
+  {
+    "id": "jspt-25",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "Which American gymnastics superstar has five signature moves named after her?",
+    "options": [
+      "Simone Biles",
+      "Sunisa Lee",
+      "Gabby Douglas",
+      "Nadia Comăneci"
+    ],
+    "correctIndex": 0,
+    "funFact": "In gymnastics, if you are the first person to land an original skill at a major competition, it gets named after you!"
+  },
+  {
+    "id": "jspt-26",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "What type of court surface is the famous Wimbledon tennis tournament played on?",
+    "options": [
+      "Red clay",
+      "Grass",
+      "Blue hard court",
+      "Sand"
+    ],
+    "correctIndex": 1,
+    "funFact": "Wimbledon's groundskeepers trim the grass to an exact height of 8 millimeters throughout the tournament."
+  },
+  {
+    "id": "jspt-27",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "How long is a standard regulation soccer match before stoppage time is added?",
+    "options": [
+      "60 minutes",
+      "80 minutes",
+      "90 minutes",
+      "100 minutes"
+    ],
+    "correctIndex": 2,
+    "funFact": "A regulation soccer match is split into two 45-minute halves with a 15-minute halftime break."
+  },
+  {
+    "id": "jspt-28",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "Which famous multi-week cycling race traditionally finishes in Paris, France?",
+    "options": [
+      "Giro d'Italia",
+      "Vuelta a España",
+      "Grand Prix de Monaco",
+      "Tour de France"
+    ],
+    "correctIndex": 3,
+    "funFact": "Riders in the Tour de France pedal more than 2,000 miles over 21 grueling stages, including steep mountain climbs."
+  },
+  {
+    "id": "jspt-29",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "Which swimming stroke is the fastest and almost always used in freestyle races?",
+    "options": [
+      "Front crawl",
+      "Backstroke",
+      "Breaststroke",
+      "Butterfly"
+    ],
+    "correctIndex": 0,
+    "funFact": "In freestyle swimming, you are legally allowed to swim any stroke you want, so almost everyone chooses front crawl."
+  },
+  {
+    "id": "jspt-30",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "How high is a regulation basketball hoop above the court?",
+    "options": [
+      "8 feet",
+      "10 feet",
+      "12 feet",
+      "15 feet"
+    ],
+    "correctIndex": 1,
+    "funFact": "The very first peach baskets used in basketball were nailed to a gym balcony that happened to be 10 feet high!"
+  },
+  {
+    "id": "jspt-31",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "In which country was the game of table tennis, also called ping-pong, invented?",
+    "options": [
+      "China",
+      "Japan",
+      "England",
+      "Sweden"
+    ],
+    "correctIndex": 2,
+    "funFact": "Table tennis started in Victorian England as an after-dinner parlor game using books as a net and cigar-box lids as paddles."
+  },
+  {
+    "id": "jspt-32",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "In cricket, what are the three vertical wooden sticks standing behind the batter called?",
+    "options": [
+      "Bails",
+      "Poles",
+      "Pins",
+      "Stumps"
+    ],
+    "correctIndex": 3,
+    "funFact": "Two small wooden pieces called bails sit on top of the three stumps, and knocking them off can get the batter out."
+  },
+  {
+    "id": "jspt-33",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "Which ancient country hosted the very first Olympic Games more than 2,700 years ago?",
+    "options": [
+      "Greece",
+      "Italy",
+      "Egypt",
+      "Turkey"
+    ],
+    "correctIndex": 0,
+    "funFact": "The ancient Olympics took place in Olympia, Greece, and winners received a wreath made of olive branches."
+  },
+  {
+    "id": "jspt-34",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "In tennis, what is the score called when both players are tied at 40–40?",
+    "options": [
+      "Match point",
+      "Deuce",
+      "Advantage",
+      "Tiebreak"
+    ],
+    "correctIndex": 1,
+    "funFact": "Once a tennis game reaches deuce, a player must win two points in a row to win the game."
+  },
+  {
+    "id": "jspt-35",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "Which Portuguese soccer star is famous worldwide for his mid-air 'Siuuu!' goal celebration?",
+    "options": [
+      "Erling Haaland",
+      "Jude Bellingham",
+      "Cristiano Ronaldo",
+      "Mohamed Salah"
+    ],
+    "correctIndex": 2,
+    "funFact": "Cristiano Ronaldo has scored more official career goals than any other men's soccer player in history."
+  },
+  {
+    "id": "jspt-36",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "In baseball, what is a home run hit with runners on all three bases called?",
+    "options": [
+      "A walk-off",
+      "A cycle",
+      "A double play",
+      "A grand slam"
+    ],
+    "correctIndex": 3,
+    "funFact": "A grand slam brings home four runs on a single swing—the most points possible from one baseball hit."
+  },
+  {
+    "id": "jspt-37",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "What color jersey does the overall leader of the Tour de France wear?",
+    "options": [
+      "Yellow",
+      "Green",
+      "Red",
+      "White"
+    ],
+    "correctIndex": 0,
+    "funFact": "The yellow jersey was chosen because the French newspaper that created the race was printed on yellow paper."
+  },
+  {
+    "id": "jspt-38",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "Which Winter Olympic sport sends athletes racing headfirst down an icy track on a small sled?",
+    "options": [
+      "Luge",
+      "Skeleton",
+      "Bobsled",
+      "Biathlon"
+    ],
+    "correctIndex": 1,
+    "funFact": "Skeleton sliders zoom just inches above the ice at speeds over 80 miles per hour with no brakes!"
+  },
+  {
+    "id": "jspt-39",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "What is the highest possible score in a single game of ten-pin bowling?",
+    "options": [
+      "100",
+      "200",
+      "300",
+      "500"
+    ],
+    "correctIndex": 2,
+    "funFact": "To roll a perfect 300 game, a bowler must throw 12 consecutive strikes without missing a single pin."
+  },
+  {
+    "id": "jspt-40",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "Which NBA legend wore number 23 and won six championships with the Chicago Bulls?",
+    "options": [
+      "LeBron James",
+      "Kobe Bryant",
+      "Stephen Curry",
+      "Michael Jordan"
+    ],
+    "correctIndex": 3,
+    "funFact": "Michael Jordan was named Finals MVP in all six of his NBA championship victories."
+  },
+  {
+    "id": "jspt-41",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "In Formula 1 auto racing, what flag is waved to signal the finish of the race?",
+    "options": [
+      "Checkered flag",
+      "Green flag",
+      "Yellow flag",
+      "Blue flag"
+    ],
+    "correctIndex": 0,
+    "funFact": "Race officials began using black-and-white checkered flags in the early 1900s because they stood out clearly through dust."
+  },
+  {
+    "id": "jspt-42",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "Which sport includes apparatus events like the pommel horse, vault, and balance beam?",
+    "options": [
+      "Diving",
+      "Gymnastics",
+      "Figure skating",
+      "Track and field"
+    ],
+    "correctIndex": 1,
+    "funFact": "An Olympic balance beam is only 4 inches wide—about the width of a smartphone!"
+  },
+  {
+    "id": "jspt-43",
+    "category": "sports",
+    "difficulty": "hard",
+    "prompt": "Approximately how many miles long is an official marathon race?",
+    "options": [
+      "13.1 miles",
+      "20.5 miles",
+      "26.2 miles",
+      "31.4 miles"
+    ],
+    "correctIndex": 2,
+    "funFact": "The extra 0.2 miles was added at the 1908 London Olympics so the race could start at Windsor Castle and end in front of the royal box."
+  },
+  {
+    "id": "jspt-44",
+    "category": "sports",
+    "difficulty": "hard",
+    "prompt": "About how many dimples cover a standard modern golf ball?",
+    "options": [
+      "50 to 80",
+      "120 to 150",
+      "300 to 500",
+      "Over 1,200"
+    ],
+    "correctIndex": 2,
+    "funFact": "Those tiny dimples reduce air drag and create lift, letting a golf ball fly nearly twice as far as a smooth ball."
+  },
+  {
+    "id": "jspt-45",
+    "category": "sports",
+    "difficulty": "hard",
+    "prompt": "Which city hosted the first modern Olympic Games in 1896?",
+    "options": [
+      "Paris",
+      "London",
+      "Rome",
+      "Athens"
+    ],
+    "correctIndex": 3,
+    "funFact": "Fourteen nations sent athletes to Athens in 1896 to revive the Olympic tradition after 1,500 years."
+  },
+  {
+    "id": "jspt-46",
+    "category": "sports",
+    "difficulty": "hard",
+    "prompt": "In the winter sport of curling, what is the circular target painted under the ice called?",
+    "options": [
+      "The house",
+      "The rink",
+      "The nest",
+      "The bull"
+    ],
+    "correctIndex": 0,
+    "funFact": "Curlers sweep the ice with brooms to slightly melt the surface, helping the 42-pound granite stone glide farther and straighter."
+  },
+  {
+    "id": "jspt-47",
+    "category": "sports",
+    "difficulty": "hard",
+    "prompt": "Which of these is NOT one of tennis's four annual Grand Slam tournaments?",
+    "options": [
+      "Wimbledon",
+      "Italian Open",
+      "French Open",
+      "Australian Open"
+    ],
+    "correctIndex": 1,
+    "funFact": "The four Grand Slams are the Australian Open, French Open, Wimbledon, and the US Open."
+  },
+  {
+    "id": "jspt-48",
+    "category": "sports",
+    "difficulty": "hard",
+    "prompt": "How many squares are on a standard chessboard?",
+    "options": [
+      "36",
+      "48",
+      "56",
+      "64"
+    ],
+    "correctIndex": 3,
+    "funFact": "A chessboard is an 8-by-8 grid of alternating light and dark squares, and chess is recognized as a mind sport worldwide."
+  },
+  {
+    "id": "jspt-49",
+    "category": "sports",
+    "difficulty": "hard",
+    "prompt": "Which sport did gym teacher James Naismith invent in 1891 using two peach baskets?",
+    "options": [
+      "Volleyball",
+      "Basketball",
+      "Handball",
+      "Dodgeball"
+    ],
+    "correctIndex": 1,
+    "funFact": "At first, the peach baskets still had bottoms, so someone had to climb a ladder to get the ball out after every score!"
+  },
+  {
+    "id": "jspt-50",
+    "category": "sports",
+    "difficulty": "hard",
+    "prompt": "Which country won the very first FIFA Men's World Cup in 1930?",
+    "options": [
+      "Uruguay",
+      "Brazil",
+      "England",
+      "Germany"
+    ],
+    "correctIndex": 0,
+    "funFact": "Uruguay also hosted that 1930 tournament and beat Argentina 4–2 in the final match."
+  }
+]

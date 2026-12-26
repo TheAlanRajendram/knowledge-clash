@@ -1,0 +1,702 @@
+[
+  {
+    "id": "jgeo-1",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Which is the largest ocean on Earth?",
+    "options": [
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Pacific Ocean",
+      "Arctic Ocean"
+    ],
+    "correctIndex": 2,
+    "funFact": "The Pacific Ocean covers about one-third of Earth's entire surface and is bigger than all the continents combined."
+  },
+  {
+    "id": "jgeo-2",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "On which continent is Egypt located?",
+    "options": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "South America"
+    ],
+    "correctIndex": 0,
+    "funFact": "Although most of Egypt is in Africa, its Sinai Peninsula actually crosses over into Asia."
+  },
+  {
+    "id": "jgeo-3",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "In which country would you find the Eiffel Tower?",
+    "options": [
+      "Italy",
+      "Spain",
+      "Belgium",
+      "France"
+    ],
+    "correctIndex": 3,
+    "funFact": "The Eiffel Tower grows up to 15 centimeters taller in summer because heat makes its iron expand."
+  },
+  {
+    "id": "jgeo-4",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital city of Japan?",
+    "options": [
+      "Kyoto",
+      "Tokyo",
+      "Osaka",
+      "Hiroshima"
+    ],
+    "correctIndex": 1,
+    "funFact": "Tokyo is the world's most populous metropolitan area, with more than 37 million people living in and around it."
+  },
+  {
+    "id": "jgeo-5",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Which country is famous for kangaroos and the Great Barrier Reef?",
+    "options": [
+      "New Zealand",
+      "South Africa",
+      "Australia",
+      "Indonesia"
+    ],
+    "correctIndex": 2,
+    "funFact": "The Great Barrier Reef is the largest living structure on Earth and can even be spotted from space."
+  },
+  {
+    "id": "jgeo-6",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Which icy continent has no countries and no permanent residents?",
+    "options": [
+      "Antarctica",
+      "Greenland",
+      "Iceland",
+      "Arctic"
+    ],
+    "correctIndex": 0,
+    "funFact": "Antarctica holds about 90% of the world's ice and is actually the largest desert on Earth because it gets so little snow."
+  },
+  {
+    "id": "jgeo-7",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "What is the largest country in the world by land area?",
+    "options": [
+      "Canada",
+      "Russia",
+      "China",
+      "United States"
+    ],
+    "correctIndex": 1,
+    "funFact": "Russia is so wide that it stretches across 11 different time zones from Europe to the Pacific Ocean."
+  },
+  {
+    "id": "jgeo-8",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Which country's flag has a bright red maple leaf in the center?",
+    "options": [
+      "Switzerland",
+      "Austria",
+      "Denmark",
+      "Canada"
+    ],
+    "correctIndex": 3,
+    "funFact": "Canada officially adopted its famous maple leaf flag in 1965 after debating hundreds of design ideas."
+  },
+  {
+    "id": "jgeo-9",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "In which country is the Great Wall located?",
+    "options": [
+      "China",
+      "Mongolia",
+      "Japan",
+      "South Korea"
+    ],
+    "correctIndex": 0,
+    "funFact": "All sections of the Great Wall of China put together stretch more than 21,000 kilometers long."
+  },
+  {
+    "id": "jgeo-10",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital city of the United Kingdom?",
+    "options": [
+      "Manchester",
+      "Edinburgh",
+      "London",
+      "Dublin"
+    ],
+    "correctIndex": 2,
+    "funFact": "London's Underground, opened in 1863, is the oldest underground passenger railway system in the world."
+  },
+  {
+    "id": "jgeo-11",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Which European country is shaped like a giant boot on a map?",
+    "options": [
+      "Greece",
+      "Italy",
+      "Portugal",
+      "Croatia"
+    ],
+    "correctIndex": 1,
+    "funFact": "On a map, the island of Sicily looks like a soccer ball right at the toe of Italy's boot."
+  },
+  {
+    "id": "jgeo-12",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "What is the tallest mountain above sea level on Earth?",
+    "options": [
+      "Mount Kilimanjaro",
+      "Mount Fuji",
+      "Mont Blanc",
+      "Mount Everest"
+    ],
+    "correctIndex": 3,
+    "funFact": "Mount Everest reaches 8,849 meters high and still grows by a few millimeters every year."
+  },
+  {
+    "id": "jgeo-13",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Which U.S. city is home to the Statue of Liberty?",
+    "options": [
+      "New York City",
+      "Washington, D.C.",
+      "Boston",
+      "Chicago"
+    ],
+    "correctIndex": 0,
+    "funFact": "France gifted the Statue of Liberty to the United States, and its copper skin turned green over time from weather."
+  },
+  {
+    "id": "jgeo-14",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "What is the largest hot desert in the world?",
+    "options": [
+      "Arabian Desert",
+      "Mojave Desert",
+      "Sahara Desert",
+      "Kalahari Desert"
+    ],
+    "correctIndex": 2,
+    "funFact": "The Sahara Desert in northern Africa is roughly the same size as the entire United States."
+  },
+  {
+    "id": "jgeo-15",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Which South American country is famous for the Amazon Rainforest and Rio de Janeiro?",
+    "options": [
+      "Argentina",
+      "Brazil",
+      "Colombia",
+      "Chile"
+    ],
+    "correctIndex": 1,
+    "funFact": "Brazil is the only country in South America where Portuguese is the main official language."
+  },
+  {
+    "id": "jgeo-16",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "What is the imaginary line dividing Earth into Northern and Southern Hemispheres?",
+    "options": [
+      "Prime Meridian",
+      "Tropic of Cancer",
+      "Arctic Circle",
+      "The Equator"
+    ],
+    "correctIndex": 3,
+    "funFact": "Ecuador is named after the Equator, which passes right through the country."
+  },
+  {
+    "id": "jgeo-17",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "In which country would you visit the white marble Taj Mahal?",
+    "options": [
+      "India",
+      "Thailand",
+      "Morocco",
+      "Turkey"
+    ],
+    "correctIndex": 0,
+    "funFact": "The Taj Mahal appears to change color from pinkish in the morning to golden in the moonlight."
+  },
+  {
+    "id": "jgeo-18",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital city of Spain?",
+    "options": [
+      "Barcelona",
+      "Seville",
+      "Madrid",
+      "Lisbon"
+    ],
+    "correctIndex": 2,
+    "funFact": "Madrid sits more than 650 meters above sea level, making it one of the highest capital cities in Europe."
+  },
+  {
+    "id": "jgeo-19",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Which ocean separates North America from Europe?",
+    "options": [
+      "Pacific Ocean",
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Southern Ocean"
+    ],
+    "correctIndex": 1,
+    "funFact": "The Atlantic Ocean is slowly getting wider by a couple of centimeters each year as tectonic plates drift apart."
+  },
+  {
+    "id": "jgeo-20",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Which European country is famous for windmills, tulip fields, and bicycles?",
+    "options": [
+      "Germany",
+      "Sweden",
+      "Belgium",
+      "The Netherlands"
+    ],
+    "correctIndex": 3,
+    "funFact": "There are more bicycles than people in the Netherlands, with over 22 million bikes across the country."
+  },
+  {
+    "id": "jgeo-21",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "How many continents are there on Earth?",
+    "options": [
+      "7",
+      "5",
+      "6",
+      "8"
+    ],
+    "correctIndex": 0,
+    "funFact": "Asia is the largest continent by both land area and population, home to more than half of all people on Earth."
+  },
+  {
+    "id": "jgeo-22",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital city of Germany?",
+    "options": [
+      "Munich",
+      "Hamburg",
+      "Berlin",
+      "Frankfurt"
+    ],
+    "correctIndex": 2,
+    "funFact": "Berlin has more bridges than Venice, with around 960 bridges crossing its rivers and canals."
+  },
+  {
+    "id": "jgeo-23",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Which river carries more water than any other river on Earth?",
+    "options": [
+      "Nile River",
+      "Amazon River",
+      "Mississippi River",
+      "Yangtze River"
+    ],
+    "correctIndex": 1,
+    "funFact": "About one-fifth of all fresh river water flowing into Earth's oceans comes from the Amazon River alone."
+  },
+  {
+    "id": "jgeo-24",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the smallest country in the world by land area?",
+    "options": [
+      "Monaco",
+      "San Marino",
+      "Liechtenstein",
+      "Vatican City"
+    ],
+    "correctIndex": 3,
+    "funFact": "Vatican City is surrounded by Rome and is so tiny that you can walk across it in less than 20 minutes."
+  },
+  {
+    "id": "jgeo-25",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "In which country are the ancient Inca mountaintop ruins of Machu Picchu?",
+    "options": [
+      "Peru",
+      "Mexico",
+      "Brazil",
+      "Bolivia"
+    ],
+    "correctIndex": 0,
+    "funFact": "Inca builders fitted Machu Picchu's giant stones so tightly together that not even a sheet of paper can slip between them."
+  },
+  {
+    "id": "jgeo-26",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital city of Canada?",
+    "options": [
+      "Toronto",
+      "Vancouver",
+      "Ottawa",
+      "Montreal"
+    ],
+    "correctIndex": 2,
+    "funFact": "Every winter, Ottawa's Rideau Canal freezes into one of the world's largest outdoor ice-skating rinks."
+  },
+  {
+    "id": "jgeo-27",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Which towering mountain range is home to Mount Everest?",
+    "options": [
+      "The Alps",
+      "The Himalayas",
+      "The Rockies",
+      "The Andes"
+    ],
+    "correctIndex": 1,
+    "funFact": "The name Himalaya comes from Sanskrit and means 'abode of snow'."
+  },
+  {
+    "id": "jgeo-28",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital city of Australia?",
+    "options": [
+      "Sydney",
+      "Melbourne",
+      "Perth",
+      "Canberra"
+    ],
+    "correctIndex": 3,
+    "funFact": "Canberra was specially built in 1913 because Sydney and Melbourne could not agree on which should be the capital."
+  },
+  {
+    "id": "jgeo-29",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Which U.S. state is made entirely of volcanic islands in the Pacific Ocean?",
+    "options": [
+      "Hawaii",
+      "Alaska",
+      "Florida",
+      "California"
+    ],
+    "correctIndex": 0,
+    "funFact": "Hawaii's Mauna Kea is taller than Mount Everest if you measure it from its base deep under the ocean."
+  },
+  {
+    "id": "jgeo-30",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Which Nordic island country is nicknamed the 'Land of Fire and Ice'?",
+    "options": [
+      "Norway",
+      "Finland",
+      "Iceland",
+      "Denmark"
+    ],
+    "correctIndex": 2,
+    "funFact": "Iceland has more than 130 volcanoes alongside massive glaciers, hot springs, and geysers."
+  },
+  {
+    "id": "jgeo-31",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the largest island in the world that is not a continent?",
+    "options": [
+      "Madagascar",
+      "Greenland",
+      "Borneo",
+      "Great Britain"
+    ],
+    "correctIndex": 1,
+    "funFact": "About 80% of Greenland is covered by a giant ice sheet up to 3 kilometers thick."
+  },
+  {
+    "id": "jgeo-32",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Which famous African river flows northward into the Mediterranean Sea?",
+    "options": [
+      "Congo River",
+      "Zambezi River",
+      "Niger River",
+      "Nile River"
+    ],
+    "correctIndex": 3,
+    "funFact": "The Nile flows through 11 African countries and stretches roughly 6,650 kilometers long."
+  },
+  {
+    "id": "jgeo-33",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Which Italian city is built on more than 100 islands connected by canals?",
+    "options": [
+      "Venice",
+      "Florence",
+      "Milan",
+      "Naples"
+    ],
+    "correctIndex": 0,
+    "funFact": "Instead of cars and buses, people in historic Venice travel around by water buses, boats, and gondolas."
+  },
+  {
+    "id": "jgeo-34",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital city of South Korea?",
+    "options": [
+      "Busan",
+      "Pyongyang",
+      "Seoul",
+      "Taipei"
+    ],
+    "correctIndex": 2,
+    "funFact": "Seoul blends 600-year-old royal palaces right next to futuristic skyscrapers and high-speed subways."
+  },
+  {
+    "id": "jgeo-35",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Which giant canyon in Arizona was carved by the Colorado River?",
+    "options": [
+      "Bryce Canyon",
+      "Grand Canyon",
+      "Death Valley",
+      "Yosemite Valley"
+    ],
+    "correctIndex": 1,
+    "funFact": "The Grand Canyon is over 1.6 kilometers deep in places and reveals rock layers nearly two billion years old."
+  },
+  {
+    "id": "jgeo-36",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country straddles both Europe and Asia and is home to Istanbul?",
+    "options": [
+      "Greece",
+      "Egypt",
+      "Romania",
+      "Turkey"
+    ],
+    "correctIndex": 3,
+    "funFact": "In Istanbul, you can cross from Europe to Asia in just a few minutes by bridge, ferry, or undersea train."
+  },
+  {
+    "id": "jgeo-37",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Which famous waterfalls sit on the border between Canada and the United States?",
+    "options": [
+      "Niagara Falls",
+      "Victoria Falls",
+      "Angel Falls",
+      "Iguazu Falls"
+    ],
+    "correctIndex": 0,
+    "funFact": "More than 2.8 million liters of water rush over Niagara Falls every single second."
+  },
+  {
+    "id": "jgeo-38",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Which volcano near Naples famously buried the ancient Roman city of Pompeii?",
+    "options": [
+      "Mount Etna",
+      "Mount Olympus",
+      "Mount Vesuvius",
+      "Mount Stromboli"
+    ],
+    "correctIndex": 2,
+    "funFact": "Mount Vesuvius erupted in 79 CE and buried Pompeii under meters of volcanic ash that preserved its streets."
+  },
+  {
+    "id": "jgeo-39",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country has a square red flag with a bold white cross in the center?",
+    "options": [
+      "Austria",
+      "Switzerland",
+      "Poland",
+      "Sweden"
+    ],
+    "correctIndex": 1,
+    "funFact": "Switzerland and Vatican City are the only two countries in the world with perfectly square national flags."
+  },
+  {
+    "id": "jgeo-40",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital city of Egypt?",
+    "options": [
+      "Alexandria",
+      "Luxor",
+      "Rabat",
+      "Cairo"
+    ],
+    "correctIndex": 3,
+    "funFact": "The famous Great Pyramids of Giza stand right on the edge of Greater Cairo."
+  },
+  {
+    "id": "jgeo-41",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Which continent has the greatest number of independent countries?",
+    "options": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "North America"
+    ],
+    "correctIndex": 0,
+    "funFact": "Africa has 54 recognized sovereign nations, more than any other continent on Earth."
+  },
+  {
+    "id": "jgeo-42",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Which Scandinavian country is famous for its deep sea fjords and the midnight sun?",
+    "options": [
+      "Denmark",
+      "Germany",
+      "Norway",
+      "Ireland"
+    ],
+    "correctIndex": 2,
+    "funFact": "In northern Norway during summer, the sun stays above the horizon for 24 hours straight."
+  },
+  {
+    "id": "jgeo-43",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "What is the deepest known trench in Earth's oceans?",
+    "options": [
+      "Java Trench",
+      "Mariana Trench",
+      "Puerto Rico Trench",
+      "Tonga Trench"
+    ],
+    "correctIndex": 1,
+    "funFact": "If you placed Mount Everest at the bottom of the Mariana Trench, its peak would still be more than 2 kilometers underwater."
+  },
+  {
+    "id": "jgeo-44",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "What is the longest continental mountain range in the world?",
+    "options": [
+      "The Himalayas",
+      "The Rocky Mountains",
+      "The Alps",
+      "The Andes"
+    ],
+    "correctIndex": 3,
+    "funFact": "The Andes stretch about 7,000 kilometers down the western edge of South America through seven countries."
+  },
+  {
+    "id": "jgeo-45",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country has the only national flag shaped like two stacked triangles?",
+    "options": [
+      "Nepal",
+      "Bhutan",
+      "Sri Lanka",
+      "Cambodia"
+    ],
+    "correctIndex": 0,
+    "funFact": "Nepal's unique double-pennant flag represents the Himalayan peaks as well as the sun and moon."
+  },
+  {
+    "id": "jgeo-46",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Which super-salty sea between Jordan and Israel makes swimmers float effortlessly?",
+    "options": [
+      "Red Sea",
+      "Black Sea",
+      "Dead Sea",
+      "Caspian Sea"
+    ],
+    "correctIndex": 2,
+    "funFact": "The Dead Sea is nearly ten times saltier than the ocean and sits more than 430 meters below sea level."
+  },
+  {
+    "id": "jgeo-47",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "What is the capital city of New Zealand?",
+    "options": [
+      "Auckland",
+      "Wellington",
+      "Christchurch",
+      "Queenstown"
+    ],
+    "correctIndex": 1,
+    "funFact": "Wellington is the southernmost capital city of any sovereign country in the world."
+  },
+  {
+    "id": "jgeo-48",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Which vast cold desert stretches across northern China and southern Mongolia?",
+    "options": [
+      "Atacama Desert",
+      "Kalahari Desert",
+      "Thar Desert",
+      "Gobi Desert"
+    ],
+    "correctIndex": 3,
+    "funFact": "The Gobi Desert is famous among paleontologists for being packed with well-preserved dinosaur fossils and eggs."
+  },
+  {
+    "id": "jgeo-49",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Which giant African island nation is the natural home of wild lemurs?",
+    "options": [
+      "Madagascar",
+      "Zanzibar",
+      "Sri Lanka",
+      "Tasmania"
+    ],
+    "correctIndex": 0,
+    "funFact": "Because Madagascar separated from mainland Africa millions of years ago, most of its wildlife is found nowhere else on Earth."
+  },
+  {
+    "id": "jgeo-50",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Which famous man-made canal lets ships shortcut between the Atlantic and Pacific Oceans?",
+    "options": [
+      "Suez Canal",
+      "Erie Canal",
+      "Panama Canal",
+      "Kiel Canal"
+    ],
+    "correctIndex": 2,
+    "funFact": "Using giant water locks like ship elevators, the Panama Canal saves vessels a 13,000-kilometer trip around South America."
+  }
+]

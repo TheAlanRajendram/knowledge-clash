@@ -1,0 +1,452 @@
+[
+  {
+    "id": "jspt-1",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "Hvor mange spillere fra hvert hold er på banen samtidig i en almindelig fodboldkamp?",
+    "options": ["9", "10", "11", "12"],
+    "correctIndex": 2,
+    "funFact": "Hvert hold starter med ti markspillere og én målmand på banen."
+  },
+  {
+    "id": "jspt-2",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "Hvor mange sammenkoblede ringe udgør det officielle OL-logo?",
+    "options": ["4", "5", "6", "7"],
+    "correctIndex": 1,
+    "funFact": "De fem ringe symboliserer verdens fem beboede verdensdele forenet gennem legene."
+  },
+  {
+    "id": "jspt-3",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "I hvilken sport slår man en fjerbold hen over et net med en ketsjer?",
+    "options": ["Badminton", "Squash", "Tennis", "Pickleball"],
+    "correctIndex": 0,
+    "funFact": "Verdens bedste badmintonspillere kan smashe en fjerbold med over 480 kilometer i timen!"
+  },
+  {
+    "id": "jspt-4",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "Hvor mange point giver et skud i kurven bag trepointslinjen i basketball?",
+    "options": ["1", "2", "4", "3"],
+    "correctIndex": 3,
+    "funFact": "NBA indførte officielt trepointslinjen i 1979, hvilket forandrede basketball for altid."
+  },
+  {
+    "id": "jspt-5",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "Hvilken farve kort viser en fodbolddommer for at udvise en spiller fra banen?",
+    "options": ["Blåt", "Rødt", "Gult", "Sort"],
+    "correctIndex": 1,
+    "funFact": "Gule og røde kort blev inspireret af trafiklys, så spillere fra alle lande straks kunne forstå dem."
+  },
+  {
+    "id": "jspt-6",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "Hvor mange strikes skal der til i baseball, før en batter er ude?",
+    "options": ["3", "2", "4", "5"],
+    "correctIndex": 0,
+    "funFact": "Den berømte sang 'Take Me Out to the Ball Game' minder endda tilskuerne om reglen: 'one, two, three strikes, you're out!'"
+  },
+  {
+    "id": "jspt-7",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "Hvilken argentinsk fodboldstjerne førte sit land til sejr ved VM i fodbold i 2022?",
+    "options": ["Neymar", "Kylian Mbappé", "Lionel Messi", "Luka Modrić"],
+    "correctIndex": 2,
+    "funFact": "Lionel Messi har vundet rekordmange otte Ballon d'Or-priser som verdens bedste fodboldspiller."
+  },
+  {
+    "id": "jspt-8",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "Hvad kaldes det i bowling, når man vælter alle ti kegler i sit første kast?",
+    "options": ["En spare", "En split", "En rendebold", "En strike"],
+    "correctIndex": 3,
+    "funFact": "Hvis man laver tre strikes i træk i bowling, kaldes det sjovt nok for en 'turkey' (kalkun)."
+  },
+  {
+    "id": "jspt-9",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "Hvilken holdsport spilles på is med buede stave og en flad gummipuck?",
+    "options": ["Ishockey", "Lacrosse", "Hockey på græs", "Curling"],
+    "correctIndex": 0,
+    "funFact": "Ishockeypucke fryses ned før professionelle kampe, så de hopper mindre og glider glat hen over isen."
+  },
+  {
+    "id": "jspt-10",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "Hvilket overraskende engelsk ord bruges i tennis til at betyde nul point?",
+    "options": ["Duck", "Love", "Blank", "Nil"],
+    "correctIndex": 1,
+    "funFact": "Mange historikere mener, at 'love' kommer fra det franske ord 'l'oeuf' (æg), fordi et æg ligner et nul."
+  },
+  {
+    "id": "jspt-11",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "Hvor mange spillere fra ét hold er på banen ad gangen i en almindelig basketballkamp?",
+    "options": ["4", "6", "5", "7"],
+    "correctIndex": 2,
+    "funFact": "Et basketballhold har typisk to guards, to forwards og én høj center på banen."
+  },
+  {
+    "id": "jspt-12",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "Hvilken amerikansk svømmer har verdensrekorden for flest olympiske guldmedaljer nogensinde?",
+    "options": ["Katie Ledecky", "Ryan Lochte", "Caeleb Dressel", "Michael Phelps"],
+    "correctIndex": 3,
+    "funFact": "Michael Phelps vandt hele 23 olympiske guldmedaljer — flere end mange hele lande tilsammen!"
+  },
+  {
+    "id": "jspt-13",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "Hvad kaldes det i fodbold og ishockey, når én spiller scorer tre mål i samme kamp?",
+    "options": ["En grand slam", "Et hattrick", "En triple crown", "Et clean sheet"],
+    "correctIndex": 1,
+    "funFact": "Når en ishockeyspiller scorer et hattrick, kaster ellevilde tilskuere ofte rigtige kasketter og hatte ind på isen!"
+  },
+  {
+    "id": "jspt-14",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "Hvilken medalje får førstepladsen i en olympisk disciplin?",
+    "options": ["Guld", "Platin", "Sølv", "Bronze"],
+    "correctIndex": 0,
+    "funFact": "Moderne olympiske guldmedaljer består faktisk mest af sølv, der er overtrukket med rent guld!"
+  },
+  {
+    "id": "jspt-15",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "Hvor mange point giver et touchdown i amerikansk fodbold før ekstrapointet?",
+    "options": ["3", "5", "6", "7"],
+    "correctIndex": 2,
+    "funFact": "Efter et touchdown kan holdet sparke for 1 ekstrapoint eller forsøge et spil ind i endzonen for 2 point."
+  },
+  {
+    "id": "jspt-16",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "Hvilken actionsport har tricks som 'ollie' og 'kickflip'?",
+    "options": ["Surfing", "BMX-cykling", "Snowboarding", "Skateboarding"],
+    "correctIndex": 3,
+    "funFact": "Skateboarding fik OL-debut ved legene i Tokyo, hvor flere teenagere vandt medaljer."
+  },
+  {
+    "id": "jspt-17",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "Hvad hedder den lille pind i golf, som bolden sættes på ved første slag på hvert hul?",
+    "options": ["En tee", "En pin", "En wedge", "En divot"],
+    "correctIndex": 0,
+    "funFact": "Før træ-tees blev opfundet, lavede golfspillere små bunker vådt sand til at lægge bolden op på."
+  },
+  {
+    "id": "jspt-18",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "Hvilket land hører NBA-holdet Toronto Raptors hjemme i?",
+    "options": ["USA", "Canada", "Storbritannien", "Mexico"],
+    "correctIndex": 1,
+    "funFact": "Toronto Raptors fik deres navn i 1994 efter en fankonkurrence inspireret af dinosaurfilmen Jurassic Park."
+  },
+  {
+    "id": "jspt-19",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "Hvor mange berøringer må et hold højst bruge i volleyball for at få bolden over nettet?",
+    "options": ["2", "4", "3", "5"],
+    "correctIndex": 2,
+    "funFact": "Volleyballhold bruger typisk de tre berøringer som modtagning, hævning og smash."
+  },
+  {
+    "id": "jspt-20",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "Hvilken sprinter fra Jamaica har verdensrekorden på 100 meter og er berømt for sin lyn-positur?",
+    "options": ["Carl Lewis", "Noah Lyles", "Jesse Owens", "Usain Bolt"],
+    "correctIndex": 3,
+    "funFact": "Usain Bolt løb 100 meter på utrolige 9,58 sekunder og nåede en topfart på næsten 45 kilometer i timen!"
+  },
+  {
+    "id": "jspt-21",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "Hvilken japansk kampsport har et navn, der bogstaveligt talt betyder 'tom hånd'?",
+    "options": ["Karate", "Judo", "Taekwondo", "Kung fu"],
+    "correctIndex": 0,
+    "funFact": "Karate stammer fra øen Okinawa og handler om slag, spark, blokeringer og disciplin."
+  },
+  {
+    "id": "jspt-22",
+    "category": "sports",
+    "difficulty": "easy",
+    "prompt": "Hvor ofte afholdes de olympiske sommerlege normalt?",
+    "options": ["Hvert 2. år", "Hvert 4. år", "Hvert 5. år", "Hvert 6. år"],
+    "correctIndex": 1,
+    "funFact": "Siden 1994 har vinter-OL og sommer-OL skiftedes hvert andet år, så man aldrig skal vente længe på OL."
+  },
+  {
+    "id": "jspt-23",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "Hvor mange huller spilles der i en almindelig fuld runde golf?",
+    "options": ["9", "12", "18", "24"],
+    "correctIndex": 2,
+    "funFact": "Den berømte bane Old Course i St Andrews i Skotland gjorde 18 huller til verdensstandarden i 1764."
+  },
+  {
+    "id": "jspt-24",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "Hvilket land har vundet flest verdensmesterskaber i herrefodbold?",
+    "options": ["Tyskland", "Argentina", "Italien", "Brasilien"],
+    "correctIndex": 3,
+    "funFact": "Brasilien har løftet VM-pokalen fem gange og er det eneste land, der har deltaget ved samtlige slutrunder."
+  },
+  {
+    "id": "jspt-25",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "Hvilken amerikansk gymnastik-superstjerne har hele fem signaturøvelser opkaldt efter sig?",
+    "options": ["Simone Biles", "Sunisa Lee", "Gabby Douglas", "Nadia Comăneci"],
+    "correctIndex": 0,
+    "funFact": "I gymnastik får en ny, svær øvelse dit navn, hvis du er den første, der lander den til en stor international konkurrence!"
+  },
+  {
+    "id": "jspt-26",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "Hvilket underlag spilles den berømte tennisturnering Wimbledon på?",
+    "options": ["Rødt grus", "Græs", "Blå hardcourt", "Sand"],
+    "correctIndex": 1,
+    "funFact": "Banefolkene i Wimbledon klipper græsset til præcis 8 millimeters højde gennem hele turneringen."
+  },
+  {
+    "id": "jspt-27",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "Hvor lang er den ordinære spilletid i en almindelig fodboldkamp uden tillægstid?",
+    "options": ["60 minutter", "80 minutter", "90 minutter", "100 minutter"],
+    "correctIndex": 2,
+    "funFact": "En fodboldkamp består af to halvlege på hver 45 minutter med 15 minutters pause imellem."
+  },
+  {
+    "id": "jspt-28",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "Hvilket berømt flerdages cykelløb slutter traditionelt i Paris?",
+    "options": ["Giro d'Italia", "Vuelta a España", "Monacos Grand Prix", "Tour de France"],
+    "correctIndex": 3,
+    "funFact": "Rytterne i Tour de France cykler over 3.200 kilometer fordelt på 21 hårde etaper — inklusive stejle bjerge."
+  },
+  {
+    "id": "jspt-29",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "Hvilken svømmestilart er hurtigst og bruges næsten altid i frisvømning?",
+    "options": ["Crawl", "Rygcrawl", "Brystsvømning", "Butterfly"],
+    "correctIndex": 0,
+    "funFact": "I frisvømning må man faktisk vælge lige den stilart, man vil — derfor vælger næsten alle den lynhurtige crawl."
+  },
+  {
+    "id": "jspt-30",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "Hvor højt hænger en officiel basketballkurv over gulvet (målt i fod)?",
+    "options": ["8 fod (ca. 2,4 m)", "10 fod (ca. 3,05 m)", "12 fod (ca. 3,65 m)", "15 fod (ca. 4,5 m)"],
+    "correctIndex": 1,
+    "funFact": "De allerførste ferskenkurve i basketball blev sømmet fast til en balkonkant i en gymnastiksal, som tilfældigvis var 10 fod høj!"
+  },
+  {
+    "id": "jspt-31",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "I hvilket land blev bordtennis opfundet?",
+    "options": ["Kina", "Japan", "England", "Sverige"],
+    "correctIndex": 2,
+    "funFact": "Bordtennis opstod i England i 1800-tallet som et selskabsspil efter middagen med bøger som net og cigarkasselåg som bat."
+  },
+  {
+    "id": "jspt-32",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "Hvad kaldes de tre lodrette træpinde bag batteren i cricket på engelsk?",
+    "options": ["Bails", "Poles", "Pins", "Stumps"],
+    "correctIndex": 3,
+    "funFact": "To små træstykker kaldet bails ligger oven på de tre stumps, og vælter de ned, kan batteren blive slået ud."
+  },
+  {
+    "id": "jspt-33",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "Hvilket oldtidsland var vært for de allerførste olympiske lege for over 2.700 år siden?",
+    "options": ["Grækenland", "Italien", "Egypten", "Tyrkiet"],
+    "correctIndex": 0,
+    "funFact": "Oldtidens OL foregik i Olympia i Grækenland, og vinderne fik en krans bundet af olivengrene."
+  },
+  {
+    "id": "jspt-34",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "Hvad kaldes stillingen i tennis, når begge spillere står lige ved 40–40?",
+    "options": ["Matchbold", "Lige (Deuce)", "Fordel", "Tiebreak"],
+    "correctIndex": 1,
+    "funFact": "Når et parti i tennis når 40–40 (deuce), skal en spiller vinde to bolde i træk for at vinde partiet."
+  },
+  {
+    "id": "jspt-35",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "Hvilken portugisisk fodboldstjerne er verdensberømt for sin hoppende 'Siuuu!'-jubelscene?",
+    "options": ["Erling Haaland", "Jude Bellingham", "Cristiano Ronaldo", "Mohamed Salah"],
+    "correctIndex": 2,
+    "funFact": "Cristiano Ronaldo har scoret flere officielle mål i karrieren end nogen anden mandlig fodboldspiller i historien."
+  },
+  {
+    "id": "jspt-36",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "Hvad kaldes en home run i baseball, når der står løbere på alle tre baser?",
+    "options": ["En walk-off", "En cycle", "Et double play", "En grand slam"],
+    "correctIndex": 3,
+    "funFact": "En grand slam giver hele fire point på ét enkelt slag — det højeste antal point muligt på ét slag i baseball."
+  },
+  {
+    "id": "jspt-37",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "Hvilken farve trøje bærer den samlede fører i Tour de France?",
+    "options": ["Gul", "Grøn", "Rød", "Hvid"],
+    "correctIndex": 0,
+    "funFact": "Den gule førertrøje blev valgt, fordi den franske avis, der grundlagde løbet, blev trykt på gult papir."
+  },
+  {
+    "id": "jspt-38",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "I hvilken vinter-OL-sport suser udøverne med hovedet først ned ad en isbane på en lille slæde?",
+    "options": ["Kælk (Luge)", "Skeleton", "Bobslæde", "Skiskydning"],
+    "correctIndex": 1,
+    "funFact": "Skeleton-kørere suser få centimeter over isen med over 130 kilometer i timen — helt uden bremser!"
+  },
+  {
+    "id": "jspt-39",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "Hvad er den højest mulige score i én enkelt serie i bowling?",
+    "options": ["100", "200", "300", "500"],
+    "correctIndex": 2,
+    "funFact": "For at lave en perfekt serie på 300 point skal en bowler ramme 12 strikes i træk uden én eneste fejl."
+  },
+  {
+    "id": "jspt-40",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "Hvilken NBA-legende spillede med nummer 23 og vandt seks mesterskaber med Chicago Bulls?",
+    "options": ["LeBron James", "Kobe Bryant", "Stephen Curry", "Michael Jordan"],
+    "correctIndex": 3,
+    "funFact": "Michael Jordan blev kåret til finaleseriens bedste spiller (Finals MVP) i samtlige seks mesterskaber."
+  },
+  {
+    "id": "jspt-41",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "Hvilket flag svinges i Formel 1 for at markere, at løbet er slut?",
+    "options": ["Det ternede målflag", "Det grønne flag", "Det gule flag", "Det blå flag"],
+    "correctIndex": 0,
+    "funFact": "Løbsledere begyndte at bruge sort-hvide ternede flag i starten af 1900-tallet, fordi de var lette at se gennem støvskyer."
+  },
+  {
+    "id": "jspt-42",
+    "category": "sports",
+    "difficulty": "medium",
+    "prompt": "Hvilken sportsgren har discipliner som bensving, spring over hest og bom?",
+    "options": ["Udspring", "Gymnastik", "Kunstskøjteløb", "Atletik"],
+    "correctIndex": 1,
+    "funFact": "En olympisk bom er kun 10 centimeter bred — omtrent lige så bred som en smartphone!"
+  },
+  {
+    "id": "jspt-43",
+    "category": "sports",
+    "difficulty": "hard",
+    "prompt": "Cirka hvor langt er et officielt maratonløb?",
+    "options": ["21,1 km", "33,0 km", "42,2 km", "50,5 km"],
+    "correctIndex": 2,
+    "funFact": "De sidste ekstra meter (til 42,195 km) blev tilføjet ved OL i London i 1908, så løbet kunne starte ved Windsor Castle og slutte ved kongefamilien."
+  },
+  {
+    "id": "jspt-44",
+    "category": "sports",
+    "difficulty": "hard",
+    "prompt": "Omtrent hvor mange små fordybninger (dimples) har en moderne golfbold?",
+    "options": ["50 til 80", "120 til 150", "300 til 500", "Over 1.200"],
+    "correctIndex": 2,
+    "funFact": "De små fordybninger mindsker luftmodstanden og giver opdrift, så en golfbold flyver næsten dobbelt så langt som en glat bold."
+  },
+  {
+    "id": "jspt-45",
+    "category": "sports",
+    "difficulty": "hard",
+    "prompt": "Hvilken by var vært for de første moderne olympiske lege i 1896?",
+    "options": ["Paris", "London", "Rom", "Athen"],
+    "correctIndex": 3,
+    "funFact": "Fjorten nationer sendte atleter til Athen i 1896 for at genoplive OL-traditionen efter 1.500 år."
+  },
+  {
+    "id": "jspt-46",
+    "category": "sports",
+    "difficulty": "hard",
+    "prompt": "Hvad kaldes den runde målskive malet under isen i vintersporten curling?",
+    "options": ["Huset (boet)", "Rinken", "Reden", "Tyren"],
+    "correctIndex": 0,
+    "funFact": "Curlingspillere fejer isen med koste for at smelte overfladen en anelse, så den 19 kilo tunge granitsten glider længere og mere lige."
+  },
+  {
+    "id": "jspt-47",
+    "category": "sports",
+    "difficulty": "hard",
+    "prompt": "Hvilken af disse er IKKE en af tennisverdenens fire årlige Grand Slam-turneringer?",
+    "options": ["Wimbledon", "Italian Open", "French Open", "Australian Open"],
+    "correctIndex": 1,
+    "funFact": "De fire Grand Slam-turneringer er Australian Open, French Open, Wimbledon og US Open."
+  },
+  {
+    "id": "jspt-48",
+    "category": "sports",
+    "difficulty": "hard",
+    "prompt": "Hvor mange felter er der på et almindeligt skakbræt?",
+    "options": ["36", "48", "56", "64"],
+    "correctIndex": 3,
+    "funFact": "Et skakbræt er et 8-gange-8 gitter af lyse og mørke felter, og skak er anerkendt som en tankesport verden over."
+  },
+  {
+    "id": "jspt-49",
+    "category": "sports",
+    "difficulty": "hard",
+    "prompt": "Hvilken sport opfandt idrætslæreren James Naismith i 1891 ved hjælp af to ferskenkurve?",
+    "options": ["Volleyball", "Basketball", "Håndbold", "Høvdingebold"],
+    "correctIndex": 1,
+    "funFact": "I starten havde ferskenkurvene stadig bund i, så nogen måtte klatre op på en stige for at hente bolden efter hver scoring!"
+  },
+  {
+    "id": "jspt-50",
+    "category": "sports",
+    "difficulty": "hard",
+    "prompt": "Hvilket land vandt det allerførste VM i herrefodbold i 1930?",
+    "options": ["Uruguay", "Brasilien", "England", "Tyskland"],
+    "correctIndex": 0,
+    "funFact": "Uruguay var også vært for VM-slutrunden i 1930 og slog Argentina 4–2 i finalen."
+  }
+]

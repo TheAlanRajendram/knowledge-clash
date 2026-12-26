@@ -289,7 +289,109 @@ CAST_LINES = [
     ("cat_literature", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "hype", REX_HYPE, "Masterpieces and page-turners — Art and Literature!"),
     ("cat_videogames", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "hype", REX_HYPE, "Press start, gamers — Video Games and Geek Culture!"),
     ("cat_space", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "hype", REX_HYPE, "Three, two, one, liftoff — Space and Cosmos!"),
+
+    # === CROWN QUEST 2.0 EVENTS (STAGED FOR FINAL POLISH PASS) ===
+    ("host_crown_chest", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "suspense", REX_SUSPENSE,
+     "A golden Treasure Chest right on the studio ring! Bank the safe loot, or risk it all on a bonus question?"),
+    ("host_crown_portal", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "shock", REX_SHOCK,
+     "Warp Portal activated! Straight across the studio board in the blink of an eye!"),
+    ("host_crown_event", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "hype", REX_HYPE,
+     "Studio Event triggered! Next turn just got a brand-new twist for everybody on the ring!"),
+    ("host_crown_crystal", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "celebrate", REX_CELEBRATE,
+     "They snagged the Roaming Golden Crystal! Bonus points and a fresh Tactical Movement Card!"),
+    ("host_crown_missions", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "finale", REX_FINALE,
+     "Before we storm the Pyramid Summit, let's reveal those Secret Mission Cards!"),
 ]
+
+# === DANISH (da-DK) BROADCAST CAST LINES (STAGED — DO NOT RUN UNTIL USER APPROVES TTS) ===
+DA_HOST_LANG = "da-DK"
+DA_ANNOUNCER_LANG = "da-DK"
+DA_REX_WELCOME = "Speak in natural, charismatic, energetic Danish as Rex Sterling, a witty prime-time TV game show host welcoming a cheering studio audience."
+DA_REX_HYPE = "Speak in natural, high-energy Danish as Rex Sterling, a punchy TV game show host hyping up the studio crowd."
+DA_REX_SUSPENSE = "Speak in natural Danish with dramatic quiz-show tension and a playful smile."
+DA_REX_CELEBRATE = "Speak in natural, joyful, celebratory Danish as a prime-time TV game show host."
+DA_REX_ROAST = "Speak in natural, cheeky, playfully teasing Danish as a witty TV game show host."
+DA_REX_SHOCK = "Speak in natural Danish with theatrical live-TV surprise and excitement."
+DA_REX_STEAL = "Speak in natural, mischievous Danish relishing dramatic quiz-show point stealing."
+DA_REX_BOMB = "Speak in fast, breathless, exciting Danish calling a ticking bomb hot-potato round."
+DA_REX_FINALE = "Speak in triumphant, goosebump-inducing Danish for a grand finale broadcast."
+DA_ANN_STYLE = "Speak in deep, booming, legendary arena-announcer Danish with stadium gravitas."
+
+DA_CAST_LINES = [
+    ("da_ann_welcome", "announcer", ANNOUNCER_VOICE, DA_ANNOUNCER_LANG, PRO_MODEL, "welcome", DA_ANN_STYLE,
+     "Direkte fra Studie Et! Lysene tænder, knapperne er klar! Dette... er Knowledge Clash!"),
+    ("da_ann_act1", "announcer", ANNOUNCER_VOICE, DA_ANNOUNCER_LANG, PRO_MODEL, "hype", DA_ANN_STYLE,
+     "Første akt! Pointjagt! Stem på kategorien, svar hurtigt og byg din stime op!"),
+    ("da_ann_act2", "announcer", ANNOUNCER_VOICE, DA_ANNOUNCER_LANG, PRO_MODEL, "steal", DA_ANN_STYLE,
+     "Anden akt! Pointtyven! Fingrene på den røde knap! Svar rigtigt og stjæl point fra rivalerne!"),
+    ("da_ann_act3", "announcer", ANNOUNCER_VOICE, DA_ANNOUNCER_LANG, PRO_MODEL, "bomb", DA_ANN_STYLE,
+     "Tredje akt! Kast Bomben! Lunten brænder! Svar rigtigt og kast den videre, før den springer!"),
+    ("da_ann_act4", "announcer", ANNOUNCER_VOICE, DA_ANNOUNCER_LANG, PRO_MODEL, "suspense", DA_ANN_STYLE,
+     "Fjerde akt! Højt Spil! Sats dine point, før du overhovedet ser spørgsmålet!"),
+    ("da_ann_act5", "announcer", ANNOUNCER_VOICE, DA_ANNOUNCER_LANG, PRO_MODEL, "finale", DA_ANN_STYLE,
+     "Den store finale! Videnspyramiden! Ti trin til toppen! Først i mål vinder kronen!"),
+    ("da_ann_lineup", "announcer", ANNOUNCER_VOICE, DA_ANNOUNCER_LANG, PRO_MODEL, "hype", DA_ANN_STYLE,
+     "Næste akt! Opstillingen! Fire kategorier! Fordel dine et-til-fire-gange jetons!"),
+    ("da_ann_crown", "announcer", ANNOUNCER_VOICE, DA_ANNOUNCER_LANG, PRO_MODEL, "finale", DA_ANN_STYLE,
+     "Velkommen til Kronejagten! Lys brættet op, spil dine taktikkort og smed Videnskronen!"),
+    ("da_host_lobby_1", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "welcome", DA_REX_WELCOME,
+     "Velkommen i studiet, quiz-legender! Frem med mobilerne, scan skærmen og indtag jeres podier!"),
+    ("da_host_lobby_2", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "hype", DA_REX_HYPE,
+     "Studielamperne stråler og publikum er elektriske! Tag plads i rampelyset, nu laver vi fjernsyn!"),
+    ("da_host_join_1", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "welcome", DA_REX_WELCOME,
+     "Se lige hvem der trådte ind på scenen! Velkommen i arenaen!"),
+    ("da_host_show_start", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "hype", DA_REX_HYPE,
+     "Podierne er låst! Kameraerne ruller! Vi sætter gang i Knowledge Clash!"),
+    ("da_host_vote_open", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "hype", DA_REX_HYPE,
+     "Fire hemmelige kategoridøre står foran jer! Afgiv jeres stemme på mobilen nu!"),
+    ("da_host_q_start_1", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "hype", DA_REX_HYPE,
+     "Øjnene på storskærmen! Hurtigste rigtige svar snupper hastighedsbonussen!"),
+    ("da_host_q_start_2", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "suspense", DA_REX_SUSPENSE,
+     "Her kommer næste hjernevridder! Stol på mavefornemmelsen og tryk ind!"),
+    ("da_host_reveal_all", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "celebrate", DA_REX_CELEBRATE,
+     "Utroligt! Hver eneste deltager ramte plet! Giv jer selv en kæmpe hånd!"),
+    ("da_host_reveal_good_1", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "celebrate", DA_REX_CELEBRATE,
+     "Stærkt! Pointene flyver ind på tavlen! Sådan spiller man Knowledge Clash!"),
+    ("da_host_reveal_none_1", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "roast", DA_REX_ROAST,
+     "Åh nej! Ingen ramte rigtigt! Glemte I alle sammen hjernerne ude i garderoben?"),
+    ("da_host_stealer_open", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "steal", DA_REX_STEAL,
+     "Knapperne er live! Tryk først for at svare og stjæle seks hundrede point!"),
+    ("da_host_stealer_stolen_1", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "steal", DA_REX_STEAL,
+     "Av, nådesløst! Seks hundrede point revet lige væk fra podiet!"),
+    ("da_host_bomb_start", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "bomb", DA_REX_BOMB,
+     "Lunten er tændt og den hvæser! Svar rigtigt og kast bomben videre før det siger bang!"),
+    ("da_host_bomb_boom_1", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "shock", DA_REX_SHOCK,
+     "Ka-boom! Fanget med bomben i hånden! Det gør ondt på pointtavlen!"),
+    ("da_host_wager_open", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "suspense", DA_REX_SUSPENSE,
+     "Se på kategorien og vælg din indsats! Spiller du sikkert, eller går du all in?"),
+    ("da_host_crown_stride", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "hype", DA_REX_HYPE,
+     "Vælg retning på brættet, vælg dit skridt og spil et taktikkort hvis du vil!"),
+    ("da_host_crown_chest", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "suspense", DA_REX_SUSPENSE,
+     "En gylden Skattekiste! Gem det sikre bytte, eller sats alt på et svært bonusspørgsmål?"),
+    ("da_host_crown_missions", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "finale", DA_REX_FINALE,
+     "Før vi stormer Videnspyramiden, afslører vi de Hemmelige Missioner!"),
+    ("da_host_pyramid_intro", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "finale", DA_REX_FINALE,
+     "Her er Videnspyramiden! Dine point giver dit forspring! Hurtigste svar tager tre kæmpe skridt!"),
+    ("da_host_podium_win", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "finale", DA_REX_FINALE,
+     "Pop champagnen og slip konfettien løs! Op på guldpodiet til aftenens ubestridte mester!"),
+    ("da_story_shardforged", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "celebrate", DA_REX_CELEBRATE,
+     "Sådan! En strålende Krone-krystal smedet direkte i Studie Et!"),
+    ("da_story_leadchange", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "hype", DA_REX_HYPE,
+     "Stop pressen! Vi har en helt ny fører i toppen af Studie Et!"),
+    ("da_cat_geography", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "hype", DA_REX_HYPE, "Frem med passet — det er Verdensgeografi!"),
+    ("da_cat_science", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "hype", DA_REX_HYPE, "Sikkerhedsbriller på — det er Videnskab og Natur!"),
+    ("da_cat_movies", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "hype", DA_REX_HYPE, "Lys, kamera, værsgo — Film og TV!"),
+    ("da_cat_music", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "hype", DA_REX_HYPE, "Skru op for anlægget — Musik og Popkultur!"),
+    ("da_cat_history", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "hype", DA_REX_HYPE, "Start tidsmaskinen — Historie og Myter!"),
+    ("da_cat_food", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "hype", DA_REX_HYPE, "Håber I er sultne — Mad og Drikke!"),
+    ("da_cat_sports", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "hype", DA_REX_HYPE, "Klar til kamp — Sport og Spil!"),
+    ("da_cat_tech", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "hype", DA_REX_HYPE, "Strøm på maskinen — Teknologi og Opfindelser!"),
+    ("da_cat_animals", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "hype", DA_REX_HYPE, "Slip vildskaben løs — Dyr og Dyreliv!"),
+    ("da_cat_literature", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "hype", DA_REX_HYPE, "Mesterværker og klassikere — Kunst og Litteratur!"),
+    ("da_cat_videogames", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "hype", DA_REX_HYPE, "Tryk start, gamere — Videospil og Nørdekultur!"),
+    ("da_cat_space", "host", HOST_VOICE, DA_HOST_LANG, PRO_MODEL, "hype", DA_REX_HYPE, "Tre, to, en, affyring — Rummet og Kosmos!"),
+]
+
 
 
 class TokenManager:
@@ -395,6 +497,12 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--cast-only", action="store_true", help="Only synthesize hero cast lines")
     parser.add_argument("--questions-only", action="store_true", help="Only synthesize trivia questions")
+    parser.add_argument(
+        "--lang",
+        choices=["en", "da", "all"],
+        default="en",
+        help="Language cast lines to synthesize (en, da, or all)",
+    )
     parser.add_argument("--force", action="store_true", help="Overwrite existing MP3 files")
     parser.add_argument("--workers", type=int, default=6, help="Concurrent API workers")
     args = parser.parse_args()
@@ -417,14 +525,20 @@ def main():
         for q in q_list
     ]
 
+    selected_cast = (
+        CAST_LINES if args.lang == "en"
+        else DA_CAST_LINES if args.lang == "da"
+        else CAST_LINES + DA_CAST_LINES
+    )
+
     if args.questions_only:
         to_run = question_lines
     elif getattr(args, "include_questions", False):
-        to_run = CAST_LINES + question_lines
+        to_run = selected_cast + question_lines
     else:
-        to_run = CAST_LINES
+        to_run = selected_cast
 
-    print(f"Synthesizing {len(to_run)} Gemini 2.5 TTS clips (workers={args.workers}, force={args.force})...")
+    print(f"Synthesizing {len(to_run)} Gemini 2.5 TTS clips (lang={args.lang}, workers={args.workers}, force={args.force})...")
     done = 0
     errors = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as pool:
@@ -441,9 +555,9 @@ def main():
                 errors.append((cid, str(e)))
                 print(f"  [ERR] {cid}: {e}", file=sys.stderr, flush=True)
 
-    # Always write full manifest covering all cast + question clips that exist on disk
+    # Always write full manifest covering all EN + DA cast + question clips that exist on disk
     all_entries = {}
-    for clip_id, speaker, _v, _l, _m, mood, _p, text in CAST_LINES + question_lines:
+    for clip_id, speaker, _v, _l, _m, mood, _p, text in CAST_LINES + DA_CAST_LINES + question_lines:
         if (OUT_DIR / f"{clip_id}.mp3").exists():
             all_entries[clip_id] = {
                 "id": clip_id,

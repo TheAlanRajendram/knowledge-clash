@@ -1,0 +1,702 @@
+[
+  {
+    "id": "jart-1",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "What is the name of the magical boarding school that Harry Potter attends?",
+    "options": [
+      "Hogwarts",
+      "Beauxbatons",
+      "Durmstrang",
+      "Narnia"
+    ],
+    "correctIndex": 0,
+    "funFact": "Hogwarts Castle is hidden in the Scottish Highlands and looks like dangerous old ruins to non-magical Muggles."
+  },
+  {
+    "id": "jart-2",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "In 'Charlie and the Chocolate Factory,' who owns the wondrous candy factory?",
+    "options": [
+      "Grandpa Joe",
+      "Willy Wonka",
+      "Mr. Twit",
+      "Roald Dahl"
+    ],
+    "correctIndex": 1,
+    "funFact": "Five lucky kids win a tour of Willy Wonka's factory by finding rare Golden Tickets hidden inside Wonka Bars."
+  },
+  {
+    "id": "jart-3",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "Which famous wooden puppet's nose grows longer every time he tells a lie?",
+    "options": [
+      "Geppetto",
+      "Gulliver",
+      "Pinocchio",
+      "Rumpelstiltskin"
+    ],
+    "correctIndex": 2,
+    "funFact": "Italian writer Carlo Collodi first published 'The Adventures of Pinocchio' as a newspaper serial in 1881."
+  },
+  {
+    "id": "jart-4",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "Who is the flying boy who refuses to grow up and leads the Lost Boys in Neverland?",
+    "options": [
+      "Oliver Twist",
+      "Robin Hood",
+      "Tom Sawyer",
+      "Peter Pan"
+    ],
+    "correctIndex": 3,
+    "funFact": "Author J.M. Barrie gave the rights to 'Peter Pan' to a famous London children's hospital so it would help sick kids forever."
+  },
+  {
+    "id": "jart-5",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "In traditional painting, which three primary colors can be mixed to create many other colors?",
+    "options": [
+      "Red, yellow, and blue",
+      "Green, orange, and purple",
+      "Black, white, and gray",
+      "Pink, brown, and silver"
+    ],
+    "correctIndex": 0,
+    "funFact": "Mixing two primary paint colors gives you secondary colors: orange, green, and purple!"
+  },
+  {
+    "id": "jart-6",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "In the fairy tale 'Cinderella,' what does she accidentally leave behind on the palace staircase?",
+    "options": [
+      "A golden tiara",
+      "A glass slipper",
+      "A magic wand",
+      "A velvet cloak"
+    ],
+    "correctIndex": 1,
+    "funFact": "Variants of the Cinderella story have been told in cultures all around the world for more than a thousand years."
+  },
+  {
+    "id": "jart-7",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "Who writes and illustrates the bestselling 'Diary of a Wimpy Kid' book series?",
+    "options": [
+      "Rick Riordan",
+      "R.L. Stine",
+      "Jeff Kinney",
+      "Raina Telgemeier"
+    ],
+    "correctIndex": 2,
+    "funFact": "Jeff Kinney originally published 'Diary of a Wimpy Kid' online in 2004 before it became a global book phenomenon."
+  },
+  {
+    "id": "jart-8",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "In 'Percy Jackson & the Olympians,' which Greek god is Percy's father?",
+    "options": [
+      "Zeus",
+      "Hades",
+      "Apollo",
+      "Poseidon"
+    ],
+    "correctIndex": 3,
+    "funFact": "Because Poseidon is the god of the sea, Percy can breathe underwater, talk to horses, and heal himself with water."
+  },
+  {
+    "id": "jart-9",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "Which famous portrait painted by Leonardo da Vinci shows a woman with a mysterious smile?",
+    "options": [
+      "Mona Lisa",
+      "The Starry Night",
+      "Girl with a Pearl Earring",
+      "American Gothic"
+    ],
+    "correctIndex": 0,
+    "funFact": "The Mona Lisa is surprisingly small—just 30 by 21 inches—and is protected behind bulletproof glass in Paris."
+  },
+  {
+    "id": "jart-10",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "In 'The Chronicles of Narnia,' what piece of furniture is the portal to the snowy land of Narnia?",
+    "options": [
+      "A grandfather clock",
+      "A wardrobe",
+      "A bookshelf",
+      "A wooden chest"
+    ],
+    "correctIndex": 1,
+    "funFact": "In the story, the magical wardrobe was carved from wood grown from an enchanted Narnian apple tree."
+  },
+  {
+    "id": "jart-11",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "What kind of creature is Charlotte in E.B. White's classic novel 'Charlotte's Web'?",
+    "options": [
+      "A pig",
+      "A mouse",
+      "A spider",
+      "A goose"
+    ],
+    "correctIndex": 2,
+    "funFact": "Charlotte saves her friend Wilbur the pig by spinning words like 'SOME PIG' and 'TERRIFIC' into her spiderweb."
+  },
+  {
+    "id": "jart-12",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "Which Hogwarts house does the Sorting Hat place Harry Potter into?",
+    "options": [
+      "Slytherin",
+      "Hufflepuff",
+      "Ravenclaw",
+      "Gryffindor"
+    ],
+    "correctIndex": 3,
+    "funFact": "Gryffindor's symbol is a golden lion on a scarlet background, representing courage and bravery."
+  },
+  {
+    "id": "jart-13",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "Which fairy-tale girl with extraordinarily long golden hair is kept inside a tall tower?",
+    "options": [
+      "Rapunzel",
+      "Sleeping Beauty",
+      "Snow White",
+      "Goldilocks"
+    ],
+    "correctIndex": 0,
+    "funFact": "In the original German fairy tale, Rapunzel is actually named after a leafy salad plant her father stole from a witch's garden!"
+  },
+  {
+    "id": "jart-14",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "Which British author wrote 'Matilda,' 'The BFG,' and 'James and the Giant Peach'?",
+    "options": [
+      "Enid Blyton",
+      "Roald Dahl",
+      "Lewis Carroll",
+      "Beatrix Potter"
+    ],
+    "correctIndex": 1,
+    "funFact": "Roald Dahl wrote most of his books sitting in an old armchair inside a tiny writing hut at the bottom of his garden."
+  },
+  {
+    "id": "jart-15",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "What is the traditional Japanese art of folding flat paper into shapes like cranes and frogs called?",
+    "options": [
+      "Calligraphy",
+      "Mosaic",
+      "Origami",
+      "Sculpture"
+    ],
+    "correctIndex": 2,
+    "funFact": "In Japanese tradition, folding 1,000 paper cranes is a symbol of hope, peace, and good luck."
+  },
+  {
+    "id": "jart-16",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "In 'Alice's Adventures in Wonderland,' which nervous animal checking a pocket watch does Alice follow?",
+    "options": [
+      "The Cheshire Cat",
+      "The Dormouse",
+      "The Mock Turtle",
+      "The White Rabbit"
+    ],
+    "correctIndex": 3,
+    "funFact": "Lewis Carroll originally made up the story of Wonderland out loud to entertain three young sisters during a rowboat trip."
+  },
+  {
+    "id": "jart-17",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "In 'The Wonderful Wizard of Oz,' what color is the brick road Dorothy follows to the Emerald City?",
+    "options": [
+      "Yellow",
+      "Emerald green",
+      "Ruby red",
+      "Silver"
+    ],
+    "correctIndex": 0,
+    "funFact": "In L. Frank Baum's original 1900 book, Dorothy's magic shoes were actually silver—they were changed to ruby red for the 1939 movie!"
+  },
+  {
+    "id": "jart-18",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "Which polite storybook bear from Peru wears a red hat and loves marmalade sandwiches?",
+    "options": [
+      "Winnie-the-Pooh",
+      "Paddington",
+      "Corduroy",
+      "Baloo"
+    ],
+    "correctIndex": 1,
+    "funFact": "Author Michael Bond named Paddington after the busy London train station where the bear is found wearing a tag around his neck."
+  },
+  {
+    "id": "jart-19",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "In Dr. Seuss's famous holiday story, which grumpy green creature tries to steal Christmas from Whoville?",
+    "options": [
+      "The Lorax",
+      "Horton",
+      "The Grinch",
+      "The Cat in the Hat"
+    ],
+    "correctIndex": 2,
+    "funFact": "At the end of the story, the Grinch discovers Christmas means more than presents, and his tiny heart grows three sizes!"
+  },
+  {
+    "id": "jart-20",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "Which Marvel comic book superhero is really New York teenager Peter Parker?",
+    "options": [
+      "Iron Man",
+      "Batman",
+      "Superman",
+      "Spider-Man"
+    ],
+    "correctIndex": 3,
+    "funFact": "Stan Lee and Steve Ditko introduced Spider-Man in 1962, making him one of the first teenage superheroes who was not a sidekick."
+  },
+  {
+    "id": "jart-21",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "What is the name of the noble talking lion in 'The Chronicles of Narnia'?",
+    "options": [
+      "Aslan",
+      "Simba",
+      "Mufasa",
+      "Tumnus"
+    ],
+    "correctIndex": 0,
+    "funFact": "The name 'Aslan' is actually the Turkish word for 'lion.'"
+  },
+  {
+    "id": "jart-22",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "In 'Harry Potter,' what is the name of Harry's loyal snowy owl?",
+    "options": [
+      "Errol",
+      "Hedwig",
+      "Crookshanks",
+      "Fawkes"
+    ],
+    "correctIndex": 1,
+    "funFact": "Hagrid buys Hedwig at Eeylops Owl Emporium in Diagon Alley as Harry's eleventh birthday present."
+  },
+  {
+    "id": "jart-23",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "Which Dutch painter created 'The Starry Night,' famous for its swirling blue sky and glowing stars?",
+    "options": [
+      "Claude Monet",
+      "Pablo Picasso",
+      "Vincent van Gogh",
+      "Salvador Dalí"
+    ],
+    "correctIndex": 2,
+    "funFact": "Vincent van Gogh painted 'The Starry Night' in 1889 looking out from his bedroom window in southern France."
+  },
+  {
+    "id": "jart-24",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "Who is the reluctant hobbit who sets off on a quest with thirteen dwarves in 'The Hobbit'?",
+    "options": [
+      "Frodo Baggins",
+      "Samwise Gamgee",
+      "Gandalf",
+      "Bilbo Baggins"
+    ],
+    "correctIndex": 3,
+    "funFact": "J.R.R. Tolkien came up with the opening line of 'The Hobbit' while grading school exams and jotted it on a blank test page!"
+  },
+  {
+    "id": "jart-25",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "Which Danish fairy-tale writer created 'The Little Mermaid' and 'The Ugly Duckling'?",
+    "options": [
+      "Hans Christian Andersen",
+      "Astrid Lindgren",
+      "Charles Perrault",
+      "Aesop"
+    ],
+    "correctIndex": 0,
+    "funFact": "A famous bronze statue of the Little Mermaid sits on a rock by the harbor in Copenhagen, Denmark, honoring his story."
+  },
+  {
+    "id": "jart-26",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "In the Percy Jackson series, what is the name of the secret Long Island training camp for demigods?",
+    "options": [
+      "Camp Olympus",
+      "Camp Half-Blood",
+      "Camp Titan",
+      "Camp Athena"
+    ],
+    "correctIndex": 1,
+    "funFact": "At Camp Half-Blood, campers live in cabins dedicated to their godly parents and play Capture the Flag in full armor!"
+  },
+  {
+    "id": "jart-27",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "What is the name of the middle-school boy who narrates 'Diary of a Wimpy Kid'?",
+    "options": [
+      "Rowley Jefferson",
+      "Nate Wright",
+      "Greg Heffley",
+      "Rodrick Heffley"
+    ],
+    "correctIndex": 2,
+    "funFact": "Greg insists on page one that his book is a 'journal,' definitely NOT a diary!"
+  },
+  {
+    "id": "jart-28",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "In Roald Dahl's 'Matilda,' what extraordinary superpower does Matilda discover she has?",
+    "options": [
+      "Turning invisible",
+      "Flying through the air",
+      "Talking to animals",
+      "Moving objects with her mind"
+    ],
+    "correctIndex": 3,
+    "funFact": "Matilda uses her mind-moving power—called telekinesis—to stand up to her terrifying headmistress, Miss Trunchbull."
+  },
+  {
+    "id": "jart-29",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "What is the name for Japanese comic books and graphic novels, which are traditionally read from right to left?",
+    "options": [
+      "Manga",
+      "Haiku",
+      "Kabuki",
+      "Fresco"
+    ],
+    "correctIndex": 0,
+    "funFact": "Popular manga series like 'One Piece,' 'Naruto,' and 'Pokémon Adventures' are read by millions of kids and teens worldwide."
+  },
+  {
+    "id": "jart-30",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "Who wrote 'The Hunger Games' trilogy starring skilled archer Katniss Everdeen?",
+    "options": [
+      "Veronica Roth",
+      "Suzanne Collins",
+      "Lois Lowry",
+      "James Dashner"
+    ],
+    "correctIndex": 1,
+    "funFact": "Suzanne Collins got the idea for 'The Hunger Games' while flipping TV channels between a reality show and news coverage."
+  },
+  {
+    "id": "jart-31",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "In Greek mythology, which Gorgon has living snakes for hair and turns anyone who meets her gaze into stone?",
+    "options": [
+      "Hydra",
+      "Sphinx",
+      "Medusa",
+      "Minotaur"
+    ],
+    "correctIndex": 2,
+    "funFact": "In the ancient myth, the hero Perseus defeated Medusa by watching her reflection in his polished bronze shield instead of looking directly at her."
+  },
+  {
+    "id": "jart-32",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "Which British author created the 'Harry Potter' book series?",
+    "options": [
+      "C.S. Lewis",
+      "Philip Pullman",
+      "Eoin Colfer",
+      "J.K. Rowling"
+    ],
+    "correctIndex": 3,
+    "funFact": "The idea for a young boy who didn't know he was a wizard popped into J.K. Rowling's head during a delayed train ride to London."
+  },
+  {
+    "id": "jart-33",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "Which famous Spanish artist co-founded Cubism and painted faces using bold geometric shapes?",
+    "options": [
+      "Pablo Picasso",
+      "Leonardo da Vinci",
+      "Rembrandt",
+      "Andy Warhol"
+    ],
+    "correctIndex": 0,
+    "funFact": "Pablo Picasso was such a prolific artist that he created an estimated 50,000 paintings, drawings, sculptures, and ceramics in his lifetime."
+  },
+  {
+    "id": "jart-34",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "In Rudyard Kipling's 'The Jungle Book,' what is the name of the human boy raised by wolves?",
+    "options": [
+      "Tarzan",
+      "Mowgli",
+      "Bagheera",
+      "Shere Khan"
+    ],
+    "correctIndex": 1,
+    "funFact": "In the book, Mowgli learns the 'Law of the Jungle' from Baloo the bear and Bagheera the black panther."
+  },
+  {
+    "id": "jart-35",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "What is a traditional three-line Japanese poem with a 5–7–5 syllable structure called?",
+    "options": [
+      "A limerick",
+      "A sonnet",
+      "A haiku",
+      "A ballad"
+    ],
+    "correctIndex": 2,
+    "funFact": "Traditional haikus usually capture a single vivid moment in nature or the changing of the seasons."
+  },
+  {
+    "id": "jart-36",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "Who wrote 'The Lightning Thief' and created the Percy Jackson series?",
+    "options": [
+      "Brandon Mull",
+      "Chris Colfer",
+      "Tui T. Sutherland",
+      "Rick Riordan"
+    ],
+    "correctIndex": 3,
+    "funFact": "Rick Riordan invented Percy Jackson as a bedtime story for his son, who loved Greek myths and also had ADHD and dyslexia."
+  },
+  {
+    "id": "jart-37",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "In Norse mythology, what is the name of the thunder god Thor's magical hammer?",
+    "options": [
+      "Mjölnir",
+      "Excalibur",
+      "Riptide",
+      "Gungnir"
+    ],
+    "correctIndex": 0,
+    "funFact": "In Norse myths, Mjölnir always flies back to Thor's hand after he throws it, and even the day 'Thursday' is named after Thor!"
+  },
+  {
+    "id": "jart-38",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "Which world-famous art museum in Paris is home to the 'Mona Lisa'?",
+    "options": [
+      "The British Museum",
+      "The Louvre",
+      "The Prado",
+      "The Tate Modern"
+    ],
+    "correctIndex": 1,
+    "funFact": "The Louvre is so gigantic that if you spent just 30 seconds looking at every artwork inside, it would take months to see them all!"
+  },
+  {
+    "id": "jart-39",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "Which author and illustrator created both the 'Captain Underpants' and 'Dog Man' graphic novel series?",
+    "options": [
+      "Lincoln Peirce",
+      "Mo Willems",
+      "Dav Pilkey",
+      "Kazu Kibuishi"
+    ],
+    "correctIndex": 2,
+    "funFact": "Dav Pilkey actually invented Captain Underpants and Dog Man in second grade while sitting in the school hallway drawing comics!"
+  },
+  {
+    "id": "jart-40",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "In Arthur Conan Doyle's mystery stories, which city does super-detective Sherlock Holmes live in?",
+    "options": [
+      "Paris",
+      "New York",
+      "Dublin",
+      "London"
+    ],
+    "correctIndex": 3,
+    "funFact": "Sherlock Holmes's fictional address, 221B Baker Street, is now home to a real Sherlock Holmes museum in London."
+  },
+  {
+    "id": "jart-41",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "Which French Impressionist artist painted more than 250 scenes of glowing water lilies in his garden pond?",
+    "options": [
+      "Claude Monet",
+      "Henri Matisse",
+      "Edgar Degas",
+      "Paul Cézanne"
+    ],
+    "correctIndex": 0,
+    "funFact": "Claude Monet built his own Japanese-style footbridge and pond in Giverny, France, specifically so he could paint it in every season."
+  },
+  {
+    "id": "jart-42",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "In the 'Harry Potter' books, what fast-paced magical sport is played on flying broomsticks?",
+    "options": [
+      "Gobstones",
+      "Quidditch",
+      "Wizard Chess",
+      "Triwizard"
+    ],
+    "correctIndex": 1,
+    "funFact": "Catching the tiny, winged Golden Snitch earns a Quidditch team 150 points and ends the match."
+  },
+  {
+    "id": "jart-43",
+    "category": "literature",
+    "difficulty": "hard",
+    "prompt": "Which pair of German brothers collected and published classic fairy tales including 'Hansel and Gretel' and 'Snow White'?",
+    "options": [
+      "The Wright Brothers",
+      "The Lumière Brothers",
+      "The Brothers Grimm",
+      "The Montgolfier Brothers"
+    ],
+    "correctIndex": 2,
+    "funFact": "Jacob and Wilhelm Grimm published their first fairy-tale collection in 1812 to preserve traditional German folk stories."
+  },
+  {
+    "id": "jart-44",
+    "category": "literature",
+    "difficulty": "hard",
+    "prompt": "Which French pioneer of science fiction wrote 'Twenty Thousand Leagues Under the Seas' and 'Around the World in Eighty Days'?",
+    "options": [
+      "Victor Hugo",
+      "Alexandre Dumas",
+      "H.G. Wells",
+      "Jules Verne"
+    ],
+    "correctIndex": 3,
+    "funFact": "Jules Verne imagined electric submarines and moon rockets in the 1860s—long before real engineers built them!"
+  },
+  {
+    "id": "jart-45",
+    "category": "literature",
+    "difficulty": "hard",
+    "prompt": "Which famous English playwright wrote 'Romeo and Juliet,' 'Hamlet,' and 'A Midsummer Night's Dream'?",
+    "options": [
+      "William Shakespeare",
+      "Charles Dickens",
+      "Jane Austen",
+      "Mark Twain"
+    ],
+    "correctIndex": 0,
+    "funFact": "William Shakespeare helped invent or popularize hundreds of everyday English words, including 'eyeball,' 'bedroom,' and 'alligator'!"
+  },
+  {
+    "id": "jart-46",
+    "category": "literature",
+    "difficulty": "hard",
+    "prompt": "Which Norwegian artist painted the iconic swirling masterpiece 'The Scream'?",
+    "options": [
+      "Gustav Klimt",
+      "Edvard Munch",
+      "Frida Kahlo",
+      "Johannes Vermeer"
+    ],
+    "correctIndex": 1,
+    "funFact": "Edvard Munch actually created four different versions of 'The Scream' using paint and pastel, inspired by a dramatic blood-red sunset over Oslo."
+  },
+  {
+    "id": "jart-47",
+    "category": "literature",
+    "difficulty": "hard",
+    "prompt": "In Robert Louis Stevenson's adventure novel 'Treasure Island,' who is the famous one-legged pirate with a parrot?",
+    "options": [
+      "Captain Hook",
+      "Blackbeard",
+      "Long John Silver",
+      "Captain Jack Sparrow"
+    ],
+    "correctIndex": 2,
+    "funFact": "Modern pop-culture ideas of pirates—like treasure maps marked with an X, wooden legs, and talking parrots—largely come from 'Treasure Island'!"
+  },
+  {
+    "id": "jart-48",
+    "category": "literature",
+    "difficulty": "hard",
+    "prompt": "What was the real name of the beloved children's author who wrote under the pen name Dr. Seuss?",
+    "options": [
+      "Samuel Clemens",
+      "Eric Blair",
+      "Charles Dodgson",
+      "Theodor Geisel"
+    ],
+    "correctIndex": 3,
+    "funFact": "Seuss was actually Theodor Geisel's middle name and his mother's maiden name—and he wasn't really a medical doctor!"
+  },
+  {
+    "id": "jart-49",
+    "category": "literature",
+    "difficulty": "hard",
+    "prompt": "Which Italian Renaissance master painted the giant ceiling of the Sistine Chapel in Vatican City?",
+    "options": [
+      "Michelangelo",
+      "Donatello",
+      "Raphael",
+      "Botticelli"
+    ],
+    "correctIndex": 0,
+    "funFact": "Michelangelo spent four years standing on tall wooden scaffolding with his head tilted back to paint over 300 figures on the ceiling."
+  },
+  {
+    "id": "jart-50",
+    "category": "literature",
+    "difficulty": "hard",
+    "prompt": "In 'The Hobbit,' what is the name of the fire-breathing dragon guarding treasure under the Lonely Mountain?",
+    "options": [
+      "Toothless",
+      "Smaug",
+      "Falkor",
+      "Mushu"
+    ],
+    "correctIndex": 1,
+    "funFact": "Smaug's belly was encrusted with diamonds and gold from sleeping on his treasure hoard for centuries, leaving only one tiny bare spot."
+  }
+]

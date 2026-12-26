@@ -165,8 +165,14 @@ export function createAppServer(options = {}) {
       if (typeof ack === 'function') ack(result.error ? { ok: false, error: result.error } : { ok: true, count: result.count });
     });
 
-    socket.on('player:joinRoom', ({ roomCode, name, avatarId } = {}, ack) => {
-      const result = game.joinRoom({ roomCode, name, avatarId, socketId: socket.id });
+    socket.on('tv:setPlayerTier', ({ playerId, tier } = {}, ack) => {
+      if (activeRole !== 'tv' || !activeRoomCode) return;
+      const result = game.setPlayerTier(activeRoomCode, playerId, tier);
+      if (typeof ack === 'function') ack(result.error ? { ok: false, error: result.error } : { ok: true, tier: result.tier });
+    });
+
+    socket.on('player:joinRoom', ({ roomCode, name, avatarId, tier } = {}, ack) => {
+      const result = game.joinRoom({ roomCode, name, avatarId, tier, socketId: socket.id });
       if (result.error) {
         if (typeof ack === 'function') ack({ ok: false, error: result.error });
         else socket.emit('room:error', result.error);
@@ -209,6 +215,17 @@ export function createAppServer(options = {}) {
         activePlayerId = null;
       }
       if (typeof ack === 'function') ack({ ok: true });
+    });
+
+    socket.on('player:setTier', ({ targetPlayerId, tier } = {}, ack) => {
+      if (activeRole !== 'player' || !activeRoomCode || !activePlayerId) return;
+      const result = game.setPlayerTier(
+        activeRoomCode,
+        targetPlayerId || activePlayerId,
+        tier,
+        activePlayerId,
+      );
+      if (typeof ack === 'function') ack(result.error ? { ok: false, error: result.error } : { ok: true, tier: result.tier });
     });
 
     socket.on('player:startGame', (ack) => {
@@ -266,10 +283,20 @@ export function createAppServer(options = {}) {
       if (typeof ack === 'function') ack(result.error ? { ok: false, error: result.error } : { ok: true });
     });
 
-    socket.on('player:submitCrownStride', ({ direction, strideRisk } = {}, ack) => {
+    socket.on('player:submitCrownStride', ({ direction, strideRisk, tacticalCard } = {}, ack) => {
       if (activeRole !== 'player' || !activeRoomCode || !activePlayerId) return;
-      const result = game.submitCrownStride(activeRoomCode, activePlayerId, { direction, strideRisk });
+      const result = game.submitCrownStride(activeRoomCode, activePlayerId, {
+        direction,
+        strideRisk,
+        tacticalCard,
+      });
       if (typeof ack === 'function') ack(result.error ? { ok: false, error: result.error } : { ok: true });
+    });
+
+    socket.on('player:submitCrownChest', ({ choice } = {}, ack) => {
+      if (activeRole !== 'player' || !activeRoomCode || !activePlayerId) return;
+      const result = game.submitCrownChestChoice(activeRoomCode, activePlayerId, choice);
+      if (typeof ack === 'function') ack(result.error ? { ok: false, error: result.error } : { ok: true, choice: result.choice });
     });
 
     socket.on('player:emote', ({ emoteId } = {}, ack) => {

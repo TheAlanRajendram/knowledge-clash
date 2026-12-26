@@ -1038,7 +1038,7 @@
   {
     "id": "mov-75",
     "category": "movies",
-    "prompt": "Which 1999 sci-fi comedy parodies \"Star Trek\" by having washed-up TV actors recruited by real aliens who think their show was a documentary?",
+    "prompt": "Which 1999 sci-fi comedy has washed-up TV actors recruited by real aliens who mistake their show for history?",
     "options": [
       "Men in Black",
       "Spaceballs",
@@ -1047,7 +1047,7 @@
     ],
     "correctIndex": 3,
     "funFact": "At a 2013 Star Trek convention, fans playfully voted Galaxy Quest one of the greatest Star Trek movies of all time.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "mov-76",
@@ -1117,7 +1117,7 @@
     ],
     "correctIndex": 1,
     "funFact": "The Catbus has twelve legs, glowing eyes for headlights, and destination signs on its forehead that spin like a real Japanese bus.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "mov-81",
@@ -1145,7 +1145,7 @@
     ],
     "correctIndex": 1,
     "funFact": "The building used for filming was Fox Plaza in Century City, the real-life headquarters of 20th Century Fox at the time.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "mov-83",
@@ -1542,7 +1542,7 @@
   {
     "id": "mov-111",
     "category": "movies",
-    "prompt": "Which 1998 Italian tragicomedy won Roberto Benigni the Best Actor Oscar for playing a father shielding his son from the horrors of a concentration camp?",
+    "prompt": "Which 1998 Italian tragicomedy won Roberto Benigni Best Actor for playing a father shielding his son during the Holocaust?",
     "options": [
       "Cinema Paradiso",
       "Il Postino",
@@ -1640,7 +1640,7 @@
   {
     "id": "mov-118",
     "category": "movies",
-    "prompt": "In \"The Princess Bride\", what word does Vizzini keep misusing until Inigo Montoya remarks, \"I do not think it means what you think it means\"?",
+    "prompt": "In \"The Princess Bride\", what word does Vizzini keep misusing until Inigo Montoya doubts he knows what it means?",
     "options": [
       "Unfathomable",
       "Impossible",
@@ -1682,7 +1682,7 @@
   {
     "id": "mov-121",
     "category": "movies",
-    "prompt": "Which silent-film pioneer directed the 1902 sci-fi short \"A Trip to the Moon\", famous for the rocket landing in the Man in the Moon’s eye?",
+    "prompt": "Which silent-film pioneer directed 1902’s \"A Trip to the Moon\", famous for its rocket landing in the Moon’s eye?",
     "options": [
       "Buster Keaton",
       "D. W. Griffith",
@@ -1817,7 +1817,7 @@
     ],
     "correctIndex": 1,
     "funFact": "In reality, DNA has a half-life of roughly 521 years, meaning genetic material cannot survive intact for 65 million years.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "id": "mov-131",
@@ -1920,7 +1920,7 @@
   {
     "id": "mov-138",
     "category": "movies",
-    "prompt": "Which playful desk lamp from a pioneering 1986 Pixar short film hops across the screen to squash the letter \"I\" in the studio’s logo?",
+    "prompt": "What is the name of the playful desk lamp that hops onto the letter \"I\" in Pixar’s logo?",
     "options": [
       "Luxo Jr.",
       "Tinny",
@@ -2055,7 +2055,7 @@
     ],
     "correctIndex": 2,
     "funFact": "Rendering Toy Story required a farm of 117 Sun workstations running around the clock for roughly 800,000 machine hours.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "id": "mov-148",
@@ -2074,7 +2074,7 @@
   {
     "id": "mov-149",
     "category": "movies",
-    "prompt": "Which 1927 silent aviation drama directed by William A. Wellman won the very first Academy Award for Best Picture (then called Outstanding Picture)?",
+    "prompt": "Which 1927 silent aviation drama won the very first Academy Award for Best Picture?",
     "options": [
       "Wings",
       "The Jazz Singer",
@@ -2116,21 +2116,21 @@
   {
     "id": "mov-152",
     "category": "movies",
-    "prompt": "Which pioneering cinematographer collaborated with Orson Welles on \"Citizen Kane\" to perfect deep-focus photography?",
+    "difficulty": "hard",
+    "prompt": "Which actor holds the all-time record for the most Academy Award acting nominations, with 21 nods?",
     "options": [
-      "Gregg Toland",
-      "Roger Deakins",
-      "Gordon Willis",
-      "Vittorio Storaro"
+      "Meryl Streep",
+      "Jack Nicholson",
+      "Katharine Hepburn",
+      "Bette Davis"
     ],
     "correctIndex": 0,
-    "funFact": "Out of respect for Toland’s enormous creative contribution, Welles shared his own final title card with the cinematographer.",
-    "difficulty": "hard"
+    "funFact": "Meryl Streep earned her first Oscar nomination for 1978’s \"The Deer Hunter\" and has won three times, for \"Kramer vs. Kramer\", \"Sophie’s Choice\", and \"The Iron Lady\"."
   },
   {
     "id": "mov-153",
     "category": "movies",
-    "prompt": "What camera technique—combining a forward zoom with a backward dolly movement—was pioneered by Irmin Roberts in Alfred Hitchcock’s \"Vertigo\"?",
+    "prompt": "What famous camera trick—used in Hitchcock’s \"Vertigo\" and Spielberg’s \"Jaws\"—combines a forward zoom with a backward dolly?",
     "options": [
       "Dutch angle",
       "SnorriCam",
@@ -2144,16 +2144,16 @@
   {
     "id": "mov-154",
     "category": "movies",
-    "prompt": "Which 1948 Vittorio De Sica drama about a desperate father searching Rome for his stolen transportation is a cornerstone of Italian Neorealism?",
+    "difficulty": "hard",
+    "prompt": "Which actor starred as James Bond in the most official Eon Productions films, appearing in seven outings?",
     "options": [
-      "Nights of Cabiria",
-      "Bicycle Thieves",
-      "La Strada",
-      "Rome, Open City"
+      "Sean Connery",
+      "Roger Moore",
+      "Daniel Craig",
+      "Pierce Brosnan"
     ],
     "correctIndex": 1,
-    "funFact": "De Sica cast non-professional actors—including factory worker Lamberto Maggiorani as the lead—to heighten the film’s raw realism.",
-    "difficulty": "hard"
+    "funFact": "Roger Moore played 007 from \"Live and Let Die\" (1973) through \"A View to a Kill\" (1985), edging out Sean Connery’s six official Eon films."
   },
   {
     "id": "mov-155",
@@ -2172,16 +2172,16 @@
   {
     "id": "mov-156",
     "category": "movies",
-    "prompt": "Which French New Wave landmark directed by Jean-Luc Godard in 1960 shocked audiences with its abrupt, rule-breaking jump cuts?",
+    "difficulty": "hard",
+    "prompt": "Which \"Magnum, P.I.\" star was originally cast as Indiana Jones before scheduling conflicts handed the role to Harrison Ford?",
     "options": [
-      "Cléo from 5 to 7",
-      "Breathless",
-      "The 400 Blows",
-      "Jules and Jim"
+      "Burt Reynolds",
+      "Tom Selleck",
+      "Nick Nolte",
+      "Jeff Bridges"
     ],
     "correctIndex": 1,
-    "funFact": "Godard originally made the jump cuts because his first rough cut ran too long and he decided to trim dull pauses right out of the middle of shots.",
-    "difficulty": "hard"
+    "funFact": "CBS refused to release Tom Selleck from \"Magnum, P.I.\" to film \"Raiders of the Lost Ark\"—and then a writers’ strike delayed the show anyway."
   },
   {
     "id": "mov-157",
@@ -2214,16 +2214,16 @@
   {
     "id": "mov-159",
     "category": "movies",
-    "prompt": "In Akira Kurosawa’s 1950 drama \"Rashomon\", how many contradictory eyewitness accounts of the same samurai’s death are told?",
+    "difficulty": "hard",
+    "prompt": "Which 1998 period romantic comedy pulled off a famous Oscar upset by beating \"Saving Private Ryan\" for Best Picture?",
     "options": [
-      "Four",
-      "Six",
-      "Seven",
-      "Two"
+      "Shakespeare in Love",
+      "Life Is Beautiful",
+      "Elizabeth",
+      "The Thin Red Line"
     ],
     "correctIndex": 0,
-    "funFact": "The movie gave psychology and law the \"Rashomon effect,\" describing how honest witnesses remember the same event in conflicting ways.",
-    "difficulty": "hard"
+    "funFact": "Starring Gwyneth Paltrow and Joseph Fiennes, \"Shakespeare in Love\" won seven Academy Awards, though Steven Spielberg still took home Best Director."
   },
   {
     "id": "mov-160",
@@ -2242,44 +2242,44 @@
   {
     "id": "mov-161",
     "category": "movies",
-    "prompt": "Who composed the haunting, melancholy violin-and-cello score for Wong Kar-wai’s 2000 Hong Kong romance \"In the Mood for Love\"?",
+    "difficulty": "hard",
+    "prompt": "Which 1974 crime epic was the very first sequel in Academy Award history to win Best Picture?",
     "options": [
-      "Shigeru Umebayashi",
-      "Tan Dun",
-      "Ryuichi Sakamoto",
-      "Joe Hisaishi"
+      "The Godfather Part II",
+      "Rocky II",
+      "The Empire Strikes Back",
+      "French Connection II"
     ],
     "correctIndex": 0,
-    "funFact": "Umebayashi’s waltz \"Yumeji’s Theme\" had originally been written for a 1991 Japanese film before becoming synonymous with Wong Kar-wai’s masterpiece.",
-    "difficulty": "hard"
+    "funFact": "No other sequel won Best Picture for nearly 30 years until \"The Lord of the Rings: The Return of the King\" triumphed at the 2004 Oscars."
   },
   {
     "id": "mov-162",
     "category": "movies",
-    "prompt": "Which Indian director’s 1955 debut \"Pather Panchali\" launched the celebrated Apu Trilogy and brought Indian cinema to global festival acclaim?",
+    "difficulty": "hard",
+    "prompt": "Which two actors both won Academy Awards for playing the exact same character, Vito Corleone, at different ages?",
     "options": [
-      "Raj Kapoor",
-      "Satyajit Ray",
-      "Mira Nair",
-      "Guru Dutt"
+      "Al Pacino and James Caan",
+      "Marlon Brando and Robert De Niro",
+      "Heath Ledger and Joaquin Phoenix",
+      "Jack Nicholson and Cesar Romero"
     ],
     "correctIndex": 1,
-    "funFact": "Ray funded much of the film by pawning his wife’s jewelry and selling his own collection of classical vinyl records.",
-    "difficulty": "hard"
+    "funFact": "Brando won Best Actor for \"The Godfather\" (1972) and De Niro won Best Supporting Actor for \"The Godfather Part II\" (1974); decades later, Heath Ledger and Joaquin Phoenix matched the feat as the Joker."
   },
   {
     "id": "mov-163",
     "category": "movies",
-    "prompt": "In Stanley Kubrick’s 1975 period drama \"Barry Lyndon\", what extraordinary lenses did cinematographer John Alcott borrow from NASA to film scenes lit solely by candlelight?",
+    "difficulty": "hard",
+    "prompt": "Which 1995 crime thriller revolves around a police lineup and a shadowy criminal mastermind named Keyser Söze?",
     "options": [
-      "Carl Zeiss Planar f/0.7 lenses",
-      "Cooke Speed Panchro lenses",
-      "Panavision Anamorphic 70mm lenses",
-      "Leica Noctilux f/1.2 lenses"
+      "The Usual Suspects",
+      "L.A. Confidential",
+      "Reservoir Dogs",
+      "Se7en"
     ],
     "correctIndex": 0,
-    "funFact": "Only ten of those ultra-fast lenses were ever manufactured, originally commissioned by NASA for photographing the dark side of the Moon.",
-    "difficulty": "hard"
+    "funFact": "Screenwriter Christopher McQuarrie won the Best Original Screenplay Oscar, and the name Keyser Söze was inspired by one of his former law-firm bosses."
   },
   {
     "id": "mov-164",
@@ -2298,16 +2298,16 @@
   {
     "id": "mov-165",
     "category": "movies",
-    "prompt": "What is the name of the real-life Mexican cinematographer who became the first person to win three consecutive Best Cinematography Oscars (2014–2016)?",
+    "difficulty": "hard",
+    "prompt": "In the hit sitcom \"Friends\", what is Chandler Bing’s famously embarrassing middle name?",
     "options": [
-      "Emmanuel Lubezki",
-      "Janusz Kamiński",
-      "Rodrigo Prieto",
-      "Guillermo Navarro"
+      "Muriel",
+      "Eustace",
+      "Francis",
+      "Gale"
     ],
     "correctIndex": 0,
-    "funFact": "Nicknamed \"Chivo,\" Lubezki won back-to-back-to-back for Gravity, Birdman, and The Revenant.",
-    "difficulty": "hard"
+    "funFact": "Rachel discovers Chandler’s middle name in Season 8—after years of him hiding the \"M\" in Chandler M. Bing—prompting Ross to burst out laughing."
   },
   {
     "id": "mov-166",
@@ -2340,7 +2340,7 @@
   {
     "id": "mov-168",
     "category": "movies",
-    "prompt": "Which celebrated 2002 Brazilian crime drama directed by Fernando Meirelles and Kátia Lund chronicles decades of gang life in a Rio de Janeiro favela?",
+    "prompt": "Which acclaimed 2002 Brazilian crime drama chronicles decades of gang life in a Rio de Janeiro favela?",
     "options": [
       "Pixote",
       "Central Station",
@@ -2354,7 +2354,7 @@
   {
     "id": "mov-169",
     "category": "movies",
-    "prompt": "What technical film term did Alfred Hitchcock popularize for a plot device that motivates characters—like secret microfilms or a glowing briefcase—but whose exact nature barely matters to the audience?",
+    "prompt": "What film term did Alfred Hitchcock popularize for a plot object that drives characters but barely matters to viewers?",
     "options": [
       "Chekhov’s gun",
       "MacGuffin",
@@ -2382,16 +2382,16 @@
   {
     "id": "mov-171",
     "category": "movies",
-    "prompt": "In Federico Fellini’s semi-autobiographical 1963 masterpiece \"8½\", what does the unusual numerical title refer to?",
+    "difficulty": "hard",
+    "prompt": "Which classic 1960s cartoon became the first animated series ever nominated for a Primetime Emmy for Outstanding Comedy Series?",
     "options": [
-      "The age of the protagonist in flashbacks",
-      "The hour the movie shoot begins",
-      "The number of films Fellini had directed up to that point",
-      "The hero’s room number at the spa"
+      "The Jetsons",
+      "Scooby-Doo, Where Are You!",
+      "The Flintstones",
+      "The Bullwinkle Show"
     ],
     "correctIndex": 2,
-    "funFact": "Fellini counted six full features, two short anthology segments as half-films each, and one co-directed debut to arrive at 7½, making this his 8½th work.",
-    "difficulty": "hard"
+    "funFact": "Premiering in prime time in 1960, \"The Flintstones\" paved the way for adult-friendly animated sitcoms like \"The Simpsons\" and \"Family Guy\"."
   },
   {
     "id": "mov-172",
@@ -2480,30 +2480,30 @@
   {
     "id": "mov-178",
     "category": "movies",
-    "prompt": "In Park Chan-wook’s 2003 South Korean thriller \"Oldboy\", for how many years is Oh Dae-su mysteriously imprisoned in a private hotel-like cell?",
+    "difficulty": "hard",
+    "prompt": "Which A-list actor famously turned down the role of Neo in \"The Matrix\" to star in \"Wild Wild West\" instead?",
     "options": [
-      "15 years",
-      "20 years",
-      "7 years",
-      "10 years"
+      "Will Smith",
+      "Brad Pitt",
+      "Nicolas Cage",
+      "Johnny Depp"
     ],
     "correctIndex": 0,
-    "funFact": "The movie’s brutal single-take corridor hammer fight took three days and 17 takes to film with no digital cuts.",
-    "difficulty": "hard"
+    "funFact": "Will Smith later joked that he didn’t understand the Wachowskis’ pitch about freezing mid-jump—and praised Keanu Reeves as the perfect Neo."
   },
   {
     "id": "mov-179",
     "category": "movies",
-    "prompt": "Which landmark 1925 Soviet silent film by Sergei Eisenstein pioneered rapid montage editing during its harrowing Odessa Steps sequence?",
+    "difficulty": "hard",
+    "prompt": "Which 1927 musical drama starring Al Jolson became the first feature film with synchronized spoken dialogue, launching the \"talkies\"?",
     "options": [
-      "Strike",
-      "Man with a Movie Camera",
-      "October",
-      "Battleship Potemkin"
+      "42nd Street",
+      "Sunrise",
+      "The Broadway Melody",
+      "The Jazz Singer"
     ],
     "correctIndex": 3,
-    "funFact": "Brian De Palma directly homaged the Odessa Steps baby-carriage sequence in the train-station shootout of 1987’s The Untouchables.",
-    "difficulty": "hard"
+    "funFact": "Although most of the movie was still silent with title cards, Al Jolson’s ad-libbed line \"Wait a minute, wait a minute, you ain’t heard nothin’ yet!\" changed cinema forever."
   },
   {
     "id": "mov-180",
@@ -2536,16 +2536,16 @@
   {
     "id": "mov-182",
     "category": "movies",
-    "prompt": "Which celebrated British cinematographer finally won his first Oscar on his 14th nomination for \"Blade Runner 2049\" before winning again for \"1917\"?",
+    "difficulty": "hard",
+    "prompt": "Which member of the Beatles mortgaged his own house to help fund Monty Python’s 1979 comedy \"Life of Brian\"?",
     "options": [
-      "Wally Pfister",
-      "Hoyte van Hoytema",
-      "Roger Deakins",
-      "Robert Richardson"
+      "Paul McCartney",
+      "John Lennon",
+      "George Harrison",
+      "Ringo Starr"
     ],
     "correctIndex": 2,
-    "funFact": "Deakins collaborated with Joel and Ethan Coen on twelve films, including Fargo, O Brother, Where Art Thou?, and No Country for Old Men.",
-    "difficulty": "hard"
+    "funFact": "When EMI pulled financing over the script’s satire, Harrison founded HandMade Films to save it—calling the £2 million loan \"the most expensive cinema ticket in history.\""
   },
   {
     "id": "mov-183",
@@ -2564,16 +2564,16 @@
   {
     "id": "mov-184",
     "category": "movies",
-    "prompt": "Which 1998 German kinetic thriller directed by Tom Tykwer replays the same frantic 20-minute sprint through Berlin three times with altered outcomes?",
+    "difficulty": "hard",
+    "prompt": "Which 1973 supernatural chiller directed by William Friedkin became the very first horror movie nominated for Best Picture?",
     "options": [
-      "Run Lola Run",
-      "Das Boot",
-      "The Lives of Others",
-      "Good Bye, Lenin!"
+      "The Exorcist",
+      "Rosemary’s Baby",
+      "Halloween",
+      "The Omen"
     ],
     "correctIndex": 0,
-    "funFact": "To keep each timeline visually distinct, Tykwer shot the main sprint on 35mm film, flashbacks on grainy video, and transitions in animation.",
-    "difficulty": "hard"
+    "funFact": "\"The Exorcist\" earned 10 Oscar nominations and won two, for Best Adapted Screenplay and Best Sound, sparking blocks-long lines at theaters worldwide."
   },
   {
     "id": "mov-185",
@@ -2606,30 +2606,30 @@
   {
     "id": "mov-187",
     "category": "movies",
-    "prompt": "Which 1959 French New Wave classic by François Truffaut follows rebellious Parisian schoolboy Antoine Doinel and ends with an iconic freeze-frame on a beach?",
+    "difficulty": "hard",
+    "prompt": "Which actor received the only acting Oscar nomination for the original 1977 \"Star Wars\", for playing Obi-Wan Kenobi?",
     "options": [
-      "Stolen Kisses",
-      "Day for Night",
-      "The 400 Blows",
-      "Shoot the Piano Player"
+      "Harrison Ford",
+      "Peter Cushing",
+      "Alec Guinness",
+      "Mark Hamill"
     ],
     "correctIndex": 2,
-    "funFact": "The French idiom \"faire les quatre cents coups\" literally means \"to raise hell\" or \"to sow one’s wild oats,\" rather than referring to physical blows.",
-    "difficulty": "hard"
+    "funFact": "Alec Guinness negotiated a 2.25% share of George Lucas’s box-office gross on \"Star Wars\", making the role the most lucrative payday of his legendary career."
   },
   {
     "id": "mov-188",
     "category": "movies",
-    "prompt": "In Charles Laughton’s haunting 1955 thriller \"The Night of the Hunter\", which actor plays a sinister preacher with \"LOVE\" and \"HATE\" tattooed across his knuckles?",
+    "difficulty": "hard",
+    "prompt": "Which British actor made his feature-film debut playing suave terrorist mastermind Hans Gruber in 1988’s \"Die Hard\"?",
     "options": [
-      "Robert Mitchum",
-      "Humphrey Bogart",
-      "Burt Lancaster",
-      "Kirk Douglas"
+      "Alan Rickman",
+      "Jeremy Irons",
+      "Gary Oldman",
+      "Tim Roth"
     ],
     "correctIndex": 0,
-    "funFact": "Poorly received upon release, The Night of the Hunter was Laughton’s only directorial effort yet is now hailed as a landmark of American cinema.",
-    "difficulty": "hard"
+    "funFact": "To capture a genuine look of terror during Hans Gruber’s final fall, the stunt crew dropped Alan Rickman onto an airbag on the count of two instead of three."
   },
   {
     "id": "mov-189",
@@ -2648,16 +2648,16 @@
   {
     "id": "mov-190",
     "category": "movies",
-    "prompt": "Which 1953 Japanese domestic drama by Yasujirō Ozu—often cited in Sight & Sound’s critics’ polls—chronicles an elderly couple visiting their busy grown children in the capital?",
+    "difficulty": "hard",
+    "prompt": "Which 1967 Dustin Hoffman classic features Simon & Garfunkel’s soundtrack and the famous one-word career advice \"Plastics\"?",
     "options": [
-      "Late Spring",
-      "Ikiru",
-      "Tokyo Story",
-      "Ugetsu"
+      "Midnight Cowboy",
+      "Easy Rider",
+      "The Graduate",
+      "Bonnie and Clyde"
     ],
     "correctIndex": 2,
-    "funFact": "Ozu famously placed his camera low to the floor at the eye level of someone seated on a traditional tatami mat.",
-    "difficulty": "hard"
+    "funFact": "Mike Nichols won Best Director for \"The Graduate\", and Anne Bancroft was actually just six years older than Dustin Hoffman while playing Mrs. Robinson."
   },
   {
     "id": "mov-191",
@@ -2690,35 +2690,35 @@
   {
     "id": "mov-193",
     "category": "movies",
-    "prompt": "Which 1999 Spanish melodrama directed by Pedro Almodóvar won the Best Foreign Language Film Oscar and was dedicated to Bette Davis, Gena Rowlands, and Romy Schneider?",
+    "difficulty": "hard",
+    "prompt": "Which \"Breakfast at Tiffany’s\" star is one of the rare performers to achieve EGOT status—winning an Emmy, Grammy, Oscar, and Tony?",
     "options": [
-      "Volver",
-      "Talk to Her",
-      "Women on the Verge of a Nervous Breakdown",
-      "All About My Mother"
+      "Grace Kelly",
+      "Elizabeth Taylor",
+      "Ingrid Bergman",
+      "Audrey Hepburn"
     ],
     "correctIndex": 3,
-    "funFact": "Almodóvar later won Best Original Screenplay for 2002’s Talk to Her, becoming one of the rare non-English winners in that writing category.",
-    "difficulty": "hard"
+    "funFact": "Audrey Hepburn won her Oscar for \"Roman Holiday\" (1953) and completed her EGOT posthumously in 1994 with a Grammy for her spoken-word children’s album."
   },
   {
     "id": "mov-194",
     "category": "movies",
-    "prompt": "In Fritz Lang’s landmark 1931 German thriller \"M\", what classical melody does Peter Lorre’s serial killer nervously whistle as a musical clue?",
+    "difficulty": "hard",
+    "prompt": "Which actor holds the record for the most Best Actor Oscars, winning three times for \"My Left Foot\", \"There Will Be Blood\", and \"Lincoln\"?",
     "options": [
-      "In the Hall of the Mountain King",
-      "The Blue Danube",
-      "Für Elise",
-      "Ride of the Valkyries"
+      "Daniel Day-Lewis",
+      "Jack Nicholson",
+      "Marlon Brando",
+      "Tom Hanks"
     ],
     "correctIndex": 0,
-    "funFact": "M was one of the earliest sound films to use a musical leitmotif—borrowed from Edvard Grieg’s Peer Gynt—to identify a character off-screen.",
-    "difficulty": "hard"
+    "funFact": "Famous for intense method acting, Daniel Day-Lewis won Best Actor on half of his six total Academy Award nominations."
   },
   {
     "id": "mov-195",
     "category": "movies",
-    "prompt": "Which 2016 Barry Jenkins coming-of-age drama made Oscars history as the first film with an all-Black cast—and the first LGBTQ+-themed film—to win Best Picture?",
+    "prompt": "Which 2016 Barry Jenkins drama became the first LGBTQ+-themed film with an all-Black cast to win Best Picture?",
     "options": [
       "If Beale Street Could Talk",
       "12 Years a Slave",
@@ -2774,35 +2774,35 @@
   {
     "id": "mov-199",
     "category": "movies",
-    "prompt": "What is the name of the famous British film-preservation and critics’ magazine that conducts an influential decennial poll of the greatest films of all time?",
+    "difficulty": "hard",
+    "prompt": "Which 1984 Rob Reiner rock mockumentary popularized the phrase \"these go to eleven\" about custom guitar amplifiers?",
     "options": [
-      "Film Comment",
-      "Empire",
-      "Sight and Sound",
-      "Cahiers du Cinéma"
+      "Almost Famous",
+      "School of Rock",
+      "This Is Spinal Tap",
+      "Wayne’s World"
     ],
     "correctIndex": 2,
-    "funFact": "In its 2022 poll, Chantal Akerman’s 1975 Belgian drama Jeanne Dielman topped the critics’ list, unseating Hitchcock’s Vertigo.",
-    "difficulty": "hard"
+    "funFact": "Almost all dialogue in \"This Is Spinal Tap\" was improvised from a brief outline, and IMDb famously lets users rate the movie out of 11 stars instead of 10."
   },
   {
     "id": "mov-200",
     "category": "movies",
-    "prompt": "Which acclaimed 2006 German thriller directed by Florian Henckel von Donnersmarck portrays a Stasi officer secretly eavesdropping on an East Berlin playwright?",
+    "difficulty": "hard",
+    "prompt": "Which 1962 spy adventure starring Sean Connery launched the official James Bond film franchise?",
     "options": [
-      "The White Ribbon",
-      "Barbara",
-      "Downfall",
-      "The Lives of Others"
+      "From Russia with Love",
+      "Goldfinger",
+      "Thunderball",
+      "Dr. No"
     ],
     "correctIndex": 3,
-    "funFact": "Authentic vintage Stasi listening devices were borrowed from museums and private collectors to furnish the surveillance attic.",
-    "difficulty": "hard"
+    "funFact": "Shot in Jamaica on a modest $1.1 million budget, \"Dr. No\" introduced the iconic gun-barrel opening, Monty Norman’s Bond theme, and the line \"Bond, James Bond.\""
   },
   {
     "id": "mov-201",
     "category": "movies",
-    "prompt": "In \"Some Like It Hot\" (1959), what famous closing line does millionaire Osgood Fielding III deliver after learning his fiancée is actually a man?",
+    "prompt": "In \"Some Like It Hot\" (1959), what famous closing line does Osgood deliver after learning his fiancée is a man?",
     "options": [
       "\"Love conquers all.\"",
       "\"Frankly, I don’t mind.\"",
@@ -2816,49 +2816,49 @@
   {
     "id": "mov-202",
     "category": "movies",
-    "prompt": "Which 2011 Iranian drama directed by Asghar Farhadi became the first Iranian film to win the Academy Award for Best Foreign Language Film?",
+    "difficulty": "hard",
+    "prompt": "Which voice-acting legend earned the nickname \"The Man of a Thousand Voices\" for voicing Bugs Bunny, Daffy Duck, and Porky Pig?",
     "options": [
-      "The Salesman",
-      "Taste of Cherry",
-      "A Separation",
-      "Children of Heaven"
+      "Frank Welker",
+      "Jim Cummings",
+      "Mel Blanc",
+      "Don Messick"
     ],
     "correctIndex": 2,
-    "funFact": "Farhadi went on to win a second Best Foreign Language Film Oscar five years later for The Salesman.",
-    "difficulty": "hard"
+    "funFact": "Mel Blanc also voiced Barney Rubble on \"The Flintstones\", and his gravestone in Hollywood famously reads \"That’s All Folks.\""
   },
   {
     "id": "mov-203",
     "category": "movies",
-    "prompt": "Which 1966 Czech New Wave surrealist comedy by Věra Chytilová was banned by communist authorities partly for its chaotic food-fight finale?",
+    "difficulty": "hard",
+    "prompt": "In the sci-fi TV series \"The X-Files\", what four-word slogan is printed on the UFO poster in Fox Mulder’s office?",
     "options": [
-      "Daisies",
-      "Closely Watched Trains",
-      "Loves of a Blonde",
-      "The Firemen’s Ball"
+      "I Want to Believe",
+      "The Truth Is Out",
+      "Trust No One Here",
+      "We Are Not Alone"
     ],
     "correctIndex": 0,
-    "funFact": "Authorities famously scolded Chytilová for \"wasting food,\" even though the banquet props were reportedly already spoiled leftovers.",
-    "difficulty": "hard"
+    "funFact": "Although the show’s opening tagline was \"The Truth Is Out There\", Mulder’s iconic flying-saucer poster bore the hopeful words \"I Want to Believe.\""
   },
   {
     "id": "mov-204",
     "category": "movies",
-    "prompt": "Who directed the 1979 sci-fi philosophical classic \"Stalker\" and the 1972 space drama \"Solaris\"?",
+    "difficulty": "hard",
+    "prompt": "Which 1976 Martin Scorsese thriller features Robert De Niro improvising the famous mirror line \"You talkin’ to me?\"?",
     "options": [
-      "Sergei Eisenstein",
-      "Elem Klimov",
-      "Andrei Tarkovsky",
-      "Krzysztof Kieślowski"
+      "Raging Bull",
+      "Mean Streets",
+      "Taxi Driver",
+      "The King of Comedy"
     ],
     "correctIndex": 2,
-    "funFact": "Because a lab mishap destroyed nearly all of Stalker’s original outdoor footage, Tarkovsky had to reshoot the film from scratch on a tiny remaining budget.",
-    "difficulty": "hard"
+    "funFact": "Paul Schrader’s script simply read \"Travis speaks to himself in the mirror\"—the entire confrontation was improvised on set by Robert De Niro."
   },
   {
     "id": "mov-205",
     "category": "movies",
-    "prompt": "Which 1950 Joseph L. Mankiewicz backstage drama starring Bette Davis holds a share of the record for most Oscar nominations (14) and spawned the line \"Fasten your seatbelts\"?",
+    "prompt": "Which 1950 Bette Davis backstage drama shares the record of 14 Oscar nominations and gave us \"Fasten your seatbelts\"?",
     "options": [
       "Sunset Boulevard",
       "All About Eve",
@@ -2872,21 +2872,21 @@
   {
     "id": "mov-206",
     "category": "movies",
-    "prompt": "In \"The Good, the Bad and the Ugly\", what is the full name of the fictional Civil War cemetery where the climactic three-way standoff unfolds?",
+    "difficulty": "hard",
+    "prompt": "Who became the first woman to host the Academy Awards solo, taking the stage for the 66th Oscars in 1994?",
     "options": [
-      "Sad Hill Cemetery",
-      "Red Rock Cemetery",
-      "Ghost Creek Cemetery",
-      "Boot Hill Cemetery"
+      "Whoopi Goldberg",
+      "Ellen DeGeneres",
+      "Bette Midler",
+      "Carol Burnett"
     ],
     "correctIndex": 0,
-    "funFact": "Spanish military conscripts built over 5,000 fake graves in Burgos, Spain for the set, which fans restored as a real landmark in 2015.",
-    "difficulty": "hard"
+    "funFact": "Whoopi Goldberg went on to host the Oscars four times in total and is also a member of the exclusive EGOT club."
   },
   {
     "id": "mov-207",
     "category": "movies",
-    "prompt": "Which pioneering 1950s sitcom starring Lucille Ball and Desi Arnaz popularized the three-camera studio filming system on 35mm film, making TV reruns possible?",
+    "prompt": "Which 1950s sitcom starring Lucille Ball popularized three-camera filming on 35mm film, making modern TV reruns possible?",
     "options": [
       "I Love Lucy",
       "The Honeymooners",
@@ -2900,15 +2900,15 @@
   {
     "id": "mov-208",
     "category": "movies",
-    "prompt": "Which 2019 Céline Sciamma French period drama about a painter commissioned to secretly sketch a reluctant bride won Best Screenplay at Cannes?",
+    "difficulty": "hard",
+    "prompt": "Which 1988 noir comedy blended live action and animation to put Bugs Bunny and Mickey Mouse on screen together for the first time?",
     "options": [
-      "Amour",
-      "Anatomy of a Fall",
-      "Blue Is the Warmest Colour",
-      "Portrait of a Lady on Fire"
+      "Space Jam",
+      "Cool World",
+      "Mary Poppins",
+      "Who Framed Roger Rabbit"
     ],
     "correctIndex": 3,
-    "funFact": "Sciamma deliberately omitted a traditional musical score, leaving only two brief musical moments in the entire movie for maximum emotional impact.",
-    "difficulty": "hard"
+    "funFact": "Warner Bros. and Disney only agreed to share Bugs Bunny and Mickey Mouse on the strict condition that both icons got the exact same amount of screen time and lines."
   }
 ]

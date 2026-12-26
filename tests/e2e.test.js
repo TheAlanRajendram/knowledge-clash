@@ -196,11 +196,44 @@ describe('4-player real-time Socket.IO flow', () => {
     const strideP = waitForEvent(tv, 'state:tv', (s) => s.phase === 'CROWN_STRIDE');
     await emitAck(tv, 'tv:nextPhase');
     const strideTv = await strideP;
-    expect(strideTv.crown.boardSpaces.length).toBe(18);
+    expect(strideTv.crown.boardSpaces.length).toBe(24);
 
     const qP = waitForEvent(tv, 'state:tv', (s) => s.phase === 'CROWN_QUESTION');
     await emitAck(p1, 'player:submitCrownStride', { direction: 'cw', strideRisk: 3 });
     await emitAck(p2, 'player:submitCrownStride', { direction: 'ccw', strideRisk: 2 });
     await qP;
   });
+
+  it('supports Danish language sync and Junior (10-13) tier toggle over Socket.IO', async () => {
+    const tv = await connectClient();
+    const { roomCode } = await emitAck(tv, 'tv:createRoom');
+
+    const pAdult = await connectClient();
+    const pKid = await connectClient();
+    const jAdult = await emitAck(pAdult, 'player:joinRoom', {
+      roomCode,
+      name: 'Far',
+      avatarId: 'owl',
+      tier: 'standard',
+    });
+    const jKid = await emitAck(pKid, 'player:joinRoom', {
+      roomCode,
+      name: 'Mikkel',
+      avatarId: 'panda',
+      tier: 'junior',
+    });
+    expect(jAdult.ok).toBe(true);
+    expect(jKid.ok).toBe(true);
+
+    const daPromise = waitForEvent(pKid, 'state:player', (s) => s.settings?.language === 'da');
+    await emitAck(tv, 'tv:updateSettings', { language: 'da', mode: 'classic', totalRounds: 1 });
+    const daState = await daPromise;
+    expect(daState.me.tier).toBe('junior');
+
+    // Toggle tier via player socket and tv socket
+    expect((await emitAck(pKid, 'player:setTier', { tier: 'standard' })).ok).toBe(true);
+    expect((await emitAck(tv, 'tv:setPlayerTier', { playerId: jKid.playerId, tier: 'junior' })).ok).toBe(true);
+    expect(appServer.game.getTvState(roomCode).players.find((p) => p.id === jKid.playerId)?.tier).toBe('junior');
+  });
 });
+

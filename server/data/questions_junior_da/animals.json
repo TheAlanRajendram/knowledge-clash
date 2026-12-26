@@ -1,0 +1,452 @@
+[
+  {
+    "id": "jani-1",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Hvad er det største dyr, man kender til, der nogensinde har levet på Jorden?",
+    "options": ["Blåhval", "Afrikansk elefant", "Tyrannosaurus rex", "Hvalhaj"],
+    "correctIndex": 0,
+    "funFact": "En blåhvals tunge alene kan veje lige så meget som en fuldvoksen elefant!"
+  },
+  {
+    "id": "jani-2",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Hvilket landdyr er verdens hurtigste sprinter?",
+    "options": ["Løve", "Gepard", "Greyhound", "Gazelle"],
+    "correctIndex": 1,
+    "funFact": "En gepard kan accelerere fra 0 til næsten 100 km/t på bare tre sekunder — hurtigere end mange sportsvogne!"
+  },
+  {
+    "id": "jani-3",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Hvor mange arme har en almindelig ottearmet blæksprutte?",
+    "options": ["6", "10", "8", "12"],
+    "correctIndex": 2,
+    "funFact": "En blæksprutte har sugekopper langs hver arm, som både kan gribe fat og faktisk smage på det, den rører ved."
+  },
+  {
+    "id": "jani-4",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Hvad kaldes en kænguruunge på engelsk?",
+    "options": ["En cub", "En calf", "En pup", "En joey"],
+    "correctIndex": 3,
+    "funFact": "En nyfødt kænguruunge er kun på størrelse med en vingummibønne, når den kravler op i sin mors pung!"
+  },
+  {
+    "id": "jani-5",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Hvilken sort-hvid bjørn fra Kina spiser næsten udelukkende bambus?",
+    "options": ["Kæmpepanda", "Grizzlybjørn", "Isbjørn", "Malajbjørn"],
+    "correctIndex": 0,
+    "funFact": "Kæmpepandaer bruger op til 12 timer om dagen på at gumle bambus og har endda en særlig tommelfinger-agtig håndrodsknogle."
+  },
+  {
+    "id": "jani-6",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Hvilket højt afrikansk pattedyr har den længste hals af alle nulevende dyr?",
+    "options": ["Kamel", "Giraf", "Zebra", "Elg"],
+    "correctIndex": 1,
+    "funFact": "En girafs tunge er cirka 45 centimeter lang og mørk blåviolet for at beskytte mod solskoldning, når den spiser blade."
+  },
+  {
+    "id": "jani-7",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Hvilken slags dyr er en komodovaran?",
+    "options": ["En krokodille", "En slange", "Et firben (øgle)", "En skildpadde"],
+    "correctIndex": 2,
+    "funFact": "Komodovaranen lever på øer i Indonesien og er verdens største og tungeste øgle — den kan blive op til 3 meter lang."
+  },
+  {
+    "id": "jani-8",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Hvilken fugl kan ikke flyve, men bruger sine vinger som luffer til at suse gennem iskoldt havvand?",
+    "options": ["Lunde", "Pelikan", "Flamingo", "Pingvin"],
+    "correctIndex": 3,
+    "funFact": "I stedet for hule knogler som flyvende fugle har pingviner tunge, massive knogler, der hjælper dem med at dykke dybt."
+  },
+  {
+    "id": "jani-9",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Hvilken er den eneste gruppe pattedyr, der virkelig kan flyve med vingeslag?",
+    "options": ["Flagermus", "Flyveegern", "Sukkerflyvere", "Ugler"],
+    "correctIndex": 0,
+    "funFact": "Flyveegern kan kun svæve nedad, mens flagermus aktivt basker med vinger af tynd hud spændt ud mellem lange fingerknogler."
+  },
+  {
+    "id": "jani-10",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Hvor mange ben har ethvert ægte insekt?",
+    "options": ["4", "6", "8", "10"],
+    "correctIndex": 1,
+    "funFact": "Insekter har også tre hoveddele på kroppen — hoved, bryst og bagkrop — og der findes over en million kendte arter."
+  },
+  {
+    "id": "jani-11",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Hvilken berømt dinosaurs navn betyder bogstaveligt talt 'tyran-øglekongen'?",
+    "options": ["Velociraptor", "Spinosaurus", "Tyrannosaurus rex", "Allosaurus"],
+    "correctIndex": 2,
+    "funFact": "En T. rex' bananstore tænder kunne bide sammen med større kraft end noget andet landdyr, der nogensinde har levet!"
+  },
+  {
+    "id": "jani-12",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Hvad kaldes en familiegruppe af løver, der lever sammen, på engelsk?",
+    "options": ["En herd", "En flock", "En troop", "En pride"],
+    "correctIndex": 3,
+    "funFact": "En løves brøl er så kraftigt, at man kan høre det op til 8 kilometer væk hen over savannen."
+  },
+  {
+    "id": "jani-13",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Hvilket langsomt regnskovspattedyr tilbringer det meste af sit liv med at hænge på hovedet i træer?",
+    "options": ["Dovendyr", "Lemur", "Vaskebjørn", "Odder"],
+    "correctIndex": 0,
+    "funFact": "Dovendyr bevæger sig så langsomt, at der vokser harmløse grønne alger i deres pels, som camouflerer dem mellem bladene!"
+  },
+  {
+    "id": "jani-14",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Hvad er det videnskabelige ord for dyr, der udelukkende spiser planter?",
+    "options": ["Kødædere (karnivorer)", "Planteædere (herbivorer)", "Altædere (omnivorer)", "Rovdyr"],
+    "correctIndex": 1,
+    "funFact": "Elefanter, giraffer, zebraer og den store dinosaur Triceratops er alle planteædende herbivorer."
+  },
+  {
+    "id": "jani-15",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Hvilket firben er berømt for at skifte hudfarve og bevæge hvert øje uafhængigt af hinanden?",
+    "options": ["Gekko", "Leguan", "Kamæleon", "Salamander"],
+    "correctIndex": 2,
+    "funFact": "Kamæleoner skifter ikke kun farve for at skjule sig, men også for at vise humør og styre deres kropstemperatur."
+  },
+  {
+    "id": "jani-16",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Hvilket havrovdyr har et skelet lavet af bøjeligt brusk i stedet for hårde knogler?",
+    "options": ["Tun", "Blåhval", "Sværdfisk", "Haj"],
+    "correctIndex": 3,
+    "funFact": "Hajer løber aldrig tør for tænder — de danner løbende nye rækker og kan nå igennem tusindvis af tænder i et liv."
+  },
+  {
+    "id": "jani-17",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Hvad er verdens højeste og tungeste nulevende fugl?",
+    "options": ["Struds", "Ørn", "Emu", "Påfugl"],
+    "correctIndex": 0,
+    "funFact": "En struds kan ikke flyve, men den kan løbe op mod 70 km/t og lægger verdens største fugleæg."
+  },
+  {
+    "id": "jani-18",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Hvilken orange-og-sort-stribet rovkat er det største medlem af kattefamilien?",
+    "options": ["Jaguar", "Tiger", "Leopard", "Puma"],
+    "correctIndex": 1,
+    "funFact": "Præcis som menneskers fingeraftryk har ingen to tigre i hele verden det helt samme stribemønster."
+  },
+  {
+    "id": "jani-19",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Hvilket stadie går en sommerfuglelarve ind i, mens den forvandler sig til en sommerfugl?",
+    "options": ["Larve", "Nymfe", "Puppe", "Kylling"],
+    "correctIndex": 2,
+    "funFact": "Den fantastiske forvandling fra larve til voksen sommerfugl kaldes metamorfose."
+  },
+  {
+    "id": "jani-20",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Hvilket australsk pungdyr bor i eukalyptustræer og sover op til 20 timer i døgnet?",
+    "options": ["Pungræv", "Kænguru", "Dingo", "Koala"],
+    "correctIndex": 3,
+    "funFact": "Koalaer har fingeraftryk, der ligner menneskers så meget, at selv eksperter skal bruge et mikroskop for at kende forskel!"
+  },
+  {
+    "id": "jani-21",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Hvad hedder en nyklækket frøunge med svømmehale og gæller?",
+    "options": ["En haletudse", "En vandsalamander", "En elritse", "En maddike"],
+    "correctIndex": 0,
+    "funFact": "Mens haletudsen vokser, får den først bagben, så forben, og til sidst opsuger kroppen halen, før den hopper på land."
+  },
+  {
+    "id": "jani-22",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Hvad lagrer kameler faktisk inde i puklerne på ryggen?",
+    "options": ["Vand", "Fedt", "Sand", "Luft"],
+    "correctIndex": 1,
+    "funFact": "Kameler gemmer energirigt fedt i puklerne, så de kan vandre i dagevis gennem ørkenen uden mad."
+  },
+  {
+    "id": "jani-23",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "Hvor mange hjerter slår der inde i en blæksprutte?",
+    "options": ["1", "2", "3", "5"],
+    "correctIndex": 2,
+    "funFact": "To hjerter pumper blod til blækspruttens gæller, mens det tredje hjerte pumper blod ud til resten af kroppen."
+  },
+  {
+    "id": "jani-24",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "Hvorfor møder vilde isbjørne og pingviner aldrig hinanden?",
+    "options": ["Pingviner sover hele vinteren", "Isbjørne bor kun i skove", "Pingviner bor kun i floder", "De lever i hver sin ende af Jorden"],
+    "correctIndex": 3,
+    "funFact": "Vilde isbjørne lever i Arktis omkring Nordpolen, mens pingviner næsten udelukkende lever på den sydlige halvkugle!"
+  },
+  {
+    "id": "jani-25",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "Hvilken bittelille farvestrålende fugl er den eneste fugl, der kan stå stille i luften og flyve baglæns?",
+    "options": ["Kolibri", "Rødhals", "Spurv", "Isfugl"],
+    "correctIndex": 0,
+    "funFact": "En kolibri basker med vingerne op til 80 gange i sekundet, hvilket laver den bløde summelyd."
+  },
+  {
+    "id": "jani-26",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "Hvilken planteædende dinosaur havde tre horn i ansigtet og et kæmpe nakkeskjold?",
+    "options": ["Brachiosaurus", "Triceratops", "Ankylosaurus", "Diplodocus"],
+    "correctIndex": 1,
+    "funFact": "Triceratops betyder 'trehornet ansigt', og dens enorme kranium kunne blive over 2 meter langt!"
+  },
+  {
+    "id": "jani-27",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "Hvad kaldes en familiegruppe af ulve, der jager og vandrer sammen?",
+    "options": ["En stime", "En koloni", "Et kobbel (flok)", "En sværm"],
+    "correctIndex": 2,
+    "funFact": "Ulve hyler sammen for at samle flokken, hilse på hinanden og advare andre ulve mod at trænge ind på deres område."
+  },
+  {
+    "id": "jani-28",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "Hvilket kæmpe afrikansk pattedyr har et navn fra oldgræsk, der bogstaveligt talt betyder 'flodhest'?",
+    "options": ["Søko", "Hvalros", "Tapir", "Flodhest (Hippopotamus)"],
+    "correctIndex": 3,
+    "funFact": "Selvom flodheste tilbringer op til 16 timer om dagen i vand, kan de faktisk ikke svømme — de går og hopper hen ad flodbunden!"
+  },
+  {
+    "id": "jani-29",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "Hvilken overraskende farve har en isbjørns hud inde under dens hvide pels?",
+    "options": ["Sort", "Lyserød", "Hvid", "Blå"],
+    "correctIndex": 0,
+    "funFact": "Isbjørnens sorte hud opsuger varme fra solen, mens dens hule, gennemsigtige hår kaster lyset tilbage, så den ser snehvid ud."
+  },
+  {
+    "id": "jani-30",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "I hvilken usædvanlig havfisk er det hannen, der bærer ungerne i en rugepose på maven, til de klækkes?",
+    "options": ["Klovnefisk", "Søhest", "Kuglefisk", "Rokke"],
+    "correctIndex": 1,
+    "funFact": "En hansøhest kan føde snesevis — eller endda hundredvis — af bittesmå søhesteunger på én gang!"
+  },
+  {
+    "id": "jani-31",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "Hvad er verdens største nulevende landdyr?",
+    "options": ["Hvidt næsehorn", "Flodhest", "Afrikansk elefant", "Isbjørn"],
+    "correctIndex": 2,
+    "funFact": "En elefants snabel har omkring 40.000 muskler — flere end hele menneskekroppen — og kan alligevel samle en enkelt peanut op!"
+  },
+  {
+    "id": "jani-32",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "Hvilket australsk pattedyr med andenæb lægger æg i stedet for at føde levende unger?",
+    "options": ["Bæver", "Odder", "Vombat", "Næbdyr"],
+    "correctIndex": 3,
+    "funFact": "Næbdyret og myrepindsvinet er verdens eneste æglæggende pattedyr — en sjælden gruppe kaldet kloakdyr."
+  },
+  {
+    "id": "jani-33",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "Hvilken rovfugl er verdens hurtigste dyr, når den styrtdykker gennem luften?",
+    "options": ["Vandrefalk", "Hvidhovedet havørn", "Sneugle", "Kongeørn"],
+    "correctIndex": 0,
+    "funFact": "Under et lynhurtigt jagtdyk kan en vandrefalk nå op over 320 kilometer i timen!"
+  },
+  {
+    "id": "jani-34",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "Hvilken dinosaur havde to rækker store benplader ned langs ryggen og fire pigge på halen?",
+    "options": ["Iguanodon", "Stegosaurus", "Brontosaurus", "Parasaurolophus"],
+    "correctIndex": 1,
+    "funFact": "Selvom Stegosaurus var lige så stor som en bus, var dens hjerne kun omtrent på størrelse med en valnød!"
+  },
+  {
+    "id": "jani-35",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "Hvilken sød væske samler honningbier fra blomster for at lave honning?",
+    "options": ["Træsaft", "Dug", "Nektar", "Pollenstøv"],
+    "correctIndex": 2,
+    "funFact": "Honningbier fortæller hinanden, hvor de bedste blomster er, ved at danse en særlig ottetals-dans hjemme i bistadet!"
+  },
+  {
+    "id": "jani-36",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "Hvilken høj lyserød fugl får sin flotte fjerfarve fra de små rejer og alger, den spiser?",
+    "options": ["Trane", "Stork", "Pelikan", "Flamingo"],
+    "correctIndex": 3,
+    "funFact": "Flamingoer bliver faktisk født med grå fjer og bliver først langsomt lyserøde i løbet af deres første leveår af maden."
+  },
+  {
+    "id": "jani-37",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "Hvor mange ben har en edderkop?",
+    "options": ["8", "6", "10", "12"],
+    "correctIndex": 0,
+    "funFact": "Edderkopper er spindlere og ikke insekter — og edderkoppesilke er stærkere end stål i nøjagtig samme tykkelse!"
+  },
+  {
+    "id": "jani-38",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "Hvilket klogt havpattedyr bruger kliklyde kaldet ekkolokalisering til at 'se' under vand?",
+    "options": ["Søløve", "Delfin", "Søko", "Hvalros"],
+    "correctIndex": 1,
+    "funFact": "Hver øresvinsdelfin opfinder sin egen helt unikke 'signaturfløjten', der fungerer præcis som et personligt navn!"
+  },
+  {
+    "id": "jani-39",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "Hvad er verdens største pingvinart?",
+    "options": ["Kongepingvin", "Springpingvin", "Kejserpingvin", "Æselpingvin"],
+    "correctIndex": 2,
+    "funFact": "Kejserpingviner bliver over en meter høje, og fædrene balancerer ét enkelt æg på fødderne gennem to iskolde måneder i Antarktis."
+  },
+  {
+    "id": "jani-40",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "Hvilken orange-og-sort sommerfugl trækker tusindvis af kilometer gennem Nordamerika til Mexico hvert efterår?",
+    "options": ["Svalehale", "Blå morpho", "Tidselfugl", "Monarksommerfugl"],
+    "correctIndex": 3,
+    "funFact": "Monarksommerfugle flyver op til 4.800 kilometer til præcis de samme bjergskove, som deres oldeforældre besøgte!"
+  },
+  {
+    "id": "jani-41",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "Hvilket stort pattedyts horn består af keratin — nøjagtig samme protein som menneskehår og negle?",
+    "options": ["Næsehorn", "Elefant", "Narhval", "Elg"],
+    "correctIndex": 0,
+    "funFact": "I modsætning til hjortegevir eller stødtænder af elfenben har et næsehorns horn slet ingen knoglekerne indeni."
+  },
+  {
+    "id": "jani-42",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "Hvad kalder man en stor gruppe fisk, der svømmer tæt sammen i samme retning?",
+    "options": ["En flåde", "En stime", "En hjord", "En flok"],
+    "correctIndex": 1,
+    "funFact": "Ved at svømme i en tæt stime ligner hundredvis af små fisk ét kæmpestort dyr, som forvirrer rovdyr."
+  },
+  {
+    "id": "jani-43",
+    "category": "animals",
+    "difficulty": "hard",
+    "prompt": "Hvilken farve har en blækspruttes blod, fordi den bruger kobber i stedet for jern til at transportere ilt?",
+    "options": ["Grønt", "Gult", "Blåt", "Gennemsigtigt"],
+    "correctIndex": 2,
+    "funFact": "Kobberbaseret blåt blod er meget bedre end rødt blod til at transportere ilt i iskoldt, dybt havvand."
+  },
+  {
+    "id": "jani-44",
+    "category": "animals",
+    "difficulty": "hard",
+    "prompt": "Hvilket gravende australsk pungdyr er det eneste kendte dyr i verden, der laver terningformede lorte?",
+    "options": ["Koala", "Quokka", "Tasmansk djævel", "Vombat"],
+    "correctIndex": 3,
+    "funFact": "Vombatter stabler deres firkantede lorte på sten og træstammer for at markere territorium — og de flade sider hindrer dem i at trille væk!"
+  },
+  {
+    "id": "jani-45",
+    "category": "animals",
+    "difficulty": "hard",
+    "prompt": "Hvilken mexicansk salamander med lyserøde gæller kan få tabte ben, haler og endda dele af hjertet til at gro ud igen?",
+    "options": ["Axolotl", "Gekko", "Vandsalamander", "Dyndspringer"],
+    "correctIndex": 0,
+    "funFact": "Axolotler beholder deres fjeragtige gæller og lever under vand hele livet i stedet for at gå på land som de fleste salamandre."
+  },
+  {
+    "id": "jani-46",
+    "category": "animals",
+    "difficulty": "hard",
+    "prompt": "Hvor mange halshvirvler har en giraf — præcis det samme antal som et menneske?",
+    "options": ["5", "7", "14", "21"],
+    "correctIndex": 1,
+    "funFact": "Næsten alle pattedyr har 7 halshvirvler — en girafs halshvirvler er bare strukket ud til næsten 25 centimeter stykket!"
+  },
+  {
+    "id": "jani-47",
+    "category": "animals",
+    "difficulty": "hard",
+    "prompt": "Hvilken havfugl har det bredeste vingefang af alle nulevende fugle på op til 3,5 meter?",
+    "options": ["Andeskondor", "Hvidhovedet havørn", "Vandrealbatros", "Almindelig pelikan"],
+    "correctIndex": 2,
+    "funFact": "En vandrealbatros kan svæve hen over havet i timevis uden at baske med vingerne én eneste gang!"
+  },
+  {
+    "id": "jani-48",
+    "category": "animals",
+    "difficulty": "hard",
+    "prompt": "Hvad er verdens eneste pattedyr, der er helt dækket af hårde, overlappende skæl?",
+    "options": ["Bæltedyr", "Hulepindsvin", "Pindsvin", "Skældyr (pangolin)"],
+    "correctIndex": 3,
+    "funFact": "Når et skældyr bliver truet af en løve eller hyæne, ruller det sig sammen til en pansret kugle, som næsten intet rovdyr kan åbne."
+  },
+  {
+    "id": "jani-49",
+    "category": "animals",
+    "difficulty": "hard",
+    "prompt": "Hvilke forhistoriske flyvende krybdyr svævede hen over himlen samtidig med dinosaurerne — uden selv at være dinosaurer?",
+    "options": ["Flyveøgler (pterosaurer)", "Velociraptorer", "Brachiosaurer", "Ankylosaurer"],
+    "correctIndex": 0,
+    "funFact": "Den største flyveøgle, Quetzalcoatlus, havde et vingefang lige så bredt som et lille jagerfly!"
+  },
+  {
+    "id": "jani-50",
+    "category": "animals",
+    "difficulty": "hard",
+    "prompt": "Hvilket berømt sort-hvidt havrovdyr er faktisk det største medlem af delfinfamilien?",
+    "options": ["Hvidhval", "Spækhugger", "Narhval", "Kaskelothval"],
+    "correctIndex": 1,
+    "funFact": "Spækhuggere lever i tætte familiegrupper, som hver især har deres egen særlige dialekt af kald og fløjt."
+  }
+]

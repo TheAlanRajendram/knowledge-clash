@@ -352,72 +352,72 @@
   {
     "id": "his-26",
     "category": "history",
-    "prompt": "What 1259 BCE agreement between Ramesses II and Hattusili III is the oldest surviving peace treaty?",
+    "difficulty": "hard",
+    "prompt": "Which ancient Greek philosopher was sentenced to death in Athens in 399 BCE by drinking poison hemlock?",
     "options": [
-      "Treaty of Kadesh",
-      "Treaty of Apamea",
-      "Peace of Callias",
-      "Treaty of Nisibis"
+      "Socrates",
+      "Plato",
+      "Aristotle",
+      "Pythagoras"
     ],
     "correctIndex": 0,
-    "funFact": "A bronze replica of the Egyptian-Hittite treaty hangs outside the Security Council chamber at the UN.",
-    "difficulty": "hard"
+    "funFact": "Convicted of impiety and corrupting the youth, Socrates refused friends’ offers to help him escape prison, insisting a citizen must obey the city’s laws."
   },
   {
     "id": "his-27",
     "category": "history",
-    "prompt": "Which Assyrian king assembled one of the ancient world's earliest systematically cataloged libraries at Nineveh?",
+    "difficulty": "hard",
+    "prompt": "Which Seven Wonder of the Ancient World was a towering bronze statue of the sun god Helios overlooking a Greek harbor?",
     "options": [
-      "Tiglath-Pileser III",
-      "Ashurbanipal",
-      "Sennacherib",
-      "Shalmaneser III"
+      "Statue of Zeus at Olympia",
+      "Colossus of Rhodes",
+      "Lighthouse of Alexandria",
+      "Temple of Artemis"
     ],
     "correctIndex": 1,
-    "funFact": "Over 30,000 clay tablets from Ashurbanipal's library survived, including the standard version of the Epic of Gilgamesh.",
-    "difficulty": "hard"
+    "funFact": "Standing roughly 33 meters (108 feet) tall—about the height of the Statue of Liberty from feet to crown—the Colossus stood for only about 54 years before an earthquake toppled it."
   },
   {
     "id": "his-28",
     "category": "history",
-    "prompt": "Which ancient Anatolian empire pioneered large-scale ironworking and fought Egypt to a stalemate at Kadesh?",
+    "difficulty": "hard",
+    "prompt": "At which February 1945 Crimea summit did Churchill, Roosevelt, and Stalin meet to plan the reorganization of post-WWII Europe?",
     "options": [
-      "Lydians",
-      "Phrygians",
-      "Hittites",
-      "Urartians"
+      "Potsdam Conference",
+      "Tehran Conference",
+      "Yalta Conference",
+      "Casablanca Conference"
     ],
     "correctIndex": 2,
-    "funFact": "Hittite is the oldest attested Indo-European language, deciphered in the early twentieth century.",
-    "difficulty": "hard"
+    "funFact": "The iconic photograph of the \"Big Three\" seated side by side at Livadia Palace was taken just two months before President Franklin D. Roosevelt’s death."
   },
   {
     "id": "his-29",
     "category": "history",
-    "prompt": "Which western Anatolian kingdom is credited with minting the world's earliest standardized electrum coins around 600 BCE?",
+    "difficulty": "hard",
+    "prompt": "Which grand marble tomb in modern-day Turkey was an Ancient Wonder that gave English the word \"mausoleum\"?",
     "options": [
-      "Bactria",
-      "Cilicia",
-      "Caria",
-      "Lydia"
+      "Temple of Artemis",
+      "Hanging Gardens of Babylon",
+      "Tomb of Cyrus",
+      "Mausoleum at Halicarnassus"
     ],
     "correctIndex": 3,
-    "funFact": "Lydia's wealth under King Croesus inspired the lasting phrase 'as rich as Croesus.'",
-    "difficulty": "hard"
+    "funFact": "Built around 350 BCE for Mausolus, a governor in the Persian Empire, the monument stood for more than 1,600 years before earthquakes ruined it."
   },
   {
     "id": "his-30",
     "category": "history",
-    "prompt": "Which trilingual cliff inscription in western Iran enabled Henry Rawlinson to unlock Mesopotamian cuneiform?",
+    "difficulty": "hard",
+    "prompt": "Which ancient Chinese strategist is credited with writing the timeless military treatise \"The Art of War\"?",
     "options": [
-      "Behistun Inscription",
-      "Palermo Stone",
-      "Merneptah Stele",
-      "Mesha Stele"
+      "Sun Tzu",
+      "Confucius",
+      "Laozi",
+      "Mencius"
     ],
     "correctIndex": 0,
-    "funFact": "Commissioned by Darius the Great, it is carved 100 meters up a sheer limestone cliff face.",
-    "difficulty": "hard"
+    "funFact": "Written around the 5th century BCE, \"The Art of War\" remains required reading not only in military academies but also in business schools worldwide."
   },
   {
     "id": "his-31",
@@ -450,16 +450,16 @@
   {
     "id": "his-33",
     "category": "history",
-    "prompt": "Which Nubian dynasty conquered and ruled all of Egypt as the Twenty-Fifth Dynasty in the 8th century BCE?",
+    "difficulty": "hard",
+    "prompt": "Which Seven Wonder of the Ancient World guided ships safely into an Egyptian harbor using a giant mirror and fire?",
     "options": [
-      "Axumite Dynasty",
-      "Sabaic Dynasty",
-      "Garamantian Dynasty",
-      "Kushite Dynasty"
+      "Colossus of Rhodes",
+      "Great Pyramid of Giza",
+      "Temple of Luxor",
+      "Lighthouse of Alexandria"
     ],
     "correctIndex": 3,
-    "funFact": "Kushite rulers built more pyramids in Sudan's Meroë and Nuri regions than exist in all of Egypt.",
-    "difficulty": "hard"
+    "funFact": "Built on the small island of Pharos in the 3rd century BCE, the lighthouse stood over 100 meters tall and gave rise to the word \"pharos\" for lighthouse in several languages."
   },
   {
     "id": "his-34",
@@ -520,7 +520,7 @@
   {
     "id": "his-38",
     "category": "history",
-    "prompt": "Which Greek city-state was renowned for its austere military training system known as the agoge?",
+    "prompt": "Which ancient Greek city-state was renowned for its austere, lifelong military training system?",
     "options": [
       "Sparta",
       "Corinth",
@@ -716,16 +716,16 @@
   {
     "id": "his-52",
     "category": "history",
-    "prompt": "Which Roman emperor divided the empire into the four-ruler Tetrarchy in 293 CE to stabilize administration?",
+    "difficulty": "hard",
+    "prompt": "Which notoriously eccentric Roman emperor reportedly planned to appoint his favorite horse, Incitatus, as a Roman consul?",
     "options": [
-      "Aurelian",
-      "Gallienus",
-      "Diocletian",
-      "Maxentius"
+      "Nero",
+      "Commodus",
+      "Caligula",
+      "Tiberius"
     ],
     "correctIndex": 2,
-    "funFact": "Diocletian became the only Roman emperor to voluntarily abdicate, retiring to grow cabbages in his palace at Split.",
-    "difficulty": "hard"
+    "funFact": "Ancient historians claimed Incitatus had a marble stall, an ivory manger, and purple blankets—though modern scholars think the consul threat was Caligula’s way of mocking the Senate."
   },
   {
     "id": "his-53",
@@ -851,7 +851,7 @@
     ],
     "correctIndex": 3,
     "funFact": "Locals nicknamed it 'Domesday' because its tax valuations were as final and inescapable as Judgment Day.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "his-62",
@@ -996,16 +996,16 @@
   {
     "id": "his-72",
     "category": "history",
-    "prompt": "Which 1071 battle saw Seljuk Turks defeat the Byzantine army, opening Anatolia to Turkic settlement?",
+    "difficulty": "hard",
+    "prompt": "Which Scottish knight led rebels to a stunning victory over an English army at the Battle of Stirling Bridge in 1297?",
     "options": [
-      "Battle of Adrianople",
-      "Battle of Yarmouk",
-      "Battle of Manzikert",
-      "Battle of Nicopolis"
+      "Robert the Bruce",
+      "Rob Roy MacGregor",
+      "William Wallace",
+      "Malcolm III"
     ],
     "correctIndex": 2,
-    "funFact": "Byzantine Emperor Romanos IV was captured during the battle but was treated honorably and later ransomed by Alp Arslan.",
-    "difficulty": "hard"
+    "funFact": "Wallace’s life was famously dramatized in the 1995 film \"Braveheart\", though the real Battle of Stirling Bridge was fought over a narrow wooden bridge rather than an open field."
   },
   {
     "id": "his-73",
@@ -1248,16 +1248,16 @@
   {
     "id": "his-90",
     "category": "history",
-    "prompt": "Which 1600 battle secured Tokugawa Ieyasu's supremacy over rival feudal lords in Japan?",
+    "difficulty": "hard",
+    "prompt": "Which 15th-century English king’s lost skeleton was dramatically discovered buried beneath a Leicester parking lot in 2012?",
     "options": [
-      "Battle of Sekigahara",
-      "Battle of Nagashino",
-      "Battle of Okehazama",
-      "Battle of Dan-no-ura"
+      "Richard III",
+      "Henry VI",
+      "Edward IV",
+      "Richard II"
     ],
     "correctIndex": 0,
-    "funFact": "More than 160,000 warriors clashed in thick morning fog at Sekigahara, deciding Japan's fate in six hours.",
-    "difficulty": "hard"
+    "funFact": "Killed at the Battle of Bosworth Field in 1485, Richard III was identified through his curved spine, battle wounds, and DNA matched to living descendants of his sister."
   },
   {
     "id": "his-91",
@@ -1290,21 +1290,21 @@
   {
     "id": "his-93",
     "category": "history",
-    "prompt": "Which 751 CE clash in Central Asia between Tang China and the Abbasid Caliphate helped spread papermaking westward?",
+    "difficulty": "hard",
+    "prompt": "Which English noblewoman famously reigned as queen for just nine days in 1553 before being deposed by Mary I?",
     "options": [
-      "Battle of Red Cliffs",
-      "Battle of Fei River",
-      "Battle of Panipat",
-      "Battle of Talas"
+      "Anne Boleyn",
+      "Mary, Queen of Scots",
+      "Catherine Parr",
+      "Lady Jane Grey"
     ],
     "correctIndex": 3,
-    "funFact": "Captured Chinese artisans reportedly set up paper mills in Samarkand, soon fueling the Islamic Golden Age's book culture.",
-    "difficulty": "hard"
+    "funFact": "Named heir by the dying 15-year-old King Edward VI, the teenaged Lady Jane Grey was imprisoned in the Tower of London and executed the following year."
   },
   {
     "id": "his-94",
     "category": "history",
-    "prompt": "Which massive 9th-century stepped Buddhist monument in Central Java was built by the Sailendra Dynasty?",
+    "prompt": "Which massive 9th-century stepped Buddhist temple on the Indonesian island of Java is the world’s largest?",
     "options": [
       "Borobudur",
       "Sukhothai",
@@ -1355,7 +1355,7 @@
     ],
     "correctIndex": 3,
     "funFact": "Mansa Musa gave away so much gold in Cairo that its value reportedly remained depressed for a decade.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "his-98",
@@ -1397,7 +1397,7 @@
     ],
     "correctIndex": 2,
     "funFact": "Atahualpa famously filled a large room with gold and two more with silver as ransom before Pizarro executed him anyway.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "his-101",
@@ -1514,16 +1514,16 @@
   {
     "id": "his-109",
     "category": "history",
-    "prompt": "Which 15th-century Inca ruler transformed Cusco from a small regional kingdom into the vast Tawantinsuyu empire?",
+    "difficulty": "hard",
+    "prompt": "Which 17th-century Dutch speculative craze saw rare flower bulbs briefly trade for the price of an Amsterdam house?",
     "options": [
-      "Huayna Capac",
-      "Manco Capac",
-      "Túpac Amaru",
-      "Pachacuti"
+      "South Sea Bubble",
+      "Mississippi Bubble",
+      "Spice Fever",
+      "Tulip Mania"
     ],
     "correctIndex": 3,
-    "funFact": "Pachacuti means 'Earth Shaker' in Quechua, and historians credit him with commissioning Machu Picchu.",
-    "difficulty": "hard"
+    "funFact": "At its peak in early 1637, a single striped \"Semper Augustus\" tulip bulb reportedly changed hands for thousands of guilders before the market abruptly collapsed."
   },
   {
     "id": "his-110",
@@ -1542,44 +1542,44 @@
   {
     "id": "his-111",
     "category": "history",
-    "prompt": "Which 17th-century ruler of Ndongo and Matamba skillfully resisted Portuguese colonial expansion in Angola for decades?",
+    "difficulty": "hard",
+    "prompt": "Which German-born Russian empress ruled for 34 years in the 18th century and corresponded with Enlightenment thinkers like Voltaire?",
     "options": [
-      "Yaa Asantewaa",
-      "Nzinga Mbande",
-      "Amina of Zazzau",
-      "Ranavalona I"
+      "Empress Elizabeth",
+      "Catherine the Great",
+      "Maria Theresa",
+      "Queen Christina"
     ],
     "correctIndex": 1,
-    "funFact": "When a Portuguese governor refused her a chair at talks in 1622, Queen Nzinga famously sat on a kneeling attendant to meet him eye to eye.",
-    "difficulty": "hard"
+    "funFact": "Born Sophie of Anhalt-Zerbst in Prussia, she seized the throne from her unpopular husband Peter III in 1762 and founded St. Petersburg’s Hermitage Museum."
   },
   {
     "id": "his-112",
     "category": "history",
-    "prompt": "At which 1896 battle did Ethiopian Emperor Menelik II defeat an invading Italian army, safeguarding Ethiopia's sovereignty?",
+    "difficulty": "hard",
+    "prompt": "On which remote South Atlantic island was Napoleon Bonaparte exiled after Waterloo, spending the last six years of his life?",
     "options": [
-      "Battle of Isandlwana",
-      "Battle of Omdurman",
-      "Battle of Adwa",
-      "Battle of Magdala"
+      "Elba",
+      "Corsica",
+      "Saint Helena",
+      "Madeira"
     ],
     "correctIndex": 2,
-    "funFact": "Empress Taytu Betul personally led an elite cavalry division and helped plan the siege tactics at Adwa.",
-    "difficulty": "hard"
+    "funFact": "Napoleon had previously escaped his first exile on the Mediterranean island of Elba in 1815, so the British chose Saint Helena—over 1,800 kilometers from Africa—to ensure no repeat."
   },
   {
     "id": "his-113",
     "category": "history",
-    "prompt": "Which Maya city in Guatemala's Petén rainforest was ruled by the mighty Mutul dynasty and rivaled Calakmul for centuries?",
+    "difficulty": "hard",
+    "prompt": "Who was the first U.S. president to serve two non-consecutive terms, winning elections in 1884 and 1892?",
     "options": [
-      "Copán",
-      "Uxmal",
-      "Bonampak",
-      "Tikal"
+      "Benjamin Harrison",
+      "Theodore Roosevelt",
+      "Chester A. Arthur",
+      "Grover Cleveland"
     ],
     "correctIndex": 3,
-    "funFact": "Tikal's Temple IV rises nearly 70 meters above the jungle floor and even appeared as Yavin 4 in Star Wars.",
-    "difficulty": "hard"
+    "funFact": "Cleveland is counted as both the 22nd and 24th U.S. president, and he also won the national popular vote three consecutive times—in 1884, 1888, and 1892."
   },
   {
     "id": "his-114",
@@ -1808,16 +1808,16 @@
   {
     "id": "his-130",
     "category": "history",
-    "prompt": "Which 1555 settlement established the principle that each German prince could choose Catholicism or Lutheranism for his realm?",
+    "difficulty": "hard",
+    "prompt": "Which U.S. battleship exploded and sank in Havana Harbor in February 1898, helping spark the Spanish-American War?",
     "options": [
-      "Peace of Augsburg",
-      "Edict of Worms",
-      "Council of Trent",
-      "Peace of Cateau-Cambrésis"
+      "USS Maine",
+      "USS Constitution",
+      "USS Arizona",
+      "USS Monitor"
     ],
     "correctIndex": 0,
-    "funFact": "The Latin formula summarizing the agreement was cuius regio, eius religio—'whose realm, his religion.'",
-    "difficulty": "hard"
+    "funFact": "Newspapers rallied the public with the slogan \"Remember the Maine! To hell with Spain!\", though later investigations suggested an accidental coal-bunker fire likely caused the blast."
   },
   {
     "id": "his-131",
@@ -2102,16 +2102,16 @@
   {
     "id": "his-151",
     "category": "history",
-    "prompt": "Which 1757 victory by Robert Clive over Nawab Siraj ud-Daulah established British East India Company rule in Bengal?",
+    "difficulty": "hard",
+    "prompt": "Which secret 1917 German telegram proposing a Mexican alliance helped push the United States into World War I?",
     "options": [
-      "Battle of Buxar",
-      "Battle of Plassey",
-      "Battle of Panipat",
-      "Battle of Seringapatam"
+      "Ems Dispatch",
+      "Zimmermann Telegram",
+      "Balfour Declaration",
+      "Schlieffen Plan"
     ],
     "correctIndex": 1,
-    "funFact": "A sudden monsoon downpour soaked Bengali gunpowder while Clive's troops kept theirs dry under tarpaulins.",
-    "difficulty": "hard"
+    "funFact": "British intelligence intercepted and decrypted the coded message from Foreign Secretary Arthur Zimmermann, which offered Mexico the return of Texas, New Mexico, and Arizona."
   },
   {
     "id": "his-152",
@@ -2139,7 +2139,7 @@
     ],
     "correctIndex": 3,
     "funFact": "More than 156,000 Allied troops landed across five Normandy beaches—Utah, Omaha, Gold, Juno, and Sword—on June 6.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "his-154",
@@ -2382,16 +2382,16 @@
   {
     "id": "his-171",
     "category": "history",
-    "prompt": "Which 1955 gathering of 29 Asian and African nations in Indonesia laid the groundwork for the Non-Aligned Movement?",
+    "difficulty": "hard",
+    "prompt": "Which 1937 German passenger airship burst into flames while docking in Lakehurst, New Jersey, ending the era of giant zeppelins?",
     "options": [
-      "Belgrade Summit",
-      "Bandung Conference",
-      "Cairo Conference",
-      "San Francisco Conference"
+      "Graf Zeppelin",
+      "Hindenburg",
+      "R101",
+      "USS Macon"
     ],
     "correctIndex": 1,
-    "funFact": "Hosted by President Sukarno, the conference promoted decolonization and peaceful coexistence outside Cold War blocs.",
-    "difficulty": "hard"
+    "funFact": "Radio reporter Herb Morrison’s emotional broadcast—\"Oh, the humanity!\"—became one of the most famous audio recordings of the 20th century."
   },
   {
     "id": "his-172",
@@ -2620,16 +2620,16 @@
   {
     "id": "his-188",
     "category": "history",
-    "prompt": "In Irish Celtic mythology, which legendary warrior of Ulster earned his name after slaying a ferocious guard hound as a boy?",
+    "difficulty": "hard",
+    "prompt": "In Greek mythology, what is the name of the ferryman who rows souls of the dead across the River Styx?",
     "options": [
-      "Fionn mac Cumhaill",
-      "Lugh",
-      "Cú Chulainn",
-      "Nuada"
+      "Hades",
+      "Thanatos",
+      "Charon",
+      "Cerberus"
     ],
     "correctIndex": 2,
-    "funFact": "Cú Chulainn literally means 'Hound of Culann' because he offered to guard the blacksmith Culann's estate until a new pup grew up.",
-    "difficulty": "hard"
+    "funFact": "Ancient Greeks sometimes placed a small coin called an obol inside a deceased person’s mouth to pay Charon for safe passage to the Underworld."
   },
   {
     "id": "his-189",
@@ -2662,16 +2662,16 @@
   {
     "id": "his-191",
     "category": "history",
-    "prompt": "In Mesopotamian mythology, which goddess of love and war famously descended through seven gates into the underworld of Kur?",
+    "difficulty": "hard",
+    "prompt": "In Egyptian mythology, which goddess of magic and motherhood famously pieced her murdered husband Osiris back together?",
     "options": [
-      "Tiamat",
-      "Inanna",
-      "Ninhursag",
-      "Ereshkigal"
+      "Bastet",
+      "Isis",
+      "Hathor",
+      "Sekhmet"
     ],
     "correctIndex": 1,
-    "funFact": "At each of the seven underworld gates, Inanna had to surrender one piece of her royal regalia until she stood completely bare.",
-    "difficulty": "hard"
+    "funFact": "Worship of Isis grew so popular that her temples eventually spread far beyond Egypt, reaching Greece, Italy, and even Roman Britain."
   },
   {
     "id": "his-192",
@@ -2690,16 +2690,16 @@
   {
     "id": "his-193",
     "category": "history",
-    "prompt": "In Chinese mythology, which archer shot down nine of ten scorching suns to save the Earth from burning?",
+    "difficulty": "hard",
+    "prompt": "In Greek mythology, what was the name of the swift ship aboard which Jason and his heroes sailed to find the Golden Fleece?",
     "options": [
-      "Sun Wukong",
-      "Yu the Great",
-      "Nezha",
-      "Hou Yi"
+      "Pegasus",
+      "Odyssey",
+      "Trireme",
+      "Argo"
     ],
     "correctIndex": 3,
-    "funFact": "His wife Chang'e later consumed an elixir of immortality and ascended to live on the Moon, celebrated during the Mid-Autumn Festival.",
-    "difficulty": "hard"
+    "funFact": "Built with help from the goddess Athena, the Argo even had a magical timber in its prow from the sacred oak of Dodona that could speak and deliver prophecies."
   },
   {
     "id": "his-194",
@@ -2797,7 +2797,7 @@
     ],
     "correctIndex": 2,
     "funFact": "The teens crawled into the opening after their dog Robot chased a rabbit into a hole left by an uprooted tree.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "his-201",

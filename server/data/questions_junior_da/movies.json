@@ -1,0 +1,452 @@
+[
+  {
+    "id": "jmov-1",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "Hvad hedder den muntre snemand i Disneys 'Frost', som elsker varme kram?",
+    "options": ["Sven", "Olaf", "Kristoffer", "Skumfidus"],
+    "correctIndex": 1,
+    "funFact": "Olaf blev bragt til live af Elsas magiske iskræfter og drømmer berømt om at opleve sommer."
+  },
+  {
+    "id": "jmov-2",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "Hvilken Pixar-film handler om cowboyen Woody og rumhelten Buzz Lightyear?",
+    "options": ["Monsters, Inc.", "Græs-rødderne", "De Utrolige", "Toy Story"],
+    "correctIndex": 3,
+    "funFact": "'Toy Story' fra 1995 var verdens allerførste spillefilm lavet udelukkende med computeranimation."
+  },
+  {
+    "id": "jmov-3",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "Hvad hedder den unge løveunge i 'Løvernes Konge', som vokser op og bliver konge?",
+    "options": ["Simba", "Scar", "Mufasa", "Timon"],
+    "correctIndex": 0,
+    "funFact": "Navnet 'Simba' betyder bogstaveligt talt 'løve' på det østafrikanske sprog swahili."
+  },
+  {
+    "id": "jmov-4",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "Hvilken slags fisk er Marlin og hans søn Nemo i 'Find Nemo'?",
+    "options": ["Guldfisk", "Paletkirurger", "Klovnefisk", "Kuglefisk"],
+    "correctIndex": 2,
+    "funFact": "Rigtige klovnefisk bor sikkert blandt de brændende fangarme på søanemoner, præcis som Marlin og Nemo i filmen."
+  },
+  {
+    "id": "jmov-5",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "Hvad kaldes Grus små, gule og bananelskende hjælpere i 'Grusomme Mig'?",
+    "options": ["Gremlins", "Minions", "Smølfer", "Nisser"],
+    "correctIndex": 1,
+    "funFact": "Det skøre sprog, som Minions taler, er en blanding af engelsk, spansk, fransk, italiensk og madord."
+  },
+  {
+    "id": "jmov-6",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "Hvad hedder den magiske kostskole, som Harry Potter går på?",
+    "options": ["Narnia", "Beauxbatons", "Camelot", "Hogwarts"],
+    "correctIndex": 3,
+    "funFact": "Eleverne rejser til Hogwarts med det knaldrøde damptog Hogwarts-ekspressen fra perron 9¾."
+  },
+  {
+    "id": "jmov-7",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "Hvilket dyr er Shreks ekstremt snakkesalige bedste ven i 'Shrek'?",
+    "options": ["Et æsel", "En hest", "En gris", "En ged"],
+    "correctIndex": 0,
+    "funFact": "I den engelske udgave lagde komikeren Eddie Murphy sin livlige stemme til Æsel i alle 'Shrek'-filmene."
+  },
+  {
+    "id": "jmov-8",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "Hvilken Marvel-superhelt svinger sig gennem New York på spindelvæv efter at være blevet bidt af en særlig edderkop?",
+    "options": ["Iron Man", "Ant-Man", "Spider-Man", "Batman"],
+    "correctIndex": 2,
+    "funFact": "Peter Parker opfandt selv sine net-skydere til håndleddene ved hjælp af sin viden i fysik og kemi."
+  },
+  {
+    "id": "jmov-9",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "Hvilken lysende grøn genstand skal Vaiana sejle over havet for at levere tilbage i Disneys 'Vaiana'?",
+    "options": ["Mauis halskæde", "Te Fitis hjerte", "Et gyldent kompas", "Motunuis perle"],
+    "correctIndex": 1,
+    "funFact": "Vaiana sejler sammen med halvguden Maui, der kan forvandle sig til dyr og har Dwayne 'The Rock' Johnson som engelsk stemme."
+  },
+  {
+    "id": "jmov-10",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "Hvilket dyr er Remy, den hemmelige mesterkok i Paris i Pixars 'Ratatouille'?",
+    "options": ["En mus", "Et egern", "En hamster", "En rotte"],
+    "correctIndex": 3,
+    "funFact": "Pixars animatorer hyrede faktisk den berømte kok Thomas Keller til at hjælpe med at designe retterne i 'Ratatouille'."
+  },
+  {
+    "id": "jmov-11",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "Hvilken animationsfilm handler om den nudelelskende panda Po, der bliver Dragekrigeren?",
+    "options": ["Kung Fu Panda", "Madagascar", "Zootropolis", "Rød"],
+    "correctIndex": 0,
+    "funFact": "Po træner sammen med De Fantastiske Fem — Tiger, Abe, Knæler, Slange og Trane — alle opkaldt efter rigtige kung fu-stilarter."
+  },
+  {
+    "id": "jmov-12",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "Hvilken lysende gul følelse i Pixars 'Inderst Inde' kæmper alt hvad hun kan for at holde Riley glad?",
+    "options": ["Triste", "Frygt", "Glæde", "Afsky"],
+    "correctIndex": 2,
+    "funFact": "Filmskaberne hos Pixar talte med rigtige psykologer for at sikre, at følelserne i 'Inderst Inde' passede med virkeligheden."
+  },
+  {
+    "id": "jmov-13",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "Hvilken ikonisk sci-fi-filmserie har lyssværd, Jedi-riddere og Darth Vader?",
+    "options": ["Star Trek", "Star Wars", "Avatar", "Transformers"],
+    "correctIndex": 1,
+    "funFact": "Lyddesigneren Ben Burtt skabte lyssværdets berømte brummen ved at blande lyden af en gammel filmfremviser med TV-støj."
+  },
+  {
+    "id": "jmov-14",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "Hvem er det eneste medlem af Madrigal-familien i Disneys 'Encanto', der ikke har en magisk gave?",
+    "options": ["Isabela", "Luisa", "Dolores", "Mirabel"],
+    "correctIndex": 3,
+    "funFact": "Selv uden en superkraft er det netop Mirabel, der redder familien og genskaber magien i Casita."
+  },
+  {
+    "id": "jmov-15",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "Hvilken magisk genstand gnider Aladdin på for at kalde den sjove blå ånd Genie frem?",
+    "options": ["En magisk lampe", "En guldring", "En krystalkugle", "Et flyvende tæppe"],
+    "correctIndex": 0,
+    "funFact": "Robin Williams improviserede så mange sjove replikker som Genie, at animatorerne havde timevis af ubrugte jokes til overs."
+  },
+  {
+    "id": "jmov-16",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "Hvilket Marvel-superheltehold samler Iron Man, Thor, Captain America og Hulk?",
+    "options": ["Justice League", "Fantastic Four", "The Avengers", "Guardians of the Galaxy"],
+    "correctIndex": 2,
+    "funFact": "Den første 'Avengers'-film fra 2012 var første gang, Marvel samlede helte fra flere solofilm på ét hold."
+  },
+  {
+    "id": "jmov-17",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "Hvad kalder Hikke sin legesyge sorte Natskygge-drage i 'Sådan træner du din drage'?",
+    "options": ["Smaug", "Tandløs", "Mushu", "Stormfløj"],
+    "correctIndex": 1,
+    "funFact": "Animatorerne modellerede Tandløs' søde bevægelser og ansigtsudtryk efter rigtige huskatte og legesyge hunde."
+  },
+  {
+    "id": "jmov-18",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "Hvilket dyr er den målrettede nye politibetjent Judy Hopps i Disneys 'Zootropolis'?",
+    "options": ["En ræv", "En hjort", "En mus", "En kanin"],
+    "correctIndex": 3,
+    "funFact": "Judy Hopps slår sig sammen med den snedige ræv Nick Wilde for at løse et mysterium i Zootropolis' mange klimazoner."
+  },
+  {
+    "id": "jmov-19",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "Hvilken klassisk eventyrfilm handler om forskere, der kloner rigtige dinosaurer til en forlystelsespark på en ø?",
+    "options": ["Jurassic Park", "King Kong", "Jumanji", "Ice Age"],
+    "correctIndex": 0,
+    "funFact": "Det frygtindgydende brøl fra T. rex i 'Jurassic Park' blev lavet ved at blande lyde fra en elefantunge, en tiger og en alligator."
+  },
+  {
+    "id": "jmov-20",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "Hvad hedder det grønne enøjede monster, som er Sulleys bedste ven i 'Monsters, Inc.'?",
+    "options": ["Randall Boggs", "Henry Waternoose", "Mike Wazowski", "Bøh"],
+    "correctIndex": 2,
+    "funFact": "Sulleys bløde blå pels havde over 2,3 millioner individuelle animerede hårstrå, hvilket sprængte grænserne for animation i 2001."
+  },
+  {
+    "id": "jmov-21",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "Hvad hedder trædukken, hvis næse vokser sig længere, hver gang han lyver?",
+    "options": ["Geppetto", "Pinocchio", "Peter Pan", "Dumbo"],
+    "correctIndex": 1,
+    "funFact": "Disneys film 'Pinocchio' fra 1940 vandt to Oscars for sin musik — blandt andet klassikeren 'Når du ser et stjerneskud'."
+  },
+  {
+    "id": "jmov-22",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "Hvilken superkraft har Elastigirl i Pixars 'De Utrolige'?",
+    "options": ["Superfart", "At blive usynlig", "At styre is", "At strække sin krop"],
+    "correctIndex": 3,
+    "funFact": "Elastigirl kan strække sig op til 30 meter og endda forme sig som en faldskærm eller speedbåd for at redde familien."
+  },
+  {
+    "id": "jmov-23",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "Hvordan flyver Carl Fredricksen hele sit hus til Sydamerika i Pixars 'Op'?",
+    "options": ["Med tusindvis af heliumballoner", "Med kæmpe jetmotorer", "Med en flok ørne", "Med en magisk hvirvelvind"],
+    "correctIndex": 0,
+    "funFact": "Pixars kunstnere tegnede mere end 20.000 enkelte balloner til scenen, hvor Carls hus letter fra jorden."
+  },
+  {
+    "id": "jmov-24",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "Hvad hedder Rapunzels lille grønne kamæleon i Disneys 'To på flugt'?",
+    "options": ["Maximus", "Sebastian", "Pascal", "Mushu"],
+    "correctIndex": 2,
+    "funFact": "Pascal siger ikke et eneste ord i filmen, men siger alligevel alt med sine sjove ansigtsudtryk og farveskift!"
+  },
+  {
+    "id": "jmov-25",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "Hvilken farverig mexicansk højtid finder sted, når Miguel besøger De Dødes Rige i Pixars 'Coco'?",
+    "options": ["Cinco de Mayo", "De Dødes Dag", "Nytårsaften", "Karneval"],
+    "correctIndex": 1,
+    "funFact": "I mexicansk tradition lægger man orange morgenfrueblade ud for at vise ånderne vej hjem på Día de los Muertos."
+  },
+  {
+    "id": "jmov-26",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "Hvad er kælenavnet på det berømte gyldne trofæ, der hvert år uddeles ved Academy Awards?",
+    "options": ["Emmy", "Grammy", "Tony", "Oscar"],
+    "correctIndex": 3,
+    "funFact": "Hver Oscar-statuette er cirka 34 centimeter høj, vejer næsten 4 kilo og er belagt med 24-karat guld."
+  },
+  {
+    "id": "jmov-27",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "Hvilket startnummer er malet på siden af Lynet McQueen i Pixars 'Biler'?",
+    "options": ["95", "42", "77", "10"],
+    "correctIndex": 0,
+    "funFact": "Lynet McQueen kører med nummer 95 som en hyldest til 1995 — året hvor Pixar udgav sin allerførste film, 'Toy Story'."
+  },
+  {
+    "id": "jmov-28",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "Hvilken Marvel-helt bærer et rundt rød-hvid-blåt skjold lavet af vibranium?",
+    "options": ["Thor", "Hawkeye", "Captain America", "Doctor Strange"],
+    "correctIndex": 2,
+    "funFact": "I Marvel-universet opsuger vibranium stød så effektivt, at skjoldet hopper lige tilbage uden at blive bøjet."
+  },
+  {
+    "id": "jmov-29",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "Hvad er WALL-Es ensomme job på en forladt fremtidig Jord i Pixars 'WALL-E'?",
+    "options": ["At plante kæmpe skove", "At presse affald sammen til terninger", "At bygge rumraketter", "At male skyskrabere"],
+    "correctIndex": 1,
+    "funFact": "WALL-E står for Waste Allocation Load Lifter: Earth-Class, og hans eneste ven på Jorden er en lille kakerlak."
+  },
+  {
+    "id": "jmov-30",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "Hvad hedder det lynhurtige blå pindsvin, der kæmper mod Dr. Robotnik på det store lærred?",
+    "options": ["Tails", "Knuckles", "Shadow", "Sonic"],
+    "correctIndex": 3,
+    "funFact": "Sonics berømte guldringe fungerer som magiske portaler mellem verdener i hans spillefilm."
+  },
+  {
+    "id": "jmov-31",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "Hvem er teenageren fra Brooklyn, som bliver en ny Spider-Man i 'Spider-Man: Into the Spider-Verse'?",
+    "options": ["Miles Morales", "Bruce Wayne", "Tony Stark", "Sam Wilson"],
+    "correctIndex": 0,
+    "funFact": "'Spider-Man: Into the Spider-Verse' vandt en Oscar for bedste animationsfilm med sin tegneserieagtige stil."
+  },
+  {
+    "id": "jmov-32",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "Hvilken ildspyende skurk vil erobre Svamperiget i 'Super Mario Bros. Filmen'?",
+    "options": ["Wario", "Donkey Kong", "Bowser", "King Boo"],
+    "correctIndex": 2,
+    "funFact": "Skuespilleren Jack Black lagde stemme til Bowser og sang endda det virale klaverhit 'Peaches' i filmen."
+  },
+  {
+    "id": "jmov-33",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "Hvilken spændende sport spiller troldmænd højt oppe i luften på kosteskafter i 'Harry Potter'-filmene?",
+    "options": ["Kostbold", "Quidditch", "Troldmandspolo", "Lynbold"],
+    "correctIndex": 1,
+    "funFact": "Hvis man fanger Det Gyldne Lyn, får holdet 150 point, og hele Quidditch-kampen slutter med det samme."
+  },
+  {
+    "id": "jmov-34",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "Hvilket berømt filmrumvæsen strander på Jorden, elsker slik og vil 'ringe hjem'?",
+    "options": ["Yoda", "Stitch", "Groot", "E.T."],
+    "correctIndex": 3,
+    "funFact": "E.T. står for Extra-Terrestrial, og hans cykeltur foran fuldmånen er en af filmhistoriens mest ikoniske scener."
+  },
+  {
+    "id": "jmov-35",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "Hvilken slags sandwich gemmer bjørnen Paddington under sin hat til nødstilfælde i 'Paddington'-filmene?",
+    "options": ["Marmelade", "Peanutbutter", "Ost og skinke", "Honning"],
+    "correctIndex": 0,
+    "funFact": "Paddington rejste hele vejen fra det mørkeste Peru til London og blev opkaldt efter banegården Paddington Station."
+  },
+  {
+    "id": "jmov-36",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "Hvilket animationsstudie har skabt 'Find Nemo', 'Inderst Inde' og 'De Utrolige'?",
+    "options": ["DreamWorks", "Illumination", "Pixar", "Warner Bros."],
+    "correctIndex": 2,
+    "funFact": "Pixars maskot, den hoppende skrivebordslampe Luxo Jr., var oprindeligt stjernen i en to minutter lang kortfilm fra 1986."
+  },
+  {
+    "id": "jmov-37",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "Hvad hedder den glade bygningsarbejder, der bliver forvekslet med 'Den Udvalgte' i 'LEGO Filmen'?",
+    "options": ["Vildstil", "Emmet", "Vitruvius", "Benny"],
+    "correctIndex": 1,
+    "funFact": "Næsten alting i 'LEGO Filmen' — inklusiv havbølger, skyer og eksplosioner — blev animeret af virtuelle LEGO-klodser."
+  },
+  {
+    "id": "jmov-38",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "Hvad hedder Han Solos og Chewbaccas legendariske rumskib i 'Star Wars'?",
+    "options": ["Enterprise", "Dødsstjernen", "X-Wing", "Millennium Falcon"],
+    "correctIndex": 3,
+    "funFact": "Skaberen George Lucas fik efter sigende idéen til Millennium Falcons skiveform ved at se på en hamburger med en oliven ved siden af."
+  },
+  {
+    "id": "jmov-39",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "Hvilket kæmpe blødt dyr forvandler 13-årige Mei Lee sig til i Pixars 'Rød', når hun bliver alt for begejstret?",
+    "options": ["En rød panda", "En grizzlybjørn", "En rød ræv", "En tiger"],
+    "correctIndex": 0,
+    "funFact": "'Rød' foregår i Toronto i 2002 og blev instrueret af Domee Shi, som tidligere vandt en Oscar for kortfilmen 'Bao'."
+  },
+  {
+    "id": "jmov-40",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "Hvad hedder den krammevenlige oppustelige sundhedsrobot i Disneys 'Big Hero 6'?",
+    "options": ["R2-D2", "Optimus", "Baymax", "Bumblebee"],
+    "correctIndex": 2,
+    "funFact": "Animatorerne designede Baymax' bløde oppustelige krop efter at have besøgt rigtige forskere i 'blød robotteknologi'."
+  },
+  {
+    "id": "jmov-41",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "Hvilken Marvel-superheltefilm foregår i det skjulte, højteknologiske afrikanske land Wakanda?",
+    "options": ["Doctor Strange", "Black Panther", "Captain Marvel", "Ant-Man"],
+    "correctIndex": 1,
+    "funFact": "'Black Panther' skrev historie som den allerførste superheltefilm, der nogensinde blev nomineret til en Oscar for bedste film."
+  },
+  {
+    "id": "jmov-42",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "Hvilket våben er den skotske prinsesse Merida mester i at skyde med i Pixars 'Modig'?",
+    "options": ["Et sværd", "En slangebøsse", "Et spyd", "Bue og pil"],
+    "correctIndex": 3,
+    "funFact": "Meridas vilde røde krøller krævede helt ny fysiksoftware fra Pixar for at animere over 111.000 enkelte krøller."
+  },
+  {
+    "id": "jmov-43",
+    "category": "movies",
+    "difficulty": "hard",
+    "prompt": "Hvilket berømt japansk animationsstudie står bag 'Chihiro og heksene' og 'Min nabo Totoro'?",
+    "options": ["Studio Ghibli", "Toei Animation", "Aardman Animations", "Blue Sky Studios"],
+    "correctIndex": 0,
+    "funFact": "'Chihiro og heksene' vandt en Oscar for bedste animationsfilm og blev hovedsageligt tegnet i hånden billede for billede."
+  },
+  {
+    "id": "jmov-44",
+    "category": "movies",
+    "difficulty": "hard",
+    "prompt": "Hvad var Walt Disneys allerførste tegnefilm i spillefilmslængde, der udkom i 1937?",
+    "options": ["Askepot", "Bambi", "Snehvide og de syv små dværge", "Dumbo"],
+    "correctIndex": 2,
+    "funFact": "Walt Disney modtog en særlig æres-Oscar for 'Snehvide' — én normal Oscar sammen med syv små mini-Oscars!"
+  },
+  {
+    "id": "jmov-45",
+    "category": "movies",
+    "difficulty": "hard",
+    "prompt": "Hvilket sci-fi-eventyr fra den lysende måne Pandora er verdens mest indtjenende film nogensinde?",
+    "options": ["Titanic", "Avatar", "Avengers: Endgame", "Jurassic World"],
+    "correctIndex": 1,
+    "funFact": "Instruktøren James Cameron samarbejdede med en sprogforsker om at opfinde et helt komplet sprog til Na'vi-folket på Pandora."
+  },
+  {
+    "id": "jmov-46",
+    "category": "movies",
+    "difficulty": "hard",
+    "prompt": "Hvilken ung hobbit bærer Herskerringen hele vejen til Dommedagsbjerget i 'Ringenes Herre'-filmene?",
+    "options": ["Bilbo Sækker", "Gandalf", "Aragorn", "Frodo Sækker"],
+    "correctIndex": 3,
+    "funFact": "Den storslåede trilogi blev optaget i New Zealands dramatiske bjerge og grønne bakker, hvor man stadig kan besøge Hobbiton."
+  },
+  {
+    "id": "jmov-47",
+    "category": "movies",
+    "difficulty": "hard",
+    "prompt": "Hvilken filmteknik skaber film som 'Walter og Trofast' og 'Coraline' ved at fotografere fysiske figurer ét lille ryk ad gangen?",
+    "options": ["Stop-motion-animation", "Green-screen", "Motion capture", "Time-lapse"],
+    "correctIndex": 0,
+    "funFact": "Stop-motion-animatorer tager ofte 24 separate billeder bare for at skabe ét enkelt sekunds glidende filmbevægelse."
+  },
+  {
+    "id": "jmov-48",
+    "category": "movies",
+    "difficulty": "hard",
+    "prompt": "Hvilken hektisk orange følelse flytter ind i Rileys hovedkvarter, da hun fylder 13 år i Pixars 'Inderst Inde 2'?",
+    "options": ["Misundelse", "Flovhed", "Angst", "Kedsomhed"],
+    "correctIndex": 2,
+    "funFact": "'Inderst Inde 2' strøg hurtigere over 1 milliard dollars i billetsalg end nogen tidligere animationsfilm."
+  },
+  {
+    "id": "jmov-49",
+    "category": "movies",
+    "difficulty": "hard",
+    "prompt": "Hvilken legendarisk filminstruktør bragte 'Jurassic Park', 'E.T.' og 'Indiana Jones' til biograferne?",
+    "options": ["George Lucas", "Steven Spielberg", "Christopher Nolan", "Tim Burton"],
+    "correctIndex": 1,
+    "funFact": "Steven Spielberg begyndte at lave hjemmevideoer med sin fars 8mm-kamera, da han kun var 12 år gammel."
+  },
+  {
+    "id": "jmov-50",
+    "category": "movies",
+    "difficulty": "hard",
+    "prompt": "Hvad hedder den grønhudede heks, som bliver venner med Glinda i filmmusicalen 'Wicked'?",
+    "options": ["Maleficent", "Ursula", "Dorothy", "Elphaba"],
+    "correctIndex": 3,
+    "funFact": "Navnet 'Elphaba' blev fundet på ud fra initialerne L-F-B fra L. Frank Baum — forfatteren til 'Troldmanden fra Oz'."
+  }
+]

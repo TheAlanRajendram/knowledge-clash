@@ -70,6 +70,7 @@ class VoiceDirector {
   private fallbackAudio: HTMLAudioElement | null = null;
 
   private muted = false;
+  private language: 'en' | 'da' = 'en';
   private readQuestionsEnabled = true;
   private speaking = false;
   private syntheticTalkUntil = 0;
@@ -81,6 +82,10 @@ class VoiceDirector {
   private lastPlayedByKey = new Map<string, number>();
 
   public clipsLoadedCount = 0;
+
+  setLanguage(lang: 'en' | 'da') {
+    this.language = lang === 'da' ? 'da' : 'en';
+  }
 
   unlock(sharedCtx?: AudioContext) {
     if (!this.ctx && typeof window !== 'undefined') {
@@ -356,64 +361,87 @@ class VoiceDirector {
       return;
     }
 
-    const name = event.playerName || 'A challenger';
+    const name = event.playerName || (this.language === 'da' ? 'En deltager' : 'A challenger');
+    const da = this.language === 'da';
     const fallbackMap: Record<
       typeof event.type,
       { clips: string[]; text: string; mood: HostMood }
     > = {
       shardForged: {
         clips: ['host_correct_high_1', 'host_correct_high_2'],
-        text: `${name} just forged a Knowledge Crown Shard${event.detail ? ` in ${event.detail}` : ''}!`,
+        text: da
+          ? `${name} smedede en Kronesplint${event.detail ? ` i ${event.detail}` : ''}!`
+          : `${name} just forged a Knowledge Crown Shard${event.detail ? ` in ${event.detail}` : ''}!`,
         mood: 'celebrate',
       },
       crownMatchPoint: {
         clips: ['host_act5_intro', 'host_act4_intro'],
-        text: `Match point! ${name} is ONE Crown Shard away from the Center Summit Finale!`,
+        text: da
+          ? `Matchbold! ${name} er kun ÉN Kronesplint fra Top-finalen!`
+          : `Match point! ${name} is ONE Crown Shard away from the Center Summit Finale!`,
         mood: 'hype',
       },
       lineup4xHit: {
         clips: ['host_correct_high_1', 'host_correct_high_2'],
-        text: `Masterstroke! ${name} nailed their 4x Lineup multiplier${event.detail ? ` on ${event.detail}` : ''}!`,
+        text: da
+          ? `Genistreg! ${name} ramte 4× multiplikatoren${event.detail ? ` i ${event.detail}` : ''}!`
+          : `Masterstroke! ${name} nailed their 4x Lineup multiplier${event.detail ? ` on ${event.detail}` : ''}!`,
         mood: 'celebrate',
       },
       lineup4xBust: {
         clips: ['host_correct_none_1', 'host_correct_none_2'],
-        text: `Ouch! ${name}'s 4x multiplier card goes up in smoke!`,
+        text: da
+          ? `Av! ${name}s 4× kort gik op i røg!`
+          : `Ouch! ${name}'s 4x multiplier card goes up in smoke!`,
         mood: 'shock',
       },
       photoFinish: {
         clips: ['host_podium_1', 'host_podium_2'],
-        text: `A razor-thin photo finish! Every single point mattered tonight!`,
+        text: da
+          ? `Et knivskarpt målfoto! Hvert eneste point talte i aften!`
+          : `A razor-thin photo finish! Every single point mattered tonight!`,
         mood: 'celebrate',
       },
       leadChange: {
         clips: ['host_standings_1', 'host_standings_2'],
-        text: `We have a brand-new leader at the top of Studio One — ${name} takes the crown!`,
+        text: da
+          ? `Ny føring i Studie Et — ${name} overtager tronen!`
+          : `We have a brand-new leader at the top of Studio One — ${name} takes the crown!`,
         mood: 'hype',
       },
       allInWin: {
         clips: ['host_correct_high_1', 'host_correct_high_2'],
-        text: `Nerves of steel! ${name} went ALL IN and doubled the vault!`,
+        text: da
+          ? `Nerver af stål! ${name} gik ALL IN og fordoblede puljen!`
+          : `Nerves of steel! ${name} went ALL IN and doubled the vault!`,
         mood: 'celebrate',
       },
       allInBust: {
         clips: ['host_correct_none_1', 'host_correct_none_2'],
-        text: `Heartbreak in the vault! ${name} gambled everything and came up short!`,
+        text: da
+          ? `Drama i boksen! ${name} satsede alt og missede!`
+          : `Heartbreak in the vault! ${name} gambled everything and came up short!`,
         mood: 'shock',
       },
       hugeComeback: {
         clips: ['host_standings_1', 'host_standings_2'],
-        text: `What a surge! ${name} rockets up the leaderboard!`,
+        text: da
+          ? `Sikke et comeback! ${name} brager op ad ranglisten!`
+          : `What a surge! ${name} rockets up the leaderboard!`,
         mood: 'hype',
       },
       unanimousCorrect: {
         clips: ['host_correct_high_1', 'host_correct_high_2'],
-        text: `Clean sweep! Every single contestant nailed that one!`,
+        text: da
+          ? `Rent bord! Alle deltagere svarede rigtigt!`
+          : `Clean sweep! Every single contestant nailed that one!`,
         mood: 'celebrate',
       },
       totalWipeout: {
         clips: ['host_correct_none_1', 'host_correct_none_2'],
-        text: `Total studio wipeout! Not a single contestant got that right!`,
+        text: da
+          ? `Total knockout! Ingen deltagere ramte den rigtige!`
+          : `Total studio wipeout! Not a single contestant got that right!`,
         mood: 'shock',
       },
     };
@@ -424,7 +452,6 @@ class VoiceDirector {
     const baseMeta = VOICE_CLIPS[clipId];
     if (!baseMeta) return;
 
-    // Play the studio vocal clip with custom context-aware lower-third subtitle
     this.playClipWithSubtitle(
       {
         ...baseMeta,
@@ -470,11 +497,12 @@ class VoiceDirector {
 
   /**
    * Plays a pre-generated Gemini 2.5 studio recording of a trivia question in Rex Sterling's
-   * exact voice (queued seamlessly after any intro line), falling back to Web Speech only if missing.
+   * exact voice (EN) or reads Danish questions cleanly via da-DK Web Speech until DA clips exist.
    */
   playQuestionClip(questionId: string, promptText: string, opts?: { interrupt?: boolean }) {
     if (!this.readQuestionsEnabled) return;
-    const clipId = `q_${questionId.toLowerCase().replace(/[^a-z0-9_]/g, '_')}`;
+    const normalizedId = questionId.toLowerCase().replace(/[^a-z0-9_]/g, '_');
+    const clipId = this.language === 'da' ? `da_q_${normalizedId}` : `q_${normalizedId}`;
     if (VOICE_CLIPS[clipId]) {
       this.playClip(clipId, { interrupt: opts?.interrupt, cooldownMs: 1200 });
       return;
@@ -490,14 +518,15 @@ class VoiceDirector {
   }
 
   playClip(clipId: string, opts?: { interrupt?: boolean; cooldownMs?: number }) {
-    const meta = VOICE_CLIPS[clipId];
+    const localizedId = this.language === 'da' && VOICE_CLIPS[`da_${clipId}`] ? `da_${clipId}` : clipId;
+    const meta = VOICE_CLIPS[localizedId];
     if (!meta) return;
 
     const now = Date.now();
     const cooldown = opts?.cooldownMs ?? 600;
-    const prev = this.lastPlayedByKey.get(clipId) || 0;
+    const prev = this.lastPlayedByKey.get(localizedId) || 0;
     if (now - prev < cooldown) return;
-    this.lastPlayedByKey.set(clipId, now);
+    this.lastPlayedByKey.set(localizedId, now);
 
     if (opts?.interrupt) {
       this.stopAll();
@@ -507,7 +536,7 @@ class VoiceDirector {
 
     if (this.speaking) {
       if (this.queue.length < 3) {
-        this.queue.push({ clipId });
+        this.queue.push({ clipId: localizedId });
       }
       return;
     }
@@ -707,8 +736,9 @@ class VoiceDirector {
     try {
       window.speechSynthesis.cancel();
       const utter = new SpeechSynthesisUtterance(questionText);
-      utter.rate = 1.06;
-      utter.pitch = 1.05;
+      utter.lang = this.language === 'da' ? 'da-DK' : 'en-US';
+      utter.rate = 1.04;
+      utter.pitch = 1.02;
       utter.volume = 0.92;
       utter.onstart = () => {
         this.speaking = true;

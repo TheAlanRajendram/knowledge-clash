@@ -1,0 +1,702 @@
+[
+  {
+    "id": "jani-1",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "What is the largest animal ever known to have lived on Earth?",
+    "options": [
+      "Blue whale",
+      "African elephant",
+      "Tyrannosaurus rex",
+      "Whale shark"
+    ],
+    "correctIndex": 0,
+    "funFact": "A blue whale's tongue alone can weigh as much as a full-grown elephant!"
+  },
+  {
+    "id": "jani-2",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Which land animal is the fastest sprinter in the world?",
+    "options": [
+      "Lion",
+      "Cheetah",
+      "Greyhound",
+      "Gazelle"
+    ],
+    "correctIndex": 1,
+    "funFact": "A cheetah can accelerate from 0 to 60 miles per hour in just three seconds—faster than many sports cars!"
+  },
+  {
+    "id": "jani-3",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "How many arms does a standard octopus have?",
+    "options": [
+      "6",
+      "10",
+      "8",
+      "12"
+    ],
+    "correctIndex": 2,
+    "funFact": "An octopus has suction cups along every arm that let it both grip objects and actually taste what it touches."
+  },
+  {
+    "id": "jani-4",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "What is a baby kangaroo called?",
+    "options": [
+      "A cub",
+      "A calf",
+      "A pup",
+      "A joey"
+    ],
+    "correctIndex": 3,
+    "funFact": "A newborn kangaroo joey is only about the size of a jellybean when it climbs into its mother's pouch!"
+  },
+  {
+    "id": "jani-5",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Which black-and-white bear from China eats almost nothing except bamboo?",
+    "options": [
+      "Giant panda",
+      "Grizzly bear",
+      "Polar bear",
+      "Sun bear"
+    ],
+    "correctIndex": 0,
+    "funFact": "Giant pandas spend up to 12 hours a day munching bamboo and even have a special thumb-like wrist bone to grip stalks."
+  },
+  {
+    "id": "jani-6",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Which tall African mammal has the longest neck of any living animal?",
+    "options": [
+      "Camel",
+      "Giraffe",
+      "Zebra",
+      "Moose"
+    ],
+    "correctIndex": 1,
+    "funFact": "A giraffe's tongue is about 18 inches long and dark purple-blue to help protect it from sunburn while eating high leaves."
+  },
+  {
+    "id": "jani-7",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "What kind of animal is a Komodo dragon?",
+    "options": [
+      "A crocodile",
+      "A snake",
+      "A lizard",
+      "A turtle"
+    ],
+    "correctIndex": 2,
+    "funFact": "Living on islands in Indonesia, the Komodo dragon is the largest and heaviest lizard on Earth, growing up to 10 feet long."
+  },
+  {
+    "id": "jani-8",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Which flightless bird uses its wings like flippers to zoom through icy ocean water?",
+    "options": [
+      "Puffin",
+      "Pelican",
+      "Flamingo",
+      "Penguin"
+    ],
+    "correctIndex": 3,
+    "funFact": "Instead of hollow bones like flying birds, penguins have solid, heavy bones that help them dive deep underwater."
+  },
+  {
+    "id": "jani-9",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "What is the only group of mammals capable of true powered flight?",
+    "options": [
+      "Bats",
+      "Flying squirrels",
+      "Sugar gliders",
+      "Owls"
+    ],
+    "correctIndex": 0,
+    "funFact": "Flying squirrels can only glide downward, whereas bats flap webbed wings made of stretched skin over long finger bones."
+  },
+  {
+    "id": "jani-10",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "How many legs does every true insect have?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "correctIndex": 1,
+    "funFact": "Insects also have three main body parts—head, thorax, and abdomen—and there are more than a million known species."
+  },
+  {
+    "id": "jani-11",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Which famous dinosaur's name literally means 'tyrant lizard king'?",
+    "options": [
+      "Velociraptor",
+      "Spinosaurus",
+      "Tyrannosaurus rex",
+      "Allosaurus"
+    ],
+    "correctIndex": 2,
+    "funFact": "A T. rex's banana-sized teeth could bite down with more force than any other land animal ever known!"
+  },
+  {
+    "id": "jani-12",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "What is a family group of lions living together called?",
+    "options": [
+      "A herd",
+      "A flock",
+      "A troop",
+      "A pride"
+    ],
+    "correctIndex": 3,
+    "funFact": "A lion's roar is so powerful that you can hear it from up to 5 miles away across the savanna."
+  },
+  {
+    "id": "jani-13",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Which slow-moving rainforest mammal spends most of its life hanging upside down in trees?",
+    "options": [
+      "Sloth",
+      "Lemur",
+      "Raccoon",
+      "Otter"
+    ],
+    "correctIndex": 0,
+    "funFact": "Sloths move so slowly that harmless green algae actually grows on their fur, helping them stay camouflaged in leafy trees!"
+  },
+  {
+    "id": "jani-14",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "What scientific word describes animals that eat only plants?",
+    "options": [
+      "Carnivores",
+      "Herbivores",
+      "Omnivores",
+      "Predators"
+    ],
+    "correctIndex": 1,
+    "funFact": "Elephants, giraffes, zebras, and giant Triceratops dinosaurs were all plant-eating herbivores."
+  },
+  {
+    "id": "jani-15",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Which lizard is famous for changing skin colors and moving each eye independently?",
+    "options": [
+      "Gecko",
+      "Iguana",
+      "Chameleon",
+      "Salamander"
+    ],
+    "correctIndex": 2,
+    "funFact": "Chameleons change color not just for camouflage, but also to show their mood and regulate their body temperature."
+  },
+  {
+    "id": "jani-16",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Which ocean predator has a skeleton made of bendy cartilage instead of hard bone?",
+    "options": [
+      "Tuna",
+      "Blue whale",
+      "Swordfish",
+      "Shark"
+    ],
+    "correctIndex": 3,
+    "funFact": "Sharks never run out of teeth—they grow new rows continuously and can go through thousands of teeth in a lifetime."
+  },
+  {
+    "id": "jani-17",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "What is the tallest and heaviest living bird on Earth?",
+    "options": [
+      "Ostrich",
+      "Eagle",
+      "Emu",
+      "Peacock"
+    ],
+    "correctIndex": 0,
+    "funFact": "An ostrich cannot fly, but it can sprint up to 43 miles per hour and lays the largest eggs of any living bird."
+  },
+  {
+    "id": "jani-18",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Which orange-and-black striped big cat is the largest member of the cat family?",
+    "options": [
+      "Jaguar",
+      "Tiger",
+      "Leopard",
+      "Cougar"
+    ],
+    "correctIndex": 1,
+    "funFact": "Just like human fingerprints, no two tigers in the world have the exact same stripe pattern."
+  },
+  {
+    "id": "jani-19",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "What stage does a caterpillar enter inside a chrysalis while transforming into a butterfly?",
+    "options": [
+      "Larva",
+      "Nymph",
+      "Pupa",
+      "Hatchling"
+    ],
+    "correctIndex": 2,
+    "funFact": "This dramatic body transformation from caterpillar to adult butterfly is called metamorphosis."
+  },
+  {
+    "id": "jani-20",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "Which Australian marsupial lives in eucalyptus trees and sleeps up to 20 hours a day?",
+    "options": [
+      "Possum",
+      "Kangaroo",
+      "Dingo",
+      "Koala"
+    ],
+    "correctIndex": 3,
+    "funFact": "Koalas have fingerprints so similar to human ones that even experts need a microscope to tell them apart!"
+  },
+  {
+    "id": "jani-21",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "What is a newly hatched baby frog with a swimming tail and gills called?",
+    "options": [
+      "A tadpole",
+      "A newt",
+      "A minnow",
+      "A larva"
+    ],
+    "correctIndex": 0,
+    "funFact": "As a tadpole grows, it slowly develops back legs, then front legs, and absorbs its tail before hopping onto land."
+  },
+  {
+    "id": "jani-22",
+    "category": "animals",
+    "difficulty": "easy",
+    "prompt": "What do camels actually store inside the humps on their backs?",
+    "options": [
+      "Water",
+      "Fat",
+      "Sand",
+      "Air"
+    ],
+    "correctIndex": 1,
+    "funFact": "Camels store energy-rich fat in their humps so they can travel for days across the desert when food is scarce."
+  },
+  {
+    "id": "jani-23",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "How many hearts beat inside an octopus?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "correctIndex": 2,
+    "funFact": "Two hearts pump blood to the octopus's gills, while the third heart pumps blood to the rest of its body."
+  },
+  {
+    "id": "jani-24",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "Why do wild polar bears and penguins never meet each other?",
+    "options": [
+      "Penguins sleep all winter",
+      "Polar bears live only in forests",
+      "Penguins live only in rivers",
+      "They live at opposite ends of Earth"
+    ],
+    "correctIndex": 3,
+    "funFact": "Wild polar bears live in the Arctic around the North Pole, while penguins live almost exclusively in the Southern Hemisphere!"
+  },
+  {
+    "id": "jani-25",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "Which tiny jewel-colored bird is the only bird that can hover and fly backward?",
+    "options": [
+      "Hummingbird",
+      "Robin",
+      "Sparrow",
+      "Kingfisher"
+    ],
+    "correctIndex": 0,
+    "funFact": "A hummingbird flaps its wings up to 80 times per second, making the soft humming sound that gives it its name."
+  },
+  {
+    "id": "jani-26",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "Which plant-eating dinosaur had three horns on its face and a giant bony frill?",
+    "options": [
+      "Brachiosaurus",
+      "Triceratops",
+      "Ankylosaurus",
+      "Diplodocus"
+    ],
+    "correctIndex": 1,
+    "funFact": "Triceratops means 'three-horned face,' and its huge skull could grow over 7 feet long!"
+  },
+  {
+    "id": "jani-27",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "What is a family group of wolves that hunts and travels together called?",
+    "options": [
+      "A pod",
+      "A colony",
+      "A pack",
+      "A swarm"
+    ],
+    "correctIndex": 2,
+    "funFact": "Wolves howl together to rally their pack, greet each other, and warn other packs to stay out of their territory."
+  },
+  {
+    "id": "jani-28",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "Which huge African mammal has a name from ancient Greek that literally means 'river horse'?",
+    "options": [
+      "Manatee",
+      "Walrus",
+      "Tapir",
+      "Hippopotamus"
+    ],
+    "correctIndex": 3,
+    "funFact": "Even though hippos spend up to 16 hours a day in water, they cannot actually swim—they walk and bounce along the riverbed!"
+  },
+  {
+    "id": "jani-29",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "What surprising color is a polar bear's skin underneath its white-looking fur?",
+    "options": [
+      "Black",
+      "Pink",
+      "White",
+      "Blue"
+    ],
+    "correctIndex": 0,
+    "funFact": "A polar bear's black skin absorbs warmth from the sun, while its hollow, clear hairs reflect light to look snow-white."
+  },
+  {
+    "id": "jani-30",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "Which unusual ocean fish lets the male carry the babies in a belly pouch until they hatch?",
+    "options": [
+      "Clownfish",
+      "Seahorse",
+      "Pufferfish",
+      "Stingray"
+    ],
+    "correctIndex": 1,
+    "funFact": "A male seahorse can give birth to dozens—or even hundreds—of tiny baby seahorses all at once!"
+  },
+  {
+    "id": "jani-31",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "What is the largest living land animal on Earth?",
+    "options": [
+      "White rhinoceros",
+      "Hippopotamus",
+      "African elephant",
+      "Polar bear"
+    ],
+    "correctIndex": 2,
+    "funFact": "An elephant's trunk contains roughly 40,000 muscles—more than the entire human body—yet it can pick up a single peanut!"
+  },
+  {
+    "id": "jani-32",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "Which duck-billed Australian mammal lays eggs instead of giving birth to live babies?",
+    "options": [
+      "Beaver",
+      "Otter",
+      "Wombat",
+      "Platypus"
+    ],
+    "correctIndex": 3,
+    "funFact": "The platypus and the echidna are the only egg-laying mammals in the world, a rare group called monotremes."
+  },
+  {
+    "id": "jani-33",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "Which bird of prey is the fastest animal on Earth when diving through the air?",
+    "options": [
+      "Peregrine falcon",
+      "Bald eagle",
+      "Snowy owl",
+      "Golden hawk"
+    ],
+    "correctIndex": 0,
+    "funFact": "During a high-speed hunting dive, a peregrine falcon can top 200 miles per hour!"
+  },
+  {
+    "id": "jani-34",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "Which dinosaur had two rows of large bony plates along its back and four spikes on its tail?",
+    "options": [
+      "Iguanodon",
+      "Stegosaurus",
+      "Brontosaurus",
+      "Parasaurolophus"
+    ],
+    "correctIndex": 1,
+    "funFact": "Even though Stegosaurus was as big as a bus, its brain was only about the size of a walnut!"
+  },
+  {
+    "id": "jani-35",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "What sweet liquid do honeybees collect from flowers to turn into honey?",
+    "options": [
+      "Tree sap",
+      "Dew",
+      "Nectar",
+      "Pollen dust"
+    ],
+    "correctIndex": 2,
+    "funFact": "Honeybees communicate where to find the best flowers by performing a figure-eight 'waggle dance' back at the hive!"
+  },
+  {
+    "id": "jani-36",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "Which tall pink bird gets its bright feather color from the tiny shrimp and algae it eats?",
+    "options": [
+      "Crane",
+      "Stork",
+      "Pelican",
+      "Flamingo"
+    ],
+    "correctIndex": 3,
+    "funFact": "Flamingos are actually born with gray feathers and slowly turn pink over their first couple of years from their diet."
+  },
+  {
+    "id": "jani-37",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "How many legs does a spider have?",
+    "options": [
+      "8",
+      "6",
+      "10",
+      "12"
+    ],
+    "correctIndex": 0,
+    "funFact": "Spiders are arachnids rather than insects, and spider silk is stronger than steel of the exact same thickness!"
+  },
+  {
+    "id": "jani-38",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "Which smart ocean mammal uses clicking sounds called echolocation to 'see' underwater?",
+    "options": [
+      "Sea lion",
+      "Dolphin",
+      "Manatee",
+      "Walrus"
+    ],
+    "correctIndex": 1,
+    "funFact": "Each bottlenose dolphin invents its own unique 'signature whistle' that works just like a personal name!"
+  },
+  {
+    "id": "jani-39",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "What is the largest species of penguin in the world?",
+    "options": [
+      "King penguin",
+      "Rockhopper penguin",
+      "Emperor penguin",
+      "Gentoo penguin"
+    ],
+    "correctIndex": 2,
+    "funFact": "Emperor penguins stand nearly 4 feet tall, and fathers balance a single egg on their feet for two freezing Antarctic months."
+  },
+  {
+    "id": "jani-40",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "Which orange-and-black butterfly migrates thousands of miles across North America to Mexico each fall?",
+    "options": [
+      "Swallowtail",
+      "Blue morpho",
+      "Painted lady",
+      "Monarch butterfly"
+    ],
+    "correctIndex": 3,
+    "funFact": "Monarch butterflies travel up to 3,000 miles to the exact same mountain forests their great-grandparents visited!"
+  },
+  {
+    "id": "jani-41",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "Which large mammal's horn is made of keratin—the exact same protein as human hair and fingernails?",
+    "options": [
+      "Rhinoceros",
+      "Elephant",
+      "Narwhal",
+      "Moose"
+    ],
+    "correctIndex": 0,
+    "funFact": "Unlike deer antlers or ivory tusks, a rhino's horn has no bone core inside it at all."
+  },
+  {
+    "id": "jani-42",
+    "category": "animals",
+    "difficulty": "medium",
+    "prompt": "What do we call a large group of fish swimming together in the same direction?",
+    "options": [
+      "A fleet",
+      "A school",
+      "A herd",
+      "A flock"
+    ],
+    "correctIndex": 1,
+    "funFact": "Swimming in a tightly packed school makes hundreds of small fish look like one giant creature to confuse predators."
+  },
+  {
+    "id": "jani-43",
+    "category": "animals",
+    "difficulty": "hard",
+    "prompt": "What color is the blood of an octopus because it uses copper instead of iron to carry oxygen?",
+    "options": [
+      "Green",
+      "Yellow",
+      "Blue",
+      "Clear"
+    ],
+    "correctIndex": 2,
+    "funFact": "Copper-based blue blood works much better than red blood at carrying oxygen in icy, deep ocean water."
+  },
+  {
+    "id": "jani-44",
+    "category": "animals",
+    "difficulty": "hard",
+    "prompt": "Which burrowing Australian marsupial is the only known animal that produces cube-shaped poop?",
+    "options": [
+      "Koala",
+      "Quokka",
+      "Tasmanian devil",
+      "Wombat"
+    ],
+    "correctIndex": 3,
+    "funFact": "Wombats stack their square droppings on rocks and logs to mark territory, and the flat sides stop them from rolling away!"
+  },
+  {
+    "id": "jani-45",
+    "category": "animals",
+    "difficulty": "hard",
+    "prompt": "Which pink-gilled Mexican salamander can regrow lost legs, tails, and even parts of its heart?",
+    "options": [
+      "Axolotl",
+      "Gecko",
+      "Newt",
+      "Mudskipper"
+    ],
+    "correctIndex": 0,
+    "funFact": "Axolotls keep their feathery gills and stay underwater for their entire lives instead of moving onto land like most salamanders."
+  },
+  {
+    "id": "jani-46",
+    "category": "animals",
+    "difficulty": "hard",
+    "prompt": "How many neck bones does a giraffe have—the exact same number as a human?",
+    "options": [
+      "5",
+      "7",
+      "14",
+      "21"
+    ],
+    "correctIndex": 1,
+    "funFact": "Almost all mammals have 7 neck bones—a giraffe's neck bones are just stretched out to nearly 10 inches each!"
+  },
+  {
+    "id": "jani-47",
+    "category": "animals",
+    "difficulty": "hard",
+    "prompt": "Which seabird has the widest wingspan of any living bird, stretching up to 11 feet across?",
+    "options": [
+      "Andean condor",
+      "Bald eagle",
+      "Wandering albatross",
+      "Great white pelican"
+    ],
+    "correctIndex": 2,
+    "funFact": "A wandering albatross can glide over the ocean for hours without flapping its wings once!"
+  },
+  {
+    "id": "jani-48",
+    "category": "animals",
+    "difficulty": "hard",
+    "prompt": "What is the only mammal in the world completely covered in hard, overlapping scales?",
+    "options": [
+      "Armadillo",
+      "Porcupine",
+      "Hedgehog",
+      "Pangolin"
+    ],
+    "correctIndex": 3,
+    "funFact": "When threatened by a lion or hyena, a pangolin rolls into a tight, armored ball that almost no predator can pry open."
+  },
+  {
+    "id": "jani-49",
+    "category": "animals",
+    "difficulty": "hard",
+    "prompt": "Which prehistoric flying reptiles soared over the Mesozoic skies alongside dinosaurs—without actually being dinosaurs?",
+    "options": [
+      "Pterosaurs",
+      "Velociraptors",
+      "Brachiosaurs",
+      "Ankylosaurs"
+    ],
+    "correctIndex": 0,
+    "funFact": "The largest pterosaur, Quetzalcoatlus, had a wingspan as wide as a small fighter jet!"
+  },
+  {
+    "id": "jani-50",
+    "category": "animals",
+    "difficulty": "hard",
+    "prompt": "Which famous black-and-white ocean predator is actually the largest member of the dolphin family?",
+    "options": [
+      "Beluga",
+      "Orca",
+      "Narwhal",
+      "Sperm whale"
+    ],
+    "correctIndex": 1,
+    "funFact": "Orcas are often called killer whales, and they live in tight-knit family pods with their own distinct dialects of calls."
+  }
+]

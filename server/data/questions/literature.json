@@ -375,7 +375,7 @@
     ],
     "correctIndex": 3,
     "funFact": "Swift's fictional flying island of Laputa even imagined Mars having two moons—151 years before astronomers discovered them.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "id": "art-28",
@@ -403,7 +403,7 @@
     ],
     "correctIndex": 3,
     "funFact": "Jane Eyre's bold closing chapter famously begins with the direct address: 'Reader, I married him.'",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "id": "art-30",
@@ -417,7 +417,7 @@
     ],
     "correctIndex": 0,
     "funFact": "Sewell wrote the book to protest cruel bearing reins, directly inspiring stronger animal welfare laws in Britain.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "id": "art-31",
@@ -450,16 +450,16 @@
   {
     "id": "art-33",
     "category": "literature",
-    "prompt": "Which 18th-century Chinese Qing Dynasty masterpiece by Cao Xueqin chronicles the decline of the aristocratic Jia family?",
+    "difficulty": "hard",
+    "prompt": "What male pen name did Charlotte Brontë use when she first published \"Jane Eyre\" in 1847?",
     "options": [
-      "Journey to the West",
-      "Water Margin",
-      "Romance of the Three Kingdoms",
-      "Dream of the Red Chamber"
+      "George Eliot",
+      "Ellis Bell",
+      "Acton Bell",
+      "Currer Bell"
     ],
     "correctIndex": 3,
-    "funFact": "Its study is so vast in China that an entire scholarly discipline called 'Redology' is devoted to the book.",
-    "difficulty": "hard"
+    "funFact": "All three Brontë sisters used gender-neutral pseudonyms sharing their real initials: Charlotte was Currer Bell, Emily was Ellis Bell, and Anne was Acton Bell."
   },
   {
     "id": "art-34",
@@ -492,30 +492,30 @@
   {
     "id": "art-36",
     "category": "literature",
-    "prompt": "Which 1862 Ivan Turgenev novel popularized the term 'nihilist' through the rebellious medical student Bazarov?",
+    "difficulty": "hard",
+    "prompt": "What was the real birth name of the English author who wrote \"1984\" and \"Animal Farm\" as George Orwell?",
     "options": [
-      "Dead Souls",
-      "Oblomov",
-      "Fathers and Sons",
-      "A Hero of Our Time"
+      "Charles John Huffam",
+      "Samuel Langhorne Clemens",
+      "Eric Arthur Blair",
+      "William Cuthbert Faulkner"
     ],
     "correctIndex": 2,
-    "funFact": "Turgenev's balanced portrait angered both conservative aristocrats and radical Russian youths at the same time.",
-    "difficulty": "hard"
+    "funFact": "He picked the pen name George Orwell in 1933 after Britain’s patron saint and the River Orwell in Suffolk, which he loved visiting."
   },
   {
     "id": "art-37",
     "category": "literature",
-    "prompt": "Which Brazilian realist classic by Machado de Assis is narrated playfully from beyond the grave by its deceased protagonist?",
+    "difficulty": "hard",
+    "prompt": "What was the original working title of Jane Austen’s \"Pride and Prejudice\" when she drafted it in the 1790s?",
     "options": [
-      "Dom Casmurro",
-      "The Guarani",
-      "O Cortiço",
-      "The Posthumous Memoirs of Brás Cubas"
+      "Elinor and Marianne",
+      "Susan",
+      "Lady Susan",
+      "First Impressions"
     ],
     "correctIndex": 3,
-    "funFact": "Published in 1881, the novel opens with a cheeky dedication 'to the worm that first gnawed the cold flesh of my corpse.'",
-    "difficulty": "hard"
+    "funFact": "Austen’s father pitched \"First Impressions\" to a London publisher in 1797, who rejected it sight unseen—16 years before the revised novel became a classic."
   },
   {
     "id": "art-38",
@@ -1052,16 +1052,16 @@
   {
     "id": "art-76",
     "category": "literature",
-    "prompt": "Which ancient Sanskrit playwright authored the beloved classical Indian romance 'Shakuntala'?",
+    "difficulty": "hard",
+    "prompt": "Which Agatha Christie murder-mystery play has run in London’s West End since 1952, making it the world’s longest-running play?",
     "options": [
-      "Valmiki",
-      "Vyasa",
-      "Kālidāsa",
-      "Bhāsa"
+      "Witness for the Prosecution",
+      "And Then There Were None",
+      "The Mousetrap",
+      "Murder on the Nile"
     ],
     "correctIndex": 2,
-    "funFact": "When translated into English in 1789, Shakuntala amazed European Romantic poets including Johann Wolfgang von Goethe.",
-    "difficulty": "hard"
+    "funFact": "At the end of every performance, the cast traditionally asks the audience to keep the killer’s identity a secret—a tradition kept alive for over 70 years."
   },
   {
     "id": "art-77",
@@ -1276,30 +1276,30 @@
   {
     "id": "art-92",
     "category": "literature",
-    "prompt": "In Old English poetry like 'Beowulf,' what is a poetic two-word compound metaphor such as 'whale-road' for the sea?",
+    "difficulty": "hard",
+    "prompt": "Which Shakespeare play contains the famously quirky stage direction \"Exit, pursued by a bear\"?",
     "options": [
-      "Caesura",
-      "Enjambment",
-      "Kenning",
-      "Zeugma"
+      "The Tempest",
+      "As You Like It",
+      "The Winter’s Tale",
+      "Cymbeline"
     ],
     "correctIndex": 2,
-    "funFact": "Old Norse and Anglo-Saxon poets delighted in kennings like 'bone-house' for the human body and 'sky-candle' for the sun.",
-    "difficulty": "hard"
+    "funFact": "Scholars still debate whether Elizabethan troupes staged the scene with an actor in a bear suit or a real tame bear from the nearby Southwark bear pits."
   },
   {
     "id": "art-93",
     "category": "literature",
-    "prompt": "Which figure of speech substitutes a part for the whole, as when a sailor yells 'all hands on deck'?",
+    "difficulty": "hard",
+    "prompt": "Which 19th-century American poet wrote \"Leaves of Grass\" and the Abraham Lincoln elegy \"O Captain! My Captain!\"?",
     "options": [
-      "Litotes",
-      "Chiasmus",
-      "Anaphora",
-      "Synecdoche"
+      "Henry Wadsworth Longfellow",
+      "Ralph Waldo Emerson",
+      "Carl Sandburg",
+      "Walt Whitman"
     ],
     "correctIndex": 3,
-    "funFact": "Synecdoche comes from a Greek term meaning 'simultaneous understanding' and is a specialized cousin of metonymy.",
-    "difficulty": "hard"
+    "funFact": "Whitman self-published the first edition of \"Leaves of Grass\" in 1855 with just 12 poems and kept revising and expanding it until his death in 1892."
   },
   {
     "id": "art-94",
@@ -1318,16 +1318,16 @@
   {
     "id": "art-95",
     "category": "literature",
-    "prompt": "Which Tang Dynasty poet nicknamed the 'Immortal Poet' wrote celebratory verses to wine and the moon?",
+    "difficulty": "hard",
+    "prompt": "Which Scottish sailor marooned on a remote Pacific island for four years inspired Daniel Defoe’s \"Robinson Crusoe\"?",
     "options": [
-      "Du Fu",
-      "Li Bai",
-      "Wang Wei",
-      "Bai Juyi"
+      "William Dampier",
+      "Alexander Selkirk",
+      "Robert Louis Stevenson",
+      "John Paul Jones"
     ],
     "correctIndex": 1,
-    "funFact": "Folk legend claims Li Bai drowned while leaning out of a boat to embrace the moon's reflection on the Yangtze River.",
-    "difficulty": "hard"
+    "funFact": "Surviving on wild goats and turnips on an island off Chile from 1704 to 1709, Selkirk returned to Britain as a celebrity—and the island is now officially named Robinson Crusoe Island."
   },
   {
     "id": "art-96",
@@ -1467,7 +1467,7 @@
     ],
     "correctIndex": 3,
     "funFact": "It started life in 1978 as a BBC Radio 4 comedy serial before expanding into a five-book 'trilogy.'",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "id": "art-106",
@@ -1570,16 +1570,16 @@
   {
     "id": "art-113",
     "category": "literature",
-    "prompt": "Which Polish sci-fi author wrote 'Solaris,' depicting scientists trying to communicate with a sentient ocean planet?",
+    "difficulty": "hard",
+    "prompt": "Under what pen name did Stephen King publish early novels like \"The Running Man\" and \"Thinner\" to test his luck?",
     "options": [
-      "Karel Čapek",
-      "Arkady Strugatsky",
-      "Andrzej Sapkowski",
-      "Stanisław Lem"
+      "Robert Galbraith",
+      "John Swithen",
+      "Dean Koontz",
+      "Richard Bachman"
     ],
     "correctIndex": 3,
-    "funFact": "Lem's works have been translated into over 40 languages and adapted for cinema by both Andrei Tarkovsky and Steven Soderbergh.",
-    "difficulty": "hard"
+    "funFact": "A Washington, D.C. bookstore clerk exposed the secret in 1985 after noticing stylistic similarities and checking copyright records at the Library of Congress."
   },
   {
     "id": "art-114",
@@ -1663,7 +1663,7 @@
     ],
     "correctIndex": 1,
     "funFact": "The royal king and queen appear only as a faint reflection in a wall mirror at the very back of the room.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "art-120",
@@ -1691,7 +1691,7 @@
     ],
     "correctIndex": 3,
     "funFact": "Gentileschi built an international career across Florence, Rome, Naples, and London, famed for her fierce biblical heroines.",
-    "difficulty": "medium"
+    "difficulty": "hard"
   },
   {
     "id": "art-122",
@@ -1710,7 +1710,7 @@
   {
     "id": "art-123",
     "category": "literature",
-    "prompt": "Which 1434 painting by Jan van Eyck features a Flemish merchant, his richly robed companion, and a tiny convex mirror showing the artist?",
+    "prompt": "Which 1434 painting by Jan van Eyck shows a Flemish merchant, his companion, and a tiny convex mirror?",
     "options": [
       "The Ghent Altarpiece",
       "The Arnolfini Portrait",
@@ -2074,21 +2074,21 @@
   {
     "id": "art-149",
     "category": "literature",
-    "prompt": "Which Swedish visionary painted bold, non-representational spiritual abstractions in 1906—years before Kandinsky and Mondrian?",
+    "difficulty": "hard",
+    "prompt": "What is the name of the only painting Vincent van Gogh is widely documented to have sold during his lifetime?",
     "options": [
-      "Sonia Delaunay",
-      "Natalia Goncharova",
-      "Tamara de Lempicka",
-      "Hilma af Klint"
+      "Sunflowers",
+      "Café Terrace at Night",
+      "The Potato Eaters",
+      "The Red Vineyard"
     ],
     "correctIndex": 3,
-    "funFact": "Af Klint stipulated in her will that her abstract paintings stay hidden for 20 years after her death because she felt the world wasn't ready.",
-    "difficulty": "hard"
+    "funFact": "Belgian painter Anna Boch bought \"The Red Vineyard\" in Brussels in 1890 for 400 francs—just months before van Gogh’s death."
   },
   {
     "id": "art-150",
     "category": "literature",
-    "prompt": "Which French painter partnered closely with Pablo Picasso between 1907 and 1914 to co-invent Analytic and Synthetic Cubism?",
+    "prompt": "Which French painter partnered closely with Pablo Picasso between 1907 and 1914 to co-invent Cubism?",
     "options": [
       "Georges Braque",
       "Fernand Léger",
@@ -2102,16 +2102,16 @@
   {
     "id": "art-151",
     "category": "literature",
-    "prompt": "Which Russian avant-garde pioneer founded Suprematism and shocked 1915 Petrograd audiences with his stark painting 'Black Square'?",
+    "difficulty": "hard",
+    "prompt": "Which Spanish Surrealist artist designed the iconic daisy-shaped logo for Chupa Chups lollipops in 1969?",
     "options": [
-      "El Lissitzky",
-      "Kazimir Malevich",
-      "Marc Chagall",
-      "Alexander Rodchenko"
+      "Joan Miró",
+      "Salvador Dalí",
+      "Pablo Picasso",
+      "René Magritte"
     ],
     "correctIndex": 1,
-    "funFact": "Malevich hung Black Square high in the upper corner of the exhibition room—the traditional 'red corner' reserved for Russian Orthodox icons.",
-    "difficulty": "hard"
+    "funFact": "Dalí sketched the red-and-yellow daisy in less than an hour over coffee and insisted the logo sit right on top of the lollipop wrapper so it would always stay visible."
   },
   {
     "id": "art-152",
@@ -2130,16 +2130,16 @@
   {
     "id": "art-153",
     "category": "literature",
-    "prompt": "Which Harlem Renaissance painter chronicled the Great Migration of Black Americans northward across a celebrated 60-panel series?",
+    "difficulty": "hard",
+    "prompt": "What new title was given to Banksy’s \"Girl with Balloon\" after it dramatically self-shredded at a 2018 Sotheby’s auction?",
     "options": [
-      "Romare Bearden",
-      "Aaron Douglas",
-      "Horace Pippin",
-      "Jacob Lawrence"
+      "Girl in Shreds",
+      "Exit Through the Frame",
+      "Balloon Boy",
+      "Love Is in the Bin"
     ],
     "correctIndex": 3,
-    "funFact": "Lawrence was only 23 years old when he completed The Migration Series in 1941, painting all 60 tempera panels simultaneously for uniform color.",
-    "difficulty": "hard"
+    "funFact": "The stunt backfired—in a good way for the buyer: when \"Love Is in the Bin\" returned to auction in 2021, it sold for £18.5 million, over 18 times its original price."
   },
   {
     "id": "art-154",
@@ -2340,30 +2340,30 @@
   {
     "id": "art-168",
     "category": "literature",
-    "prompt": "Which Hellenistic marble sculpture in the Vatican depicts a Trojan priest and his two sons struggling against giant sea serpents?",
+    "difficulty": "hard",
+    "prompt": "Which famous London contemporary art museum occupies the cavernous former Bankside Power Station along the River Thames?",
     "options": [
-      "Farnese Hercules",
-      "Dying Gaul",
-      "Laocoön and His Sons",
-      "Apollo Belvedere"
+      "National Gallery",
+      "Victoria and Albert Museum",
+      "Tate Modern",
+      "Saatchi Gallery"
     ],
     "correctIndex": 2,
-    "funFact": "Unearthed in a Roman vineyard in 1506, Michelangelo was summoned on the spot to witness its excavation.",
-    "difficulty": "hard"
+    "funFact": "Opened in 2000, Tate Modern kept the power station’s massive brick chimney and vast Turbine Hall, which now hosts monumental site-specific installations."
   },
   {
     "id": "art-169",
     "category": "literature",
-    "prompt": "Which Romanian-born minimalist pioneer carved the sleek, abstract bronze sculpture 'Bird in Space'?",
+    "difficulty": "hard",
+    "prompt": "Which Boston museum suffered the world’s largest unsolved art heist in 1990, losing works by Vermeer and Rembrandt?",
     "options": [
-      "Umberto Boccioni",
-      "Barbara Hepworth",
-      "Naum Gabo",
-      "Constantin Brâncuși"
+      "Museum of Fine Arts, Boston",
+      "Clark Art Institute",
+      "Barnes Foundation",
+      "Isabella Stewart Gardner Museum"
     ],
     "correctIndex": 3,
-    "funFact": "In 1926, U.S. customs officials tried to tax Bird in Space as 'kitchen utensils,' triggering a landmark court case defining modern art.",
-    "difficulty": "hard"
+    "funFact": "Two thieves disguised as Boston police officers stole 13 works worth over $500 million; the museum still hangs their empty frames as placeholders awaiting their return."
   },
   {
     "id": "art-170",
@@ -2391,7 +2391,7 @@
     ],
     "correctIndex": 1,
     "funFact": "Notre-Dame de Paris was among the very first cathedrals to employ flying buttresses on a monumental scale in the 1180s.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "art-172",
@@ -2405,7 +2405,7 @@
     ],
     "correctIndex": 2,
     "funFact": "Though fiercely criticized before its 1989 opening, the 21-meter glass pyramid quickly became one of Paris's most beloved landmarks.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "art-173",
@@ -2536,30 +2536,30 @@
   {
     "id": "art-182",
     "category": "literature",
-    "prompt": "Which ancient Roman architectural treatise by Vitruvius inspired Leonardo da Vinci's famous 'Vitruvian Man' drawing?",
+    "difficulty": "hard",
+    "prompt": "In Arthur Conan Doyle’s stories, what is the name of Sherlock Holmes’s even smarter older brother who advises the British government?",
     "options": [
-      "De architectura",
-      "Naturalis Historia",
-      "Four Books of Architecture",
-      "On the Art of Building"
+      "Mycroft Holmes",
+      "Sherrinford Holmes",
+      "Reginald Holmes",
+      "Arthur Holmes"
     ],
     "correctIndex": 0,
-    "funFact": "Vitruvius insisted every great building must achieve three virtues: firmitas (strength), utilitas (utility), and venustas (beauty).",
-    "difficulty": "hard"
+    "funFact": "Sherlock himself admits that Mycroft has superior powers of deduction, though he jokes his older brother is far too fond of comfort to do legwork."
   },
   {
     "id": "art-183",
     "category": "literature",
-    "prompt": "Which 16th-century Venetian architect's symmetrical villas and temple porticos directly inspired the White House and Thomas Jefferson's Monticello?",
+    "difficulty": "hard",
+    "prompt": "Which English architect rebuilt St Paul’s Cathedral and dozens of churches after the Great Fire of London in 1666?",
     "options": [
-      "Giacomo Barozzi da Vignola",
-      "Andrea Palladio",
-      "Baldassare Longhena",
-      "Giorgio Vasari"
+      "Inigo Jones",
+      "Christopher Wren",
+      "John Nash",
+      "Norman Foster"
     ],
     "correctIndex": 1,
-    "funFact": "In 2010, the U.S. Congress formally passed a resolution honoring Palladio as the 'Father of American Architecture.'",
-    "difficulty": "hard"
+    "funFact": "Buried inside St Paul’s Cathedral itself, Wren’s Latin epitaph famously translates to: \"Reader, if you seek his monument, look around you.\""
   },
   {
     "id": "art-184",
@@ -2601,7 +2601,7 @@
     ],
     "correctIndex": 0,
     "funFact": "He first spun the tale aloud during a sunny 1862 Thames rowing trip to amuse ten-year-old Alice Liddell and her sisters.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "art-187",
@@ -2629,7 +2629,7 @@
     ],
     "correctIndex": 2,
     "funFact": "Maus became the very first graphic novel in history to receive a Pulitzer Prize, earning a Special Citation.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "art-189",
@@ -2699,7 +2699,7 @@
     ],
     "correctIndex": 3,
     "funFact": "Lindgren invented the character's name and wild stories at bedside while caring for her seven-year-old daughter Karin, who had pneumonia.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "id": "art-194",
@@ -2713,7 +2713,7 @@
     ],
     "correctIndex": 0,
     "funFact": "Jansson originally drew a grumpy little Moomin figure as a humorous signature beside her political cartoons during World War II.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "id": "art-195",
@@ -2741,7 +2741,7 @@
     ],
     "correctIndex": 2,
     "funFact": "Vincent van Gogh laid impasto oil paint onto his canvases so thickly that some works took weeks or even months to fully dry.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "art-197",
@@ -2783,7 +2783,7 @@
     ],
     "correctIndex": 1,
     "funFact": "Derived from the Italian fumo ('smoke'), sfumato creates the famously enigmatic corners of the Mona Lisa's smile and eyes.",
-    "difficulty": "medium"
+    "difficulty": "hard"
   },
   {
     "id": "art-200",
@@ -2886,29 +2886,29 @@
   {
     "id": "art-207",
     "category": "literature",
-    "prompt": "What art-conservation term refers to an earlier painted sketch or altered pose that gradually becomes visible beneath top paint layers?",
+    "difficulty": "hard",
+    "prompt": "Which former MI6 officer wrote the classic Cold War spy novel \"Tinker Tailor Soldier Spy\"?",
     "options": [
-      "Craquelure",
-      "Pentimento",
-      "Gesso",
-      "Underpainting"
+      "Ian Fleming",
+      "John le Carré",
+      "Graham Greene",
+      "Len Deighton"
     ],
     "correctIndex": 1,
-    "funFact": "Pentimento comes from the Italian word for 'repentance'—revealing where a master changed their mind mid-painting.",
-    "difficulty": "hard"
+    "funFact": "Born David Cornwell, he worked for both MI5 and MI6 during the 1950s and 1960s and adopted a French-sounding pen name because active officers couldn’t publish under their own names."
   },
   {
     "id": "art-208",
     "category": "literature",
-    "prompt": "Which ancient painting technique binds pigments with hot melted beeswax, famously used on lifelike Egyptian Fayum mummy portraits?",
+    "difficulty": "hard",
+    "prompt": "Which 1953 spy novel by Ian Fleming first introduced British secret agent James Bond to the world?",
     "options": [
-      "Gouache",
-      "Casein",
-      "Encaustic",
-      "Silverpoint"
+      "Dr. No",
+      "Live and Let Die",
+      "Casino Royale",
+      "From Russia, with Love"
     ],
     "correctIndex": 2,
-    "funFact": "Sealed naturally by wax, two-thousand-year-old Fayum portraits from Roman Egypt retain colors nearly as vivid as the day they were painted.",
-    "difficulty": "hard"
+    "funFact": "Ian Fleming borrowed the name \"James Bond\" from an American ornithologist whose book \"Birds of the West Indies\" sat on his desk in Jamaica, wanting a plain, ordinary-sounding name."
   }
 ]

@@ -1,0 +1,452 @@
+[
+  {
+    "id": "jspc-1",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "Which planet is known as the Red Planet because of rusty iron dust covering its surface?",
+    "options": ["Mars", "Venus", "Mercury", "Saturn"],
+    "correctIndex": 0,
+    "funFact": "Mars has the tallest volcano in the entire solar system — Olympus Mons, nearly three times taller than Mount Everest!"
+  },
+  {
+    "id": "jspc-2",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "Which planet in our solar system is the largest?",
+    "options": ["Saturn", "Jupiter", "Neptune", "Uranus"],
+    "correctIndex": 1,
+    "funFact": "Jupiter is so huge that more than 1,300 Earths could fit inside it!"
+  },
+  {
+    "id": "jspc-3",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "Which planet is famous for its dazzling, wide rings made of ice and rock?",
+    "options": ["Mars", "Mercury", "Saturn", "Venus"],
+    "correctIndex": 2,
+    "funFact": "Saturn's rings stretch hundreds of thousands of kilometers wide, yet in many places they are thinner than a house!"
+  },
+  {
+    "id": "jspc-4",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "What is the name of the galaxy that contains Earth and our entire solar system?",
+    "options": ["Andromeda", "Whirlpool", "Sombrero", "The Milky Way"],
+    "correctIndex": 3,
+    "funFact": "The Milky Way contains between 100 billion and 400 billion stars!"
+  },
+  {
+    "id": "jspc-5",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "Which planet is closest to the Sun?",
+    "options": ["Mercury", "Venus", "Earth", "Mars"],
+    "correctIndex": 0,
+    "funFact": "A year on Mercury is super short — it zips all the way around the Sun in just 88 Earth days!"
+  },
+  {
+    "id": "jspc-6",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "What huge glowing star sits at the center of our solar system?",
+    "options": ["Polaris", "The Sun", "Sirius", "Betelgeuse"],
+    "correctIndex": 1,
+    "funFact": "Light from the Sun takes about 8 minutes and 20 seconds to travel across space to reach Earth."
+  },
+  {
+    "id": "jspc-7",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "How many planets are officially recognized in our solar system?",
+    "options": ["Seven", "Nine", "Eight", "Ten"],
+    "correctIndex": 2,
+    "funFact": "In order from the Sun, the eight planets are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune."
+  },
+  {
+    "id": "jspc-8",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "What force keeps planets orbiting around the Sun and keeps our feet planted on Earth?",
+    "options": ["Magnetism", "Friction", "Electricity", "Gravity"],
+    "correctIndex": 3,
+    "funFact": "Because the Moon has weaker gravity than Earth, you could jump about six times higher on the Moon!"
+  },
+  {
+    "id": "jspc-9",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "What do we call a scientist or explorer trained to travel and work in space?",
+    "options": ["Astronaut", "Archaeologist", "Geologist", "Botanist"],
+    "correctIndex": 0,
+    "funFact": "The word 'astronaut' comes from Greek words meaning 'star sailor'!"
+  },
+  {
+    "id": "jspc-10",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "What happens during a solar eclipse?",
+    "options": ["The Sun disappears for a week", "The Moon passes between Earth and the Sun", "Mars blocks the Moon", "Earth stops spinning"],
+    "correctIndex": 1,
+    "funFact": "Even though the Sun is 400 times wider than the Moon, it is also 400 times farther away — making them look the exact same size in our sky!"
+  },
+  {
+    "id": "jspc-11",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "Which planet is the third planet from the Sun — and the only known world with liquid oceans and life?",
+    "options": ["Mars", "Venus", "Earth", "Jupiter"],
+    "correctIndex": 2,
+    "funFact": "Earth sits in the 'Goldilocks Zone' — not too hot and not too cold, just right for liquid water."
+  },
+  {
+    "id": "jspc-12",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "What do we call a bright streak of light in the night sky when a tiny space rock burns up in Earth's atmosphere?",
+    "options": ["A black hole", "A nebula", "A pulsar", "A shooting star (meteor)"],
+    "correctIndex": 3,
+    "funFact": "Most shooting stars are caused by space dust no bigger than a grain of sand!"
+  },
+  {
+    "id": "jspc-13",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "What tool do astronomers look through to see distant planets, craters on the Moon, and faraway galaxies?",
+    "options": ["A telescope", "A microscope", "A compass", "A barometer"],
+    "correctIndex": 0,
+    "funFact": "Galileo improved the telescope in 1609 and became the first person to spot Jupiter's four largest moons!"
+  },
+  {
+    "id": "jspc-14",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "Which icy dwarf planet used to be counted as the ninth planet until 2006?",
+    "options": ["Eris", "Pluto", "Ceres", "Titan"],
+    "correctIndex": 1,
+    "funFact": "In 2015, the New Horizons spacecraft flew past Pluto and discovered a giant heart-shaped glacier of frozen nitrogen!"
+  },
+  {
+    "id": "jspc-15",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "What causes day and night on Earth?",
+    "options": ["The Moon turning on and off", "Clouds covering the Sun", "Earth spinning on its axis", "The Sun orbiting Earth"],
+    "correctIndex": 2,
+    "funFact": "Earth makes one complete spin every 24 hours, moving at over 1,600 kilometers per hour at the equator!"
+  },
+  {
+    "id": "jspc-16",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "What pulls Earth's ocean tides up and down each day?",
+    "options": ["Mars's winds", "Jupiter's rings", "Shooting stars", "The Moon's gravity"],
+    "correctIndex": 3,
+    "funFact": "The Moon's gravity gently tugs on Earth's oceans, creating two high tides and two low tides every day."
+  },
+  {
+    "id": "jspc-17",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "What giant orbiting laboratory circles Earth about 400 kilometers up where astronauts live and run experiments?",
+    "options": ["The International Space Station", "Apollo Base", "Voyager Hub", "Mars One"],
+    "correctIndex": 0,
+    "funFact": "Astronauts on the International Space Station zoom around Earth 16 times every single day — seeing 16 sunrises!"
+  },
+  {
+    "id": "jspc-18",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "Which planet is farthest from the Sun and named after the Roman god of the sea?",
+    "options": ["Uranus", "Neptune", "Saturn", "Jupiter"],
+    "correctIndex": 1,
+    "funFact": "Neptune has the fiercest winds in the solar system, blasting faster than 2,000 kilometers per hour!"
+  },
+  {
+    "id": "jspc-19",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "What icy space visitor develops a glowing tail when it swings close to the Sun?",
+    "options": ["An asteroid", "A planet", "A comet", "A satellite"],
+    "correctIndex": 2,
+    "funFact": "Comets are often nicknamed 'dirty snowballs' because they are packed with ice, dust, and rock."
+  },
+  {
+    "id": "jspc-20",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "About how long does it take Earth to make one full orbit around the Sun?",
+    "options": ["24 hours", "30 days", "100 days", "365 days (1 year)"],
+    "correctIndex": 3,
+    "funFact": "It actually takes 365 and a quarter days — which is why we add an extra Leap Day on February 29 every four years!"
+  },
+  {
+    "id": "jspc-21",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "What is the name of the U.S. space agency that landed astronauts on the Moon?",
+    "options": ["NASA", "ESA", "WHO", "UNESCO"],
+    "correctIndex": 0,
+    "funFact": "NASA stands for the National Aeronautics and Space Administration, founded in 1958."
+  },
+  {
+    "id": "jspc-22",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "What do we call the giant bowl-shaped dents blasted into the Moon's surface by space rocks?",
+    "options": ["Canyons", "Craters", "Valleys", "Trenches"],
+    "correctIndex": 1,
+    "funFact": "Because the Moon has no wind or rain to wear them away, its craters — and astronauts' footprints — stay preserved for millions of years!"
+  },
+  {
+    "id": "jspc-23",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "Which planet is the hottest in our solar system even though Mercury is closer to the Sun?",
+    "options": ["Mars", "Jupiter", "Venus", "Saturn"],
+    "correctIndex": 2,
+    "funFact": "Venus is wrapped in thick carbon dioxide clouds that trap heat like a giant greenhouse — hot enough to melt lead!"
+  },
+  {
+    "id": "jspc-24",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "What is the giant swirling storm on Jupiter that is wider than planet Earth called?",
+    "options": ["The Blue Cyclone", "The Dark Vortex", "The Golden Eye", "The Great Red Spot"],
+    "correctIndex": 3,
+    "funFact": "Astronomers have been watching Jupiter's Great Red Spot rage for more than 300 years!"
+  },
+  {
+    "id": "jspc-25",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "Who became Denmark's first astronaut to fly to the International Space Station in 2015?",
+    "options": ["Andreas Mogensen", "Tycho Brahe", "Niels Bohr", "Tim Peake"],
+    "correctIndex": 0,
+    "funFact": "Andreas Mogensen returned to the ISS in 2023 and even served as the station's Commander!"
+  },
+  {
+    "id": "jspc-26",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "Which icy giant planet spins tilted completely on its side like a rolling barrel?",
+    "options": ["Neptune", "Uranus", "Saturn", "Mercury"],
+    "correctIndex": 1,
+    "funFact": "Scientists think a colossal collision early in the solar system knocked Uranus sideways by 98 degrees!"
+  },
+  {
+    "id": "jspc-27",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "What is a region of space where gravity is so unbelievably strong that not even light can escape?",
+    "options": ["A white dwarf", "A comet", "A black hole", "An asteroid belt"],
+    "correctIndex": 2,
+    "funFact": "Most huge galaxies, including our own Milky Way, have a supermassive black hole right at their center!"
+  },
+  {
+    "id": "jspc-28",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "Between which two planets does the main Asteroid Belt orbit the Sun?",
+    "options": ["Earth and Mars", "Venus and Earth", "Saturn and Uranus", "Mars and Jupiter"],
+    "correctIndex": 3,
+    "funFact": "Even though there are millions of asteroids in the belt, space is so vast that spacecraft fly right through with tons of room to spare."
+  },
+  {
+    "id": "jspc-29",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "What famous constellation looks like a giant ladle in the northern sky and helps point the way to the North Star?",
+    "options": ["The Big Dipper (Ursa Major)", "Orion's Belt", "Scorpius", "Leo"],
+    "correctIndex": 0,
+    "funFact": "Follow the two stars on the outer edge of the Big Dipper's cup and they point straight to Polaris, the North Star!"
+  },
+  {
+    "id": "jspc-30",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "Who was the very first human to travel into outer space in 1961?",
+    "options": ["Neil Armstrong", "Yuri Gagarin", "Alan Shepard", "Valentina Tereshkova"],
+    "correctIndex": 1,
+    "funFact": "Soviet cosmonaut Yuri Gagarin completed one full orbit of Earth aboard Vostok 1 in 108 minutes."
+  },
+  {
+    "id": "jspc-31",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "What powerful NASA space telescope with a giant golden honeycomb mirror launched in 2021 to peer deep into the universe?",
+    "options": ["Kepler", "Voyager", "James Webb Space Telescope", "Chandra"],
+    "correctIndex": 2,
+    "funFact": "The James Webb Space Telescope sees infrared light, letting it peek through cosmic dust clouds to watch baby stars being born!"
+  },
+  {
+    "id": "jspc-32",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "What is the name of the colorful glowing light display near the North Pole caused by solar particles hitting Earth's atmosphere?",
+    "options": ["Solar flare", "Rainbow ring", "Lunar halo", "Northern Lights (Aurora Borealis)"],
+    "correctIndex": 3,
+    "funFact": "Oxygen atoms high in the sky glow green and red during auroras, while nitrogen adds shimmering purple and blue!"
+  },
+  {
+    "id": "jspc-33",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "What robotic NASA rover landed on Mars in 2021 carrying a tiny flying helicopter named Ingenuity?",
+    "options": ["Perseverance", "Voyager", "Cassini", "New Horizons"],
+    "correctIndex": 0,
+    "funFact": "Ingenuity became the first aircraft ever to achieve powered flight on another planet — completing 72 flights on Mars!"
+  },
+  {
+    "id": "jspc-34",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "What do astronomers call the distance light travels in one whole year?",
+    "options": ["A star mile", "A light-year", "An orbit unit", "A space leap"],
+    "correctIndex": 1,
+    "funFact": "A light-year measures distance, not time — and equals about 9.46 trillion kilometers!"
+  },
+  {
+    "id": "jspc-35",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "Which famous comet returns to visit the inner solar system roughly every 76 years?",
+    "options": ["Hale-Bopp", "Shoemaker-Levy", "Halley's Comet", "NEOWISE"],
+    "correctIndex": 2,
+    "funFact": "Halley's Comet last appeared in 1986 and is scheduled to light up Earth's skies again in 2061!"
+  },
+  {
+    "id": "jspc-36",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "What is a giant glowing cloud of gas and dust in space where new stars are born called?",
+    "options": ["A meteor", "A crater", "An eclipse", "A nebula"],
+    "correctIndex": 3,
+    "funFact": "The Orion Nebula is so bright that you can spot it as a fuzzy patch in Orion's sword even without a telescope!"
+  },
+  {
+    "id": "jspc-37",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "Which planet in our solar system rotates backwards compared to Earth, so the Sun rises in the west?",
+    "options": ["Venus", "Mars", "Jupiter", "Neptune"],
+    "correctIndex": 0,
+    "funFact": "Venus also spins super slowly — a single day on Venus lasts longer than an entire Venusian year!"
+  },
+  {
+    "id": "jspc-38",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "What is the name of the massive explosion that marks the dramatic death of a giant star?",
+    "options": ["A solar wind", "A supernova", "A comet storm", "A black dwarf"],
+    "correctIndex": 1,
+    "funFact": "Supernovas forge heavy elements like gold and iron and scatter them across space — meaning the atoms in our bodies came from ancient stars!"
+  },
+  {
+    "id": "jspc-39",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "What do we call a rock from space that survives its fiery fall through the atmosphere and lands on the ground?",
+    "options": ["A comet", "A nebula", "A meteorite", "A satellite"],
+    "correctIndex": 2,
+    "funFact": "In space it's a meteoroid, streaking through the sky it's a meteor, and once it hits the ground it's a meteorite!"
+  },
+  {
+    "id": "jspc-40",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "What causes Earth to have four seasons — spring, summer, autumn, and winter?",
+    "options": ["Earth moving much closer to the Sun in July", "The Moon blocking heat", "Ocean currents changing speed", "Earth's 23.5-degree tilted axis"],
+    "correctIndex": 3,
+    "funFact": "When the Northern Hemisphere tilts toward the Sun for summer, the Southern Hemisphere tilts away for winter!"
+  },
+  {
+    "id": "jspc-41",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "Which huge spiral galaxy is the closest major neighbor to our Milky Way?",
+    "options": ["Andromeda", "Triangulum", "Centaurus A", "Pinwheel"],
+    "correctIndex": 0,
+    "funFact": "Andromeda is 2.5 million light-years away — and is the farthest object you can see with just your naked eyes!"
+  },
+  {
+    "id": "jspc-42",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "Why can't anyone hear you shout in outer space?",
+    "options": ["Helmets mute sound waves", "There is no air for sound waves to travel through", "Gravity absorbs voices", "Stars are too loud"],
+    "correctIndex": 1,
+    "funFact": "Astronauts talk to each other in space using radio waves, which travel effortlessly through a vacuum!"
+  },
+  {
+    "id": "jspc-43",
+    "category": "space",
+    "difficulty": "hard",
+    "prompt": "What is the closest star to Earth after our own Sun?",
+    "options": ["Sirius", "Vega", "Proxima Centauri", "Polaris"],
+    "correctIndex": 2,
+    "funFact": "Proxima Centauri is about 4.24 light-years away — even our fastest spaceship would need tens of thousands of years to get there!"
+  },
+  {
+    "id": "jspc-44",
+    "category": "space",
+    "difficulty": "hard",
+    "prompt": "Which giant moon of Saturn has a thick hazy atmosphere and lakes of liquid methane?",
+    "options": ["Europa", "Phobos", "Io", "Titan"],
+    "correctIndex": 3,
+    "funFact": "Titan is bigger than the planet Mercury and is the only moon in our solar system with a dense atmosphere!"
+  },
+  {
+    "id": "jspc-45",
+    "category": "space",
+    "difficulty": "hard",
+    "prompt": "Which NASA spacecraft launched in 1977 has traveled farther from Earth than any other human-made object?",
+    "options": ["Voyager 1", "Apollo 11", "Hubble", "Curiosity"],
+    "correctIndex": 0,
+    "funFact": "Voyager 1 carries a Golden Record with music, greetings in 55 languages, and whale songs in case anyone ever finds it!"
+  },
+  {
+    "id": "jspc-46",
+    "category": "space",
+    "difficulty": "hard",
+    "prompt": "What is the name of the famous Danish astronomer from the 1500s who mapped over 700 stars before telescopes were invented?",
+    "options": ["Johannes Kepler", "Tycho Brahe", "Nicolaus Copernicus", "Edwin Hubble"],
+    "correctIndex": 1,
+    "funFact": "Tycho Brahe built a magnificent observatory called Uraniborg on the island of Hven and spotted a famous bright supernova in 1572!"
+  },
+  {
+    "id": "jspc-47",
+    "category": "space",
+    "difficulty": "hard",
+    "prompt": "Which icy moon of Jupiter hides a huge salty ocean beneath its frozen crust where scientists hope to look for life?",
+    "options": ["Triton", "Deimos", "Europa", "Charon"],
+    "correctIndex": 2,
+    "funFact": "Scientists believe Europa's hidden subsurface ocean holds more than twice as much water as all of Earth's oceans combined!"
+  },
+  {
+    "id": "jspc-48",
+    "category": "space",
+    "difficulty": "hard",
+    "prompt": "What do astronomers call a planet that orbits a star outside our own solar system?",
+    "options": ["A dwarf planet", "A rogue moon", "A proto-star", "An exoplanet"],
+    "correctIndex": 3,
+    "funFact": "Astronomers have already discovered more than 5,500 exoplanets — including worlds where it rains molten glass or iron!"
+  },
+  {
+    "id": "jspc-49",
+    "category": "space",
+    "difficulty": "hard",
+    "prompt": "Which 1957 Soviet sphere became the very first artificial satellite launched into Earth's orbit?",
+    "options": ["Sputnik 1", "Explorer 1", "Mir", "Luna 2"],
+    "correctIndex": 0,
+    "funFact": "Sputnik 1 was about the size of a beach ball and broadcast a steady radio 'beep-beep' that people heard all over Earth!"
+  },
+  {
+    "id": "jspc-50",
+    "category": "space",
+    "difficulty": "hard",
+    "prompt": "What are the two small, potato-shaped moons orbiting Mars called?",
+    "options": ["Titan and Enceladus", "Phobos and Deimos", "Io and Ganymede", "Miranda and Ariel"],
+    "correctIndex": 1,
+    "funFact": "Phobos and Deimos are named after the Greek mythological twins meaning 'Fear' and 'Panic'!"
+  }
+]

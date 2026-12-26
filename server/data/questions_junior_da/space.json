@@ -1,0 +1,452 @@
+[
+  {
+    "id": "jspc-1",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "Hvilken planet kaldes Den Røde Planet på grund af det rustrøde jernstøv på dens overflade?",
+    "options": ["Mars", "Venus", "Merkur", "Saturn"],
+    "correctIndex": 0,
+    "funFact": "Mars har solsystemets højeste vulkan — Olympus Mons, der er næsten tre gange højere end Mount Everest!"
+  },
+  {
+    "id": "jspc-2",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "Hvilken planet i vores solsystem er den største?",
+    "options": ["Saturn", "Jupiter", "Neptun", "Uranus"],
+    "correctIndex": 1,
+    "funFact": "Jupiter er så enorm, at mere end 1.300 jordkloder kunne være indeni den!"
+  },
+  {
+    "id": "jspc-3",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "Hvilken planet er berømt for sine strålende, brede ringe af is og sten?",
+    "options": ["Mars", "Merkur", "Saturn", "Venus"],
+    "correctIndex": 2,
+    "funFact": "Saturns ringe er hundredtusindvis af kilometer brede, men mange steder er de faktisk tyndere end et hus!"
+  },
+  {
+    "id": "jspc-4",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "Hvad hedder den galakse, som rummer Jorden og hele vores solsystem?",
+    "options": ["Andromeda", "Malstrømmen", "Sombrero", "Mælkevejen"],
+    "correctIndex": 3,
+    "funFact": "Mælkevejen indeholder mellem 100 og 400 milliarder stjerner!"
+  },
+  {
+    "id": "jspc-5",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "Hvilken planet ligger tættest på Solen?",
+    "options": ["Merkur", "Venus", "Jorden", "Mars"],
+    "correctIndex": 0,
+    "funFact": "Et år på Merkur er superkort — planeten suser hele vejen rundt om Solen på bare 88 jorddøgn!"
+  },
+  {
+    "id": "jspc-6",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "Hvilken enorm lysende stjerne ligger i midten af vores solsystem?",
+    "options": ["Nordstjernen", "Solen", "Sirius", "Betelgeuse"],
+    "correctIndex": 1,
+    "funFact": "Lys fra Solen er cirka 8 minutter og 20 sekunder om at rejse gennem rummet ned til Jorden."
+  },
+  {
+    "id": "jspc-7",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "Hvor mange planeter er der officielt anerkendt i vores solsystem?",
+    "options": ["Syv", "Ni", "Otte", "Ti"],
+    "correctIndex": 2,
+    "funFact": "I rækkefølge fra Solen er de otte planeter Merkur, Venus, Jorden, Mars, Jupiter, Saturn, Uranus og Neptun."
+  },
+  {
+    "id": "jspc-8",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "Hvilken kraft holder planeterne i kredsløb om Solen og holder vores fødder på Jorden?",
+    "options": ["Magnetisme", "Friktion", "Elektricitet", "Tyngdekraften"],
+    "correctIndex": 3,
+    "funFact": "Fordi Månen har svagere tyngdekraft end Jorden, kunne du hoppe cirka seks gange højere på Månen!"
+  },
+  {
+    "id": "jspc-9",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "Hvad kalder vi en forsker eller rumfarer, som er trænet til at rejse og arbejde ude i rummet?",
+    "options": ["Astronaut", "Arkæolog", "Geolog", "Botaniker"],
+    "correctIndex": 0,
+    "funFact": "Ordet 'astronaut' kommer fra græske ord, der betyder 'stjernesejler'!"
+  },
+  {
+    "id": "jspc-10",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "Hvad sker der under en solformørkelse?",
+    "options": ["Solen forsvinder i en uge", "Månen bevæger sig ind mellem Jorden og Solen", "Mars skygger for Månen", "Jorden holder op med at dreje"],
+    "correctIndex": 1,
+    "funFact": "Selvom Solen er 400 gange bredere end Månen, er den også 400 gange længere væk — derfor ser de nøjagtig lige store ud på himlen!"
+  },
+  {
+    "id": "jspc-11",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "Hvilken planet er den tredje planet fra Solen — og den eneste kendte verden med flydende have og liv?",
+    "options": ["Mars", "Venus", "Jorden", "Jupiter"],
+    "correctIndex": 2,
+    "funFact": "Jorden ligger i 'Guldlok-zonen' — hverken for varm eller for kold, men helt perfekt til flydende vand."
+  },
+  {
+    "id": "jspc-12",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "Hvad kalder vi en lysende stribe på nattehimlen, når en lille rumsten brænder op i Jordens atmosfære?",
+    "options": ["Et sort hul", "En stjernetåge", "En pulsar", "Et stjerneskud (meteor)"],
+    "correctIndex": 3,
+    "funFact": "De fleste stjerneskud skyldes rumstøv, der ikke er større end et lille sandkorn!"
+  },
+  {
+    "id": "jspc-13",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "Hvilket redskab kigger astronomer igennem for at se fjerne planeter, månekratere og fjerne galakser?",
+    "options": ["Et teleskop (kikkert)", "Et mikroskop", "Et kompas", "Et barometer"],
+    "correctIndex": 0,
+    "funFact": "Galilei forbedrede kikkerten i 1609 og blev det første menneske, der så Jupiters fire største måner!"
+  },
+  {
+    "id": "jspc-14",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "Hvilken iset dværgplanet blev regnet som solsystemets niende planet helt frem til 2006?",
+    "options": ["Eris", "Pluto", "Ceres", "Titan"],
+    "correctIndex": 1,
+    "funFact": "I 2015 fløj rumsonden New Horizons forbi Pluto og opdagede en kæmpe hjerteformet gletsjer af frossent kvælstof!"
+  },
+  {
+    "id": "jspc-15",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "Hvad skyldes skiftet mellem dag og nat på Jorden?",
+    "options": ["At Månen tænder og slukker", "At skyer dækker Solen", "At Jorden drejer om sin egen akse", "At Solen kredser om Jorden"],
+    "correctIndex": 2,
+    "funFact": "Jorden drejer én hel omgang på 24 timer og bevæger sig over 1.600 kilometer i timen ved Ækvator!"
+  },
+  {
+    "id": "jspc-16",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "Hvad trækker Jordens have op og ned som ebbe og flod hver dag?",
+    "options": ["Vinde fra Mars", "Saturns ringe", "Stjerneskud", "Månens tyngdekraft"],
+    "correctIndex": 3,
+    "funFact": "Månens tyngdekraft trækker blidt i verdenshavene og skaber to højvander og to lavvander hvert døgn."
+  },
+  {
+    "id": "jspc-17",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "Hvad hedder det store rumlaboratorium cirka 400 kilometer over Jorden, hvor astronauter bor og laver forsøg?",
+    "options": ["Den Internationale Rumstation (ISS)", "Apollo-basen", "Voyager-hubben", "Mars One"],
+    "correctIndex": 0,
+    "funFact": "Astronauterne på ISS suser rundt om Jorden hele 16 gange i døgnet — og ser 16 solopgange hver dag!"
+  },
+  {
+    "id": "jspc-18",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "Hvilken planet ligger længst væk fra Solen og er opkaldt efter romernes havgud?",
+    "options": ["Uranus", "Neptun", "Saturn", "Jupiter"],
+    "correctIndex": 1,
+    "funFact": "Neptun har solsystemets vildeste storme med vinde over 2.000 kilometer i timen!"
+  },
+  {
+    "id": "jspc-19",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "Hvilken iset rumgæst får en lysende hale, når den svinger tæt forbi Solen?",
+    "options": ["En asteroide", "En planet", "En komet", "En satellit"],
+    "correctIndex": 2,
+    "funFact": "Kometer kaldes ofte 'beskidte snebolde', fordi de består af is, støv og sten."
+  },
+  {
+    "id": "jspc-20",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "Cirka hvor lang tid tager det Jorden at komme én hel omgang rundt om Solen?",
+    "options": ["24 timer", "30 dage", "100 dage", "365 dage (1 år)"],
+    "correctIndex": 3,
+    "funFact": "Det tager faktisk 365 og en kvart dag — derfor har vi en ekstra skuddag den 29. februar hvert fjerde år!"
+  },
+  {
+    "id": "jspc-21",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "Hvad hedder den amerikanske rumfartsorganisation, der sendte astronauter til Månen?",
+    "options": ["NASA", "ESA", "WHO", "UNESCO"],
+    "correctIndex": 0,
+    "funFact": "NASA står for National Aeronautics and Space Administration og blev grundlagt i 1958."
+  },
+  {
+    "id": "jspc-22",
+    "category": "space",
+    "difficulty": "easy",
+    "prompt": "Hvad kaldes de skålformede fordybninger, der er slået ned i Månens overflade af nedslag fra rumsten?",
+    "options": ["Kløfter", "Kratere", "Dale", "Grøfter"],
+    "correctIndex": 1,
+    "funFact": "Fordi Månen ikke har vind eller regn til at slide dem væk, holder både kratere og astronauternes fodspor i millioner af år!"
+  },
+  {
+    "id": "jspc-23",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "Hvilken planet er den varmeste i vores solsystem, selvom Merkur ligger tættere på Solen?",
+    "options": ["Mars", "Jupiter", "Venus", "Saturn"],
+    "correctIndex": 2,
+    "funFact": "Venus er indhyllet i tykke skyer af kuldioxid, som fanger varmen som et kæmpe drivhus — varmt nok til at smelte bly!"
+  },
+  {
+    "id": "jspc-24",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "Hvad kaldes den kæmpe hvirvelstorm på Jupiter, der er bredere end hele planeten Jorden?",
+    "options": ["Den Blå Cyklon", "Den Mørke Hvirvel", "Det Gyldne Øje", "Den Store Røde Plet"],
+    "correctIndex": 3,
+    "funFact": "Astronomer har fulgt Jupiters Store Røde Plet rase i mere end 300 år!"
+  },
+  {
+    "id": "jspc-25",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "Hvem blev Danmarks første astronaut på Den Internationale Rumstation i 2015?",
+    "options": ["Andreas Mogensen", "Tycho Brahe", "Niels Bohr", "Tim Peake"],
+    "correctIndex": 0,
+    "funFact": "Andreas Mogensen vendte tilbage til ISS i 2023 og var endda kommandør på rumstationen!"
+  },
+  {
+    "id": "jspc-26",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "Hvilken iskæmpe-planet roterer helt væltet om på siden som en rullende tønde?",
+    "options": ["Neptun", "Uranus", "Saturn", "Merkur"],
+    "correctIndex": 1,
+    "funFact": "Forskere mener, at et gigantisk sammenstød tidligt i solsystemets historie væltede Uranus 98 grader om på siden!"
+  },
+  {
+    "id": "jspc-27",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "Hvad kaldes et område i rummet, hvor tyngdekraften er så ufatteligt stærk, at ikke engang lys kan slippe væk?",
+    "options": ["En hvid dværg", "En komet", "Et sort hul", "Et asteroidebælte"],
+    "correctIndex": 2,
+    "funFact": "De fleste store galakser — inklusive vores egen Mælkevej — har et supertungt sort hul lige i midten!"
+  },
+  {
+    "id": "jspc-28",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "Mellem hvilke to planeter kredser det store asteroidebælte om Solen?",
+    "options": ["Jorden og Mars", "Venus og Jorden", "Saturn og Uranus", "Mars og Jupiter"],
+    "correctIndex": 3,
+    "funFact": "Selvom der er millioner af asteroider i bæltet, er rummet så enormt, at rumsonder flyver lige igennem med masser af plads."
+  },
+  {
+    "id": "jspc-29",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "Hvilket berømt stjernebillede ligner en vogn eller øseske på nordhimlen og peger direkte op mod Nordstjernen?",
+    "options": ["Karlsvognen (Store Bjørn)", "Orions Bælte", "Skorpionen", "Løven"],
+    "correctIndex": 0,
+    "funFact": "Følger du linjen gennem de to bageste stjerner i Karlsvognen, peger de lige op til Nordstjernen (Polaris)!"
+  },
+  {
+    "id": "jspc-30",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "Hvem var det allerførste menneske, der rejste ud i rummet i 1961?",
+    "options": ["Neil Armstrong", "Jurij Gagarin", "Alan Shepard", "Valentina Teresjkova"],
+    "correctIndex": 1,
+    "funFact": "Den sovjetiske kosmonaut Jurij Gagarin nåede én hel omgang rundt om Jorden i Vostok 1 på 108 minutter."
+  },
+  {
+    "id": "jspc-31",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "Hvilket kraftfuldt NASA-rumteleskop med et gyldent bikubespejl blev opsendt i 2021 for at se dybt ud i universet?",
+    "options": ["Kepler", "Voyager", "James Webb-rumteleskopet", "Chandra"],
+    "correctIndex": 2,
+    "funFact": "James Webb-teleskopet ser infrarødt lys, så det kan kigge lige gennem kosmiske støvskyer og se babystjerner blive født!"
+  },
+  {
+    "id": "jspc-32",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "Hvad hedder det farverige lysfænomen nær Nordpolen, når solpartikler rammer Jordens atmosfære?",
+    "options": ["Soludbrud", "Regnbuering", "Månehalo", "Nordlys (Aurora Borealis)"],
+    "correctIndex": 3,
+    "funFact": "Iltatomer højt oppe på himlen lyser grønt og rødt under nordlys, mens kvælstof giver lilla og blå skær!"
+  },
+  {
+    "id": "jspc-33",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "Hvilken NASA-rover landede på Mars i 2021 med den lille flyvende helikopter Ingenuity om bord?",
+    "options": ["Perseverance", "Voyager", "Cassini", "New Horizons"],
+    "correctIndex": 0,
+    "funFact": "Ingenuity blev det første fartøj nogensinde til at flyve med motor på en anden planet — hele 72 flyvninger på Mars!"
+  },
+  {
+    "id": "jspc-34",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "Hvad kalder astronomer den afstand, lyset tilbagelægger på ét helt år?",
+    "options": ["En stjernemil", "Et lysår", "En baneenhed", "Et rumspring"],
+    "correctIndex": 1,
+    "funFact": "Et lysår måler afstand og ikke tid — og svarer til hele 9,46 billioner kilometer!"
+  },
+  {
+    "id": "jspc-35",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "Hvilken berømt komet vender tilbage og besøger det indre solsystem cirka hvert 76. år?",
+    "options": ["Hale-Bopp", "Shoemaker-Levy", "Halleys Komet", "NEOWISE"],
+    "correctIndex": 2,
+    "funFact": "Halleys Komet var sidst forbi i 1986 og forventes at lyse op på himlen igen i år 2061!"
+  },
+  {
+    "id": "jspc-36",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "Hvad kaldes en kæmpestor lysende sky af gas og støv i rummet, hvor nye stjerner bliver født?",
+    "options": ["En meteor", "Et krater", "En formørkelse", "En stjernetåge (nebula)"],
+    "correctIndex": 3,
+    "funFact": "Oriontågen lyser så kraftigt, at man kan se den som en lille tåget plet i Orions sværd helt uden kikkert!"
+  },
+  {
+    "id": "jspc-37",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "Hvilken planet i vores solsystem drejer baglæns sammenlignet med Jorden, så Solen står op i vest?",
+    "options": ["Venus", "Mars", "Jupiter", "Neptun"],
+    "correctIndex": 0,
+    "funFact": "Venus drejer også ekstremt langsomt — et enkelt døgn på Venus varer længere end et helt venusår!"
+  },
+  {
+    "id": "jspc-38",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "Hvad hedder den kolossale eksplosion, der markerer en kæmpestjernes dramatiske død?",
+    "options": ["En solvind", "En supernova", "En kometstorm", "En sort dværg"],
+    "correctIndex": 1,
+    "funFact": "Supernovaer danner tunge grundstoffer som guld og jern og spreder dem i rummet — atomerne i vores kroppe stammer fra gamle stjerner!"
+  },
+  {
+    "id": "jspc-39",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "Hvad kalder vi en rumsten, der overlever sit brændende fald gennem atmosfæren og rammer jorden?",
+    "options": ["En komet", "En stjernetåge", "En meteorit", "En satellit"],
+    "correctIndex": 2,
+    "funFact": "Ude i rummet hedder den en meteoroide, på himlen en meteor, og når den ligger på jorden, er den en meteorit!"
+  },
+  {
+    "id": "jspc-40",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "Hvad er årsagen til, at Jorden har fire årstider — forår, sommer, efterår og vinter?",
+    "options": ["Jorden flytter sig meget tættere på Solen i juli", "Månen blokerer varmen", "Havstrømmene ændrer fart", "Jordens 23,5 graders hældende akse"],
+    "correctIndex": 3,
+    "funFact": "Når den nordlige halvkugle hælder ind mod Solen og har sommer, hælder den sydlige halvkugle væk og har vinter!"
+  },
+  {
+    "id": "jspc-41",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "Hvilken stor spiralgalakse er vores Mælkevejs nærmeste store nabo?",
+    "options": ["Andromeda", "Triangulum", "Centaurus A", "Møllehjulsgalaksen"],
+    "correctIndex": 0,
+    "funFact": "Andromeda ligger 2,5 millioner lysår væk — og er det fjerneste objekt, man kan se med det blotte øje!"
+  },
+  {
+    "id": "jspc-42",
+    "category": "space",
+    "difficulty": "medium",
+    "prompt": "Hvorfor kan ingen høre dig råbe ude i det ydre rum?",
+    "options": ["Hjelme dæmper lydbølger", "Der er ingen luft, som lydbølger kan bevæge sig gennem", "Tyngdekraften opsuger stemmer", "Stjernerne larmer for meget"],
+    "correctIndex": 1,
+    "funFact": "Astronauter taler med hinanden i rummet via radiobølger, som let kan rejse gennem et tomt vakuum!"
+  },
+  {
+    "id": "jspc-43",
+    "category": "space",
+    "difficulty": "hard",
+    "prompt": "Hvad er den nærmeste stjerne til Jorden efter vores egen Sol?",
+    "options": ["Sirius", "Vega", "Proxima Centauri", "Polaris"],
+    "correctIndex": 2,
+    "funFact": "Proxima Centauri ligger cirka 4,24 lysår væk — selv vores hurtigste rumskib ville bruge titusindvis af år på turen!"
+  },
+  {
+    "id": "jspc-44",
+    "category": "space",
+    "difficulty": "hard",
+    "prompt": "Hvilken kæmpemåne omkring Saturn har en tyk, diset atmosfære og søer af flydende metan?",
+    "options": ["Europa", "Phobos", "Io", "Titan"],
+    "correctIndex": 3,
+    "funFact": "Titan er større end planeten Merkur og er den eneste måne i vores solsystem med en tæt atmosfære!"
+  },
+  {
+    "id": "jspc-45",
+    "category": "space",
+    "difficulty": "hard",
+    "prompt": "Hvilken NASA-rumsonde opsendt i 1977 har rejst længere væk fra Jorden end nogen anden menneskeskabt genstand?",
+    "options": ["Voyager 1", "Apollo 11", "Hubble", "Curiosity"],
+    "correctIndex": 0,
+    "funFact": "Voyager 1 bærer en gylden grammofonplade med musik, hilsner på 55 sprog og hvalsang, hvis nogen en dag finder den!"
+  },
+  {
+    "id": "jspc-46",
+    "category": "space",
+    "difficulty": "hard",
+    "prompt": "Hvad hed den berømte danske astronom fra 1500-tallet, der kortlagde over 700 stjerner, før kikkerten blev opfundet?",
+    "options": ["Johannes Kepler", "Tycho Brahe", "Nicolaus Kopernikus", "Edwin Hubble"],
+    "correctIndex": 1,
+    "funFact": "Tycho Brahe byggede det storslåede observatorium Uraniborg på øen Hven og opdagede en berømt ny stjerne (supernova) i 1572!"
+  },
+  {
+    "id": "jspc-47",
+    "category": "space",
+    "difficulty": "hard",
+    "prompt": "Hvilken isdækket måne omkring Jupiter gemmer på et gigantisk salthav under isen, hvor forskere håber at lede efter liv?",
+    "options": ["Triton", "Deimos", "Europa", "Charon"],
+    "correctIndex": 2,
+    "funFact": "Forskere vurderer, at Europas skjulte ocean rummer over dobbelt så meget vand som alle Jordens have tilsammen!"
+  },
+  {
+    "id": "jspc-48",
+    "category": "space",
+    "difficulty": "hard",
+    "prompt": "Hvad kalder astronomer en planet, som kredser om en anden stjerne uden for vores eget solsystem?",
+    "options": ["En dværgplanet", "En løbsk måne", "En protostjerne", "En exoplanet"],
+    "correctIndex": 3,
+    "funFact": "Astronomer har allerede opdaget over 5.500 exoplaneter — blandt andet verdener, hvor det regner smeltet glas eller jern!"
+  },
+  {
+    "id": "jspc-49",
+    "category": "space",
+    "difficulty": "hard",
+    "prompt": "Hvilken sovjetisk kugle fra 1957 blev verdens allerførste kunstige satellit i kredsløb om Jorden?",
+    "options": ["Sputnik 1", "Explorer 1", "Mir", "Luna 2"],
+    "correctIndex": 0,
+    "funFact": "Sputnik 1 var på størrelse med en badebold og sendte et fast 'bip-bip'-radiosignal, som folk over hele Jorden kunne opfange!"
+  },
+  {
+    "id": "jspc-50",
+    "category": "space",
+    "difficulty": "hard",
+    "prompt": "Hvad hedder de to små, kartoffelformede måner, der kredser om Mars?",
+    "options": ["Titan og Enceladus", "Phobos og Deimos", "Io og Ganymedes", "Miranda og Ariel"],
+    "correctIndex": 1,
+    "funFact": "Phobos og Deimos er opkaldt efter de græske mytologiske tvillinger, som betyder 'Frygt' og 'Panik'!"
+  }
+]

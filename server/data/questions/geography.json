@@ -380,16 +380,16 @@
   {
     "id": "geo-28",
     "category": "geography",
-    "prompt": "Which artificial waterway in Egypt links the Mediterranean Sea to the Red Sea?",
+    "difficulty": "easy",
+    "prompt": "Which country administers Greenland, the world’s largest island, as a self-governing territory?",
     "options": [
-      "Suez Canal",
-      "Kiel Canal",
-      "Corinth Canal",
-      "Panama Canal"
+      "Denmark",
+      "Norway",
+      "Iceland",
+      "Canada"
     ],
     "correctIndex": 0,
-    "funFact": "Opened in 1869, the Suez Canal saves ships from sailing all the way around southern Africa.",
-    "difficulty": "easy"
+    "funFact": "Greenland is more than 50 times larger in area than mainland Denmark, yet has a population under 60,000."
   },
   {
     "id": "geo-29",
@@ -892,22 +892,22 @@
       "Mississippi River"
     ],
     "correctIndex": 1,
-    "funFact": "Known in Mexico as the Río Bravo del Norte, the river flows more than 3,000 kilometers from Colorado to the Gulf of Mexico.",
+    "funFact": "Known in Mexico as the Río Bravo del Norte, it flows over 3,000 kilometers from Colorado to the Gulf of Mexico.",
     "difficulty": "easy"
   },
   {
     "id": "geo-65",
     "category": "geography",
-    "prompt": "Which giant statue of Jesus Christ overlooks Rio de Janeiro from Mount Corcovado?",
+    "difficulty": "easy",
+    "prompt": "Which European capital city is nicknamed \"The Eternal City\" and famously built on seven hills?",
     "options": [
-      "Motherland Calls",
-      "Statue of Unity",
-      "Angel of Independence",
-      "Christ the Redeemer"
+      "Athens",
+      "Rome",
+      "Lisbon",
+      "Madrid"
     ],
-    "correctIndex": 3,
-    "funFact": "Standing 30 meters tall excluding its pedestal, Christ the Redeemer was voted one of the New Seven Wonders of the World.",
-    "difficulty": "easy"
+    "correctIndex": 1,
+    "funFact": "Ancient poets gave Rome that nickname believing it would endure forever, and today it completely surrounds Vatican City."
   },
   {
     "id": "geo-66",
@@ -1019,7 +1019,7 @@
     ],
     "correctIndex": 0,
     "funFact": "The Lebanon cedar has been an emblem of the Levant for millennia and can live for more than 1,000 years.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "geo-74",
@@ -1458,16 +1458,16 @@
   {
     "id": "geo-105",
     "category": "geography",
-    "prompt": "Which horseshoe-shaped belt of volcanic arcs and ocean trenches around the Pacific produces roughly 90% of the world's earthquakes?",
+    "difficulty": "medium",
+    "prompt": "Which Asian country surpassed China in 2023 to become the world’s most populous nation?",
     "options": [
-      "Mariana Arc",
-      "Alpine-Himalayan Belt",
-      "Mid-Atlantic Ridge",
-      "Ring of Fire"
+      "Indonesia",
+      "Pakistan",
+      "India",
+      "Bangladesh"
     ],
-    "correctIndex": 3,
-    "funFact": "The Pacific Ring of Fire stretches about 40,000 kilometers from New Zealand through Japan and Alaska down to Chile.",
-    "difficulty": "medium"
+    "correctIndex": 2,
+    "funFact": "Home to more than 1.4 billion people, India holds nearly one-sixth of the entire human population on Earth."
   },
   {
     "id": "geo-106",
@@ -1480,7 +1480,7 @@
       "Spain"
     ],
     "correctIndex": 3,
-    "funFact": "Overlooking Granada with the Sierra Nevada mountains behind it, the Alhambra was built largely by the Nasrid dynasty in the 13th and 14th centuries.",
+    "funFact": "Overlooking Granada below the Sierra Nevada mountains, the Alhambra was built largely by the Nasrid dynasty in the 13th–14th centuries.",
     "difficulty": "medium"
   },
   {
@@ -1775,7 +1775,7 @@
     ],
     "correctIndex": 0,
     "funFact": "The Rub' al Khali is the largest contiguous sand desert on Earth, with dunes towering up to 250 meters high.",
-    "difficulty": "medium"
+    "difficulty": "hard"
   },
   {
     "id": "geo-128",
@@ -1985,7 +1985,7 @@
     ],
     "correctIndex": 3,
     "funFact": "In the indigenous Tehuelche language, 'Paine' means blue—referencing the park's intense blue glacial lakes and icefields.",
-    "difficulty": "medium"
+    "difficulty": "hard"
   },
   {
     "id": "geo-143",
@@ -2068,7 +2068,7 @@
       "Cape Point"
     ],
     "correctIndex": 1,
-    "funFact": "Often confused with the Cape of Good Hope, Cape Agulhas sits roughly 150 kilometers farther southeast where the Atlantic and Indian oceans officially meet.",
+    "funFact": "Often confused with the Cape of Good Hope, Cape Agulhas sits 150 kilometers farther southeast where two oceans officially meet.",
     "difficulty": "hard"
   },
   {
@@ -2102,16 +2102,16 @@
   {
     "id": "geo-151",
     "category": "geography",
-    "prompt": "Which strait connects the Red Sea to the Gulf of Aden between Yemen and Djibouti?",
+    "difficulty": "hard",
+    "prompt": "Which U.S. state is geographically closest to the African continent?",
     "options": [
-      "Bab-el-Mandeb",
-      "Strait of Tiran",
-      "Strait of Hormuz",
-      "Strait of Otranto"
+      "Florida",
+      "Maine",
+      "Georgia",
+      "North Carolina"
     ],
-    "correctIndex": 0,
-    "funFact": "Bab-el-Mandeb translates from Arabic as 'Gate of Grief,' referencing the treacherous currents and reefs that historically threatened sailors.",
-    "difficulty": "hard"
+    "correctIndex": 1,
+    "funFact": "Because Earth curves and the East Coast angles northeast, Quoddy Head in Maine is closer to Africa than Florida is."
   },
   {
     "id": "geo-152",
@@ -2186,16 +2186,16 @@
   {
     "id": "geo-157",
     "category": "geography",
-    "prompt": "Which ancient rock fortress topped by palace ruins rises 200 meters above the jungle in central Sri Lanka?",
+    "difficulty": "hard",
+    "prompt": "Which country actually has more ancient pyramids than Egypt?",
     "options": [
-      "Polonnaruwa",
-      "Anuradhapura",
-      "Kandy",
-      "Sigiriya"
+      "Sudan",
+      "Mexico",
+      "Peru",
+      "Iraq"
     ],
-    "correctIndex": 3,
-    "funFact": "Built by King Kashyapa in the 5th century, Sigiriya's entrance was originally carved like a colossal crouched lion.",
-    "difficulty": "hard"
+    "correctIndex": 0,
+    "funFact": "Sudan holds over 200 steep-sided Nubian pyramids built by the ancient Kingdom of Kush—nearly twice Egypt’s total."
   },
   {
     "id": "geo-158",
@@ -2214,44 +2214,44 @@
   {
     "id": "geo-159",
     "category": "geography",
-    "prompt": "Which Ethiopian town is famous for its eleven medieval monolithic churches carved downward from solid red volcanic rock?",
+    "difficulty": "hard",
+    "prompt": "Which U.S. city lies farther west than Los Angeles, California?",
     "options": [
-      "Harar",
-      "Gondar",
-      "Aksum",
-      "Lalibela"
+      "Phoenix, Arizona",
+      "Salt Lake City, Utah",
+      "Reno, Nevada",
+      "Las Vegas, Nevada"
     ],
-    "correctIndex": 3,
-    "funFact": "The cross-shaped Church of Saint George in Lalibela was chiseled from a single block of stone in the late 12th or early 13th century.",
-    "difficulty": "hard"
+    "correctIndex": 2,
+    "funFact": "Because California’s coast curves sharply southeast, Reno in Nevada sits nearly 140 kilometers west of Los Angeles."
   },
   {
     "id": "geo-160",
     "category": "geography",
-    "prompt": "Which sea in the northwestern Pacific is bounded by Russia's Kamchatka Peninsula, the Kuril Islands, and Hokkaido?",
+    "difficulty": "hard",
+    "prompt": "Which vast body of saltwater bordered by five countries is the world’s largest inland lake?",
     "options": [
-      "Sea of Japan",
-      "Sea of Okhotsk",
-      "Laptev Sea",
-      "Bering Sea"
+      "Black Sea",
+      "Lake Superior",
+      "Dead Sea",
+      "Caspian Sea"
     ],
-    "correctIndex": 1,
-    "funFact": "Despite lying at relatively temperate latitudes, much of the Sea of Okhotsk freezes over every winter due to freshwater inflow from the Amur River.",
-    "difficulty": "hard"
+    "correctIndex": 3,
+    "funFact": "Despite its sea-like size and salty water, the Caspian Sea has no ocean outlet, making it Earth’s largest lake."
   },
   {
     "id": "geo-161",
     "category": "geography",
-    "prompt": "Which desert basin in northeastern Ethiopia is one of the hottest and lowest places on Earth, home to neon-colored acidic springs?",
+    "difficulty": "hard",
+    "prompt": "South Africa has three official capitals: Pretoria, Cape Town, and which judicial capital?",
     "options": [
-      "Afar Highlands",
-      "Danakil Depression",
-      "Turpan Depression",
-      "Qattara Depression"
+      "Bloemfontein",
+      "Johannesburg",
+      "Durban",
+      "Port Elizabeth"
     ],
-    "correctIndex": 1,
-    "funFact": "Lying more than 100 meters below sea level, the Danakil sits at a triple junction where three tectonic plates are tearing apart.",
-    "difficulty": "hard"
+    "correctIndex": 0,
+    "funFact": "Pretoria hosts the executive branch, Cape Town holds Parliament, and Bloemfontein houses the Supreme Court of Appeal."
   },
   {
     "id": "geo-162",
@@ -2264,7 +2264,7 @@
       "Foveaux Strait"
     ],
     "correctIndex": 2,
-    "funFact": "Only about 50 to 70 meters deep on average, Bass Strait was dry land during the last Ice Age, allowing people to walk to Tasmania.",
+    "funFact": "Averaging only 50 to 70 meters deep, Bass Strait was dry land during the last Ice Age, letting people walk to Tasmania.",
     "difficulty": "hard"
   },
   {
@@ -2354,16 +2354,16 @@
   {
     "id": "geo-169",
     "category": "geography",
-    "prompt": "Which strait separates the island of New Guinea from the northern tip of Australia?",
+    "difficulty": "hard",
+    "prompt": "Which Southeast Asian nation is the only one in the region never colonized by a European power?",
     "options": [
-      "Sunda Strait",
-      "Makassar Strait",
-      "Bass Strait",
-      "Torres Strait"
+      "Vietnam",
+      "Thailand",
+      "Malaysia",
+      "Philippines"
     ],
-    "correctIndex": 3,
-    "funFact": "Dotted with more than 270 islands, the Torres Strait is only about 150 kilometers wide at its narrowest point.",
-    "difficulty": "hard"
+    "correctIndex": 1,
+    "funFact": "Formerly called Siam, Thailand preserved independence by serving as a diplomatic buffer between British and French colonies."
   },
   {
     "id": "geo-170",
@@ -2382,7 +2382,7 @@
   {
     "id": "geo-171",
     "category": "geography",
-    "prompt": "Which huge inland desert in northwestern China takes its name from a Uyghur phrase often translated as 'go in and you won't come out'?",
+    "prompt": "Which vast desert in northwestern China takes its name from a phrase meaning \"go in and you won’t come out\"?",
     "options": [
       "Kyzylkum Desert",
       "Taklamakan Desert",
@@ -2410,16 +2410,16 @@
   {
     "id": "geo-173",
     "category": "geography",
-    "prompt": "Which volcano in Tanzania is the only active volcano on Earth that erupts cool, black, sodium-carbonate lava?",
+    "difficulty": "hard",
+    "prompt": "Which Caribbean island is shared by two sovereign nations, Haiti and the Dominican Republic?",
     "options": [
-      "Erta Ale",
-      "Mount Nyiragongo",
-      "Ol Doinyo Lengai",
-      "Mount Meru"
+      "Jamaica",
+      "Puerto Rico",
+      "Hispaniola",
+      "Cuba"
     ],
     "correctIndex": 2,
-    "funFact": "Maasai people call it the 'Mountain of God,' and its carbonatite lava turns stark white within hours as it reacts with moisture in the air.",
-    "difficulty": "hard"
+    "funFact": "Christopher Columbus named the island La Española in 1492, and it is the Caribbean’s second-largest island after Cuba."
   },
   {
     "id": "geo-174",
@@ -2452,30 +2452,30 @@
   {
     "id": "geo-176",
     "category": "geography",
-    "prompt": "Which Belgian–Dutch border town is famous for a patchwork of more than 20 Belgian exclaves—some with borders cutting through houses?",
+    "difficulty": "hard",
+    "prompt": "Which U.S. state is simultaneously the northernmost, westernmost, and easternmost state in America?",
     "options": [
-      "Maastricht",
-      "Busingen",
-      "Baarle-Hertog",
-      "Eupen"
+      "Hawaii",
+      "Maine",
+      "Washington",
+      "Alaska"
     ],
-    "correctIndex": 2,
-    "funFact": "In Baarle-Hertog and its Dutch counterpart Baarle-Nassau, a house's nationality is determined by which country its front door opens into.",
-    "difficulty": "hard"
+    "correctIndex": 3,
+    "funFact": "Alaska’s Aleutian Islands cross the 180th meridian into the Eastern Hemisphere, technically giving it America’s easternmost point."
   },
   {
     "id": "geo-177",
     "category": "geography",
-    "prompt": "Which vast ocean current off Peru and Chile carries frigid Antarctic water northward, creating one of the world's richest fishing grounds?",
+    "difficulty": "hard",
+    "prompt": "Which South American country is the only one with coastlines on both the Pacific Ocean and Caribbean Sea?",
     "options": [
-      "Benguela Current",
-      "Canary Current",
-      "Humboldt Current",
-      "Agulhas Current"
+      "Colombia",
+      "Ecuador",
+      "Venezuela",
+      "Peru"
     ],
-    "correctIndex": 2,
-    "funFact": "Also called the Peru Current, its cold waters suppress rainfall along the coast, helping maintain the hyper-arid Atacama Desert.",
-    "difficulty": "hard"
+    "correctIndex": 0,
+    "funFact": "Colombia’s dual coastlines give it direct shipping access to both major basins right beside the Isthmus of Panama."
   },
   {
     "id": "geo-178",
@@ -2508,30 +2508,30 @@
   {
     "id": "geo-180",
     "category": "geography",
-    "prompt": "Which four African countries nearly meet at a single river point near Kazungula on the Zambezi?",
+    "difficulty": "hard",
+    "prompt": "Which African country’s capital is Rabat, even though Casablanca is its largest city?",
     "options": [
-      "Chad, Niger, Nigeria, and Cameroon",
-      "Botswana, Namibia, Zambia, and Zimbabwe",
-      "Mali, Niger, Burkina Faso, and Benin",
-      "Kenya, Uganda, Tanzania, and Rwanda"
+      "Algeria",
+      "Morocco",
+      "Tunisia",
+      "Libya"
     ],
     "correctIndex": 1,
-    "funFact": "Because Botswana and Zambia actually touch for about 150 meters, the Kazungula Bridge curves neatly across the river to connect them.",
-    "difficulty": "hard"
+    "funFact": "French colonial authorities moved Morocco’s capital from inland Fez to coastal Rabat in 1912, and it stayed after independence."
   },
   {
     "id": "geo-181",
     "category": "geography",
-    "prompt": "Which isolated coral atoll in Belize contains the Great Blue Hole, a 124-meter-deep marine sinkhole?",
+    "difficulty": "hard",
+    "prompt": "Which tiny principality on the French Riviera is the world’s most densely populated sovereign country?",
     "options": [
-      "Bikini Atoll",
-      "Lighthouse Reef",
-      "Turneffe Atoll",
-      "Glover's Reef"
+      "Liechtenstein",
+      "San Marino",
+      "Monaco",
+      "Andorra"
     ],
-    "correctIndex": 1,
-    "funFact": "Jacques Cousteau made the Great Blue Hole world-famous in 1971 after exploring its submerged stalactites from the Ice Age.",
-    "difficulty": "hard"
+    "correctIndex": 2,
+    "funFact": "Covering just two square kilometers, Monaco fits roughly 39,000 residents into an area smaller than New York’s Central Park."
   },
   {
     "id": "geo-182",
@@ -2592,16 +2592,16 @@
   {
     "id": "geo-186",
     "category": "geography",
-    "prompt": "In which Middle Eastern desert did NASA satellites record Earth's hottest land surface temperatures, exceeding 70°C?",
+    "difficulty": "medium",
+    "prompt": "Which famous red sandstone monolith rising from Australia’s Outback is also known as Ayers Rock?",
     "options": [
-      "Dasht-e Lut",
-      "Syrian Desert",
-      "Thar Desert",
-      "Rub' al Khali"
+      "Mount Kosciuszko",
+      "Wave Rock",
+      "Kata Tjuta",
+      "Uluru"
     ],
-    "correctIndex": 0,
-    "funFact": "Located in southeastern Iran, the hyper-arid Lut Desert is sculpted into miles of towering wind-carved clay ridges called kaluts.",
-    "difficulty": "hard"
+    "correctIndex": 3,
+    "funFact": "Sacred to the Anangu people, Uluru glows fiery red at sunrise and sunset as iron minerals catch the low sunlight."
   },
   {
     "id": "geo-187",
@@ -2671,7 +2671,7 @@
     ],
     "correctIndex": 1,
     "funFact": "Standing 8,611 meters in the Karakoram range, K2 was not summited in winter until January 2021 by a Nepali team.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "id": "geo-192",
@@ -2699,21 +2699,21 @@
     ],
     "correctIndex": 0,
     "funFact": "Because the massive Laurentide Ice Sheet depressed the crust during the Ice Age, the land around Hudson Bay is still rebounding upward.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "id": "geo-194",
     "category": "geography",
-    "prompt": "Which Chinese UNESCO park in Sichuan province is celebrated for multi-tiered waterfalls and crystal-clear travertine lakes?",
+    "difficulty": "medium",
+    "prompt": "Which towering peak on the French–Italian border is the highest mountain in the Alps?",
     "options": [
-      "Zhangjiajie",
-      "Huangshan",
-      "Guilin",
-      "Jiuzhaigou"
+      "Mont Blanc",
+      "Matterhorn",
+      "Eiger",
+      "Jungfrau"
     ],
-    "correctIndex": 3,
-    "funFact": "Jiuzhaigou means 'Valley of Nine Villages,' named for the nine historic Tibetan settlements scattered along its forested valleys.",
-    "difficulty": "hard"
+    "correctIndex": 0,
+    "funFact": "Rising about 4,806 meters above sea level, Mont Blanc means \"White Mountain\" and was first summited in 1786."
   },
   {
     "id": "geo-195",
@@ -2755,7 +2755,7 @@
     ],
     "correctIndex": 3,
     "funFact": "Komodo National Park spans Komodo, Rinca, Padar, and smaller volcanic islands where Komodo dragons roam wild.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "id": "geo-198",
@@ -2802,16 +2802,16 @@
   {
     "id": "geo-201",
     "category": "geography",
-    "prompt": "Which dry climate phenomenon occurs when mountains force moist air upward on one side, leaving the leeward side arid?",
+    "difficulty": "hard",
+    "prompt": "Which African country is the most populous nation on the continent, with over 220 million residents?",
     "options": [
-      "Monsoon trough",
-      "Thermocline",
-      "Rain shadow",
-      "Orographic surge"
+      "Egypt",
+      "Ethiopia",
+      "South Africa",
+      "Nigeria"
     ],
-    "correctIndex": 2,
-    "funFact": "The Sierra Nevada creates a dramatic rain shadow that dries out Nevada's Great Basin and Death Valley.",
-    "difficulty": "hard"
+    "correctIndex": 3,
+    "funFact": "Lagos, Nigeria’s bustling coastal metropolis, is one of the fastest-growing megacities anywhere on Earth."
   },
   {
     "id": "geo-202",
@@ -2830,42 +2830,42 @@
   {
     "id": "geo-203",
     "category": "geography",
-    "prompt": "Which massive mountain massif in South Africa forms the dramatic escarpment between KwaZulu-Natal and Lesotho?",
+    "difficulty": "hard",
+    "prompt": "Which two U.S. states tie for bordering the most other states, with eight neighbors each?",
     "options": [
-      "Drakensberg",
-      "Virunga Mountains",
-      "Simien Mountains",
-      "Atlas Mountains"
+      "Texas and Ohio",
+      "Missouri and Tennessee",
+      "Kentucky and Colorado",
+      "Kansas and Illinois"
     ],
-    "correctIndex": 0,
-    "funFact": "Known in Zulu as uKhahlamba ('Barrier of Spears'), the Drakensberg houses thousands of ancient San rock paintings.",
-    "difficulty": "hard"
+    "correctIndex": 1,
+    "funFact": "Missouri and Tennessee even share a short border with each other along the winding Mississippi River."
   },
   {
     "id": "geo-204",
     "category": "geography",
-    "prompt": "Which narrow waterway separating the Crimean Peninsula from mainland Russia links the Black Sea to the Sea of Azov?",
+    "difficulty": "easy",
+    "prompt": "Which major river carved Arizona’s Grand Canyon over millions of years?",
     "options": [
-      "Strait of Otranto",
-      "Strait of Tartary",
-      "Bosporus",
-      "Kerch Strait"
+      "Rio Grande",
+      "Missouri River",
+      "Colorado River",
+      "Columbia River"
     ],
-    "correctIndex": 3,
-    "funFact": "Only about 3 to 15 kilometers wide, the Kerch Strait connects the shallowest sea on Earth, the Sea of Azov, to the Black Sea.",
-    "difficulty": "hard"
+    "correctIndex": 2,
+    "funFact": "The Colorado River cuts nearly 1.6 kilometers deep, exposing almost two billion years of Earth’s geological history."
   },
   {
     "id": "geo-205",
     "category": "geography",
     "prompt": "Which sprawling South American wetland centered in western Brazil is the largest tropical wetland area on Earth?",
     "options": [
-      "Pantanal",
+      "Everglades",
       "Okavango Delta",
       "Llanos",
-      "Everglades"
+      "Pantanal"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "funFact": "Covering up to 195,000 square kilometers during the rainy season, the Pantanal harbors the densest population of jaguars in the Americas.",
     "difficulty": "hard"
   },
@@ -2876,39 +2876,39 @@
     "options": [
       "Uluru-Kata Tjuta",
       "Kosciuszko National Park",
-      "Kakadu National Park",
-      "Daintree National Park"
+      "Daintree National Park",
+      "Kakadu National Park"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "funFact": "Covering nearly 20,000 square kilometers, Kakadu is Australia's largest terrestrial national park.",
     "difficulty": "hard"
   },
   {
     "id": "geo-207",
     "category": "geography",
-    "prompt": "Which Pacific island nation's flag displays a golden full moon off-center on a bright sky-blue field?",
+    "difficulty": "hard",
+    "prompt": "Which Italian island is the second-largest island in the Mediterranean Sea after Sicily?",
     "options": [
-      "Nauru",
-      "Palau",
-      "Marshall Islands",
-      "Micronesia"
+      "Corsica",
+      "Crete",
+      "Cyprus",
+      "Sardinia"
     ],
-    "correctIndex": 1,
-    "funFact": "Unlike Japan's rising sun, Palau's yellow circle represents the full moon, traditionally associated with peace, love, and harvests.",
-    "difficulty": "hard"
+    "correctIndex": 3,
+    "funFact": "Sardinia is famous for its emerald beaches and thousands of prehistoric Bronze Age stone towers called nuraghi."
   },
   {
     "id": "geo-208",
     "category": "geography",
-    "prompt": "Which volcano in Guatemala erupted in 1902 in one of the largest eruptions of the 20th century, forming the Santiaguito dome?",
+    "difficulty": "hard",
+    "prompt": "Which Argentine city in Tierra del Fuego is widely celebrated as the world’s southernmost city?",
     "options": [
-      "Pacaya",
-      "Santa Maria",
-      "Arenal",
-      "Fuego"
+      "Bariloche",
+      "Ushuaia",
+      "Mendoza",
+      "Punta Arenas"
     ],
     "correctIndex": 1,
-    "funFact": "Santa Maria's 1902 blast hurled ash as far away as San Francisco, over 4,000 kilometers to the northwest.",
-    "difficulty": "hard"
+    "funFact": "Nicknamed \"The End of the World,\" Ushuaia is the main departure port for expedition ships bound for Antarctica."
   }
 ]

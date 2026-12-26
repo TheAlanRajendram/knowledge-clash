@@ -214,12 +214,12 @@
     "category": "science",
     "prompt": "Which state of matter consists of superheated, electrically charged gas found in stars and lightning?",
     "options": [
-      "Superfluid",
-      "Liquid crystal",
       "Plasma",
+      "Liquid crystal",
+      "Superfluid",
       "Bose-Einstein condensate"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "funFact": "Plasma makes up more than 99% of the visible matter in the universe, though it is rare in everyday life on Earth.",
     "difficulty": "easy"
   },
@@ -228,12 +228,12 @@
     "category": "science",
     "prompt": "According to Newton's first law, what property causes an object at rest to stay at rest unless acted on by a force?",
     "options": [
-      "Torque",
+      "Inertia",
       "Impulse",
       "Momentum",
-      "Inertia"
+      "Torque"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "funFact": "Seat belts exist primarily to counteract your body's inertia when a moving car suddenly stops.",
     "difficulty": "easy"
   },
@@ -242,14 +242,14 @@
     "category": "science",
     "prompt": "What is the freezing point of pure water at standard atmospheric pressure on the Kelvin scale?",
     "options": [
-      "0 K",
-      "100 K",
       "273.15 K",
+      "100 K",
+      "0 K",
       "373.15 K"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "funFact": "Zero Kelvin—absolute zero—sits at -273.15°C, the theoretical point where thermal motion reaches its minimum.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "sci-19",
@@ -257,11 +257,11 @@
     "prompt": "Which simple machine consists of a rigid bar pivoting around a fixed point called a fulcrum?",
     "options": [
       "Wedge",
-      "Pulley",
       "Lever",
+      "Pulley",
       "Inclined plane"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "funFact": "Archimedes reportedly boasted that with a long enough lever and a place to stand, he could move the Earth.",
     "difficulty": "easy"
   },
@@ -285,11 +285,11 @@
     "prompt": "Which ancient Greek principle explains why a steel ship floats by equating buoyant force to the weight of displaced fluid?",
     "options": [
       "Bernoulli's principle",
-      "Torricelli's law",
       "Archimedes' principle",
+      "Torricelli's law",
       "Pascal's principle"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "funFact": "Legend says Archimedes leaped from his bath shouting 'Eureka!' after realizing how water displacement could test a king's gold crown.",
     "difficulty": "medium"
   },
@@ -313,11 +313,11 @@
     "prompt": "What is the maximum constant speed a falling object reaches when air drag equals the pull of gravity?",
     "options": [
       "Escape velocity",
-      "Orbital velocity",
       "Terminal velocity",
+      "Orbital velocity",
       "Mach speed"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "funFact": "A belly-down skydiver reaches a terminal velocity near 200 km/h, whereas a tiny ant falls so slowly it can survive any drop unharmed.",
     "difficulty": "medium"
   },
@@ -403,7 +403,7 @@
     ],
     "correctIndex": 1,
     "funFact": "Superconductors also expel magnetic fields via the Meissner effect, allowing magnets to levitate effortlessly above them.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "id": "sci-30",
@@ -417,7 +417,7 @@
     ],
     "correctIndex": 0,
     "funFact": "Confirmed at CERN's Large Hadron Collider in 2012, the Higgs boson was predicted nearly half a century earlier in 1964.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "id": "sci-31",
@@ -744,16 +744,16 @@
   {
     "id": "sci-54",
     "category": "science",
-    "prompt": "What acid-base indicator turns bright magenta-pink in basic solutions while remaining colorless in acidic ones?",
+    "difficulty": "hard",
+    "prompt": "What is the only letter of the English alphabet that never appears on the periodic table?",
     "options": [
-      "Methyl orange",
-      "Phenolphthalein",
-      "Congo red",
-      "Bromothymol blue"
+      "J",
+      "Q",
+      "X",
+      "Z"
     ],
-    "correctIndex": 1,
-    "funFact": "Phenolphthalein is a classic high-school titration favorite because its sudden color switch marks the endpoint cleanly.",
-    "difficulty": "hard"
+    "correctIndex": 0,
+    "funFact": "Even Q appears in temporary systematic names like ununquadium, while Z shows up in zinc and zirconium—leaving J completely absent from all 118 elements."
   },
   {
     "id": "sci-55",
@@ -772,16 +772,16 @@
   {
     "id": "sci-56",
     "category": "science",
-    "prompt": "What property measures an atom's tendency to attract shared electrons in a chemical bond, peaking with fluorine?",
+    "difficulty": "hard",
+    "prompt": "Which metal is the single most abundant metallic element in Earth’s crust?",
     "options": [
-      "Atomic radius",
-      "Ionization energy",
-      "Electronegativity",
-      "Molarity"
+      "Iron",
+      "Aluminum",
+      "Calcium",
+      "Copper"
     ],
-    "correctIndex": 2,
-    "funFact": "Linus Pauling created the standard electronegativity scale, giving fluorine the top score of 3.98.",
-    "difficulty": "hard"
+    "correctIndex": 1,
+    "funFact": "Aluminum makes up about 8 percent of Earth’s crust by weight—more than iron—yet it was once rarer and pricier than gold because it is tightly bound in ore."
   },
   {
     "id": "sci-57",
@@ -1033,7 +1033,7 @@
     ],
     "correctIndex": 3,
     "funFact": "A single human brain holds an estimated 100 trillion synaptic connections constantly strengthening and rewiring.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "id": "sci-75",
@@ -1047,7 +1047,7 @@
     ],
     "correctIndex": 3,
     "funFact": "Studies showed London taxi drivers who memorized 25,000 streets for 'The Knowledge' actually grew measurably larger hippocampi.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "id": "sci-76",
@@ -1080,30 +1080,30 @@
   {
     "id": "sci-78",
     "category": "science",
-    "prompt": "What name is given to the roughly one million microscopic filtering units inside each human kidney?",
+    "difficulty": "hard",
+    "prompt": "Which U-shaped bone in the neck is the only human bone not connected directly to any other bone?",
     "options": [
-      "Nephrons",
-      "Alveoli",
-      "Sarcomeres",
-      "Osteons"
+      "Coccyx",
+      "Sternum",
+      "Hyoid bone",
+      "Mandible"
     ],
-    "correctIndex": 0,
-    "funFact": "Each nephron contains a tiny tangle of capillaries called a glomerulus that acts like a high-pressure molecular sieve.",
-    "difficulty": "hard"
+    "correctIndex": 2,
+    "funFact": "Suspended by muscles and ligaments beneath the tongue, the hyoid bone anchors the muscles that let humans swallow and speak."
   },
   {
     "id": "sci-79",
     "category": "science",
-    "prompt": "Which imaging technology aligns hydrogen protons inside the body using powerful magnets and radio waves rather than ionizing radiation?",
+    "difficulty": "hard",
+    "prompt": "Which internal human organ is the only one able to regenerate back to full size from a small portion?",
     "options": [
-      "PET scan",
-      "CT scan",
-      "MRI",
-      "Fluoroscopy"
+      "Kidney",
+      "Spleen",
+      "Pancreas",
+      "Liver"
     ],
-    "correctIndex": 2,
-    "funFact": "Clinical MRI magnets can reach 3 Tesla—roughly 60,000 times stronger than Earth's natural magnetic field.",
-    "difficulty": "hard"
+    "correctIndex": 3,
+    "funFact": "Even if up to 70 percent of a healthy liver is removed for a living-donor transplant, both the donor’s and recipient’s portions can regrow to normal volume in weeks."
   },
   {
     "id": "sci-80",
@@ -1159,7 +1159,7 @@
     ],
     "correctIndex": 2,
     "funFact": "Cytosine and guanine form the other complementary pair, giving DNA a built-in template for copying itself.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "sci-84",
@@ -1187,7 +1187,7 @@
     ],
     "correctIndex": 3,
     "funFact": "Osmosis explains why limp celery crisps back up in cold water and why drinking salty seawater actually dehydrates you.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "sci-86",
@@ -1206,16 +1206,16 @@
   {
     "id": "sci-87",
     "category": "science",
-    "prompt": "In RNA molecules, which nitrogenous base takes the place of thymine?",
+    "difficulty": "easy",
+    "prompt": "Which human body system uses the heart, arteries, and veins to pump blood?",
     "options": [
-      "Cytosine",
-      "Uracil",
-      "Inosine",
-      "Guanine"
+      "Circulatory system",
+      "Digestive system",
+      "Lymphatic system",
+      "Endocrine system"
     ],
-    "correctIndex": 1,
-    "funFact": "Uracil costs cells slightly less energy to manufacture than thymine, making it well suited for short-lived RNA messages.",
-    "difficulty": "medium"
+    "correctIndex": 0,
+    "funFact": "Laid end to end, an adult human’s arteries, veins, and tiny capillaries would stretch roughly 100,000 kilometers—more than twice around Earth."
   },
   {
     "id": "sci-88",
@@ -1332,16 +1332,16 @@
   {
     "id": "sci-96",
     "category": "science",
-    "prompt": "Which laboratory staining technique classifies bacteria as positive or negative based on their peptidoglycan cell wall thickness?",
+    "difficulty": "hard",
+    "prompt": "Which Scottish sheep born in 1996 became the first mammal ever cloned from an adult cell?",
     "options": [
-      "Giemsa stain",
-      "Gram stain",
-      "Silver stain",
-      "Ziehl-Neelsen stain"
+      "Dolly",
+      "Daisy",
+      "Molly",
+      "Polly"
     ],
-    "correctIndex": 1,
-    "funFact": "Invented by Danish bacteriologist Hans Christian Gram in 1884, Gram-positive bacteria retain purple dye while Gram-negative ones turn pink.",
-    "difficulty": "hard"
+    "correctIndex": 0,
+    "funFact": "Because Dolly was cloned from a mammary gland cell at the Roslin Institute, researchers cheekily named her after country singer Dolly Parton."
   },
   {
     "id": "sci-97",
@@ -1374,16 +1374,16 @@
   {
     "id": "sci-99",
     "category": "science",
-    "prompt": "Which enzyme copies a DNA strand into a complementary messenger RNA strand during transcription?",
+    "difficulty": "hard",
+    "prompt": "Which English scientist coined the biological term \"cell\" in 1665 after viewing cork slices under a microscope?",
     "options": [
-      "RNA polymerase",
-      "DNA ligase",
-      "Reverse transcriptase",
-      "Helicase"
+      "Antonie van Leeuwenhoek",
+      "Robert Hooke",
+      "Robert Boyle",
+      "Isaac Newton"
     ],
-    "correctIndex": 0,
-    "funFact": "RNA polymerase unzips a small bubble of DNA as it glides along, stitching together thousands of RNA letters per minute.",
-    "difficulty": "hard"
+    "correctIndex": 1,
+    "funFact": "Hooke chose the word \"cell\" because the tiny box-like chambers in cork reminded him of the small rooms—called cells—where monks lived in monasteries."
   },
   {
     "id": "sci-100",
@@ -1556,16 +1556,16 @@
   {
     "id": "sci-112",
     "category": "science",
-    "prompt": "Which seismic waves arrive first at a monitoring station because they compress rock and travel fastest?",
+    "difficulty": "easy",
+    "prompt": "At standard sea-level pressure, at what Celsius temperature does pure water boil?",
     "options": [
-      "P-waves",
-      "Love waves",
-      "S-waves",
-      "Rayleigh waves"
+      "90°C",
+      "100°C",
+      "110°C",
+      "212°C"
     ],
-    "correctIndex": 0,
-    "funFact": "Early earthquake warning systems detect faster, milder P-waves to send alerts seconds before destructive S-waves hit.",
-    "difficulty": "medium"
+    "correctIndex": 1,
+    "funFact": "High in the mountains where air pressure is lower, water boils below 100°C—atop Mount Everest it boils at around 68°C."
   },
   {
     "id": "sci-113",
@@ -1612,16 +1612,16 @@
   {
     "id": "sci-116",
     "category": "science",
-    "prompt": "What boundary separates Earth's rocky crust from the denser mantle beneath it?",
+    "difficulty": "hard",
+    "prompt": "Which colossal geological trench in East Africa marks where the African continent is slowly splitting apart?",
     "options": [
-      "Mohorovičić discontinuity",
-      "Roche limit",
-      "Kármán line",
-      "Gutenberg discontinuity"
+      "Mariana Trench",
+      "Grand Canyon",
+      "Great Rift Valley",
+      "San Andreas Rift"
     ],
-    "correctIndex": 0,
-    "funFact": "Usually nicknamed the 'Moho,' it was discovered in 1909 by Croatian seismologist Andrija Mohorovičić after noticing abrupt seismic speedups.",
-    "difficulty": "hard"
+    "correctIndex": 2,
+    "funFact": "Over tens of millions of years, tectonic rifting along the East African Rift is expected to open a new ocean basin splitting eastern Africa from the mainland."
   },
   {
     "id": "sci-117",
@@ -1640,30 +1640,30 @@
   {
     "id": "sci-118",
     "category": "science",
-    "prompt": "What porous landscape of sinkholes, disappearing rivers, and caves develops where acidic rainwater dissolves soluble bedrock?",
+    "difficulty": "hard",
+    "prompt": "What is the only rock that humans regularly mine and eat as part of their daily diet?",
     "options": [
-      "Alluvial plain",
-      "Shield volcano",
-      "Moraine",
-      "Karst topography"
+      "Quartz",
+      "Limestone",
+      "Gypsum",
+      "Halite"
     ],
     "correctIndex": 3,
-    "funFact": "The term comes from the Kras plateau on the Slovenia-Italy border, and karst terrains supply drinking water for nearly a quarter of humanity.",
-    "difficulty": "hard"
+    "funFact": "Halite is the geological mineral name for rock salt—pure crystalline sodium chloride left behind when ancient seas evaporated."
   },
   {
     "id": "sci-119",
     "category": "science",
-    "prompt": "Which radioactive isotope pair is commonly used by geologists to date volcanic rocks billions of years old?",
+    "difficulty": "hard",
+    "prompt": "Which metallic element gives both green emeralds and deep red rubies their signature colors?",
     "options": [
-      "Carbon-14 to Nitrogen-14",
-      "Uranium-238 to Lead-206",
-      "Tritium to Helium-3",
-      "Iodine-131 to Xenon-131"
+      "Chromium",
+      "Cobalt",
+      "Copper",
+      "Vanadium"
     ],
-    "correctIndex": 1,
-    "funFact": "Because uranium-238 has a 4.5-billion-year half-life, tiny zircon crystals dated this way pinned Earth's age at 4.54 billion years.",
-    "difficulty": "hard"
+    "correctIndex": 0,
+    "funFact": "Trace amounts of chromium tint clear corundum blood-red to form rubies and turn colorless beryl vibrant green to create emeralds."
   },
   {
     "id": "sci-120",
@@ -1705,7 +1705,7 @@
     ],
     "correctIndex": 2,
     "funFact": "A single cumulonimbus storm cloud can tower over 15 kilometers high and hold hundreds of thousands of tons of water droplets.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "sci-123",
@@ -1747,7 +1747,7 @@
     ],
     "correctIndex": 1,
     "funFact": "A hurricane reaches Category 5 once its sustained winds exceed 252 km/h (157 mph), capable of catastrophic structural damage.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "sci-126",
@@ -1808,16 +1808,16 @@
   {
     "id": "sci-130",
     "category": "science",
-    "prompt": "What scientific term describes the fraction of incoming sunlight that a surface like snow or ocean water reflects back into space?",
+    "difficulty": "easy",
+    "prompt": "What is the hardest substance found anywhere in the human body?",
     "options": [
-      "Albedo",
-      "Emissivity",
-      "Luminosity",
-      "Insolation"
+      "Femur bone",
+      "Cartilage",
+      "Tooth enamel",
+      "Fingernail keratin"
     ],
-    "correctIndex": 0,
-    "funFact": "Fresh snow has an albedo near 0.85—reflecting most sunlight—whereas dark open ocean absorbs over 90%, amplifying polar warming.",
-    "difficulty": "medium"
+    "correctIndex": 2,
+    "funFact": "Tooth enamel is about 96 percent mineral—mostly hydroxyapatite—making it even harder than steel on the Mohs scratch scale, though much more brittle."
   },
   {
     "id": "sci-131",
@@ -1850,16 +1850,16 @@
   {
     "id": "sci-133",
     "category": "science",
-    "prompt": "What ghostly meteorological term describes streaks of rain or snow that evaporate completely before hitting the ground?",
+    "difficulty": "hard",
+    "prompt": "What phase-change term describes a solid turning directly into a gas without melting first, like dry ice?",
     "options": [
-      "Rime",
-      "Virga",
-      "Graupel",
-      "Sleet"
+      "Condensation",
+      "Sublimation",
+      "Evaporation",
+      "Deposition"
     ],
     "correctIndex": 1,
-    "funFact": "Virga is common over dry deserts and can trigger dangerous downward bursts of chilled air called microbursts beneath clouds.",
-    "difficulty": "hard"
+    "funFact": "Sublimation also explains why snowdrifts slowly shrink in freezing, sunny mountain air and why ice cubes dwindle inside a frost-free freezer."
   },
   {
     "id": "sci-134",
@@ -1878,16 +1878,16 @@
   {
     "id": "sci-135",
     "category": "science",
-    "prompt": "What is the name for soft, crumbly ice pellets formed when supercooled water droplets freeze onto falling snowflakes?",
+    "difficulty": "hard",
+    "prompt": "Which colorless, radioactive noble gas can seep naturally from underground granite into home basements?",
     "options": [
-      "Graupel",
-      "Hail",
-      "Hoarfrost",
-      "Glaze"
+      "Argon",
+      "Xenon",
+      "Radon",
+      "Krypton"
     ],
-    "correctIndex": 0,
-    "funFact": "Unlike hard hailstones forged in summer thunderstorms, graupel—often called 'snow pellets'—feels like tiny Styrofoam beads.",
-    "difficulty": "hard"
+    "correctIndex": 2,
+    "funFact": "Produced by the natural decay of trace uranium in soil and rock, radon is the second leading cause of lung cancer after smoking."
   },
   {
     "id": "sci-136",
@@ -1943,7 +1943,7 @@
     ],
     "correctIndex": 0,
     "funFact": "Each stoma is flanked by two inflatable guard cells that slam the pore shut during drought to prevent deadly water loss.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "sci-140",
@@ -2004,30 +2004,30 @@
   {
     "id": "sci-144",
     "category": "science",
-    "prompt": "Which vascular plant tissue transports water and dissolved minerals upward from the roots to the leaves?",
+    "difficulty": "easy",
+    "prompt": "Which common painkiller was originally derived from a chemical found in willow tree bark?",
     "options": [
-      "Cortex",
-      "Xylem",
-      "Phloem",
-      "Cambium"
+      "Ibuprofen",
+      "Acetaminophen",
+      "Morphine",
+      "Aspirin"
     ],
-    "correctIndex": 1,
-    "funFact": "Wood itself is mostly ancient xylem tubes; phloem carries sugary sap down and around the plant.",
-    "difficulty": "medium"
+    "correctIndex": 3,
+    "funFact": "Ancient Egyptians and Greeks chewed willow bark for fevers and aches millennia before Bayer synthesized acetylsalicylic acid—Aspirin—in 1897."
   },
   {
     "id": "sci-145",
     "category": "science",
-    "prompt": "What name is given to flowering plants whose seeds develop enclosed inside a fruit?",
+    "difficulty": "easy",
+    "prompt": "What invisible force causes a compass needle to align toward the north?",
     "options": [
-      "Pteridophytes",
-      "Bryophytes",
-      "Gymnosperms",
-      "Angiosperms"
+      "Magnetism",
+      "Gravity",
+      "Static electricity",
+      "Centrifugal force"
     ],
-    "correctIndex": 3,
-    "funFact": "Angiosperms account for roughly 80% of all living green plant species, from roses and grasses to mighty oak trees.",
-    "difficulty": "medium"
+    "correctIndex": 0,
+    "funFact": "Earth’s churning liquid iron outer core generates a vast geomagnetic field that guides compasses and shields our atmosphere from solar wind."
   },
   {
     "id": "sci-146",
@@ -2060,16 +2060,16 @@
   {
     "id": "sci-148",
     "category": "science",
-    "prompt": "What growth response causes a houseplant's stems to bend toward a sunny window?",
+    "difficulty": "easy",
+    "prompt": "What is the freezing point of pure water on the Fahrenheit temperature scale?",
     "options": [
-      "Phototropism",
-      "Gravitropism",
-      "Thigmotropism",
-      "Hydrotropism"
+      "0°F",
+      "32°F",
+      "40°F",
+      "68°F"
     ],
-    "correctIndex": 0,
-    "funFact": "The plant hormone auxin accumulates on the shaded side of the stem, stretching those cells longer so the shoot curves toward light.",
-    "difficulty": "medium"
+    "correctIndex": 1,
+    "funFact": "Daniel Gabriel Fahrenheit set 0°F using an icy brine mixture of water, ice, and ammonium chloride—the coldest lab mixture he could easily reproduce."
   },
   {
     "id": "sci-149",
@@ -2088,16 +2088,16 @@
   {
     "id": "sci-150",
     "category": "science",
-    "prompt": "What underground web of symbiotic fungal threads connects forest tree roots, trading nutrients and chemical warnings?",
+    "difficulty": "hard",
+    "prompt": "Which landmark 1962 book by biologist Rachel Carson exposed the harms of DDT and sparked modern environmentalism?",
     "options": [
-      "Tapetum",
-      "Rhizosphere crust",
-      "Taproot lattice",
-      "Mycorrhizal network"
+      "A Sand County Almanac",
+      "The Sixth Extinction",
+      "Gaia",
+      "Silent Spring"
     ],
     "correctIndex": 3,
-    "funFact": "Nicknamed the 'Wood Wide Web,' mycorrhizal fungi help over 90% of land plants absorb phosphorus and water in exchange for sugars.",
-    "difficulty": "hard"
+    "funFact": "The title imagined a future spring with no birdsong after pesticide buildup thinned eggshells—prompting the U.S. ban on DDT and the creation of the EPA."
   },
   {
     "id": "sci-151",
@@ -2116,58 +2116,58 @@
   {
     "id": "sci-152",
     "category": "science",
-    "prompt": "What ecological process occurs when excess fertilizer runoff triggers explosive algae blooms that strip oxygen from lakes?",
+    "difficulty": "hard",
+    "prompt": "Which natural diet-derived pigments give flamingos their pink feathers and wild salmon their orange-pink flesh?",
     "options": [
-      "Desertification",
-      "Eutrophication",
-      "Salinization",
-      "Bioremediation"
+      "Carotenoids",
+      "Chlorophylls",
+      "Melanins",
+      "Tannins"
     ],
-    "correctIndex": 1,
-    "funFact": "When massive algae blooms die and decompose, bacteria consume dissolved oxygen, creating aquatic 'dead zones' where fish suffocate.",
-    "difficulty": "hard"
+    "correctIndex": 0,
+    "funFact": "Flamingos hatch with gray-white down and turn bright pink only after eating carotenoid-rich algae and tiny brine shrimp."
   },
   {
     "id": "sci-153",
     "category": "science",
-    "prompt": "Which ancient seedless vascular plants—relatives of ferns—were the dominant giants of Carboniferous coal-forming swamps?",
+    "difficulty": "hard",
+    "prompt": "Which British naturalist independently discovered evolution by natural selection, prompting Charles Darwin to publish?",
     "options": [
-      "Cycads",
-      "Clubmosses and horsetails",
-      "Ginkgoes",
-      "Conifers"
+      "Thomas Huxley",
+      "Alfred Russel Wallace",
+      "Jean-Baptiste Lamarck",
+      "Carl Linnaeus"
     ],
     "correctIndex": 1,
-    "funFact": "Tree-sized scale trees like Lepidodendron towered over 30 meters high before their buried remains compressed into much of today's coal.",
-    "difficulty": "hard"
+    "funFact": "Wallace worked out natural selection while feverish with malaria in the Spice Islands and mailed a 1858 essay to Darwin, leading to a joint presentation in London."
   },
   {
     "id": "sci-154",
     "category": "science",
-    "prompt": "What biochemical pathway lets cacti and pineapples open their stomata only at cool nighttimes to conserve desert water?",
+    "difficulty": "hard",
+    "prompt": "Which bright golden-yellow kitchen spice gets its vivid color from a natural compound called curcumin?",
     "options": [
-      "Chemosynthesis",
-      "CAM photosynthesis",
-      "C3 photosynthesis",
-      "Calvin bypass"
+      "Saffron",
+      "Paprika",
+      "Turmeric",
+      "Cardamom"
     ],
-    "correctIndex": 1,
-    "funFact": "Crassulacean Acid Metabolism (CAM) stores nighttime carbon dioxide as malic acid until sunrise provides energy to turn it into sugar.",
-    "difficulty": "hard"
+    "correctIndex": 2,
+    "funFact": "Curcumin also acts as a natural pH indicator—turning deep reddish-brown when brushed with an alkaline solution like baking soda."
   },
   {
     "id": "sci-155",
     "category": "science",
-    "prompt": "What term describes the increasing concentration of persistent toxins like mercury as they move up a food chain?",
+    "difficulty": "hard",
+    "prompt": "What color is oxygenated lobster and horseshoe crab blood, thanks to copper-based hemocyanin instead of iron?",
     "options": [
-      "Biofiltration",
-      "Biodegradation",
-      "Biomagnification",
-      "Biosynthesis"
+      "Green",
+      "Purple",
+      "Yellow",
+      "Blue"
     ],
-    "correctIndex": 2,
-    "funFact": "Because top predators eat many contaminated prey over a lifetime, tuna and swordfish accumulate far more mercury than tiny plankton.",
-    "difficulty": "hard"
+    "correctIndex": 3,
+    "funFact": "Horseshoe crab blood is so sensitive to bacterial toxins that pharmaceutical labs use a compound from it to test vaccines and medical implants for sterility."
   },
   {
     "id": "sci-156",
@@ -2181,7 +2181,7 @@
     ],
     "correctIndex": 2,
     "funFact": "Violet light bends slightly more than red light inside glass, fanning white sunlight out into the visible spectrum.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "sci-157",
@@ -2256,16 +2256,16 @@
   {
     "id": "sci-162",
     "category": "science",
-    "prompt": "Which scientist's law relates voltage, electric current, and resistance in the equation V = I × R?",
+    "difficulty": "easy",
+    "prompt": "Which vitamin does human skin naturally manufacture when exposed to sunlight?",
     "options": [
-      "Alessandro Volta",
-      "Georg Ohm",
-      "André-Marie Ampère",
-      "Michael Faraday"
+      "Vitamin A",
+      "Vitamin B12",
+      "Vitamin D",
+      "Vitamin K"
     ],
-    "correctIndex": 1,
-    "funFact": "Ohm's simple triangle of voltage, current, and resistance remains the first formula every electronics student learns.",
-    "difficulty": "easy"
+    "correctIndex": 2,
+    "funFact": "Ultraviolet-B rays trigger a chemical reaction in skin cholesterol that produces vitamin D, which helps the body absorb calcium for strong bones."
   },
   {
     "id": "sci-163",
@@ -2382,30 +2382,30 @@
   {
     "id": "sci-171",
     "category": "science",
-    "prompt": "Which mathematical law predicts the exact angle at which a light ray bends when crossing from air into glass or water?",
+    "difficulty": "hard",
+    "prompt": "Which pure metal is the best conductor of electricity at room temperature—even better than copper or gold?",
     "options": [
-      "Brewster's law",
-      "Wien's law",
-      "Beer-Lambert law",
-      "Snell's law"
+      "Silver",
+      "Aluminum",
+      "Platinum",
+      "Titanium"
     ],
-    "correctIndex": 3,
-    "funFact": "Though named after Dutch astronomer Willebrord Snellius, the Persian scholar Ibn Sahl actually wrote the same refraction law over 600 years earlier.",
-    "difficulty": "hard"
+    "correctIndex": 0,
+    "funFact": "Silver beats copper in electrical conductivity by about 6 percent, but copper is used in house wiring because silver is far pricier and tarnishes easily."
   },
   {
     "id": "sci-172",
     "category": "science",
-    "prompt": "What creates the shimmering rainbow swirls on a soap bubble or an oil slick floating on water?",
+    "difficulty": "hard",
+    "prompt": "What color flame does ordinary table salt produce on a gas burner due to its glowing sodium atoms?",
     "options": [
-      "Fluorescence",
-      "Refraction through droplets",
-      "Phosphorescence",
-      "Thin-film interference"
+      "Electric blue",
+      "Bright yellow-orange",
+      "Emerald green",
+      "Deep violet"
     ],
-    "correctIndex": 3,
-    "funFact": "Light waves bouncing off the top and bottom of the ultra-thin film reinforce some colors and cancel others depending on exact thickness.",
-    "difficulty": "hard"
+    "correctIndex": 1,
+    "funFact": "That exact same sodium emission wavelength is what gave classic low-pressure sodium streetlights their unmistakable amber-yellow glow."
   },
   {
     "id": "sci-173",
@@ -2424,16 +2424,16 @@
   {
     "id": "sci-174",
     "category": "science",
-    "prompt": "What is the name of the swirling electric currents induced inside solid metal conductors when exposed to changing magnetic fields?",
+    "difficulty": "hard",
+    "prompt": "What famous quantum thought experiment imagines a cat in a sealed box as both alive and dead until observed?",
     "options": [
-      "Eddy currents",
-      "Leakage currents",
-      "Displacement currents",
-      "Drift currents"
+      "Maxwell’s demon",
+      "Twin paradox",
+      "Schrödinger’s cat",
+      "Laplace’s demon"
     ],
-    "correctIndex": 0,
-    "funFact": "Roller coasters and high-speed trains use eddy current brakes to slow down smoothly with magnets and zero mechanical friction wear.",
-    "difficulty": "hard"
+    "correctIndex": 2,
+    "funFact": "Erwin Schrödinger actually devised his 1935 cat scenario to mock what he saw as the absurdity of applying quantum superposition to everyday objects."
   },
   {
     "id": "sci-175",
@@ -2578,16 +2578,16 @@
   {
     "id": "sci-185",
     "category": "science",
-    "prompt": "Which two scientists shared the 2020 Nobel Prize in Chemistry for developing CRISPR-Cas9 gene editing?",
+    "difficulty": "hard",
+    "prompt": "Which 17th-century English physician first accurately described how the heart pumps blood in a closed loop?",
     "options": [
-      "Jennifer Doudna & Emmanuelle Charpentier",
-      "Katalin Karikó & Drew Weissman",
-      "Elizabeth Blackburn & Carol Greider",
-      "Frances Arnold & George Smith"
+      "Andreas Vesalius",
+      "Hippocrates",
+      "Galen",
+      "William Harvey"
     ],
-    "correctIndex": 0,
-    "funFact": "It marked the first time in Nobel history that a science prize was awarded jointly to two women without a male co-recipient.",
-    "difficulty": "hard"
+    "correctIndex": 3,
+    "funFact": "Before Harvey published \"De Motu Cordis\" in 1628, European medicine had taught for 1,400 years that blood was continually created by the liver and consumed by organs."
   },
   {
     "id": "sci-186",
@@ -2634,30 +2634,30 @@
   {
     "id": "sci-189",
     "category": "science",
-    "prompt": "Which American geneticist won an unshared 1983 Nobel Prize for discovering 'jumping genes' (transposons) in multicolored maize?",
+    "difficulty": "hard",
+    "prompt": "Which scientist’s 1687 masterwork \"Principia\" introduced the three laws of motion and universal gravitation?",
     "options": [
-      "Barbara McClintock",
-      "Nettie Stevens",
-      "Christiane Nüsslein-Volhard",
-      "Lynn Margulis"
+      "Isaac Newton",
+      "Galileo Galilei",
+      "Johannes Kepler",
+      "Robert Hooke"
     ],
     "correctIndex": 0,
-    "funFact": "Her peers dismissed her transposon findings for nearly two decades before molecular biology confirmed mobile DNA exists in humans too.",
-    "difficulty": "hard"
+    "funFact": "Astronomer Edmond Halley personally paid to print \"Principia\" after the Royal Society ran out of funds publishing an illustrated history of fish."
   },
   {
     "id": "sci-190",
     "category": "science",
-    "prompt": "Which biochemist invented the polymerase chain reaction (PCR) in 1983, letting labs copy a single snippet of DNA billions of times?",
+    "difficulty": "hard",
+    "prompt": "Which element—atomic number 92—is the heaviest element found naturally in substantial quantities on Earth?",
     "options": [
-      "Kary Mullis",
-      "Frederick Sanger",
-      "Craig Venter",
-      "Paul Berg"
+      "Lead",
+      "Uranium",
+      "Plutonium",
+      "Radium"
     ],
-    "correctIndex": 0,
-    "funFact": "PCR relies on a heat-proof enzyme harvested from Thermus aquaticus, a microbe discovered thriving in Yellowstone's boiling hot springs.",
-    "difficulty": "hard"
+    "correctIndex": 1,
+    "funFact": "German chemist Martin Klaproth discovered uranium in 1789 and named it after the planet Uranus, which had been spotted just eight years earlier."
   },
   {
     "id": "sci-191",
@@ -2802,16 +2802,16 @@
   {
     "id": "sci-201",
     "category": "science",
-    "prompt": "How do soap molecules lift greasy oil stains off your hands so water can rinse them away?",
+    "difficulty": "easy",
+    "prompt": "What is the medical and anatomical name for the human kneecap?",
     "options": [
-      "By trapping oil inside micelles",
-      "By bleaching lipid molecules",
-      "By evaporating grease rapidly",
-      "By raising water temperature"
+      "Clavicle",
+      "Scapula",
+      "Tibia",
+      "Patella"
     ],
-    "correctIndex": 0,
-    "funFact": "Each soap molecule has an oil-loving tail and water-loving head—the same structure that bursts the fatty outer envelopes of many viruses.",
-    "difficulty": "medium"
+    "correctIndex": 3,
+    "funFact": "Babies are born with kneecaps made of soft cartilage that do not fully harden into bone until around ages three to six."
   },
   {
     "id": "sci-202",
@@ -2858,44 +2858,44 @@
   {
     "id": "sci-205",
     "category": "science",
-    "prompt": "Which gas law explains why popping open a cold soda can releases bubbles as dissolved carbon dioxide rushes out of solution?",
+    "difficulty": "hard",
+    "prompt": "What dangerous condition strikes deep-sea divers who surface too fast, forming nitrogen bubbles in the blood?",
     "options": [
-      "Graham's law",
-      "Henry's law",
-      "Charles's law",
-      "Dalton's law"
+      "Hypoxia",
+      "Vertigo",
+      "Decompression sickness",
+      "Heatstroke"
     ],
-    "correctIndex": 1,
-    "funFact": "Henry's law also explains decompression sickness ('the bends'), when nitrogen dissolved under deep-sea pressure bubbles out if a diver ascends too fast.",
-    "difficulty": "hard"
+    "correctIndex": 2,
+    "funFact": "Known colloquially as \"the bends\" because joint pain made early caisson workers double over, it is treated inside pressurized hyperbaric chambers."
   },
   {
     "id": "sci-206",
     "category": "science",
-    "prompt": "What causes the shock you get touching a metal doorknob after shuffling across a carpet in dry winter air?",
+    "difficulty": "hard",
+    "prompt": "What is the medical name for the \"funny bone\" nerve that tingles sharply when you bump your elbow?",
     "options": [
-      "Piezoelectric discharge",
-      "Magnetic induction",
-      "Galvanic corrosion",
-      "Triboelectric charging"
+      "Sciatic nerve",
+      "Optic nerve",
+      "Radial nerve",
+      "Ulnar nerve"
     ],
     "correctIndex": 3,
-    "funFact": "Friction strips electrons from one material onto another—a tiny carpet zap can pack over 10,000 volts, though harmlessly minuscule current.",
-    "difficulty": "hard"
+    "funFact": "The funny bone isn’t a bone at all—it’s the unprotected ulnar nerve running right against the humerus bone, which is how the anatomical pun began."
   },
   {
     "id": "sci-207",
     "category": "science",
-    "prompt": "Which enzyme causes freshly sliced apples to turn brown when exposed to oxygen in the air?",
+    "difficulty": "hard",
+    "prompt": "Which heavy metal’s symbol \"Pb\" comes from the Latin word \"plumbum,\" the same root as \"plumbing\"?",
     "options": [
-      "Catalase",
-      "Amylase",
-      "Pepsin",
-      "Polyphenol oxidase"
+      "Lead",
+      "Tin",
+      "Platinum",
+      "Mercury"
     ],
-    "correctIndex": 3,
-    "funFact": "A squeeze of lemon juice slows browning because its acidity disables polyphenol oxidase while vitamin C acts as an antioxidant.",
-    "difficulty": "hard"
+    "correctIndex": 0,
+    "funFact": "Ancient Romans used soft, easily shaped lead sheets to build aqueduct water pipes—called \"plumbarii\" by the workers who soldered them."
   },
   {
     "id": "sci-208",

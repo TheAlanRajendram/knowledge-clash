@@ -1,0 +1,702 @@
+[
+  {
+    "id": "jtch-1",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "What does the 'www' at the start of many website addresses stand for?",
+    "options": [
+      "World Wide Web",
+      "Wireless Web Window",
+      "World Wi-Fi Wire",
+      "Web Work World"
+    ],
+    "correctIndex": 0,
+    "funFact": "The very first website ever made went online in 1991—and you can still visit a copy of it today!"
+  },
+  {
+    "id": "jtch-2",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "Which tech company makes the iPhone, iPad, and MacBook?",
+    "options": [
+      "Samsung",
+      "Apple",
+      "Sony",
+      "Microsoft"
+    ],
+    "correctIndex": 1,
+    "funFact": "Apple started in a California garage in 1976 when Steve Jobs and Steve Wozniak built their first computer."
+  },
+  {
+    "id": "jtch-3",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "Which handheld computer accessory is named after a small rodent?",
+    "options": [
+      "Keyboard",
+      "Trackpad",
+      "Mouse",
+      "Stylus"
+    ],
+    "correctIndex": 2,
+    "funFact": "Inventor Douglas Engelbart nicknamed it a mouse because the cord sticking out the back looked like a tiny tail!"
+  },
+  {
+    "id": "jtch-4",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "Which video-sharing website uses a red rectangle with a white play triangle as its logo?",
+    "options": [
+      "Twitch",
+      "Netflix",
+      "Vimeo",
+      "YouTube"
+    ],
+    "correctIndex": 3,
+    "funFact": "More than 500 hours of new video are uploaded to YouTube every single minute!"
+  },
+  {
+    "id": "jtch-5",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "What wireless technology lets laptops and tablets connect to the internet without a cable?",
+    "options": [
+      "Wi-Fi",
+      "HDMI",
+      "Ethernet",
+      "Fiber optic"
+    ],
+    "correctIndex": 0,
+    "funFact": "Wi-Fi sends internet data through the air using invisible radio waves, just like a radio station."
+  },
+  {
+    "id": "jtch-6",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "Which kid-friendly coding platform uses colorful drag-and-drop blocks and an orange cat mascot?",
+    "options": [
+      "Java",
+      "Scratch",
+      "Linux",
+      "Swift"
+    ],
+    "correctIndex": 1,
+    "funFact": "Scratch was created at MIT so young coders can build their own games, animations, and stories for free."
+  },
+  {
+    "id": "jtch-7",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "What are the tiny digital icons like smiley faces and hearts used in text messages called?",
+    "options": [
+      "Widgets",
+      "Avatars",
+      "Emojis",
+      "Stickers"
+    ],
+    "correctIndex": 2,
+    "funFact": "The word 'emoji' comes from Japanese words meaning 'picture' and 'character'—not from the English word 'emotion'!"
+  },
+  {
+    "id": "jtch-8",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "Which two digits make up the binary code that computers use to store all data?",
+    "options": [
+      "1 and 2",
+      "0 and 9",
+      "2 and 4",
+      "0 and 1"
+    ],
+    "correctIndex": 3,
+    "funFact": "Inside a computer chip, billions of microscopic switches flip 'off' for 0 and 'on' for 1 every second."
+  },
+  {
+    "id": "jtch-9",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "How does a 3D printer build a solid plastic object?",
+    "options": [
+      "Layer by layer",
+      "By carving wood",
+      "By freezing water",
+      "By hammering metal"
+    ],
+    "correctIndex": 0,
+    "funFact": "Giant 3D printers are even being used today to print concrete walls for real houses!"
+  },
+  {
+    "id": "jtch-10",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "Which company runs the world's most popular search engine and the Chrome web browser?",
+    "options": [
+      "Amazon",
+      "Google",
+      "Meta",
+      "Oracle"
+    ],
+    "correctIndex": 1,
+    "funFact": "Google's name is a playful twist on 'googol,' the math word for the number 1 followed by 100 zeros."
+  },
+  {
+    "id": "jtch-11",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "What does 'AI' stand for in modern computers and robotics?",
+    "options": [
+      "Automated Internet",
+      "Active Interface",
+      "Artificial Intelligence",
+      "Advanced Input"
+    ],
+    "correctIndex": 2,
+    "funFact": "AI programs learn patterns from huge amounts of data so they can recognize voices, translate languages, and play chess."
+  },
+  {
+    "id": "jtch-12",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "Which short-range wireless technology connects cordless headphones and speakers to your phone?",
+    "options": [
+      "Infrared",
+      "Radar",
+      "Satellite",
+      "Bluetooth"
+    ],
+    "correctIndex": 3,
+    "funFact": "Bluetooth can connect headphones, keyboards, game controllers, and smartwatches from up to about 30 feet away."
+  },
+  {
+    "id": "jtch-13",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "What square black-and-white pattern can you scan with a phone camera to open a website?",
+    "options": [
+      "A QR code",
+      "A firewall",
+      "A cookie",
+      "A microchip"
+    ],
+    "correctIndex": 0,
+    "funFact": "QR codes were originally invented in Japan to track car parts quickly on factory assembly lines."
+  },
+  {
+    "id": "jtch-14",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "What three-letter abbreviation names the main processor chip that acts as a computer's brain?",
+    "options": [
+      "DVD",
+      "CPU",
+      "GPS",
+      "MP3"
+    ],
+    "correctIndex": 1,
+    "funFact": "CPU stands for Central Processing Unit, and a modern one can perform billions of calculations every second."
+  },
+  {
+    "id": "jtch-15",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "What does 'VR' stand for when talking about headsets that put you inside a 3D digital world?",
+    "options": [
+      "Video Radio",
+      "Visual Radar",
+      "Virtual Reality",
+      "Voice Recorder"
+    ],
+    "correctIndex": 2,
+    "funFact": "Astronauts and pilots use VR headsets to practice tricky spacewalks and landings safely on the ground."
+  },
+  {
+    "id": "jtch-16",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "On a Windows computer, which keyboard shortcut copies highlighted text?",
+    "options": [
+      "Ctrl + V",
+      "Ctrl + X",
+      "Ctrl + Z",
+      "Ctrl + C"
+    ],
+    "correctIndex": 3,
+    "funFact": "After pressing Ctrl + C to copy, you press Ctrl + V to paste—and Ctrl + Z to undo a mistake!"
+  },
+  {
+    "id": "jtch-17",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "In computing, what is a 'bug'?",
+    "options": [
+      "An error in a program",
+      "A computer cable",
+      "A fast internet speed",
+      "A touchscreen pen"
+    ],
+    "correctIndex": 0,
+    "funFact": "Finding and fixing mistakes in computer code is called 'debugging.'"
+  },
+  {
+    "id": "jtch-18",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "Which satellite navigation system lets map apps show your exact location on Earth?",
+    "options": [
+      "USB",
+      "GPS",
+      "SIM",
+      "VPN"
+    ],
+    "correctIndex": 1,
+    "funFact": "GPS stands for Global Positioning System and relies on a network of satellites orbiting high above Earth."
+  },
+  {
+    "id": "jtch-19",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "What do we call an uncrewed flying aircraft controlled remotely or by an onboard computer?",
+    "options": [
+      "A glider",
+      "A rover",
+      "A drone",
+      "A submarine"
+    ],
+    "correctIndex": 2,
+    "funFact": "Coordinated swarms of hundreds of glowing drones are now used to create giant light shows in the night sky."
+  },
+  {
+    "id": "jtch-20",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "Which popular programming language shares its name with a giant snake?",
+    "options": [
+      "Cobra",
+      "Viper",
+      "Anaconda",
+      "Python"
+    ],
+    "correctIndex": 3,
+    "funFact": "Python was actually named after the British comedy group Monty Python, not the reptile!"
+  },
+  {
+    "id": "jtch-21",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "What does the word 'email' stand for?",
+    "options": [
+      "Electronic mail",
+      "Express mail",
+      "Easy mail",
+      "Encrypted mail"
+    ],
+    "correctIndex": 0,
+    "funFact": "Engineer Ray Tomlinson sent the first networked email in 1971 and picked the '@' symbol to separate a person's name from their computer."
+  },
+  {
+    "id": "jtch-22",
+    "category": "tech",
+    "difficulty": "easy",
+    "prompt": "What type of vehicle runs on rechargeable batteries instead of burning gasoline?",
+    "options": [
+      "A diesel truck",
+      "An electric vehicle",
+      "A steam engine",
+      "A jet plane"
+    ],
+    "correctIndex": 1,
+    "funFact": "Electric vehicles are so quiet at low speeds that many play a gentle humming sound to alert pedestrians."
+  },
+  {
+    "id": "jtch-23",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "How many bits make up one byte of computer memory?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "16"
+    ],
+    "correctIndex": 2,
+    "funFact": "A single byte of 8 bits is just enough memory to store one typed letter, number, or punctuation mark."
+  },
+  {
+    "id": "jtch-24",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "What does 'USB' stand for in the cables used to charge phones and connect gadgets?",
+    "options": [
+      "United System Battery",
+      "Ultra Speed Bridge",
+      "Universal Signal Box",
+      "Universal Serial Bus"
+    ],
+    "correctIndex": 3,
+    "funFact": "USB-C connectors were designed to be reversible so you no longer have to flip the plug three times to get it right!"
+  },
+  {
+    "id": "jtch-25",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "Which company co-founded by Bill Gates created the Windows operating system?",
+    "options": [
+      "Microsoft",
+      "IBM",
+      "Intel",
+      "Dell"
+    ],
+    "correctIndex": 0,
+    "funFact": "Microsoft was founded in 1975, and its name comes from combining the words 'microcomputer' and 'software.'"
+  },
+  {
+    "id": "jtch-26",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "In computer science, what is a step-by-step set of instructions for solving a problem called?",
+    "options": [
+      "A server",
+      "An algorithm",
+      "A router",
+      "A modem"
+    ],
+    "correctIndex": 1,
+    "funFact": "Even a recipe for baking cookies or instructions for tying your shoes works just like an algorithm!"
+  },
+  {
+    "id": "jtch-27",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "What are the millions of tiny glowing colored dots that form an image on a screen called?",
+    "options": [
+      "Bytes",
+      "Chips",
+      "Pixels",
+      "Nodes"
+    ],
+    "correctIndex": 2,
+    "funFact": "The word 'pixel' is short for 'picture element,' and each one mixes red, green, and blue light to make millions of colors."
+  },
+  {
+    "id": "jtch-28",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "What does 'URL' stand for when referring to a website's address?",
+    "options": [
+      "Universal Radio Link",
+      "User Routing Line",
+      "Unified Reference List",
+      "Uniform Resource Locator"
+    ],
+    "correctIndex": 3,
+    "funFact": "A URL works just like a street address so your web browser knows exactly which page on the internet to fetch."
+  },
+  {
+    "id": "jtch-29",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "Which free online encyclopedia is written and edited by volunteers around the world?",
+    "options": [
+      "Wikipedia",
+      "Britannica",
+      "Reddit",
+      "Pinterest"
+    ],
+    "correctIndex": 0,
+    "funFact": "Wikipedia launched in 2001 and now hosts millions of articles in more than 300 languages."
+  },
+  {
+    "id": "jtch-30",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "In internet safety, what is 'phishing'?",
+    "options": [
+      "Downloading big games",
+      "Tricking people into sharing passwords",
+      "Charging a phone too fast",
+      "Deleting old browser tabs"
+    ],
+    "correctIndex": 1,
+    "funFact": "Phishing scammers send fake emails or messages that look real—so you should always check with an adult before clicking strange links."
+  },
+  {
+    "id": "jtch-31",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "What is the name of the standard letter layout on most English keyboards?",
+    "options": [
+      "ABCDEF",
+      "AZERTY",
+      "QWERTY",
+      "DVORAK"
+    ],
+    "correctIndex": 2,
+    "funFact": "The QWERTY layout is named after the first six letters on the top row and was originally invented for 1870s typewriters."
+  },
+  {
+    "id": "jtch-32",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "Which markup language is used to build the basic structure of almost every web page?",
+    "options": [
+      "SQL",
+      "MP4",
+      "JPEG",
+      "HTML"
+    ],
+    "correctIndex": 3,
+    "funFact": "HTML stands for HyperText Markup Language and uses tags like <h1> and <p> to organize headings and paragraphs."
+  },
+  {
+    "id": "jtch-33",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "What does 'RAM' stand for in a computer?",
+    "options": [
+      "Random Access Memory",
+      "Rapid Action Mode",
+      "Read Always Memory",
+      "Remote App Manager"
+    ],
+    "correctIndex": 0,
+    "funFact": "RAM is a computer's fast short-term workspace—when you turn the computer off, everything stored in RAM disappears."
+  },
+  {
+    "id": "jtch-34",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "Which NASA robot rover landed on Mars in 2021 carrying a tiny flying helicopter named Ingenuity?",
+    "options": [
+      "Voyager",
+      "Perseverance",
+      "Spirit",
+      "Viking"
+    ],
+    "correctIndex": 1,
+    "funFact": "Ingenuity made the first powered flight on another planet, completing 72 flights across Mars!"
+  },
+  {
+    "id": "jtch-35",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "What does 'PDF' stand for in digital document files?",
+    "options": [
+      "Personal Data Folder",
+      "Printed Digital Form",
+      "Portable Document Format",
+      "Public Display File"
+    ],
+    "correctIndex": 2,
+    "funFact": "Adobe created the PDF format in 1993 so documents would look identical on every computer and printer."
+  },
+  {
+    "id": "jtch-36",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "In which country were the very first emojis invented in the late 1990s?",
+    "options": [
+      "United States",
+      "South Korea",
+      "Finland",
+      "Japan"
+    ],
+    "correctIndex": 3,
+    "funFact": "Early Japanese mobile emojis were drawn on tiny 12-by-12 pixel grids—just 144 tiny squares per picture!"
+  },
+  {
+    "id": "jtch-37",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "When you save photos to 'the cloud,' where are those files actually stored?",
+    "options": [
+      "On remote internet servers",
+      "Inside weather satellites",
+      "On your home Wi-Fi router",
+      "Inside the phone screen"
+    ],
+    "correctIndex": 0,
+    "funFact": "Cloud data centers are huge buildings filled with rows of powerful computers kept cool around the clock."
+  },
+  {
+    "id": "jtch-38",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "Which brilliant 19th-century electricity inventor inspired the name of a famous electric car company?",
+    "options": [
+      "Thomas Edison",
+      "Nikola Tesla",
+      "Benjamin Franklin",
+      "Isaac Newton"
+    ],
+    "correctIndex": 1,
+    "funFact": "Nikola Tesla pioneered alternating-current (AC) electricity, the system that powers almost every home today."
+  },
+  {
+    "id": "jtch-39",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "In computer coding, what is a 'loop' used to do?",
+    "options": [
+      "Shut down a laptop",
+      "Delete all saved files",
+      "Repeat a set of instructions",
+      "Connect to a printer"
+    ],
+    "correctIndex": 2,
+    "funFact": "Using a loop lets a programmer run the same action 1,000 times with just a couple of lines of code."
+  },
+  {
+    "id": "jtch-40",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "What does 'LED' stand for in the bright, energy-saving lights used in screens and lamps?",
+    "options": [
+      "Low Energy Display",
+      "Laser Electric Device",
+      "Linear Energy Disk",
+      "Light-Emitting Diode"
+    ],
+    "correctIndex": 3,
+    "funFact": "LED bulbs use far less electricity than old-fashioned light bulbs and can last for tens of thousands of hours."
+  },
+  {
+    "id": "jtch-41",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "What is the name of Apple's built-in voice assistant on iPhones and iPads?",
+    "options": [
+      "Siri",
+      "Alexa",
+      "Cortana",
+      "Bixby"
+    ],
+    "correctIndex": 0,
+    "funFact": "Siri debuted on the iPhone 4S in 2011 and can set timers, answer trivia, and even tell corny jokes."
+  },
+  {
+    "id": "jtch-42",
+    "category": "tech",
+    "difficulty": "medium",
+    "prompt": "What does the letter 's' at the end of 'https://' in a web address stand for?",
+    "options": [
+      "Speed",
+      "Secure",
+      "Simple",
+      "Server"
+    ],
+    "correctIndex": 1,
+    "funFact": "Websites using HTTPS scramble your data in transit so strangers on the same Wi-Fi network cannot read it."
+  },
+  {
+    "id": "jtch-43",
+    "category": "tech",
+    "difficulty": "hard",
+    "prompt": "Which British computer scientist invented the World Wide Web in 1989?",
+    "options": [
+      "Alan Turing",
+      "Steve Jobs",
+      "Tim Berners-Lee",
+      "Mark Zuckerberg"
+    ],
+    "correctIndex": 2,
+    "funFact": "Tim Berners-Lee gave the World Wide Web away to the public for free instead of patenting it!"
+  },
+  {
+    "id": "jtch-44",
+    "category": "tech",
+    "difficulty": "hard",
+    "prompt": "Bluetooth wireless technology is named after a 10th-century Viking king from which country?",
+    "options": [
+      "Iceland",
+      "Sweden",
+      "Finland",
+      "Denmark"
+    ],
+    "correctIndex": 3,
+    "funFact": "King Harald Bluetooth united Denmark and parts of Norway, and the Bluetooth logo combines his Viking rune initials!"
+  },
+  {
+    "id": "jtch-45",
+    "category": "tech",
+    "difficulty": "hard",
+    "prompt": "Who is celebrated as the world's first computer programmer for her 1843 algorithm for a mechanical computer?",
+    "options": [
+      "Ada Lovelace",
+      "Marie Curie",
+      "Grace Hopper",
+      "Katherine Johnson"
+    ],
+    "correctIndex": 0,
+    "funFact": "Ada Lovelace imagined that computers could someday create music and art—more than a century before electronic computers existed."
+  },
+  {
+    "id": "jtch-46",
+    "category": "tech",
+    "difficulty": "hard",
+    "prompt": "Which real insect was taped into a Harvard computer logbook in 1947 as the first actual 'computer bug'?",
+    "options": [
+      "A beetle",
+      "A moth",
+      "A cricket",
+      "An ant"
+    ],
+    "correctIndex": 1,
+    "funFact": "Engineers found the moth trapped inside an electrical relay of the room-sized Mark II computer, and the Smithsonian still keeps that logbook page!"
+  },
+  {
+    "id": "jtch-47",
+    "category": "tech",
+    "difficulty": "hard",
+    "prompt": "In what year was the very first Apple iPhone released?",
+    "options": [
+      "2003",
+      "2005",
+      "2007",
+      "2010"
+    ],
+    "correctIndex": 2,
+    "funFact": "The original 2007 iPhone did not even have an App Store or front-facing selfie camera yet!"
+  },
+  {
+    "id": "jtch-48",
+    "category": "tech",
+    "difficulty": "hard",
+    "prompt": "What was the title of the very first YouTube video ever uploaded in 2005?",
+    "options": [
+      "Charlie Bit My Finger",
+      "Hello Internet",
+      "Skateboarding Dog",
+      "Me at the zoo"
+    ],
+    "correctIndex": 3,
+    "funFact": "YouTube co-founder Jawed Karim filmed the 19-second clip in front of the elephants at the San Diego Zoo."
+  },
+  {
+    "id": "jtch-49",
+    "category": "tech",
+    "difficulty": "hard",
+    "prompt": "Which inventor was awarded the first U.S. patent for the telephone in 1876?",
+    "options": [
+      "Alexander Graham Bell",
+      "Guglielmo Marconi",
+      "Samuel Morse",
+      "Wright Brothers"
+    ],
+    "correctIndex": 0,
+    "funFact": "Bell's first words spoken over his working telephone were to his assistant: 'Mr. Watson—come here—I want to see you.'"
+  },
+  {
+    "id": "jtch-50",
+    "category": "tech",
+    "difficulty": "hard",
+    "prompt": "What do the letters 'QR' in 'QR code' stand for?",
+    "options": [
+      "Quality Reader",
+      "Quick Response",
+      "Quantum Relay",
+      "Query Record"
+    ],
+    "correctIndex": 1,
+    "funFact": "A QR code can still be scanned even if up to 30 percent of the pattern is smudged or covered up."
+  }
+]

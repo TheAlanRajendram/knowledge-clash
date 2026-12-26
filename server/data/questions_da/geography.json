@@ -1,0 +1,2914 @@
+[
+  {
+    "id": "geo-1",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilket land har flest naturlige søer i verden?",
+    "options": [
+      "Finland",
+      "Canada",
+      "Rusland",
+      "Sverige"
+    ],
+    "correctIndex": 1,
+    "funFact": "Canada rummer over 60 % af verdens søer – flere end alle andre lande tilsammen."
+  },
+  {
+    "id": "geo-2",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvad hedder Australiens hovedstad?",
+    "options": [
+      "Sydney",
+      "Melbourne",
+      "Canberra",
+      "Brisbane"
+    ],
+    "correctIndex": 2,
+    "funFact": "Canberra blev grundlagt i 1913 som et kompromis mellem rivalerne Sydney og Melbourne."
+  },
+  {
+    "id": "geo-3",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken flod løber gennem flest lande?",
+    "options": [
+      "Nilen",
+      "Amazonfloden",
+      "Donau",
+      "Mekong"
+    ],
+    "correctIndex": 2,
+    "funFact": "Donau løber gennem eller grænser op til hele 10 europæiske lande fra Tyskland til Sortehavet."
+  },
+  {
+    "id": "geo-4",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken ørken er den største varme ørken på Jorden?",
+    "options": [
+      "Gobi",
+      "Den Arabiske Ørken",
+      "Kalahari",
+      "Sahara"
+    ],
+    "correctIndex": 3,
+    "funFact": "Sahara dækker omkring 9,2 millioner kvadratkilometer – næsten på størrelse med hele USA."
+  },
+  {
+    "id": "geo-5",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "I hvilket afrikansk land ligger bjerget Kilimanjaro?",
+    "options": [
+      "Kenya",
+      "Tanzania",
+      "Etiopien",
+      "Uganda"
+    ],
+    "correctIndex": 1,
+    "funFact": "Kilimanjaro er verdens højeste fritstående bjerg og rejser sig næsten 5.900 meter over havet."
+  },
+  {
+    "id": "geo-6",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvad er verdens mindste uafhængige land målt på areal?",
+    "options": [
+      "Monaco",
+      "San Marino",
+      "Vatikanstaten",
+      "Liechtenstein"
+    ],
+    "correctIndex": 2,
+    "funFact": "Vatikanstaten er blot 0,44 kvadratkilometer stor og ligger midt inde i Rom."
+  },
+  {
+    "id": "geo-7",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilke to kontinenter forbindes af Panamatangen?",
+    "options": [
+      "Nord- og Sydamerika",
+      "Europa og Asien",
+      "Afrika og Asien",
+      "Asien og Australien"
+    ],
+    "correctIndex": 0,
+    "funFact": "Panamakanalen skærer tværs gennem den smalle landtange og sparer skibe for turen rundt om Kap Horn."
+  },
+  {
+    "id": "geo-8",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "I hvilket land finder man den oldgamle klippeby Petra?",
+    "options": [
+      "Egypten",
+      "Jordan",
+      "Marokko",
+      "Grækenland"
+    ],
+    "correctIndex": 1,
+    "funFact": "Petra har fået tilnavnet 'Den Røde By' på grund af de lyserøde sandstensklipper, den er udhugget i."
+  },
+  {
+    "id": "geo-9",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilket verdenshav er det dybeste på Jorden?",
+    "options": [
+      "Atlanterhavet",
+      "Det Indiske Ocean",
+      "Ishavet",
+      "Stillehavet"
+    ],
+    "correctIndex": 3,
+    "funFact": "Challengerdybet i Stillehavets Marianergrav når næsten 11.000 meter ned under havets overflade."
+  },
+  {
+    "id": "geo-10",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilket land er det eneste i verden, der samtidig er et helt kontinent?",
+    "options": [
+      "Grønland",
+      "Australien",
+      "Island",
+      "New Zealand"
+    ],
+    "correctIndex": 1,
+    "funFact": "Australien er verdens mindste kontinent og det sjettestørste land målt på samlet landareal."
+  },
+  {
+    "id": "geo-11",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken europæisk hovedstad er kendt som \"De hundrede tårnes by\"?",
+    "options": [
+      "Wien",
+      "Budapest",
+      "Prag",
+      "Warszawa"
+    ],
+    "correctIndex": 2,
+    "funFact": "Prag har faktisk langt over 100 tårne og spir – tallet ligger tættere på 500."
+  },
+  {
+    "id": "geo-12",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilket land har verdens længste kystlinje?",
+    "options": [
+      "Norge",
+      "Indonesien",
+      "Australien",
+      "Canada"
+    ],
+    "correctIndex": 3,
+    "funFact": "Canadas kystlinje strækker sig over 202.000 kilometer takket være landets tusindvis af arktiske øer."
+  },
+  {
+    "id": "geo-13",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "På hvilken japansk ø ligger Tokyo?",
+    "options": [
+      "Hokkaido",
+      "Kyushu",
+      "Honshu",
+      "Shikoku"
+    ],
+    "correctIndex": 2,
+    "funFact": "Honshu er Japans største ø og huser omkring 80 % af landets befolkning."
+  },
+  {
+    "id": "geo-14",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken sydamerikansk bjergkæde er den længste kontinentale bjergkæde på Jorden?",
+    "options": [
+      "Andesbjergene",
+      "Alperne",
+      "Himalaya",
+      "Rocky Mountains"
+    ],
+    "correctIndex": 0,
+    "funFact": "Andesbjergene strækker sig cirka 7.000 kilometer langs Sydamerikas vestkyst gennem syv lande."
+  },
+  {
+    "id": "geo-15",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken flod snor sig gennem Egypten, inden den munder ud i Middelhavet?",
+    "options": [
+      "Congofloden",
+      "Nigerfloden",
+      "Nilen",
+      "Tigris"
+    ],
+    "correctIndex": 2,
+    "funFact": "Mere end 95 % af Egyptens befolkning bor blot få kilometer fra Nilen og dens frugtbare delta."
+  },
+  {
+    "id": "geo-16",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvad er verdens største ø, der ikke regnes for et kontinent?",
+    "options": [
+      "Grønland",
+      "Ny Guinea",
+      "Borneo",
+      "Madagaskar"
+    ],
+    "correctIndex": 0,
+    "funFact": "Omkring 80 % af Grønland er dækket af en enorm indlandsis, der stedvis er op til tre kilometer tyk."
+  },
+  {
+    "id": "geo-17",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket smalt stræde adskiller det sydlige Spanien fra det nordlige Marokko?",
+    "options": [
+      "Bosporusstrædet",
+      "Hormuzstrædet",
+      "Den Engelske Kanal",
+      "Gibraltarstrædet"
+    ],
+    "correctIndex": 3,
+    "funFact": "På sit smalleste sted er Gibraltarstrædet kun omkring 14 kilometer bredt mellem Europa og Afrika."
+  },
+  {
+    "id": "geo-18",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Ud for hvilket lands nordøstkyst ligger Great Barrier Reef?",
+    "options": [
+      "Filippinerne",
+      "Australien",
+      "Indonesien",
+      "New Zealand"
+    ],
+    "correctIndex": 1,
+    "funFact": "Great Barrier Reef består af over 2.900 enkelte rev og er verdens største levende struktur."
+  },
+  {
+    "id": "geo-19",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket europæisk land har umiskendeligt form som en højhælet støvle?",
+    "options": [
+      "Portugal",
+      "Kroatien",
+      "Grækenland",
+      "Italien"
+    ],
+    "correctIndex": 3,
+    "funFact": "Sicilien ligger lige ud for støvlens 'tå' og adskilles fra det italienske fastland af det smalle Messinastræde."
+  },
+  {
+    "id": "geo-20",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "I hvilken amerikansk delstat ligger Grand Canyon?",
+    "options": [
+      "Colorado",
+      "Arizona",
+      "Utah",
+      "Nevada"
+    ],
+    "correctIndex": 1,
+    "funFact": "Grand Canyon er udskåret af Coloradofloden og er stedvis over 1.800 meter dyb."
+  },
+  {
+    "id": "geo-21",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "I hvilket land finder man den ikoniske vulkan Mount Fuji?",
+    "options": [
+      "Filippinerne",
+      "Sydkorea",
+      "Japan",
+      "Indonesien"
+    ],
+    "correctIndex": 2,
+    "funFact": "Mount Fuji er 3.776 meter høj, var sidst i udbrud i 1707 og regnes stadig for en aktiv vulkan."
+  },
+  {
+    "id": "geo-22",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket østasiatisk lands flag har en rød og blå yin-yang-cirkel omgivet af fire sorte trigrammer?",
+    "options": [
+      "Japan",
+      "Mongoliet",
+      "Taiwan",
+      "Sydkorea"
+    ],
+    "correctIndex": 3,
+    "funFact": "Symbolet i midten, Taegeuk, står for kosmisk harmoni, mens de fire trigrammer i hjørnerne repræsenterer himmel, jord, vand og ild."
+  },
+  {
+    "id": "geo-23",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "I hvilket sydamerikansk land kan man besøge inkabyen Machu Picchu?",
+    "options": [
+      "Ecuador",
+      "Bolivia",
+      "Peru",
+      "Chile"
+    ],
+    "correctIndex": 2,
+    "funFact": "Machu Picchu blev bygget højt i Andesbjergene i 1400-tallet og blev aldrig opdaget af de spanske erobrere."
+  },
+  {
+    "id": "geo-24",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken tænkt linje ved nul grader bredde opdeler Jorden i den nordlige og den sydlige halvkugle?",
+    "options": [
+      "Ækvator",
+      "Krebsens Vendekreds",
+      "Nulmeridianen",
+      "Den Internationale Datolinje"
+    ],
+    "correctIndex": 0,
+    "funFact": "Ækvator passerer gennem 13 lande – heriblandt Ecuador, Kenya og Indonesien."
+  },
+  {
+    "id": "geo-25",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket verdenshav ligger mellem Europa og Afrika mod øst og Amerika mod vest?",
+    "options": [
+      "Sydhavet",
+      "Det Indiske Ocean",
+      "Stillehavet",
+      "Atlanterhavet"
+    ],
+    "correctIndex": 3,
+    "funFact": "Atlanterhavet bliver langsomt nogle få centimeter bredere hvert år langs Den Midtatlantiske Ryg."
+  },
+  {
+    "id": "geo-26",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken kæmpe regnskov strækker sig over ni sydamerikanske lande, primært Brasilien?",
+    "options": [
+      "Daintree-regnskoven",
+      "Den Valdivianske Skov",
+      "Congobækkenet",
+      "Amazonasregnskoven"
+    ],
+    "correctIndex": 3,
+    "funFact": "Amazonasregnskoven skaber en stor del af sin egen regn gennem den fugt, træerne afgiver til luften."
+  },
+  {
+    "id": "geo-27",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvad hedder verdens højeste bjerg målt over havets overflade?",
+    "options": [
+      "K2",
+      "Mount Everest",
+      "Kangchenjunga",
+      "Denali"
+    ],
+    "correctIndex": 1,
+    "funFact": "Mount Everest rejser sig 8.848,86 meter over havets overflade på grænsen mellem Nepal og Kina."
+  },
+  {
+    "id": "geo-28",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket land er Grønland, verdens største ø, et selvstyrende område under?",
+    "options": [
+      "Danmark",
+      "Norge",
+      "Island",
+      "Canada"
+    ],
+    "correctIndex": 0,
+    "funFact": "Grønland er over 50 gange større end Danmark i areal, men har færre end 60.000 indbyggere."
+  },
+  {
+    "id": "geo-29",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken nordisk østat er berømt for sine gejsere, gletsjere og Den Blå Lagune?",
+    "options": [
+      "Færøerne",
+      "Irland",
+      "Island",
+      "Norge"
+    ],
+    "correctIndex": 2,
+    "funFact": "Island ligger lige hen over Den Midtatlantiske Ryg og hviler derfor på både den nordamerikanske og den eurasiske tektoniske plade."
+  },
+  {
+    "id": "geo-30",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken europæisk flod løber direkte gennem hjertet af Paris?",
+    "options": [
+      "Seinen",
+      "Rhône",
+      "Loire",
+      "Themsen"
+    ],
+    "correctIndex": 0,
+    "funFact": "Seinens bredder i Paris er på UNESCO's verdensarvsliste og kendt for sine historiske broer og grønne bogboder."
+  },
+  {
+    "id": "geo-31",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket kontinent har hverken en fast oprindelig befolkning eller selvstændige stater?",
+    "options": [
+      "Arktis",
+      "Antarktis",
+      "Australien",
+      "Grønland"
+    ],
+    "correctIndex": 1,
+    "funFact": "Antarktis rummer omkring 90 % af al is på Jorden og forvaltes fredeligt under Antarktistraktaten fra 1959."
+  },
+  {
+    "id": "geo-32",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "I hvilket land står de berømte pyramider ved Giza?",
+    "options": [
+      "Sudan",
+      "Egypten",
+      "Mexico",
+      "Irak"
+    ],
+    "correctIndex": 1,
+    "funFact": "Keopspyramiden ved Giza er det ældste af oldtidens syv underværker – og det eneste, der stadig står."
+  },
+  {
+    "id": "geo-33",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket berømt vandfald ligger på grænsen mellem Canada og USA?",
+    "options": [
+      "Victoriafaldene",
+      "Angel Falls",
+      "Niagaravandfaldene",
+      "Iguazú-vandfaldene"
+    ],
+    "correctIndex": 2,
+    "funFact": "Niagaravandfaldene består faktisk af tre vandfald: Horseshoe Falls, American Falls og Bridal Veil Falls."
+  },
+  {
+    "id": "geo-34",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken by i det nordøstlige Italien er verdenskendt for sine kanaler og gondoler?",
+    "options": [
+      "Milano",
+      "Venedig",
+      "Firenze",
+      "Napoli"
+    ],
+    "correctIndex": 1,
+    "funFact": "Venedig er bygget på mere end 100 små øer i en lagune ved Adriaterhavet og forbundet af over 400 broer."
+  },
+  {
+    "id": "geo-35",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken skandinavisk hovedstad er bygget på 14 øer forbundet af mere end 50 broer?",
+    "options": [
+      "Stockholm",
+      "Helsinki",
+      "Oslo",
+      "København"
+    ],
+    "correctIndex": 0,
+    "funFact": "Stockholm ligger dér, hvor søen Mälaren møder Østersøen, og bliver ofte kaldt 'Nordens Venedig'."
+  },
+  {
+    "id": "geo-36",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken bjergkæde danner en naturlig mur gennem det sydlige Schweiz, Østrig og Norditalien?",
+    "options": [
+      "Alperne",
+      "Karpaterne",
+      "Pyrenæerne",
+      "Appenninerne"
+    ],
+    "correctIndex": 0,
+    "funFact": "Alperne strækker sig cirka 1.200 kilometer gennem otte europæiske lande med Mont Blanc som højeste top."
+  },
+  {
+    "id": "geo-37",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket stort asiatisk land er hjemsted for Den Kinesiske Mur og Yangtzefloden?",
+    "options": [
+      "Kina",
+      "Indien",
+      "Japan",
+      "Mongoliet"
+    ],
+    "correctIndex": 0,
+    "funFact": "Yangtze er med sine over 6.300 kilometer den længste flod i verden, der udelukkende løber inden for ét lands grænser."
+  },
+  {
+    "id": "geo-38",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken stor ø ud for Afrikas sydøstkyst er berømt for sine lemurer og baobabtræer?",
+    "options": [
+      "Sri Lanka",
+      "Mauritius",
+      "Zanzibar",
+      "Madagaskar"
+    ],
+    "correctIndex": 3,
+    "funFact": "Fordi Madagaskar blev skilt fra Afrika og Indien for millioner af år siden, findes over 80 % af øens dyreliv ingen andre steder."
+  },
+  {
+    "id": "geo-39",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket lands flag består af en enkelt rød cirkel midt på en hvid baggrund?",
+    "options": [
+      "Bangladesh",
+      "Palau",
+      "Sydkorea",
+      "Japan"
+    ],
+    "correctIndex": 3,
+    "funFact": "Japans flag hedder Hinomaru – 'solskiven' – og afspejler landets tilnavn: Solens Rige."
+  },
+  {
+    "id": "geo-40",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken amerikansk nationalpark i Wyoming er berømt for gejseren Old Faithful og varme kilder?",
+    "options": [
+      "Glacier",
+      "Zion",
+      "Yellowstone",
+      "Yosemite"
+    ],
+    "correctIndex": 2,
+    "funFact": "Yellowstone blev oprettet i 1872 og anerkendes bredt som verdens allerførste nationalpark."
+  },
+  {
+    "id": "geo-41",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken ørken dækker store dele af det sydlige Mongoliet og det nordlige Kina?",
+    "options": [
+      "Mojaveørkenen",
+      "Kalahariørkenen",
+      "Gobiørkenen",
+      "Atacamaørkenen"
+    ],
+    "correctIndex": 2,
+    "funFact": "I modsætning til klassiske sandørkener består store dele af Gobiørkenen af bare klipper og grussletter."
+  },
+  {
+    "id": "geo-42",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket land er verdens største målt på samlet landareal?",
+    "options": [
+      "Canada",
+      "Rusland",
+      "Kina",
+      "USA"
+    ],
+    "correctIndex": 1,
+    "funFact": "Rusland dækker over 17 millioner kvadratkilometer – omkring en ottendedel af Jordens beboede landareal."
+  },
+  {
+    "id": "geo-43",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "I hvilken indisk by står Taj Mahal ved bredden af Yamunafloden?",
+    "options": [
+      "Mumbai",
+      "Varanasi",
+      "Jaipur",
+      "Agra"
+    ],
+    "correctIndex": 3,
+    "funFact": "Mogulkejseren Shah Jahan lod det hvide marmormausoleum opføre i 1632 til minde om sin hustru Mumtaz Mahal."
+  },
+  {
+    "id": "geo-44",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken storby ligger på både den europæiske og den asiatiske side af Bosporusstrædet?",
+    "options": [
+      "Istanbul",
+      "Bukarest",
+      "Izmir",
+      "Athen"
+    ],
+    "correctIndex": 0,
+    "funFact": "Istanbul er den eneste storby i verden, hvis historiske centrum strækker sig over to kontinenter."
+  },
+  {
+    "id": "geo-45",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken kæmpe savanne i Tanzania er verdenskendt for den årlige vandring af over en million gnuer?",
+    "options": [
+      "Serengeti",
+      "Sahel",
+      "Kruger",
+      "Kalahari"
+    ],
+    "correctIndex": 0,
+    "funFact": "Hvert år følger gnuer, zebraer og gazeller regntiden på en gigantisk rundrejse gennem Serengeti-Mara-økosystemet."
+  },
+  {
+    "id": "geo-46",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket farvand adskiller Storbritannien fra det nordlige Frankrig?",
+    "options": [
+      "Nordsøen",
+      "Biscayabugten",
+      "Det Irske Hav",
+      "Den Engelske Kanal"
+    ],
+    "correctIndex": 3,
+    "funFact": "Den 50 kilometer lange Eurotunnel under strædet lader højhastighedstog køre fra London til Paris på lidt over to timer."
+  },
+  {
+    "id": "geo-47",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket sydamerikansk land har portugisisk som officielt sprog?",
+    "options": [
+      "Colombia",
+      "Brasilien",
+      "Uruguay",
+      "Argentina"
+    ],
+    "correctIndex": 1,
+    "funFact": "Brasilien er verdens femtestørste land og udgør næsten halvdelen af hele Sydamerikas landmasse."
+  },
+  {
+    "id": "geo-48",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken berømt vulkan begravede den romerske by Pompeji i år 79 e.Kr.?",
+    "options": [
+      "Etna",
+      "Vesuv",
+      "Stromboli",
+      "Olympen"
+    ],
+    "correctIndex": 1,
+    "funFact": "I dag bor der over tre millioner mennesker i storbyområdet omkring Vesuv nær Napoli."
+  },
+  {
+    "id": "geo-49",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken overvejende fransktalende canadisk provins rummer Montreal og grænser op til Hudsonbugten?",
+    "options": [
+      "Manitoba",
+      "Ontario",
+      "New Brunswick",
+      "Québec"
+    ],
+    "correctIndex": 3,
+    "funFact": "Québec er Canadas arealmæssigt største provins, og provinshovedstaden er Nordamerikas eneste befæstede by nord for Mexico."
+  },
+  {
+    "id": "geo-50",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket sydøstasiatisk land er et ørige bestående af mere end 17.000 øer, herunder Java og Bali?",
+    "options": [
+      "Malaysia",
+      "Indonesien",
+      "Thailand",
+      "Vietnam"
+    ],
+    "correctIndex": 1,
+    "funFact": "Indonesien er verdens største østat og ligger midt i Stillehavets vulkanske Ildring."
+  },
+  {
+    "id": "geo-51",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket ikonisk kulturhus med hvide sejlformede tage rejser sig ved havnen i Sydney?",
+    "options": [
+      "Melbourne Arts Centre",
+      "Brisbane Lyric Hall",
+      "Auckland Civic Theatre",
+      "Operahuset i Sydney"
+    ],
+    "correctIndex": 3,
+    "funFact": "Operahuset i Sydney er tegnet af den danske arkitekt Jørn Utzon, og taget er beklædt med over en million svenske kakler."
+  },
+  {
+    "id": "geo-52",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvad hedder det store hav, der er omkranset af Europa, Afrika og det vestlige Asien?",
+    "options": [
+      "Sortehavet",
+      "Det Caribiske Hav",
+      "Det Arabiske Hav",
+      "Middelhavet"
+    ],
+    "correctIndex": 3,
+    "funFact": "Det latinske navn Mare Mediterraneum betyder bogstaveligt talt 'havet midt mellem landene'."
+  },
+  {
+    "id": "geo-53",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken nordamerikansk flod løber gennem det centrale USA fra Minnesota til Den Mexicanske Golf?",
+    "options": [
+      "Mississippifloden",
+      "Columbiafloden",
+      "Coloradofloden",
+      "Rio Grande"
+    ],
+    "correctIndex": 0,
+    "funFact": "Sammen med bifloden Missouri udgør Mississippi-Missouri-systemet verdens fjerdelængste flodsystem."
+  },
+  {
+    "id": "geo-54",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "I hvilket land finder man den forhistoriske stencirkel Stonehenge?",
+    "options": [
+      "Irland",
+      "Norge",
+      "Storbritannien",
+      "Frankrig"
+    ],
+    "correctIndex": 2,
+    "funFact": "Stonehenges enorme sandsten blev slæbt cirka 25 kilometer hen over Salisbury Plain omkring år 2500 f.Kr."
+  },
+  {
+    "id": "geo-55",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken amerikansk delstat består udelukkende af en vulkansk øgruppe midt i Stillehavet?",
+    "options": [
+      "Hawaii",
+      "Florida",
+      "Californien",
+      "Alaska"
+    ],
+    "correctIndex": 0,
+    "funFact": "Hawaii er den eneste amerikanske delstat uden for Nordamerika og den eneste, der er helt omgivet af hav."
+  },
+  {
+    "id": "geo-56",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket mægtigt vandfald i Zambezifloden kaldes lokalt Mosi-oa-Tunya – 'Røgen der tordner'?",
+    "options": [
+      "Victoriafaldene",
+      "Iguazú-vandfaldene",
+      "Kaieteur-vandfaldene",
+      "Tugela-vandfaldene"
+    ],
+    "correctIndex": 0,
+    "funFact": "Victoriafaldene på grænsen mellem Zambia og Zimbabwe sender en tågesky op, som kan ses på over 20 kilometers afstand."
+  },
+  {
+    "id": "geo-57",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket land er berømt for sine dybe, stejle kystfjorde langs Norskehavet?",
+    "options": [
+      "Estland",
+      "Danmark",
+      "Finland",
+      "Norge"
+    ],
+    "correctIndex": 3,
+    "funFact": "Norges Sognefjord skærer sig over 200 kilometer ind i landet og er mere end 1.300 meter dyb."
+  },
+  {
+    "id": "geo-58",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken historisk græsk by har Parthenon tronende på toppen af klippen Akropolis?",
+    "options": [
+      "Rhodos",
+      "Athen",
+      "Sparta",
+      "Thessaloniki"
+    ],
+    "correctIndex": 1,
+    "funFact": "Athen er opkaldt efter gudinden Athene og har været uafbrudt beboet i mere end 3.000 år."
+  },
+  {
+    "id": "geo-59",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken mægtig asiatisk bjergkæde rummer Mount Everest og strækker sig over Nepal, Bhutan og Tibet?",
+    "options": [
+      "Altajbjergene",
+      "Uralbjergene",
+      "Himalaya",
+      "Kaukasus"
+    ],
+    "correctIndex": 2,
+    "funFact": "Himalaya vokser stadig med omkring en centimeter om året, efterhånden som den indiske tektoniske plade presser sig ind i Eurasien."
+  },
+  {
+    "id": "geo-60",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket mellemamerikansk land forbinder Nord- og Sydamerika og huser en verdensberømt skibskanal?",
+    "options": [
+      "Nicaragua",
+      "Panama",
+      "Guatemala",
+      "Costa Rica"
+    ],
+    "correctIndex": 1,
+    "funFact": "Skibe på vej gennem Panamakanalen løftes 26 meter over havets overflade via enorme sluser op til Gatúnsøen."
+  },
+  {
+    "id": "geo-61",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken by i Mellemøsten regnes for hellig inden for både jødedom, kristendom og islam?",
+    "options": [
+      "Jerusalem",
+      "Beirut",
+      "Muscat",
+      "Amman"
+    ],
+    "correctIndex": 0,
+    "funFact": "Jerusalems befæstede gamle bydel fylder under én kvadratkilometer, men rummer nogle af verdens vigtigste religiøse helligdomme."
+  },
+  {
+    "id": "geo-62",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket verdenshav grænser op til Indien mod nord, Afrika mod vest og Australien mod øst?",
+    "options": [
+      "Det Indiske Ocean",
+      "Ishavet",
+      "Stillehavet",
+      "Atlanterhavet"
+    ],
+    "correctIndex": 0,
+    "funFact": "Det Indiske Ocean er det varmeste af verdens store oceaner og driver de årlige asiatiske monsunvinde."
+  },
+  {
+    "id": "geo-63",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken østat ligger lige sydøst for Indien og var tidligere kendt som Ceylon?",
+    "options": [
+      "Cypern",
+      "Taiwan",
+      "Maldiverne",
+      "Sri Lanka"
+    ],
+    "correctIndex": 3,
+    "funFact": "Sri Lankas dråbeform har givet øen det poetiske tilnavn 'Det Indiske Oceans Perle'."
+  },
+  {
+    "id": "geo-64",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken stor nordamerikansk flod udgør hele den naturlige grænse mellem Texas og Mexico?",
+    "options": [
+      "Coloradofloden",
+      "Rio Grande",
+      "Missourifloden",
+      "Mississippifloden"
+    ],
+    "correctIndex": 1,
+    "funFact": "I Mexico kaldes floden Río Bravo del Norte, og den løber over 3.000 kilometer fra Colorado til Den Mexicanske Golf."
+  },
+  {
+    "id": "geo-65",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken europæisk hovedstad har tilnavnet \"Den Evige Stad\" og blev efter sigende bygget på syv høje?",
+    "options": [
+      "Athen",
+      "Rom",
+      "Lissabon",
+      "Madrid"
+    ],
+    "correctIndex": 1,
+    "funFact": "Oldtidens digtere gav Rom tilnavnet i troen på, at byen ville bestå for evigt – og i dag omgiver den hele Vatikanstaten."
+  },
+  {
+    "id": "geo-66",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "I hvilket land finder man den berømte mayapyramide ved Chichén Itzá?",
+    "options": [
+      "Peru",
+      "Belize",
+      "Mexico",
+      "Honduras"
+    ],
+    "correctIndex": 2,
+    "funFact": "Ved forårs- og efterårsjævndøgn kaster solen skygger på pyramiden El Castillo, så det ligner en slange, der glider ned ad trappen."
+  },
+  {
+    "id": "geo-67",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken flod løber gennem London forbi parlamentet og Tower Bridge?",
+    "options": [
+      "Mersey",
+      "Themsen",
+      "Clyde",
+      "Severn"
+    ],
+    "correctIndex": 1,
+    "funFact": "Selvom Themsen løber midt gennem en millionby, er den præget af tidevand hele vejen gennem London og huser over 120 fiskearter."
+  },
+  {
+    "id": "geo-68",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket land er berømt for vindmøller, tulipanmarker og store landområder indvundet fra havet?",
+    "options": [
+      "Danmark",
+      "Holland",
+      "Belgien",
+      "Luxembourg"
+    ],
+    "correctIndex": 1,
+    "funFact": "Omkring en tredjedel af Holland ligger under havets overflade og beskyttes af et avanceret system af diger, pumper og stormflodsbarrierer."
+  },
+  {
+    "id": "geo-69",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken øgruppe i Stillehavet inspirerede Charles Darwins teori om evolution ved naturlig selektion?",
+    "options": [
+      "Galápagosøerne",
+      "Falklandsøerne",
+      "Azorerne",
+      "De Kanariske Øer"
+    ],
+    "correctIndex": 0,
+    "funFact": "De vulkanske Galápagosøer tilhører Ecuador og ligger lige på Ækvator cirka 1.000 kilometer ud for Sydamerika."
+  },
+  {
+    "id": "geo-70",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket lands nationalflag har som det eneste i verden form som to trekanter oven på hinanden i stedet for et rektangel?",
+    "options": [
+      "Nepal",
+      "Tibet",
+      "Bhutan",
+      "Schweiz"
+    ],
+    "correctIndex": 0,
+    "funFact": "Nepals forfatning indeholder faktisk en præcis geometrisk opskrift på, hvordan det dobbelte vimpelflag skal tegnes."
+  },
+  {
+    "id": "geo-71",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket sydamerikansk land udgør en bemærkelsesværdigt lang og smal stribe mellem Andesbjergene og Stillehavet?",
+    "options": [
+      "Chile",
+      "Ecuador",
+      "Peru",
+      "Argentina"
+    ],
+    "correctIndex": 0,
+    "funFact": "Chile strækker sig over 4.300 kilometer fra nord til syd, men er i gennemsnit kun omkring 175 kilometer bredt."
+  },
+  {
+    "id": "geo-72",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken berømt saltsø mellem Israel, Vestbredden og Jordan lader badende flyde ubesværet på vandet?",
+    "options": [
+      "Det Røde Hav",
+      "Det Kaspiske Hav",
+      "Det Døde Hav",
+      "Great Salt Lake"
+    ],
+    "correctIndex": 2,
+    "funFact": "Det Døde Hav er næsten ti gange så salt som oceanerne, og dets kystlinje er det laveste landområde på Jorden."
+  },
+  {
+    "id": "geo-73",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilket lands flag viser et grønt cedertræ midt mellem to vandrette røde striber?",
+    "options": [
+      "Libanon",
+      "Syrien",
+      "Jordan",
+      "Cypern"
+    ],
+    "correctIndex": 0,
+    "funFact": "Libanoncederen har været et vartegn i Levanten i årtusinder og kan blive mere end 1.000 år gammel."
+  },
+  {
+    "id": "geo-74",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken amerikansk delstat har det største landareal – mere end dobbelt så stort som Texas?",
+    "options": [
+      "Californien",
+      "Montana",
+      "New Mexico",
+      "Alaska"
+    ],
+    "correctIndex": 3,
+    "funFact": "Alaska blev købt af Rusland i 1867 og har en længere kystlinje end alle øvrige amerikanske delstater tilsammen."
+  },
+  {
+    "id": "geo-75",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken europæisk bjergkæde danner den naturlige grænse mellem Frankrig og Spanien?",
+    "options": [
+      "Pyrenæerne",
+      "Dolomitterne",
+      "Appenninerne",
+      "Alperne"
+    ],
+    "correctIndex": 0,
+    "funFact": "Højt oppe i de østlige Pyrenæer ligger det lille indlandsfyrstendømme Andorra gemt mellem bjergene."
+  },
+  {
+    "id": "geo-76",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket afrikansk land ligger på kontinentets sydspids og rummer både Cape Town og Kruger Nationalpark?",
+    "options": [
+      "Namibia",
+      "Botswana",
+      "Sydafrika",
+      "Mozambique"
+    ],
+    "correctIndex": 2,
+    "funFact": "Sydafrika har usædvanligt nok hele tre officielle hovedstæder: Pretoria (regering), Cape Town (parlament) og Bloemfontein (domstole)."
+  },
+  {
+    "id": "geo-77",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket oldtidsmonument i Rom lagde engang arena til gladiatorkampe for titusindvis af tilskuere?",
+    "options": [
+      "Akropolis",
+      "Hagia Sophia",
+      "Pantheon",
+      "Colosseum"
+    ],
+    "correctIndex": 3,
+    "funFact": "Colosseum stod færdigt i år 80 e.Kr. og er stadig det største antikke amfiteater, der nogensinde er bygget."
+  },
+  {
+    "id": "geo-78",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket land ligger direkte over Det Tasmanske Hav sydøst for Australien?",
+    "options": [
+      "New Zealand",
+      "Fiji",
+      "Samoa",
+      "Papua Ny Guinea"
+    ],
+    "correctIndex": 0,
+    "funFact": "New Zealands to hovedøer – Nordøen og Sydøen – adskilles af Cookstrædet."
+  },
+  {
+    "id": "geo-79",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken ørken strækker sig over dele af Californien, Nevada, Utah og Arizona og rummer Death Valley?",
+    "options": [
+      "Chihuahuaørkenen",
+      "Mojaveørkenen",
+      "Sonoraørkenen",
+      "Great Basin-ørkenen"
+    ],
+    "correctIndex": 1,
+    "funFact": "Badwater Basin i Death Valley ligger 86 meter under havets overflade og har en af de højeste pålideligt målte lufttemperaturer på Jorden."
+  },
+  {
+    "id": "geo-80",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket europæisk land har et af verdens kun to kvadratiske nationalflag?",
+    "options": [
+      "Østrig",
+      "Monaco",
+      "Danmark",
+      "Schweiz"
+    ],
+    "correctIndex": 3,
+    "funFact": "Vatikanstaten er den eneste anden selvstændige stat i verden med et kvadratisk nationalflag."
+  },
+  {
+    "id": "geo-81",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken kæmpe flod fører mere vand målt i volumen end nogen anden flod på Jorden?",
+    "options": [
+      "Congofloden",
+      "Amazonfloden",
+      "Nilen",
+      "Yangtzefloden"
+    ],
+    "correctIndex": 1,
+    "funFact": "Amazonfloden står for omkring 20 % af alt det ferskvand, som floder verden over leder ud i oceanerne."
+  },
+  {
+    "id": "geo-82",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "I hvilket sydøstasiatisk land ligger det enorme tempelkompleks Angkor Wat?",
+    "options": [
+      "Thailand",
+      "Laos",
+      "Myanmar",
+      "Cambodja"
+    ],
+    "correctIndex": 3,
+    "funFact": "Angkor Wat blev opført i 1100-tallet under Khmerriget og er verdens største religiøse monument."
+  },
+  {
+    "id": "geo-83",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken linje ved nul grader længde løber gennem observatoriet i Greenwich i London?",
+    "options": [
+      "Polarcirklen",
+      "Ækvator",
+      "Nulmeridianen",
+      "Stenbukkens Vendekreds"
+    ],
+    "correctIndex": 2,
+    "funFact": "Nulmeridianen blev fastlagt internationalt i 1884 og danner udgangspunkt for verdenstiden Greenwich Mean Time (GMT)."
+  },
+  {
+    "id": "geo-84",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken sibirisk sø er verdens dybeste ferskvandssø?",
+    "options": [
+      "Victoriasøen",
+      "Lake Superior",
+      "Tanganyikasøen",
+      "Bajkalsøen"
+    ],
+    "correctIndex": 3,
+    "funFact": "Med en dybde på 1.642 meter indeholder Bajkalsøen omkring 20 % af alt flydende ferskvand på Jordens overflade."
+  },
+  {
+    "id": "geo-85",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken kystørken i det nordlige Chile er verdens tørreste ørken uden for polarområderne?",
+    "options": [
+      "Atacamaørkenen",
+      "Kalahariørkenen",
+      "Den Patagoniske Ørken",
+      "Namibørkenen"
+    ],
+    "correctIndex": 0,
+    "funFact": "Enkelte vejrstationer i Atacamaørkenen har oplevet årtier uden at måle én eneste millimeter regn."
+  },
+  {
+    "id": "geo-86",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken by er verdens nordligste hovedstad i en selvstændig stat?",
+    "options": [
+      "Helsinki",
+      "Stockholm",
+      "Reykjavik",
+      "Oslo"
+    ],
+    "correctIndex": 2,
+    "funFact": "Islands hovedstad ligger på 64°08' nordlig bredde og har næsten 21 timers dagslys omkring sommersolhverv."
+  },
+  {
+    "id": "geo-87",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "I hvilket sydamerikansk land ligger Angel Falls, verdens højeste fritfaldende vandfald?",
+    "options": [
+      "Colombia",
+      "Guyana",
+      "Brasilien",
+      "Venezuela"
+    ],
+    "correctIndex": 3,
+    "funFact": "Angel Falls styrter 979 meter ned fra det fladtoppede plateau Auyán-tepui, så meget af vandet forstøves til tåge, inden det rammer jorden."
+  },
+  {
+    "id": "geo-88",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken bjergkæde regnes traditionelt som grænsen mellem den europæiske og den asiatiske del af Rusland?",
+    "options": [
+      "Kaukasusbjergene",
+      "Altajbjergene",
+      "Karpaterne",
+      "Uralbjergene"
+    ],
+    "correctIndex": 3,
+    "funFact": "Uralbjergene strækker sig cirka 2.500 kilometer fra den arktiske tundra til Kasakhstan og hører til Jordens ældste bjergkæder."
+  },
+  {
+    "id": "geo-89",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken planlagt brasiliansk hovedstad blev i 1960 anlagt i en form, der minder om et fly?",
+    "options": [
+      "Belo Horizonte",
+      "Salvador",
+      "Brasília",
+      "Rio de Janeiro"
+    ],
+    "correctIndex": 2,
+    "funFact": "Brasília blev tegnet af byplanlæggeren Lúcio Costa og arkitekten Oscar Niemeyer og er optaget på UNESCO's verdensarvsliste for sin modernistiske arkitektur."
+  },
+  {
+    "id": "geo-90",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilket smalt stræde mellem Rusland og Alaska adskiller Asien fra Nordamerika?",
+    "options": [
+      "Beringstrædet",
+      "Tatarstrædet",
+      "Danmarksstrædet",
+      "Davisstrædet"
+    ],
+    "correctIndex": 0,
+    "funFact": "Midt i Beringstrædet ligger Diomedesøerne kun under fire kilometer fra hinanden – men på hver sin side af Den Internationale Datolinje."
+  },
+  {
+    "id": "geo-91",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilket land spænder over flest tidszoner i verden, når dets oversøiske territorier tælles med?",
+    "options": [
+      "Storbritannien",
+      "Frankrig",
+      "USA",
+      "Rusland"
+    ],
+    "correctIndex": 1,
+    "funFact": "Takket være oversøiske områder fra Fransk Polynesien til Réunion dækker Frankrig hele 12 standardtidszoner."
+  },
+  {
+    "id": "geo-92",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken enorm saltslette i Bolivia forvandles til et gigantisk naturligt spejl i regntiden?",
+    "options": [
+      "Salar de Uyuni",
+      "Makgadikgadi-saltsletten",
+      "Chott el Djerid",
+      "Bonneville Salt Flats"
+    ],
+    "correctIndex": 0,
+    "funFact": "Salar de Uyuni dækker over 10.000 kvadratkilometer og er så flad, at satellitter bruger den til at kalibrere højdemålere."
+  },
+  {
+    "id": "geo-93",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken ø deles politisk mellem tre selvstændige lande: Indonesien, Malaysia og Brunei?",
+    "options": [
+      "Ny Guinea",
+      "Sumatra",
+      "Hispaniola",
+      "Borneo"
+    ],
+    "correctIndex": 3,
+    "funFact": "Borneo er verdens tredjestørste ø og den eneste ø i verden, der er delt mellem tre stater."
+  },
+  {
+    "id": "geo-94",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilket afrikansk land er fuldstændig omgivet af Sydafrika?",
+    "options": [
+      "Eswatini",
+      "Botswana",
+      "Malawi",
+      "Lesotho"
+    ],
+    "correctIndex": 3,
+    "funFact": "Lesotho er desuden det eneste selvstændige land i verden, hvor hele territoriet ligger mere end 1.000 meter over havets overflade."
+  },
+  {
+    "id": "geo-95",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvad hedder det højeste bjerg i Nordamerika?",
+    "options": [
+      "Mount Logan",
+      "Mount Rainier",
+      "Mount Whitney",
+      "Denali"
+    ],
+    "correctIndex": 3,
+    "funFact": "Denali rejser sig 6.190 meter over havet i Alaska, og navnet betyder 'Den Høje' på det oprindelige athabaskiske sprog."
+  },
+  {
+    "id": "geo-96",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilket hav er som det eneste på Jorden udelukkende afgrænset af havstrømme frem for kyster?",
+    "options": [
+      "Det Tasmanske Hav",
+      "Barentshavet",
+      "Sargassohavet",
+      "Koralhavet"
+    ],
+    "correctIndex": 2,
+    "funFact": "Sargassohavet i Nordatlanten er opkaldt efter de store måtter af gylden sargassotang, der driver på overfladen."
+  },
+  {
+    "id": "geo-97",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken vulkan på øen Sicilien er Europas højeste aktive vulkan?",
+    "options": [
+      "Vesuv",
+      "Teide",
+      "Etna",
+      "Eyjafjallajökull"
+    ],
+    "correctIndex": 2,
+    "funFact": "Etna er så hyppigt i udbrud, at dens højde jævnligt ændrer sig og ligger omkring 3.350 meter."
+  },
+  {
+    "id": "geo-98",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken sydamerikansk sø på grænsen mellem Peru og Bolivia er verdens højest beliggende sejlbare sø for større skibe?",
+    "options": [
+      "General Carrera-søen",
+      "Poopó-søen",
+      "Titicacasøen",
+      "Maracaibosøen"
+    ],
+    "correctIndex": 2,
+    "funFact": "Titicacasøen ligger 3.812 meter over havet og er kendt for uros-folkets flydende øer flettet af totorasiv."
+  },
+  {
+    "id": "geo-99",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilket strategisk vigtigt stræde forbinder Den Persiske Golf med Omanbugten?",
+    "options": [
+      "Hormuzstrædet",
+      "Bab el-Mandeb",
+      "Malaccastrædet",
+      "Dardanellerne"
+    ],
+    "correctIndex": 0,
+    "funFact": "Omkring en femtedel af verdens handlede olie fragtes gennem de smalle sejlruter i Hormuzstrædet."
+  },
+  {
+    "id": "geo-100",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilket land er verdens største indlandsstat uden kystlinje til verdenshavene?",
+    "options": [
+      "Kasakhstan",
+      "Mongoliet",
+      "Tchad",
+      "Bolivia"
+    ],
+    "correctIndex": 0,
+    "funFact": "Kasakhstan er arealmæssigt større end hele Vesteuropa tilsammen og grænser op til det lukkede Kaspiske Hav."
+  },
+  {
+    "id": "geo-101",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken varm havstrøm i Atlanterhavet holder Vesteuropa markant mildere end områder på samme breddegrad i Canada?",
+    "options": [
+      "Benguelastrømmen",
+      "Humboldtstrømmen",
+      "Golfstrømmen",
+      "Kuroshiostrømmen"
+    ],
+    "correctIndex": 2,
+    "funFact": "Golfstrømmen løber fra Den Mexicanske Golf mod Nordatlanten og transporterer enorme mængder tropisk varme."
+  },
+  {
+    "id": "geo-102",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken afrikansk flod er den eneste store flod på Jorden, der krydser Ækvator hele to gange?",
+    "options": [
+      "Nilen",
+      "Congofloden",
+      "Nigerfloden",
+      "Zambezifloden"
+    ],
+    "correctIndex": 1,
+    "funFact": "Congofloden er også verdens dybeste målte flod med dybder på over 220 meter i sine nedre kløfter."
+  },
+  {
+    "id": "geo-103",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken amerikansk nationalpark i Californien er berømt for granitklipper som El Capitan og Half Dome?",
+    "options": [
+      "Yosemite",
+      "Joshua Tree",
+      "Sequoia",
+      "Redwood"
+    ],
+    "correctIndex": 0,
+    "funFact": "Istidens gletsjere udskar Yosemite-dalens dramatiske U-formede klippevægge i Sierra Nevada gennem millioner af år."
+  },
+  {
+    "id": "geo-104",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken by overtog i 1923 rollen som Tyrkiets hovedstad fra Istanbul?",
+    "options": [
+      "Antalya",
+      "Bursa",
+      "Ankara",
+      "Izmir"
+    ],
+    "correctIndex": 2,
+    "funFact": "Mustafa Kemal Atatürk valgte Ankara i det centrale Anatolien som den nye republiks hovedstad på grund af dens strategiske beliggenhed inde i landet."
+  },
+  {
+    "id": "geo-105",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilket asiatisk land overhalede Kina i 2023 og blev verdens mest folkerige nation?",
+    "options": [
+      "Indonesien",
+      "Pakistan",
+      "Indien",
+      "Bangladesh"
+    ],
+    "correctIndex": 2,
+    "funFact": "Med mere end 1,4 milliarder indbyggere rummer Indien næsten en sjettedel af hele Jordens befolkning."
+  },
+  {
+    "id": "geo-106",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "I hvilket land ligger det berømte mauriske palads- og fæstningskompleks Alhambra?",
+    "options": [
+      "Tunesien",
+      "Portugal",
+      "Marokko",
+      "Spanien"
+    ],
+    "correctIndex": 3,
+    "funFact": "Alhambra troner over Granada for foden af Sierra Nevada og blev overvejende opført af nasrid-dynastiet i 1200- og 1300-tallet."
+  },
+  {
+    "id": "geo-107",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilket lands nationalflag er i dag det eneste blandt verdens selvstændige stater uden farverne rød, hvid eller blå?",
+    "options": [
+      "Jamaica",
+      "Sri Lanka",
+      "Mauretanien",
+      "Brasilien"
+    ],
+    "correctIndex": 0,
+    "funFact": "Jamaicas flag blev indført ved uafhængigheden i 1962 og består udelukkende af grøn, gul og sort."
+  },
+  {
+    "id": "geo-108",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken stor bjergkæde strækker sig gennem Marokko, Algeriet og Tunesien i det nordvestlige Afrika?",
+    "options": [
+      "Rwenzoribjergene",
+      "Atlasbjergene",
+      "Drakensberg",
+      "Simienbjergene"
+    ],
+    "correctIndex": 1,
+    "funFact": "Med sine 4.167 meter er Toubkal i Marokko det højeste bjerg i Atlasbjergene."
+  },
+  {
+    "id": "geo-109",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken stor canadisk nationalpark i Alberta er berømt for turkisblå gletsjersøer som Lake Louise og Moraine Lake?",
+    "options": [
+      "Gros Morne Nationalpark",
+      "Jasper Nationalpark",
+      "Yoho Nationalpark",
+      "Banff Nationalpark"
+    ],
+    "correctIndex": 3,
+    "funFact": "Banff blev grundlagt i 1885 omkring naturlige varme kilder og er Canadas ældste nationalpark."
+  },
+  {
+    "id": "geo-110",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken østat i Det Indiske Ocean har verdens laveste gennemsnitlige højde over havet?",
+    "options": [
+      "Seychellerne",
+      "Tuvalu",
+      "Maldiverne",
+      "Kiribati"
+    ],
+    "correctIndex": 2,
+    "funFact": "Maldiverne består af 26 koralatoller og ligger i gennemsnit kun 1,5 meter over havoverfladen, hvilket gør landet meget sårbart over for havstigninger."
+  },
+  {
+    "id": "geo-111",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken afrikansk hovedstad er den eneste i verden, der grænser direkte op til en stor nationalpark med løver og næsehorn?",
+    "options": [
+      "Windhoek",
+      "Nairobi",
+      "Kampala",
+      "Gaborone"
+    ],
+    "correctIndex": 1,
+    "funFact": "Nairobi Nationalpark ligger blot syv kilometer fra skyskraberne i Kenyas travle hovedstad."
+  },
+  {
+    "id": "geo-112",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken europæisk flod udspringer i de schweiziske Alper og løber nordpå gennem Tyskland og Holland ud i Nordsøen?",
+    "options": [
+      "Donau",
+      "Rhinen",
+      "Oder",
+      "Elben"
+    ],
+    "correctIndex": 1,
+    "funFact": "Rhinen har været en af Europas travleste handelsveje helt siden romertiden."
+  },
+  {
+    "id": "geo-113",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilket sydamerikansk vandfaldssystem med 275 fald ligger på grænsen mellem Argentina og Brasilien?",
+    "options": [
+      "Angel Falls",
+      "Kaieteur-vandfaldene",
+      "Iguazú-vandfaldene",
+      "Gocta-vandfaldene"
+    ],
+    "correctIndex": 2,
+    "funFact": "Da den amerikanske præsidentfrue Eleanor Roosevelt så Iguazú-vandfaldene, skulle hun have udbrudt: 'Stakkels Niagara!'"
+  },
+  {
+    "id": "geo-114",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken stor ørken dækker det meste af Botswana samt dele af Namibia og Sydafrika?",
+    "options": [
+      "Saharaørkenen",
+      "Kalahariørkenen",
+      "Karoo",
+      "Namibørkenen"
+    ],
+    "correctIndex": 1,
+    "funFact": "Kalahari er teknisk set en halvtør sandsavanne og huser et rigt dyreliv med blandt andet surikater og sortmankede løver."
+  },
+  {
+    "id": "geo-115",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken østat i Middelhavet har et kobberfarvet omrids af sit eget landkort på nationalflaget?",
+    "options": [
+      "Bahrain",
+      "Malta",
+      "Kreta",
+      "Cypern"
+    ],
+    "correctIndex": 3,
+    "funFact": "Cyperns flag viser øen i kobberorange – en hilsen til oldtidens kobberminer, som metallet kobber faktisk har fået navn efter."
+  },
+  {
+    "id": "geo-116",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilket kæmpeland bruger kun én officiel tidszone, selvom det geografisk strækker sig over cirka fem tidszoner?",
+    "options": [
+      "Indien",
+      "Brasilien",
+      "Kina",
+      "Australien"
+    ],
+    "correctIndex": 2,
+    "funFact": "Hele Kina følger Beijing-tid (UTC+8), hvilket betyder, at solen først står op efter kl. 10 om vinteren i det vestlige Xinjiang."
+  },
+  {
+    "id": "geo-117",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken afsidesliggende stillehavsø under Chile er berømt for sine hundredvis af kæmpe moai-stenstatuer?",
+    "options": [
+      "Marquesasøerne",
+      "Påskeøen",
+      "Tahiti",
+      "Pitcairn"
+    ],
+    "correctIndex": 1,
+    "funFact": "Påskeøen kaldes lokalt Rapa Nui og er en af de mest isolerede beboede øer på kloden."
+  },
+  {
+    "id": "geo-118",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilket farvand mellem Malaccahalvøen og Sumatra er en af verdens travleste skibsruter?",
+    "options": [
+      "Torresstrædet",
+      "Taiwanstrædet",
+      "Malaccastrædet",
+      "Sundastrædet"
+    ],
+    "correctIndex": 2,
+    "funFact": "Over 80.000 skibe sejler hvert år gennem Malaccastrædet, der forbinder Det Indiske Ocean med Det Sydkinesiske Hav."
+  },
+  {
+    "id": "geo-119",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "I hvilket land finder man Ha Long-bugten, der er på UNESCO's verdensarvsliste med næsten 2.000 kalkstensøer?",
+    "options": [
+      "Indonesien",
+      "Thailand",
+      "Filippinerne",
+      "Vietnam"
+    ],
+    "correctIndex": 3,
+    "funFact": "Ha Long betyder 'den nedstigende drage' og stammer fra en legende om drager, der spyttede juveler for at forsvare bugten."
+  },
+  {
+    "id": "geo-120",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvad hedder det højeste bjerg i Sydamerika og samtidig den højeste bjergtop uden for Asien?",
+    "options": [
+      "Huascarán",
+      "Chimborazo",
+      "Aconcagua",
+      "Ojos del Salado"
+    ],
+    "correctIndex": 2,
+    "funFact": "Aconcagua ligger i Argentina tæt på grænsen til Chile og rejser sig 6.961 meter over havet."
+  },
+  {
+    "id": "geo-121",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken hovedstad ligger længere mod syd end nogen anden national hovedstad i verden?",
+    "options": [
+      "Canberra",
+      "Montevideo",
+      "Wellington",
+      "Buenos Aires"
+    ],
+    "correctIndex": 2,
+    "funFact": "New Zealands hovedstad ligger på 41°17' sydlig bredde på den blæsende sydspids af Nordøen."
+  },
+  {
+    "id": "geo-122",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilket hav adskiller Den Arabiske Halvø fra det nordøstlige Afrika?",
+    "options": [
+      "Det Røde Hav",
+      "Det Ægæiske Hav",
+      "Det Arabiske Hav",
+      "Det Kaspiske Hav"
+    ],
+    "correctIndex": 0,
+    "funFact": "Det Røde Hav ligger langs en aktiv tektonisk gravsænkning, som langsomt trækker Afrika og Arabien fra hinanden."
+  },
+  {
+    "id": "geo-123",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken berømt kystformation i Nordirland består af omkring 40.000 tætsiddende sekskantede basaltsøjler?",
+    "options": [
+      "Dovers Hvide Klipper",
+      "Fingals Hule",
+      "Cliffs of Moher",
+      "Giant's Causeway"
+    ],
+    "correctIndex": 3,
+    "funFact": "De kantede basaltsøjler på Nordirlands Antrim-kyst blev dannet af hurtigt størknende lava for omkring 60 millioner år siden."
+  },
+  {
+    "id": "geo-124",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken enorm afrikansk sø mellem Uganda, Kenya og Tanzania er kontinentets største målt på overfladeareal?",
+    "options": [
+      "Tanganyikasøen",
+      "Victoriasøen",
+      "Malawisøen",
+      "Tchadsøen"
+    ],
+    "correctIndex": 1,
+    "funFact": "Victoriasøen er verdens største tropiske sø og det vigtigste reservoir, der forsyner Den Hvide Nil med vand."
+  },
+  {
+    "id": "geo-125",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken sø er verdens største ferskvandssø målt på overfladeareal?",
+    "options": [
+      "Victoriasøen",
+      "Lake Huron",
+      "Lake Superior",
+      "Bajkalsøen"
+    ],
+    "correctIndex": 2,
+    "funFact": "Lake Superior dækker 82.100 kvadratkilometer og rummer nok vand til at dække hele Nord- og Sydamerika med 30 centimeter vand."
+  },
+  {
+    "id": "geo-126",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken canadisk by udpegede dronning Victoria i 1857 som landets hovedstad?",
+    "options": [
+      "Montreal",
+      "Toronto",
+      "Ottawa",
+      "Halifax"
+    ],
+    "correctIndex": 2,
+    "funFact": "Ottawa ligger lige på grænsen mellem det engelsktalende Ontario og det fransktalende Québec og fungerede derfor som et politisk kompromis."
+  },
+  {
+    "id": "geo-127",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken enorm ørken dækker cirka en tredjedel af Den Arabiske Halvø og kaldes 'Det Tomme Kvarter'?",
+    "options": [
+      "Rub' al Khali",
+      "Dasht-e Kavir",
+      "Den Syriske Ørken",
+      "Negev"
+    ],
+    "correctIndex": 0,
+    "funFact": "Rub' al Khali er verdens største sammenhængende sandørken med klitter, der kan blive op til 250 meter høje."
+  },
+  {
+    "id": "geo-128",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilket asiatisk lands hovedstad, Thimphu, er berømt for slet ikke at have et eneste lyskryds?",
+    "options": [
+      "Laos",
+      "Mongoliet",
+      "Bhutan",
+      "Nepal"
+    ],
+    "correctIndex": 2,
+    "funFact": "I stedet for trafiklys dirigerer betjente i hvide handsker bilerne fra udsmykkede træpavilloner i Thimphus største kryds."
+  },
+  {
+    "id": "geo-129",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken europæisk mikrostat ligger helt klemt inde mellem Østrig og Schweiz?",
+    "options": [
+      "San Marino",
+      "Luxembourg",
+      "Liechtenstein",
+      "Andorra"
+    ],
+    "correctIndex": 2,
+    "funFact": "Sammen med Usbekistan er Liechtenstein en af kun to dobbelte indlandsstater i verden."
+  },
+  {
+    "id": "geo-130",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "På hvilken indonesisk ø står 800-talsmonumentet Borobudur – verdens største buddhistiske tempel?",
+    "options": [
+      "Sumatra",
+      "Bali",
+      "Sulawesi",
+      "Java"
+    ],
+    "correctIndex": 3,
+    "funFact": "Borobudur blev bygget i det centrale Java under Sailendra-dynastiet og prydes af 2.672 stenrelieffer og 504 Buddha-statuer."
+  },
+  {
+    "id": "geo-131",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilket stormfuldt farvand ligger mellem Sydamerikas Kap Horn og Antarktis?",
+    "options": [
+      "Drakestrædet",
+      "Det Tasmanske Hav",
+      "Magellanstrædet",
+      "Mozambiquekanalen"
+    ],
+    "correctIndex": 0,
+    "funFact": "Uden landmasser til at bremse vinden på denne breddegrad er Drakestrædet berygtet for kæmpe bølger og voldsomme storme."
+  },
+  {
+    "id": "geo-132",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilket berømt europæisk bjerg på grænsen mellem Schweiz og Italien kendes på sin skarpe pyramidesilhuet?",
+    "options": [
+      "Eiger",
+      "Matterhorn",
+      "Jungfrau",
+      "Mont Blanc"
+    ],
+    "correctIndex": 1,
+    "funFact": "Matterhorn rejser sig 4.478 meter over Zermatt og har både inspireret Toblerone-chokoladens logo og en forlystelse i Disneyland."
+  },
+  {
+    "id": "geo-133",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken mægtig flod løber gennem Kina, Myanmar, Laos, Thailand, Cambodja og Vietnam?",
+    "options": [
+      "Mekongfloden",
+      "Irrawaddyfloden",
+      "Salweenfloden",
+      "Den Røde Flod"
+    ],
+    "correctIndex": 0,
+    "funFact": "Mekong udspringer på det tibetanske plateau og danner grundlag for et af verdens rigeste indlandsfiskerier."
+  },
+  {
+    "id": "geo-134",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "I hvilket afrikansk land ligger den sagnomspundne ørkenhandelsby Timbuktu?",
+    "options": [
+      "Niger",
+      "Senegal",
+      "Mali",
+      "Mauretanien"
+    ],
+    "correctIndex": 2,
+    "funFact": "I 1400- og 1500-tallet var Timbuktu et førende islamisk lærdomscenter med hundredtusindvis af håndskrevne manuskripter."
+  },
+  {
+    "id": "geo-135",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken spansk øgruppe ud for Nordvestafrika omfatter blandt andet Tenerife og Lanzarote?",
+    "options": [
+      "Balearerne",
+      "De Kanariske Øer",
+      "Azorerne",
+      "Madeira"
+    ],
+    "correctIndex": 1,
+    "funFact": "Navnet De Kanariske Øer kommer faktisk af det latinske ord for hund ('canis') – og kanariefuglen blev senere opkaldt efter øerne."
+  },
+  {
+    "id": "geo-136",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "I hvilket land i det sydlige Afrika finder man de ældgamle røde sandklitter ved Sossusvlei i Namibørkenen?",
+    "options": [
+      "Botswana",
+      "Zimbabwe",
+      "Angola",
+      "Namibia"
+    ],
+    "correctIndex": 3,
+    "funFact": "Kystørkenen Namib menes at være over 55 millioner år gammel og regnes for verdens ældste ørken."
+  },
+  {
+    "id": "geo-137",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "I hvilket europæisk land ligger Plitvice Nationalpark, berømt for sine 16 søer i terrasser forbundet af vandfald?",
+    "options": [
+      "Montenegro",
+      "Slovenien",
+      "Bosnien-Hercegovina",
+      "Kroatien"
+    ],
+    "correctIndex": 3,
+    "funFact": "Naturlige kalkstensdæmninger omformer konstant Plitvices mineralrige søer, hvis farver skifter fra smaragdgrøn til turkis."
+  },
+  {
+    "id": "geo-138",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken vulkansk ø er den største ø i Middelhavet?",
+    "options": [
+      "Sicilien",
+      "Cypern",
+      "Sardinien",
+      "Korsika"
+    ],
+    "correctIndex": 0,
+    "funFact": "Med et areal på cirka 25.700 kvadratkilometer har Sicilien i årtusinder været et knudepunkt for handel og kultur i Middelhavet."
+  },
+  {
+    "id": "geo-139",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilket vulkansk område i det centrale Tyrkiet er berømt for sine 'fe-skorstene' og antikke underjordiske byer?",
+    "options": [
+      "Den Anatolske Steppe",
+      "Pamukkale",
+      "Kappadokien",
+      "Lykien"
+    ],
+    "correctIndex": 2,
+    "funFact": "Blød vulkansk tuf eroderede gennem millioner af år i Kappadokien og gjorde det muligt at udhugge hele kirker og boliger direkte i klipperne."
+  },
+  {
+    "id": "geo-140",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilket bjerg på Hawaii er Jordens højeste, når man måler helt fra dets fod på havbunden?",
+    "options": [
+      "Haleakalā",
+      "Mauna Kea",
+      "Mauna Loa",
+      "Kilauea"
+    ],
+    "correctIndex": 1,
+    "funFact": "Mauna Kea rejser sig omkring 10.210 meter fra Stillehavets bund – over en kilometer højere end Mount Everests højde over havet."
+  },
+  {
+    "id": "geo-141",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken flod er Europas længste og løber udelukkende gennem Rusland ud i Det Kaspiske Hav?",
+    "options": [
+      "Dnepr",
+      "Donau",
+      "Don",
+      "Volga"
+    ],
+    "correctIndex": 3,
+    "funFact": "Volga er 3.531 kilometer lang, afvander omkring en tredjedel af det europæiske Rusland og løber ud i et afløbsløst indhav."
+  },
+  {
+    "id": "geo-142",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken sydamerikansk nationalpark i chilensk Patagonien er berømt for sine skarpe granittårne?",
+    "options": [
+      "Huascarán",
+      "Los Glaciares",
+      "Iguazú",
+      "Torres del Paine"
+    ],
+    "correctIndex": 3,
+    "funFact": "På det oprindelige tehuelche-sprog betyder 'paine' blå – en henvisning til parkens intense blå gletsjersøer og ismarker."
+  },
+  {
+    "id": "geo-143",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilket lands flag viser en gylden løve med et sværd på en mørkerød baggrund?",
+    "options": [
+      "Sri Lanka",
+      "Singapore",
+      "Bhutan",
+      "Brunei"
+    ],
+    "correctIndex": 0,
+    "funFact": "De fire gyldne bo-blade i hjørnerne af Sri Lankas flag symboliserer de buddhistiske dyder venlighed, medfølelse, glæde og sindsro."
+  },
+  {
+    "id": "geo-144",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilket hav adskiller Den Italienske Halvø fra Balkan?",
+    "options": [
+      "Det Ægæiske Hav",
+      "Adriaterhavet",
+      "Det Tyrrhenske Hav",
+      "Det Ioniske Hav"
+    ],
+    "correctIndex": 1,
+    "funFact": "Alene langs Kroatiens forrevne adriaterhavskyst ligger der mere end 1.200 øer."
+  },
+  {
+    "id": "geo-145",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilket kæmpe indlandsdelta i Botswana når aldrig havet, men breder sig i stedet ud i Kalahariørkenen?",
+    "options": [
+      "Niger-indlandsdeltaet",
+      "Okavangodeltaet",
+      "Nildeltaet",
+      "Zambezideltaet"
+    ],
+    "correctIndex": 1,
+    "funFact": "Årlige oversvømmelser fra Angolas højland forvandler Okavango til en frodig oase for dyrelivet midt i det sydlige Afrikas tørre vinter."
+  },
+  {
+    "id": "geo-146",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken ecuadoriansk vulkan har på grund af Jordens udposning ved Ækvator toppen længst væk fra Jordens centrum?",
+    "options": [
+      "Chimborazo",
+      "Cotopaxi",
+      "Huascarán",
+      "Kilimanjaro"
+    ],
+    "correctIndex": 0,
+    "funFact": "Selvom Chimborazo er 2.585 meter lavere end Mount Everest over havets overflade, ligger toppen over to kilometer længere fra Jordens kerne."
+  },
+  {
+    "id": "geo-147",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilket centralasiatisk land deler den sjældne status med Liechtenstein som dobbelt indlandsstat?",
+    "options": [
+      "Usbekistan",
+      "Tadsjikistan",
+      "Turkmenistan",
+      "Kirgisistan"
+    ],
+    "correctIndex": 0,
+    "funFact": "For at nå ud til et åbent verdenshav fra Usbekistan må man krydse mindst to landegrænser."
+  },
+  {
+    "id": "geo-148",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilket forbjerg i Sydafrika udgør faktisk det afrikanske kontinents allersydligste punkt?",
+    "options": [
+      "Kap det Gode Håb",
+      "Kap Agulhas",
+      "Kap Guardafui",
+      "Cape Point"
+    ],
+    "correctIndex": 1,
+    "funFact": "Kap Agulhas forveksles ofte med Kap det Gode Håb, men ligger 150 kilometer længere mod sydøst, hvor to oceaner officielt mødes."
+  },
+  {
+    "id": "geo-149",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken yemenitisk ø i Det Arabiske Hav er berømt for sine særprægede drageblodstræer?",
+    "options": [
+      "Masirah",
+      "Zanzibar",
+      "Perim",
+      "Socotra"
+    ],
+    "correctIndex": 3,
+    "funFact": "Over en tredjedel af Socotras plantearter findes ingen andre steder i verden, hvilket har givet UNESCO-øen tilnavnet 'Det Indiske Oceans Galápagos'."
+  },
+  {
+    "id": "geo-150",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilket selvstændigt land har en officiel tidszone, der ligger 5 timer og 45 minutter foran UTC?",
+    "options": [
+      "Myanmar",
+      "Bhutan",
+      "Sri Lanka",
+      "Nepal"
+    ],
+    "correctIndex": 3,
+    "funFact": "Nepal indførte UTC+5:45 i 1986 baseret på solmeridianen ved bjerget Gaurishankar lige øst for Kathmandu."
+  },
+  {
+    "id": "geo-151",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken amerikansk delstat ligger geografisk tættest på det afrikanske kontinent?",
+    "options": [
+      "Florida",
+      "Maine",
+      "Georgia",
+      "North Carolina"
+    ],
+    "correctIndex": 1,
+    "funFact": "Fordi Jorden er rund og USA's østkyst drejer mod nordøst, ligger Quoddy Head i Maine tættere på Afrika end Florida gør."
+  },
+  {
+    "id": "geo-152",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken nyopført by erstattede pludselig Yangon som Myanmars officielle hovedstad i 2005?",
+    "options": [
+      "Bagan",
+      "Mandalay",
+      "Naypyidaw",
+      "Taunggyi"
+    ],
+    "correctIndex": 2,
+    "funFact": "Naypyidaw blev anlagt med enorme 20-sporede boulevarder og dækker et areal på mere end fire gange Londons størrelse."
+  },
+  {
+    "id": "geo-153",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilket land i det sydlige Afrika har en AK-47-riffel krydset med en hakke over en åben bog på sit nationalflag?",
+    "options": [
+      "Angola",
+      "Mozambique",
+      "Eritrea",
+      "Zimbabwe"
+    ],
+    "correctIndex": 1,
+    "funFact": "Riflen symboliserer forsvar og årvågenhed, hakken står for landbrug, og bogen repræsenterer uddannelse."
+  },
+  {
+    "id": "geo-154",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvad hedder Europas højeste bjerg, der rejser sig 5.642 meter i Ruslands Kaukasusbjerge?",
+    "options": [
+      "Elbrus",
+      "Mont Blanc",
+      "Kazbek",
+      "Dykhtau"
+    ],
+    "correctIndex": 0,
+    "funFact": "Elbrus er en sovende vulkan med to toppe, og den vestlige top er over 800 meter højere end Mont Blanc."
+  },
+  {
+    "id": "geo-155",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Kina og Rusland deler verdensrekorden for flest landegrænser – hvor mange nabolande grænser de hver især op til?",
+    "options": [
+      "16",
+      "12",
+      "11",
+      "14"
+    ],
+    "correctIndex": 3,
+    "funFact": "Ruslands 14 nabolande strækker sig hele vejen fra Norge i nordvest til Nordkorea i det fjerne østen."
+  },
+  {
+    "id": "geo-156",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken lille stillehavsstat er verdens mindste ørepublik med et areal på blot 21 kvadratkilometer?",
+    "options": [
+      "Nauru",
+      "Niue",
+      "Palau",
+      "Tuvalu"
+    ],
+    "correctIndex": 0,
+    "funFact": "Nauru har ingen officielt udpeget hovedstad, selvom regeringsbygningerne ligger i distriktet Yaren."
+  },
+  {
+    "id": "geo-157",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilket land har faktisk flere antikke pyramider end Egypten?",
+    "options": [
+      "Sudan",
+      "Mexico",
+      "Peru",
+      "Irak"
+    ],
+    "correctIndex": 0,
+    "funFact": "Sudan rummer over 200 stejle nubiske pyramider bygget af oldtidens Kush-rige – næsten dobbelt så mange som i Egypten."
+  },
+  {
+    "id": "geo-158",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken russisk eksklave ved Østersøen ligger klemt inde mellem Polen og Litauen?",
+    "options": [
+      "Karelen",
+      "Kaliningrad",
+      "Sakhalin",
+      "Murmansk"
+    ],
+    "correctIndex": 1,
+    "funFact": "Kaliningrad var tidligere den preussiske by Königsberg og blev indlemmet i Sovjetunionen efter 2. verdenskrig."
+  },
+  {
+    "id": "geo-159",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken amerikansk by ligger faktisk længere mod vest end Los Angeles i Californien?",
+    "options": [
+      "Phoenix, Arizona",
+      "Salt Lake City, Utah",
+      "Reno, Nevada",
+      "Las Vegas, Nevada"
+    ],
+    "correctIndex": 2,
+    "funFact": "Fordi Californiens kyst buer skarpt mod sydøst, ligger Reno i Nevada næsten 140 kilometer vest for Los Angeles."
+  },
+  {
+    "id": "geo-160",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilket stort saltholdigt indhav omgivet af fem lande er verdens største sø?",
+    "options": [
+      "Sortehavet",
+      "Lake Superior",
+      "Det Døde Hav",
+      "Det Kaspiske Hav"
+    ],
+    "correctIndex": 3,
+    "funFact": "Trods sit havlignende omfang og salte vand har Det Kaspiske Hav intet udløb til verdenshavene og regnes derfor som Jordens største sø."
+  },
+  {
+    "id": "geo-161",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Sydafrika har tre officielle hovedstæder: Pretoria, Cape Town og hvilken dømmende hovedstad?",
+    "options": [
+      "Bloemfontein",
+      "Johannesburg",
+      "Durban",
+      "Port Elizabeth"
+    ],
+    "correctIndex": 0,
+    "funFact": "Pretoria huser regeringen, Cape Town rummer parlamentet, og i Bloemfontein ligger landets appelhøjesteret."
+  },
+  {
+    "id": "geo-162",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilket stræde adskiller det australske fastland fra østaten Tasmanien?",
+    "options": [
+      "Cookstrædet",
+      "Torresstrædet",
+      "Bass-strædet",
+      "Foveauxstrædet"
+    ],
+    "correctIndex": 2,
+    "funFact": "Bass-strædet er kun 50 til 70 meter dybt i gennemsnit og var tørt land under sidste istid, så mennesker kunne gå til Tasmanien."
+  },
+  {
+    "id": "geo-163",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken aktiv vulkan på Ross Island er verdens sydligste aktive vulkan?",
+    "options": [
+      "Mount Sidley",
+      "Mount Terror",
+      "Mount Erebus",
+      "Mount Melbourne"
+    ],
+    "correctIndex": 2,
+    "funFact": "Mount Erebus gemmer på en af verdens meget få vedvarende lavasøer midt i den antarktiske is."
+  },
+  {
+    "id": "geo-164",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken kasakhisk by hed Nur-Sultan fra 2019, indtil den i 2022 vendte tilbage til sit tidligere navn?",
+    "options": [
+      "Astana",
+      "Karaganda",
+      "Sjymkent",
+      "Almaty"
+    ],
+    "correctIndex": 0,
+    "funFact": "Astana er verdens næstkoldeste hovedstad efter Mongoliets Ulaanbaatar med vintertemperaturer under -35 °C."
+  },
+  {
+    "id": "geo-165",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken ældgammel by langs Silkevejen i Usbekistan er berømt for den turkisklædte Registan-plads?",
+    "options": [
+      "Tasjkent",
+      "Khiva",
+      "Samarkand",
+      "Bukhara"
+    ],
+    "correctIndex": 2,
+    "funFact": "Samarkand blev grundlagt for over 2.700 år siden og blomstrede i 1300-tallet som den strålende hovedstad i Timur Lenks rige."
+  },
+  {
+    "id": "geo-166",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilket tyrkisk UNESCO-område er berømt for sine kridhvide kalkstensterrasser med varme mineralkilder?",
+    "options": [
+      "Pamukkale",
+      "Efesos",
+      "Kappadokien",
+      "Nemrut"
+    ],
+    "correctIndex": 0,
+    "funFact": "Pamukkale betyder 'Bomuldsslottet' på tyrkisk, og lige oven over klipperne ligger ruinerne af oldtidens kurby Hierapolis."
+  },
+  {
+    "id": "geo-167",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken norsk øgruppe nord for polarcirklen huser Den Globale Frøhvælving?",
+    "options": [
+      "Svalbard",
+      "Lofoten",
+      "Jan Mayen",
+      "Novaja Semlja"
+    ],
+    "correctIndex": 0,
+    "funFact": "Dybt inde i permafrosten på Spitsbergen opbevarer frøhvælvingen på Svalbard over en million afgrødeprøver som sikkerhed for menneskeheden."
+  },
+  {
+    "id": "geo-168",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken afrikansk sø er verdens næstdybeste og samtidig Jordens længste ferskvandssø?",
+    "options": [
+      "Malawisøen",
+      "Tanganyikasøen",
+      "Victoriasøen",
+      "Turkanasøen"
+    ],
+    "correctIndex": 1,
+    "funFact": "Tanganyikasøen strækker sig 673 kilometer fra nord til syd og deles mellem Tanzania, DR Congo, Burundi og Zambia."
+  },
+  {
+    "id": "geo-169",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilket sydøstasiatisk land er det eneste i regionen, der aldrig blev koloniseret af en europæisk magt?",
+    "options": [
+      "Vietnam",
+      "Thailand",
+      "Malaysia",
+      "Filippinerne"
+    ],
+    "correctIndex": 1,
+    "funFact": "Thailand – tidligere kaldt Siam – bevarede sin selvstændighed ved dygtigt at fungere som stødpude mellem britiske og franske kolonier."
+  },
+  {
+    "id": "geo-170",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken lille republik midt i Norditalien hævder at være verdens ældste stadigt eksisterende republik?",
+    "options": [
+      "Monaco",
+      "Vatikanstaten",
+      "San Marino",
+      "Andorra"
+    ],
+    "correctIndex": 2,
+    "funFact": "Ifølge traditionen blev San Marino grundlagt i år 301 e.Kr. af stenhuggeren Sankt Marinus, der søgte tilflugt på bjerget Titano."
+  },
+  {
+    "id": "geo-171",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken stor ørken i det nordvestlige Kina har et navn, der ifølge folketroen betyder \"går du ind, kommer du ikke ud igen\"?",
+    "options": [
+      "Kyzylkumørkenen",
+      "Taklamakanørkenen",
+      "Karakumørkenen",
+      "Gobiørkenen"
+    ],
+    "correctIndex": 1,
+    "funFact": "Taklamakan ligger omkranset af høje bjerge i Tarimbækkenet og tvang Silkevejens karavaner til at dele sig nord og syd om ørkenen."
+  },
+  {
+    "id": "geo-172",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilke to spanske selvstyrende byer ligger som eksklaver på Marokkos nordkyst?",
+    "options": [
+      "Tanger og Tétouan",
+      "Ceuta og Melilla",
+      "Cádiz og Tarifa",
+      "Ibiza og Menorca"
+    ],
+    "correctIndex": 1,
+    "funFact": "Ceuta og Melilla giver EU sine eneste landegrænser på det afrikanske kontinent."
+  },
+  {
+    "id": "geo-173",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken caribisk ø deles mellem to selvstændige lande, Haiti og Den Dominikanske Republik?",
+    "options": [
+      "Jamaica",
+      "Puerto Rico",
+      "Hispaniola",
+      "Cuba"
+    ],
+    "correctIndex": 2,
+    "funFact": "Christoffer Columbus navngav øen La Española i 1492, og den er Caribiens næststørste ø efter Cuba."
+  },
+  {
+    "id": "geo-174",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken undersøisk grav er det dybeste kendte sted i Atlanterhavet med en dybde på over 8.300 meter?",
+    "options": [
+      "Puerto Rico-graven",
+      "Sydsandwichgraven",
+      "Romanchegraven",
+      "Caymangraven"
+    ],
+    "correctIndex": 0,
+    "funFact": "Graven ligger på grænsen mellem Det Caribiske Hav og Atlanterhavet, og dens dybeste punkt kaldes Milwaukeedybet."
+  },
+  {
+    "id": "geo-175",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilket sydamerikansk land har to hovedstæder – Sucre som forfatningsmæssig hovedstad og La Paz som regeringssæde?",
+    "options": [
+      "Peru",
+      "Paraguay",
+      "Bolivia",
+      "Ecuador"
+    ],
+    "correctIndex": 2,
+    "funFact": "Med en beliggenhed i cirka 3.650 meters højde er La Paz verdens højest beliggende regeringssæde."
+  },
+  {
+    "id": "geo-176",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken amerikansk delstat er samtidig både USA's nordligste, vestligste og østligste delstat?",
+    "options": [
+      "Hawaii",
+      "Maine",
+      "Washington",
+      "Alaska"
+    ],
+    "correctIndex": 3,
+    "funFact": "Alaskas Aleuter-øer krydser den 180. længdegrad over på den østlige halvkugle, hvilket teknisk set giver staten USA's østligste punkt."
+  },
+  {
+    "id": "geo-177",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilket sydamerikansk land er det eneste med kystlinje til både Stillehavet og Det Caribiske Hav?",
+    "options": [
+      "Colombia",
+      "Ecuador",
+      "Venezuela",
+      "Peru"
+    ],
+    "correctIndex": 0,
+    "funFact": "Colombias to kyster giver landet direkte søadgang til begge havområder lige ved siden af Panamatangen."
+  },
+  {
+    "id": "geo-178",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken gigantisk vulkan i Indonesien gik i udbrud i 1815 og udløste det globale 'År uden sommer' i 1816?",
+    "options": [
+      "Merapi",
+      "Tambora",
+      "Krakatau",
+      "Agung"
+    ],
+    "correctIndex": 1,
+    "funFact": "Tamboras voldsomme udbrud slyngede så meget aske op i stratosfæren, at der faldt sne i New England i juni 1816."
+  },
+  {
+    "id": "geo-179",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken venezuelansk bugt i forbindelse med Det Caribiske Hav er berømt for de næsten uophørlige Catatumbo-lynstorme?",
+    "options": [
+      "Pariabugten",
+      "Dariénbugten",
+      "Valenciasøen",
+      "Maracaibosøen"
+    ],
+    "correctIndex": 3,
+    "funFact": "Varme caribiske vinde møder kølig bjergluft fra Andes og skaber tordenvejr over Maracaibosøen op til 260 nætter om året."
+  },
+  {
+    "id": "geo-180",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilket afrikansk land har Rabat som hovedstad, selvom Casablanca er landets største by?",
+    "options": [
+      "Algeriet",
+      "Marokko",
+      "Tunesien",
+      "Libyen"
+    ],
+    "correctIndex": 1,
+    "funFact": "De franske kolonimyndigheder flyttede Marokkos hovedstad fra indlandsbyen Fez til kystbyen Rabat i 1912, og den beholdt statussen efter uafhængigheden."
+  },
+  {
+    "id": "geo-181",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilket lille fyrstendømme på den franske riviera er verdens tættest befolkede selvstændige land?",
+    "options": [
+      "Liechtenstein",
+      "San Marino",
+      "Monaco",
+      "Andorra"
+    ],
+    "correctIndex": 2,
+    "funFact": "På blot to kvadratkilometer huser Monaco omkring 39.000 indbyggere – på et areal mindre end Central Park i New York."
+  },
+  {
+    "id": "geo-182",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken bjergkæde danner en buet rygrad gennem Central- og Østeuropa i blandt andet Rumænien, Ukraine, Slovakiet og Polen?",
+    "options": [
+      "Sudeterne",
+      "Karpaterne",
+      "De Dinariske Alper",
+      "Balkanbjergene"
+    ],
+    "correctIndex": 1,
+    "funFact": "Karpaterne huser Europas største tilbageværende bestande af brune bjørne, ulve og losser uden for Rusland."
+  },
+  {
+    "id": "geo-183",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken kanal i Nordtyskland skærer tværs gennem den jyske halvø for at forbinde Nordsøen og Østersøen?",
+    "options": [
+      "Kielerkanalen",
+      "Götakanalen",
+      "Den Kaledoniske Kanal",
+      "Korinthkanalen"
+    ],
+    "correctIndex": 0,
+    "funFact": "Kielerkanalen åbnede i 1895, er en af verdens mest trafikerede kunstige vandveje og sparer skibe for omkring 460 kilometers omvej."
+  },
+  {
+    "id": "geo-184",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilket vestafrikansk land er på land helt omgivet af Senegal og følger den smalle korridor langs én enkelt flod?",
+    "options": [
+      "Benin",
+      "Guinea-Bissau",
+      "Gambia",
+      "Togo"
+    ],
+    "correctIndex": 2,
+    "funFact": "Gambia er det mindste land på det afrikanske fastland og er i gennemsnit under 50 kilometer bredt på tværs af Gambiafloden."
+  },
+  {
+    "id": "geo-185",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken øgruppe i Sydatlanten hører til verdens mest afsidesliggende beboede steder, over 2.400 kilometer fra Sankt Helena?",
+    "options": [
+      "Ascension",
+      "Bouvetøen",
+      "Tristan da Cunha",
+      "South Georgia"
+    ],
+    "correctIndex": 2,
+    "funFact": "Omkring 250 britiske statsborgere bor i Tristan da Cunhas eneste bygd, der bærer det charmerende navn Edinburgh of the Seven Seas."
+  },
+  {
+    "id": "geo-186",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken berømt rød sandstensmonolit i den australske outback kendes også som Ayers Rock?",
+    "options": [
+      "Mount Kosciuszko",
+      "Wave Rock",
+      "Kata Tjuta",
+      "Uluru"
+    ],
+    "correctIndex": 3,
+    "funFact": "Uluru er hellig for anangu-folket og gløder ildrød ved solopgang og solnedgang, når jernmineralerne rammes af det lave sollys."
+  },
+  {
+    "id": "geo-187",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilket stræde mellem Det Ægæiske Hav og Marmarahavet hed i oldtidens Grækenland Hellespont?",
+    "options": [
+      "Otrantostrædet",
+      "Kertjstrædet",
+      "Dardanellerne",
+      "Bosporusstrædet"
+    ],
+    "correctIndex": 2,
+    "funFact": "Dardanellerne er kun 1,2 kilometer bredt på det smalleste sted og lagde kulisse til både Xerxes' pontonbro og slaget ved Gallipoli i 1915."
+  },
+  {
+    "id": "geo-188",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken mikrostat i Pyrenæerne regeres helt unikt af to 'medfyrster': biskoppen af Urgell og Frankrigs præsident?",
+    "options": [
+      "Andorra",
+      "Monaco",
+      "Liechtenstein",
+      "San Marino"
+    ],
+    "correctIndex": 0,
+    "funFact": "Andorras hovedstad, Andorra la Vella, ligger 1.023 meter over havet og er dermed Europas højest beliggende hovedstad."
+  },
+  {
+    "id": "geo-189",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilket stort indhav mellem Kasakhstan og Usbekistan skrumpede med cirka 90 % i slutningen af 1900-tallet på grund af flodafledning?",
+    "options": [
+      "Urmiasøen",
+      "Balkhasjsøen",
+      "Det Kaspiske Hav",
+      "Aralsøen"
+    ],
+    "correctIndex": 3,
+    "funFact": "Aralsøen var engang verdens fjerdestørste sø, men blev splittet op, efter sovjetiske kunstvandingsprojekter ledte floderne Amu Darja og Syr Darja væk."
+  },
+  {
+    "id": "geo-190",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken fjord på New Zealands Sydø er kronjuvelen i Fiordland Nationalpark med fjeldet Mitre Peak i baggrunden?",
+    "options": [
+      "Milford Sound",
+      "Dusky Sound",
+      "Doubtful Sound",
+      "Queen Charlotte Sound"
+    ],
+    "correctIndex": 0,
+    "funFact": "Selvom navnet indeholder 'Sound', er Milford Sound en ægte gletsjerskabt fjord og et af de mest regnfulde steder på Jorden."
+  },
+  {
+    "id": "geo-191",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken bjergtop i Pakistan er verdens næsthøjeste bjerg og bærer tilnavnet 'Det Vilde Bjerg'?",
+    "options": [
+      "Nanga Parbat",
+      "K2",
+      "Kangchenjunga",
+      "Makalu"
+    ],
+    "correctIndex": 1,
+    "funFact": "K2 i Karakoram-bjergkæden er 8.611 meter højt og blev først besteget om vinteren i januar 2021 af et nepalesisk hold."
+  },
+  {
+    "id": "geo-192",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken østat i det sydlige Stillehav strækker sig så bredt over den 180. længdegrad, at den flyttede datolinjen mod øst i 1995?",
+    "options": [
+      "Kiribati",
+      "Tonga",
+      "Samoa",
+      "Fiji"
+    ],
+    "correctIndex": 0,
+    "funFact": "Kiribati er verdens eneste land med territorium på alle fire halvkugler – den nordlige, sydlige, østlige og vestlige."
+  },
+  {
+    "id": "geo-193",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken kæmpe bugt i det nordøstlige Canada er verdens næststørste bugt efter Den Bengalske Bugt?",
+    "options": [
+      "Hudsonbugten",
+      "Baffinbugten",
+      "Jamesbugten",
+      "Saint Lawrence-bugten"
+    ],
+    "correctIndex": 0,
+    "funFact": "Fordi istidens enorme iskappe trykkede jordskorpen ned, hæver landet omkring Hudsonbugten sig stadig den dag i dag."
+  },
+  {
+    "id": "geo-194",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken mægtig bjergtop på grænsen mellem Frankrig og Italien er Alpernes højeste bjerg?",
+    "options": [
+      "Mont Blanc",
+      "Matterhorn",
+      "Eiger",
+      "Jungfrau"
+    ],
+    "correctIndex": 0,
+    "funFact": "Mont Blanc rejser sig cirka 4.806 meter over havet, betyder 'Det Hvide Bjerg' og blev besteget første gang i 1786."
+  },
+  {
+    "id": "geo-195",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilket subtropisk bælte omkring 30 grader nord og syd er blandt søfolk kendt for vindstille vejr og højtryk?",
+    "options": [
+      "Roaring Forties",
+      "Doldrums",
+      "Passatvinde",
+      "Hestebreddegraderne"
+    ],
+    "correctIndex": 3,
+    "funFact": "Nedsynkende tør luft ved hestebreddegraderne er med til at skabe mange af verdens største ørkener, herunder Sahara og Den Arabiske Ørken."
+  },
+  {
+    "id": "geo-196",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilket bjergrigt lands nationalflag viser en sort dobbeltørn midt på en dybrød baggrund?",
+    "options": [
+      "Serbien",
+      "Montenegro",
+      "Albanien",
+      "Nordmakedonien"
+    ],
+    "correctIndex": 2,
+    "funFact": "Dobbeltørnen stammer fra seglet til 1400-tallets nationalhelt Gjergj Kastrioti, bedre kendt som Skanderbeg."
+  },
+  {
+    "id": "geo-197",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken ø i Indonesiens Små Sundaøer har lagt navn til verdens største nulevende øgle?",
+    "options": [
+      "Sumbawa",
+      "Lombok",
+      "Flores",
+      "Komodo"
+    ],
+    "correctIndex": 3,
+    "funFact": "Komodo Nationalpark omfatter Komodo, Rinca, Padar og flere små vulkanøer, hvor komodovaraner lever vildt."
+  },
+  {
+    "id": "geo-198",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken schweizisk by fungerer i praksis som landets hovedstad, selvom forfatningen ikke udpeger nogen officiel hovedstad?",
+    "options": [
+      "Genève",
+      "Bern",
+      "Zürich",
+      "Basel"
+    ],
+    "correctIndex": 1,
+    "funFact": "Bern bærer officielt titlen 'Forbundsby', og dens middelalderlige gamle bydel ligger omgivet af en skarp bugtning i den turkisblå flod Aare."
+  },
+  {
+    "id": "geo-199",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken sydamerikansk flod danner sammen med Uruguayfloden verdens bredeste flodmunding, Río de la Plata?",
+    "options": [
+      "Orinocofloden",
+      "Paranáfloden",
+      "São Francisco-floden",
+      "Magdalenafloden"
+    ],
+    "correctIndex": 1,
+    "funFact": "Río de la Plata er omkring 220 kilometer bred dér, hvor den møder Atlanterhavet mellem Argentina og Uruguay."
+  },
+  {
+    "id": "geo-200",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken forblæst øgruppe i Sydatlanten kaldes på spansk Islas Malvinas?",
+    "options": [
+      "Galápagosøerne",
+      "Sydorkneyøerne",
+      "Juan Fernández-øerne",
+      "Falklandsøerne"
+    ],
+    "correctIndex": 3,
+    "funFact": "Øgruppen består af Østfalkland, Vestfalkland og over 700 mindre øer og huser hele fem forskellige pingvinarter."
+  },
+  {
+    "id": "geo-201",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilket afrikansk land er kontinentets mest folkerige nation med over 220 millioner indbyggere?",
+    "options": [
+      "Egypten",
+      "Etiopien",
+      "Sydafrika",
+      "Nigeria"
+    ],
+    "correctIndex": 3,
+    "funFact": "Kystmetropolen Lagos i Nigeria er en af de hurtigst voksende megabyer i hele verden."
+  },
+  {
+    "id": "geo-202",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken oldtidshovedstad i Persien, hvis ruiner ligger nær Shiraz, var Achæmeniderigets ceremonielle hovedstad?",
+    "options": [
+      "Babylon",
+      "Persepolis",
+      "Palmyra",
+      "Ktesifon"
+    ],
+    "correctIndex": 1,
+    "funFact": "Persepolis blev grundlagt af Dareios den Store omkring 518 f.Kr. og var berømt for sin mægtige Alle Nationers Port og udhuggede stenrelieffer."
+  },
+  {
+    "id": "geo-203",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilke to amerikanske delstater deler rekorden for flest nabostater med otte hver?",
+    "options": [
+      "Texas og Ohio",
+      "Missouri og Tennessee",
+      "Kentucky og Colorado",
+      "Kansas og Illinois"
+    ],
+    "correctIndex": 1,
+    "funFact": "Missouri og Tennessee har endda en kort fælles grænse med hinanden langs den snoede Mississippiflod."
+  },
+  {
+    "id": "geo-204",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilken stor flod har gennem millioner af år udskåret Grand Canyon i Arizona?",
+    "options": [
+      "Rio Grande",
+      "Missourifloden",
+      "Coloradofloden",
+      "Columbiafloden"
+    ],
+    "correctIndex": 2,
+    "funFact": "Coloradofloden skærer sig næsten 1,6 kilometer ned i landskabet og blotlægger næsten to milliarder års geologisk historie."
+  },
+  {
+    "id": "geo-205",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilket kæmpe vådområde i det vestlige Brasilien er verdens største tropiske vådområde?",
+    "options": [
+      "Everglades",
+      "Okavangodeltaet",
+      "Llanos",
+      "Pantanal"
+    ],
+    "correctIndex": 3,
+    "funFact": "I regntiden dækker Pantanal op til 195.000 kvadratkilometer og rummer den tætteste bestand af jaguarer i hele Amerika."
+  },
+  {
+    "id": "geo-206",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken enorm nationalpark i Australiens Northern Territory er berømt for billabongs, krokodiller og ældgammel aboriginsk klippekunst?",
+    "options": [
+      "Uluru-Kata Tjuta",
+      "Kosciuszko Nationalpark",
+      "Daintree Nationalpark",
+      "Kakadu Nationalpark"
+    ],
+    "correctIndex": 3,
+    "funFact": "Med et areal på næsten 20.000 kvadratkilometer er Kakadu Australiens største nationalpark på land."
+  },
+  {
+    "id": "geo-207",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken italiensk ø er den næststørste ø i Middelhavet efter Sicilien?",
+    "options": [
+      "Korsika",
+      "Kreta",
+      "Cypern",
+      "Sardinien"
+    ],
+    "correctIndex": 3,
+    "funFact": "Sardinien er berømt for sine smaragdgrønne strande og tusindvis af forhistoriske bronzealdertårne kaldet nuragher."
+  },
+  {
+    "id": "geo-208",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken argentinsk by på Ildlandet fejres verden over som klodens sydligste by?",
+    "options": [
+      "Bariloche",
+      "Ushuaia",
+      "Mendoza",
+      "Punta Arenas"
+    ],
+    "correctIndex": 1,
+    "funFact": "Ushuaia kaldes 'Verdens Ende' og er den vigtigste afgangshavn for ekspeditionsskibe med kurs mod Antarktis."
+  }
+]

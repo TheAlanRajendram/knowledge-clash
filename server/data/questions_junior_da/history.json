@@ -1,0 +1,452 @@
+[
+  {
+    "id": "jhis-1",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Hvilken oldtidskultur byggede Den Store Pyramide i Giza?",
+    "options": ["Oldtidens egyptere", "Oldtidens grækere", "Vikingerne", "Romerne"],
+    "correctIndex": 0,
+    "funFact": "Den Store Pyramide i Giza blev bygget for over 4.500 år siden som kongelig grav for farao Keops."
+  },
+  {
+    "id": "jhis-2",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Hvem var det første menneske, der gik på Månen i 1969?",
+    "options": ["Buzz Aldrin", "Neil Armstrong", "Jurij Gagarin", "John Glenn"],
+    "correctIndex": 1,
+    "funFact": "Neil Armstrong trådte ned på Månens overflade under Apollo 11-missionen den 20. juli 1969."
+  },
+  {
+    "id": "jhis-3",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Hvilket berømt skib sank i Nordatlanten i 1912 efter at have ramt et isbjerg?",
+    "options": ["Mayflower", "Santa Maria", "Titanic", "Lusitania"],
+    "correctIndex": 2,
+    "funFact": "RMS Titanic var verdens største passagerskib, da det sejlede ud fra Southampton på sin jomfrurejse."
+  },
+  {
+    "id": "jhis-4",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Hvem er gudernes konge og hersker på bjerget Olympen i græsk mytologi?",
+    "options": ["Poseidon", "Hades", "Apollon", "Zeus"],
+    "correctIndex": 3,
+    "funFact": "Zeus var himlens og tordenens gud, og hans berømte symbol var lynkilen."
+  },
+  {
+    "id": "jhis-5",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Hvilken nordisk gud bærer den magiske hammer Mjølner?",
+    "options": ["Thor", "Loke", "Odin", "Frej"],
+    "correctIndex": 0,
+    "funFact": "Torsdag er opkaldt efter Thor — det betyder bogstaveligt talt 'Thors dag'!"
+  },
+  {
+    "id": "jhis-6",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Hvilket kæmpe trædyr brugte grækerne til at snige sig ind i byen Troja?",
+    "options": ["En kæmpe løve", "En kæmpe hest", "En kæmpe tyr", "En kæmpe ørn"],
+    "correctIndex": 1,
+    "funFact": "I dag er en 'trojansk hest' også navnet på et snedigt computerprogram, der udgiver sig for at være harmløst."
+  },
+  {
+    "id": "jhis-7",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Hvilket land byggede Den Store Mur for at beskytte sine nordlige grænser?",
+    "options": ["Japan", "Indien", "Kina", "Egypten"],
+    "correctIndex": 2,
+    "funFact": "Den Kinesiske Mur strækker sig over mere end 21.000 kilometer på tværs af bjerge og ørkener."
+  },
+  {
+    "id": "jhis-8",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Hvem var de frygtløse søfarende krigere og opdagelsesrejsende fra Skandinavien?",
+    "options": ["Samuraier", "Spartanere", "Gladiatorer", "Vikinger"],
+    "correctIndex": 3,
+    "funFact": "Vikingerne sejlede i slanke langskibe, der både kunne krydse åbne oceaner og sejle op ad lave floder."
+  },
+  {
+    "id": "jhis-9",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Hvilken berømt arena i Rom var vært for gladiatorkampe i oldtiden?",
+    "options": ["Colosseum", "Parthenon", "Stonehenge", "Taj Mahal"],
+    "correctIndex": 0,
+    "funFact": "Colosseum i Rom havde plads til over 50.000 tilskuere — præcis som et stort moderne fodboldstadion!"
+  },
+  {
+    "id": "jhis-10",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Hvad blev oldtidens herskere i Egypten kaldt?",
+    "options": ["Kejsere", "Faraoer", "Shoguner", "Sultaner"],
+    "correctIndex": 1,
+    "funFact": "Ordet 'farao' betød oprindeligt 'det store hus' og henviste til selve kongepaladset."
+  },
+  {
+    "id": "jhis-11",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Hvilken berømt videnskabsmand formulerede tyngdeloven efter at have set et æble falde ned?",
+    "options": ["Albert Einstein", "Galileo Galilei", "Isaac Newton", "Thomas Edison"],
+    "correctIndex": 2,
+    "funFact": "Isaac Newton udgav sine berømte bevægelseslove og tyngdeloven i 1687."
+  },
+  {
+    "id": "jhis-12",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Hvilken stor sportsbegivenhed begyndte i Olympia i oldtidens Grækenland for næsten 3.000 år siden?",
+    "options": ["VM i fodbold", "Tour de France", "Commonwealth Games", "De Olympiske Lege"],
+    "correctIndex": 3,
+    "funFact": "Vinderne ved oldtidens OL i Grækenland fik en enkel krans af olivengrene i stedet for guldmedaljer."
+  },
+  {
+    "id": "jhis-13",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Hvilke to brødre fløj den første motordrevne flyvemaskine i 1903?",
+    "options": ["Brødrene Wright", "Brødrene Grimm", "Brødrene Lumière", "Brødrene Marx"],
+    "correctIndex": 0,
+    "funFact": "Orville og Wilbur Wrights allerførste flyvetur ved Kitty Hawk varede kun 12 sekunder!"
+  },
+  {
+    "id": "jhis-14",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Hvem var den berømte drengefarao, hvis gyldne grav blev opdaget i 1922?",
+    "options": ["Ramses II", "Tutankhamon", "Keops", "Akhnaton"],
+    "correctIndex": 1,
+    "funFact": "Tutankhamon blev farao, da han kun var omkring ni år gammel."
+  },
+  {
+    "id": "jhis-15",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Hvem var havets gud med en trefork i græsk mytologi?",
+    "options": ["Hermes", "Ares", "Poseidon", "Hefaistos"],
+    "correctIndex": 2,
+    "funFact": "Oldtidens søfolk bad til Poseidon om roligt hav og en sikker rejse."
+  },
+  {
+    "id": "jhis-16",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Hvad hedder den billedskrift af tegn og symboler, som oldtidens egyptere huggede ind i sten?",
+    "options": ["Runer", "Kileskrift", "Morsekode", "Hieroglyffer"],
+    "correctIndex": 3,
+    "funFact": "Rosettastenen hjalp forskere med at knække koden til de egyptiske hieroglyffer i 1822."
+  },
+  {
+    "id": "jhis-17",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Hvem var USA's første præsident?",
+    "options": ["George Washington", "Abraham Lincoln", "Thomas Jefferson", "Benjamin Franklin"],
+    "correctIndex": 0,
+    "funFact": "George Washington er den eneste amerikanske præsident, der aldrig boede i Det Hvide Hus — det blev først bygget bagefter!"
+  },
+  {
+    "id": "jhis-18",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Hvilke berømte japanske krigere fulgte en streng æreskodeks og kæmpede med katanasværd?",
+    "options": ["Riddere", "Samuraier", "Vikinger", "Legionærer"],
+    "correctIndex": 1,
+    "funFact": "Samuraiernes æreskodeks om mod, ære og loyalitet hed Bushido."
+  },
+  {
+    "id": "jhis-19",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Hvad kaldte man i middelalderen en tungt pansret soldat til hest, der tjente kongen?",
+    "options": ["En væbner", "En skjald", "En ridder", "En skriver"],
+    "correctIndex": 2,
+    "funFact": "En fuld middelalderrustning vejede omkring 20–25 kilo, men riddere kunne alligevel både løbe og klatre i den."
+  },
+  {
+    "id": "jhis-20",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Hvilken berømt borgerrettighedsforkæmper holdt talen 'I Have a Dream' i 1963?",
+    "options": ["Nelson Mandela", "Mahatma Gandhi", "Frederick Douglass", "Martin Luther King Jr."],
+    "correctIndex": 3,
+    "funFact": "Over 250.000 mennesker samlede sig i Washington, D.C. for at høre Martin Luther King Jr. tale."
+  },
+  {
+    "id": "jhis-21",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Hvilken romersk oldtidsby blev begravet i aske, da vulkanen Vesuv gik i udbrud i år 79 e.Kr.?",
+    "options": ["Pompeji", "Athen", "Karthago", "Sparta"],
+    "correctIndex": 0,
+    "funFact": "Det tykke askelag bevarede Pompejis gader, bagerier og mosaikker præcis som en tidskapsel."
+  },
+  {
+    "id": "jhis-22",
+    "category": "history",
+    "difficulty": "easy",
+    "prompt": "Hvad hedder den store regnbuebro i nordisk mytologi, som forbinder Jorden med Asgård?",
+    "options": ["Valhal", "Bifrost", "Midgård", "Yggdrasil"],
+    "correctIndex": 1,
+    "funFact": "I nordisk mytologi står den skarpsynede gud Hejmdal vagt ved Bifrost både dag og nat."
+  },
+  {
+    "id": "jhis-23",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Hvilken berømt opdagelsesrejsende sejlede over Atlanterhavet i 1492 i jagten på en vestlig søvej til Asien?",
+    "options": ["Marco Polo", "Vasco da Gama", "Christoffer Columbus", "James Cook"],
+    "correctIndex": 2,
+    "funFact": "Columbus sejlede af sted med tre skibe: Niña, Pinta og Santa Maria."
+  },
+  {
+    "id": "jhis-24",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Hvilken opdagelsesrejsende viking menes at have nået Nordamerika omkring år 1000?",
+    "options": ["Regnar Lodbrog", "Harald Blåtand", "Erik den Røde", "Leif den Lykkelige"],
+    "correctIndex": 3,
+    "funFact": "Leif den Lykkelige kaldte det frodige land 'Vinland', og arkæologer har fundet vikingebosættelser i Newfoundland."
+  },
+  {
+    "id": "jhis-25",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Hvem var den legendariske dronning af Egypten, kendt for sin kløgt og sine alliancer med Julius Cæsar og Marcus Antonius?",
+    "options": ["Kleopatra", "Nefertiti", "Hatshepsut", "Boudica"],
+    "correctIndex": 0,
+    "funFact": "Kleopatra talte mindst ni sprog og var den første hersker i sin slægt, som lærte at tale egyptisk."
+  },
+  {
+    "id": "jhis-26",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Hvilken helt i græsk mytologi skulle udføre tolv storværker, herunder at besejre den nemeiske løve?",
+    "options": ["Perseus", "Herakles (Herkules)", "Odysseus", "Theseus"],
+    "correctIndex": 1,
+    "funFact": "På græsk hed han Herakles, mens 'Herkules' er den romerske udgave af hans navn."
+  },
+  {
+    "id": "jhis-27",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Hvilken tysk opfinder skabte bogtrykkerkunsten med løse typer i Europa omkring 1440?",
+    "options": ["Leonardo da Vinci", "Nikola Tesla", "Johannes Gutenberg", "Galileo Galilei"],
+    "correctIndex": 2,
+    "funFact": "Gutenbergs trykpresse gjorde bøger langt billigere og hjalp med at udbrede læsning over hele verden."
+  },
+  {
+    "id": "jhis-28",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Hvilket oldtidsrige i Sydamerika byggede bjergbyen Machu Picchu?",
+    "options": ["Aztekerne", "Mayaerne", "Olmekerne", "Inkaerne"],
+    "correctIndex": 3,
+    "funFact": "Inkaernes bygmestre tilhuggede stenene så nøjagtigt, at de passer helt tæt sammen uden nogen form for mørtel!"
+  },
+  {
+    "id": "jhis-29",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Hvem var den første kvinde, der fløj solo over Atlanterhavet i 1932?",
+    "options": ["Amelia Earhart", "Marie Curie", "Sally Ride", "Florence Nightingale"],
+    "correctIndex": 0,
+    "funFact": "Amelia Earharts non-stop flyvetur fra Newfoundland til Nordirland varede lige under 15 timer."
+  },
+  {
+    "id": "jhis-30",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Hvilket væsen i græsk mytologi havde hoved som en tyr og krop som et menneske og boede i en labyrint?",
+    "options": ["Kentauren", "Minotauren", "Griffen", "Kyklopen"],
+    "correctIndex": 1,
+    "funFact": "I myten brugte Theseus et nøgle gylden tråd fra Ariadne til at finde vej ud af labyrinten igen."
+  },
+  {
+    "id": "jhis-31",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Hvilken dansk vikingekonge samlede Danmark og gav navn til den moderne trådløse teknologi Bluetooth?",
+    "options": ["Knud den Store", "Svend Tveskæg", "Harald Blåtand", "Gorm den Gamle"],
+    "correctIndex": 2,
+    "funFact": "Bluetooth-logoet er faktisk en blanding af de nordiske runer for H og B — Harald Blåtands initialer!"
+  },
+  {
+    "id": "jhis-32",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "I hvilken europæisk storby faldt den berømte mur mellem øst og vest i november 1989?",
+    "options": ["Wien", "Warszawa", "Prag", "Berlin"],
+    "correctIndex": 3,
+    "funFact": "Berlinmuren stod i 28 år, før jublende menneskemængder begyndte at bryde den ned i 1989."
+  },
+  {
+    "id": "jhis-33",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Hvem var den berømte forsker, der vandt hele TO Nobelpriser for sine opdagelser inden for radioaktivitet?",
+    "options": ["Marie Curie", "Rosalind Franklin", "Ada Lovelace", "Jane Goodall"],
+    "correctIndex": 0,
+    "funFact": "Marie Curie er stadig den eneste person i historien, der har vundet Nobelpriser i to forskellige naturvidenskaber: fysik og kemi."
+  },
+  {
+    "id": "jhis-34",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Hvad kaldtes de høje stenbroer i oldtidens Rom, der førte frisk drikkevand ind til byerne?",
+    "options": ["Katakomber", "Akvædukter", "Obelisker", "Fora"],
+    "correctIndex": 1,
+    "funFact": "Romerske akvædukter brugte tyngdekraften alene til at føre millioner af liter frisk vand til springvand og bade."
+  },
+  {
+    "id": "jhis-35",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Hvilken ung fransk heltinne anførte soldater for at befri byen Orléans under Hundredårskrigen?",
+    "options": ["Dronning Elizabeth I", "Marie Antoinette", "Jeanne d'Arc", "Eleonora af Aquitanien"],
+    "correctIndex": 2,
+    "funFact": "Jeanne d'Arc var kun 17 år gammel, da hun red i rustning for at hjælpe med at få kong Karl 7. kronet."
+  },
+  {
+    "id": "jhis-36",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Hvad hedder den berømte forhistoriske stencirkel i England, der passer med solopgangen ved sommersolhverv?",
+    "options": ["Hadrians Mur", "Giant's Causeway", "Carnac-stenene", "Stonehenge"],
+    "correctIndex": 3,
+    "funFact": "Nogle af de enorme sten i Stonehenge blev slæbt fra stenbrud mere end 200 kilometer væk i Wales!"
+  },
+  {
+    "id": "jhis-37",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Hvad hedder det gigantiske verdenstræ i nordisk mytologi, som forbinder de ni verdener?",
+    "options": ["Yggdrasil", "Asgård", "Jotunheim", "Ragnarok"],
+    "correctIndex": 0,
+    "funFact": "Ifølge nordisk mytologi piler et frækt egern ved navn Ratatosk op og ned ad Yggdrasil med drilske beskeder."
+  },
+  {
+    "id": "jhis-38",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Hvilken berømt oldgræsk fortæller tilskrives fabler som 'Skildpadden og haren'?",
+    "options": ["Homer", "Æsop", "Platon", "Sokrates"],
+    "correctIndex": 1,
+    "funFact": "Æsops fabler er blevet fortalt til børn over hele verden i mere end 2.500 år."
+  },
+  {
+    "id": "jhis-39",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Hvilken modig kvinde var med til at antænde borgerrettighedsbevægelsen i USA ved at nægte at afgive sit bussæde i 1955?",
+    "options": ["Harriet Tubman", "Sojourner Truth", "Rosa Parks", "Eleanor Roosevelt"],
+    "correctIndex": 2,
+    "funFact": "Rosa Parks' stille mod førte til busboykotten i Montgomery og var med til at afskaffe raceadskillelse i busser."
+  },
+  {
+    "id": "jhis-40",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Hvem var den berømte sydafrikanske leder, som sad 27 år i fængsel, før han blev sit lands præsident?",
+    "options": ["Desmond Tutu", "Kwame Nkrumah", "Kofi Annan", "Nelson Mandela"],
+    "correctIndex": 3,
+    "funFact": "Nelson Mandela modtog Nobels fredspris i 1993 for sin rolle i den fredelige afskaffelse af apartheid."
+  },
+  {
+    "id": "jhis-41",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Hvem var gorgonen i græsk mytologi med slanger som hår, hvis blik forvandlede folk til sten?",
+    "options": ["Medusa", "Athene", "Artemis", "Hera"],
+    "correctIndex": 0,
+    "funFact": "Helten Perseus besejrede Medusa ved at se hendes spejlbillede i et blankt bronzeskjold."
+  },
+  {
+    "id": "jhis-42",
+    "category": "history",
+    "difficulty": "medium",
+    "prompt": "Hvad hed det oldgamle handelsnetværk, der forbandt Kina med Middelhavet og var opkaldt efter et kostbart stof?",
+    "options": ["Ravvejen", "Silkevejen", "Krydderikanalen", "Guldvejen"],
+    "correctIndex": 1,
+    "funFact": "Ud over silke og krydderier delte rejsende langs Silkevejen også papir, kompasser, musik og nye idéer."
+  },
+  {
+    "id": "jhis-43",
+    "category": "history",
+    "difficulty": "hard",
+    "prompt": "Hvilken ung makedonsk konge skabte et af oldtidens største riger, før han blev 33 år?",
+    "options": ["Julius Cæsar", "Hannibal", "Alexander den Store", "Kyros den Store"],
+    "correctIndex": 2,
+    "funFact": "Alexander den Store blev undervist som teenager af den berømte græske filosof Aristoteles."
+  },
+  {
+    "id": "jhis-44",
+    "category": "history",
+    "difficulty": "hard",
+    "prompt": "Hvilket berømt engelsk dokument underskrevet af kong Johan i 1215 begrænsede kongens magt?",
+    "options": ["Dommedagsbogen", "Versaillestraktaten", "Vekselbrevet", "Magna Carta"],
+    "correctIndex": 3,
+    "funFact": "Magna Carta betyder 'Det Store Frihedsbrev' på latin og inspirerede moderne idéer om retfærdighed og menneskerettigheder."
+  },
+  {
+    "id": "jhis-45",
+    "category": "history",
+    "difficulty": "hard",
+    "prompt": "Hvilken oldtidshær af tusindvis af lersoldater i fuld størrelse blev begravet for at vogte Kinas første kejser?",
+    "options": ["Terrakottahæren", "Jadegarden", "Bronzelegionen", "Dragebataljonen"],
+    "correctIndex": 0,
+    "funFact": "Bønder, der gravede en brønd i 1974, opdagede Terrakottahæren ved et tilfælde — og hver statue har sit eget unikke ansigt!"
+  },
+  {
+    "id": "jhis-46",
+    "category": "history",
+    "difficulty": "hard",
+    "prompt": "Hvilken berømt karthagisk hærfører førte krigselefanter over de snedækkede Alper for at angribe Rom?",
+    "options": ["Spartacus", "Hannibal", "Scipio", "Nero"],
+    "correctIndex": 1,
+    "funFact": "Hannibal førte omkring 37 krigselefanter gennem iskolde bjergpas i år 218 f.Kr."
+  },
+  {
+    "id": "jhis-47",
+    "category": "history",
+    "difficulty": "hard",
+    "prompt": "Hvilken høj sivplante langs Nilen i oldtidens Egypten blev presset til tidlige ark af papir?",
+    "options": ["Bambus", "Hør", "Papyrus", "Lotus"],
+    "correctIndex": 2,
+    "funFact": "Ordet 'papir' kommer faktisk direkte fra oldtidens ord 'papyrus'!"
+  },
+  {
+    "id": "jhis-48",
+    "category": "history",
+    "difficulty": "hard",
+    "prompt": "Hvilken engelsk dronning regerede i 63 år i 1800-tallet og lagde navn til en hel tidsalder fuld af opfindelser?",
+    "options": ["Dronning Anne", "Dronning Mary", "Dronning Elizabeth I", "Dronning Victoria"],
+    "correctIndex": 3,
+    "funFact": "Under dronning Victorias regeringstid forandrede damptog, fotografier, telefoner og frimærker hverdagen."
+  },
+  {
+    "id": "jhis-49",
+    "category": "history",
+    "difficulty": "hard",
+    "prompt": "Hvilken oldgræsk matematiker løb gennem gaderne og råbte 'Heureka!' efter at have løst en vandgåde i badekarret?",
+    "options": ["Arkimedes", "Pythagoras", "Euklid", "Hippokrates"],
+    "correctIndex": 0,
+    "funFact": "'Heureka' betyder 'Jeg har fundet det!' på græsk — Arkimedes opdagede, hvordan man måler rumfang med vand."
+  },
+  {
+    "id": "jhis-50",
+    "category": "history",
+    "difficulty": "hard",
+    "prompt": "Hvilken berømt købmand fra Venedig rejste langs Silkevejen til Kina i 1200-tallet og fortalte om sine eventyr i en bog?",
+    "options": ["Ferdinand Magellan", "Marco Polo", "Amerigo Vespucci", "Francis Drake"],
+    "correctIndex": 1,
+    "funFact": "Marco Polo tilbragte 24 år på rejse i Asien, før han vendte hjem til Venedig med fantastiske fortællinger."
+  }
+]

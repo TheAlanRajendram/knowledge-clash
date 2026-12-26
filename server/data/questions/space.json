@@ -4,12 +4,12 @@
     "category": "space",
     "prompt": "Which planet in our Solar System is famous for its prominent, bright system of icy rings?",
     "options": [
-      "Saturn",
       "Jupiter",
+      "Saturn",
       "Neptune",
       "Mars"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "funFact": "Saturn's main rings stretch over 280,000 kilometers wide yet are often less than 20 meters thick.",
     "difficulty": "easy"
   },
@@ -19,11 +19,11 @@
     "prompt": "Who became the first human being to walk on the surface of the Moon in July 1969?",
     "options": [
       "John Glenn",
-      "Buzz Aldrin",
       "Neil Armstrong",
+      "Buzz Aldrin",
       "Michael Collins"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "funFact": "Armstrong's Apollo 11 lunar module Eagle touched down with less than 30 seconds of landing fuel remaining.",
     "difficulty": "easy"
   },
@@ -75,11 +75,11 @@
     "prompt": "Which is the largest planet in our Solar System by both diameter and mass?",
     "options": [
       "Saturn",
-      "Neptune",
       "Jupiter",
+      "Neptune",
       "Uranus"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "funFact": "Jupiter is more than twice as massive as all the other planets in the Solar System combined.",
     "difficulty": "easy"
   },
@@ -492,7 +492,7 @@
   {
     "id": "spc-36",
     "category": "space",
-    "prompt": "What name do North American stargazers give to the famous seven-star ladle pattern inside Ursa Major known in the UK as the Plough?",
+    "prompt": "What name do North American stargazers give the seven-star ladle in Ursa Major known in Britain as the Plough?",
     "options": [
       "Big Dipper",
       "Little Dipper",
@@ -599,7 +599,7 @@
     ],
     "correctIndex": 3,
     "funFact": "The Pleiades inspire the six-star emblem of the Japanese carmaker Subaru—the Japanese name for the cluster.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "spc-44",
@@ -809,7 +809,7 @@
     ],
     "correctIndex": 1,
     "funFact": "If placed at the center of our Solar System, Betelgeuse's bloated outer layers would engulf the orbits of Mercury, Venus, Earth, and Mars.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "spc-59",
@@ -865,7 +865,7 @@
     ],
     "correctIndex": 1,
     "funFact": "Ten years later, as commander of Apollo 14, Shepard famously smuggled a six-iron club head to the Moon and hit two golf balls.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "spc-63",
@@ -893,7 +893,7 @@
     ],
     "correctIndex": 1,
     "funFact": "The Perseids occur each August when Earth plows through the dusty debris trail left behind by Comet Swift-Tuttle.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "spc-65",
@@ -963,12 +963,12 @@
     ],
     "correctIndex": 2,
     "funFact": "John Glenn completed three orbits in under five hours and later returned to space at age 77 aboard Space Shuttle Discovery.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "spc-70",
     "category": "space",
-    "prompt": "What is the name of the bright outer atmosphere of the Sun, dramatically visible as a pearly halo during a total solar eclipse?",
+    "prompt": "What is the name of the Sun’s bright outer atmosphere, visible as a pearly halo during a total solar eclipse?",
     "options": [
       "Photosphere",
       "Chromosphere",
@@ -1598,16 +1598,16 @@
   {
     "id": "spc-115",
     "category": "space",
-    "prompt": "Which large crater on Mars has been explored by NASA's Perseverance rover since February 2021 because it holds an ancient river delta?",
+    "difficulty": "easy",
+    "prompt": "Roughly how many days does it take Earth to complete one full orbit around the Sun?",
     "options": [
-      "Endeavour Crater",
-      "Gale Crater",
-      "Gusev Crater",
-      "Jezero Crater"
+      "365 days",
+      "300 days",
+      "400 days",
+      "280 days"
     ],
-    "correctIndex": 3,
-    "funFact": "Named after a town in Bosnia and Herzegovina, the Slavic word 'jezero' literally translates to 'lake.'",
-    "difficulty": "medium"
+    "correctIndex": 0,
+    "funFact": "Earth actually takes about 365.2422 days to circle the Sun, which is why we add an extra leap day every four years to keep our calendar aligned."
   },
   {
     "id": "spc-116",
@@ -1640,16 +1640,16 @@
   {
     "id": "spc-118",
     "category": "space",
-    "prompt": "Which NASA mission scooped rocky samples from near-Earth asteroid Bennu and delivered them to the Utah desert in September 2023?",
+    "difficulty": "easy",
+    "prompt": "What phase of the Moon appears as a completely lit bright circle in Earth’s night sky?",
     "options": [
-      "Genesis",
-      "Stardust",
-      "OSIRIS-REx",
-      "Hayabusa2"
+      "New moon",
+      "Full moon",
+      "Crescent moon",
+      "Quarter moon"
     ],
-    "correctIndex": 2,
-    "funFact": "Bennu's carbon-rich dust contains ancient water-bearing clays and organic compounds dating back to the birth of the Solar System.",
-    "difficulty": "medium"
+    "correctIndex": 1,
+    "funFact": "A full moon occurs when Earth sits between the Sun and the Moon, illuminating the entire side of the Moon facing us."
   },
   {
     "id": "spc-119",
@@ -1696,21 +1696,21 @@
   {
     "id": "spc-122",
     "category": "space",
-    "prompt": "Which method detects the vast majority of known exoplanets by measuring tiny, rhythmic dips in a star's brightness?",
+    "difficulty": "easy",
+    "prompt": "What do we call the curved path a planet follows as it travels around the Sun?",
     "options": [
-      "Astrometry",
-      "Transit method",
-      "Direct imaging",
-      "Gravitational microlensing"
+      "Axis",
+      "Equator",
+      "Orbit",
+      "Horizon"
     ],
-    "correctIndex": 1,
-    "funFact": "When an exoplanet crosses in front of its star from Earth's viewpoint, starlight filters through its atmosphere, revealing its chemistry.",
-    "difficulty": "medium"
+    "correctIndex": 2,
+    "funFact": "Planetary orbits aren’t perfect circles—they are gentle ovals called ellipses, with the Sun sitting slightly off-center."
   },
   {
     "id": "spc-123",
     "category": "space",
-    "prompt": "What is the name of the hypothetical vast spherical shell of trillions of icy bodies surrounding our Solar System far beyond the Kuiper Belt?",
+    "prompt": "What hypothetical spherical shell of trillions of icy bodies surrounds our Solar System far beyond the Kuiper Belt?",
     "options": [
       "Local Bubble",
       "Heliosheath",
@@ -1808,16 +1808,16 @@
   {
     "id": "spc-130",
     "category": "space",
-    "prompt": "Which Apollo 17 astronaut holds the distinction of being the only professional geologist ever to walk on the Moon?",
+    "difficulty": "easy",
+    "prompt": "Which northern constellation—known as the Great Bear—contains the famous Big Dipper?",
     "options": [
-      "Edgar Mitchell",
-      "Harrison Schmitt",
-      "David Scott",
-      "Alan Bean"
+      "Cassiopeia",
+      "Draco",
+      "Cygnus",
+      "Ursa Major"
     ],
-    "correctIndex": 1,
-    "funFact": "Schmitt's trained eye spotted bright orange volcanic glass beads in the Taurus-Littrow valley, proving the Moon once had fire-fountain eruptions.",
-    "difficulty": "medium"
+    "correctIndex": 3,
+    "funFact": "The two stars on the outer edge of the Big Dipper’s bowl act as \"pointer stars\" that aim almost straight at Polaris, the North Star."
   },
   {
     "id": "spc-131",
@@ -1836,16 +1836,16 @@
   {
     "id": "spc-132",
     "category": "space",
-    "prompt": "Which massive star system just 40 light-years away hosts seven temperate, Earth-sized exoplanets packed tightly around an ultra-cool dwarf star?",
+    "difficulty": "easy",
+    "prompt": "What do astronomers call a streak of light as a small space rock burns up in Earth’s atmosphere?",
     "options": [
-      "TRAPPIST-1",
-      "Gliese 581",
-      "51 Pegasi",
-      "Kepler-186"
+      "Meteor",
+      "Quasar",
+      "Comet",
+      "Pulsar"
     ],
     "correctIndex": 0,
-    "funFact": "All seven TRAPPIST-1 planets orbit closer to their dim host star than Mercury does to our Sun, yet several lie in the habitable zone.",
-    "difficulty": "medium"
+    "funFact": "Most \"shooting stars\" are no bigger than a grain of sand—they glow brightly only because they hit Earth’s atmosphere at tens of thousands of kilometers per hour."
   },
   {
     "id": "spc-133",
@@ -1864,7 +1864,7 @@
   {
     "id": "spc-134",
     "category": "space",
-    "prompt": "What is the name of the high circular orbit roughly 35,786 kilometers above the Equator where satellites appear motionless over one spot on Earth?",
+    "prompt": "What high circular orbit—about 35,786 kilometers above the Equator—keeps satellites hovering over one spot on Earth?",
     "options": [
       "Molniya orbit",
       "Low Earth orbit",
@@ -1920,7 +1920,7 @@
   {
     "id": "spc-138",
     "category": "space",
-    "prompt": "Which giant moon of Pluto is half the dwarf planet's size, causing both worlds to orbit a point in empty space between them?",
+    "prompt": "Which giant moon of Pluto is half Pluto’s size, causing both worlds to orbit a shared point in space?",
     "options": [
       "Styx",
       "Nix",
@@ -1976,7 +1976,7 @@
   {
     "id": "spc-142",
     "category": "space",
-    "prompt": "What is the name of the huge, bright companion galaxy visible to the naked eye in southern skies that orbits our Milky Way?",
+    "prompt": "What huge companion galaxy—visible to the naked eye in southern skies—orbits closely around our Milky Way?",
     "options": [
       "Sombrero Galaxy",
       "Triangulum Galaxy",
@@ -2062,7 +2062,7 @@
     "category": "space",
     "prompt": "What is the name of the first confirmed interstellar object spotted passing through our Solar System in October 2017?",
     "options": [
-      "1I/'Oumuamua",
+      "'Oumuamua",
       "2I/Borisov",
       "486958 Arrokoth",
       "99942 Apophis"
@@ -2088,30 +2088,30 @@
   {
     "id": "spc-150",
     "category": "space",
-    "prompt": "Which groundbreaking 1925 PhD thesis by Cecilia Payne-Gaposchkin proved that stars are composed overwhelmingly of hydrogen and helium?",
+    "difficulty": "hard",
+    "prompt": "How many human beings in total have walked on the surface of the Moon?",
     "options": [
-      "Harmonies of the World",
-      "The Realm of the Nebulae",
-      "On the Constitution of the Stars",
-      "Stellar Atmospheres"
+      "6",
+      "12",
+      "18",
+      "24"
     ],
-    "correctIndex": 3,
-    "funFact": "Her advisor Henry Norris Russell initially urged her to call the finding 'almost certainly not real,' only to confirm she was completely right four years later.",
-    "difficulty": "hard"
+    "correctIndex": 1,
+    "funFact": "All 12 Moonwalkers were American Apollo astronauts who landed across six missions between July 1969 (Apollo 11) and December 1972 (Apollo 17)."
   },
   {
     "id": "spc-151",
     "category": "space",
-    "prompt": "What is the name of the ~1.4-solar-mass upper limit above which a white dwarf collapses under gravity into a neutron star or explodes?",
+    "difficulty": "hard",
+    "prompt": "What was the name of the Apollo 11 lunar lander that carried Armstrong and Aldrin to the Moon?",
     "options": [
-      "Roche limit",
-      "Tolman-Oppenheimer-Volkoff limit",
-      "Eddington limit",
-      "Chandrasekhar limit"
+      "Columbia",
+      "Odyssey",
+      "Eagle",
+      "Intrepid"
     ],
-    "correctIndex": 3,
-    "funFact": "Subrahmanyan Chandrasekhar derived the limit at age 19 during a 1930 ship voyage from India to England and won the 1983 Nobel Prize for it.",
-    "difficulty": "hard"
+    "correctIndex": 2,
+    "funFact": "The lander’s callsign inspired Neil Armstrong’s iconic touchdown transmission from the Sea of Tranquility: \"Houston, Tranquility Base here. The Eagle has landed.\""
   },
   {
     "id": "spc-152",
@@ -2144,16 +2144,16 @@
   {
     "id": "spc-154",
     "category": "space",
-    "prompt": "Which 1995 discovery by Michel Mayor and Didier Queloz became the first confirmed exoplanet orbiting a Sun-like main-sequence star?",
+    "difficulty": "hard",
+    "prompt": "Which two planets in our Solar System have no natural moons at all?",
     "options": [
-      "Proxima Centauri b",
-      "51 Pegasi b",
-      "HD 209458 b",
-      "Kepler-186f"
+      "Mars and Mercury",
+      "Venus and Mars",
+      "Mercury and Neptune",
+      "Mercury and Venus"
     ],
-    "correctIndex": 1,
-    "funFact": "Orbiting its star in just four days, 51 Pegasi b introduced astronomers to 'hot Jupiters' and earned its discoverers a share of the 2019 Nobel Prize.",
-    "difficulty": "hard"
+    "correctIndex": 3,
+    "funFact": "Because Mercury and Venus orbit so close to the Sun, the Sun’s immense gravity would quickly strip away or destabilize any moon trying to orbit them."
   },
   {
     "id": "spc-155",
@@ -2172,77 +2172,77 @@
   {
     "id": "spc-156",
     "category": "space",
-    "prompt": "Which Harvard 'computer' discovered the period-luminosity relationship of Cepheid variable stars in 1908, unlocking cosmic distance measurements?",
+    "difficulty": "hard",
+    "prompt": "On which planet is a single spin on its axis (a day) actually longer than its year?",
     "options": [
-      "Henrietta Swan Leavitt",
-      "Annie Jump Cannon",
-      "Williamina Fleming",
-      "Maria Mitchell"
+      "Venus",
+      "Mercury",
+      "Mars",
+      "Uranus"
     ],
     "correctIndex": 0,
-    "funFact": "Leavitt's Law served as the crucial first rung of the cosmic distance ladder that enabled Edwin Hubble to measure the size of the universe.",
-    "difficulty": "hard"
+    "funFact": "Venus takes 243 Earth days to rotate once on its axis, but only 225 Earth days to complete a full orbit around the Sun."
   },
   {
     "id": "spc-157",
     "category": "space",
-    "prompt": "What is the name of the towering 20-kilometer-high ice cliff on Uranus's moon Miranda, the tallest known cliff in the Solar System?",
+    "difficulty": "hard",
+    "prompt": "What unexpected color do sunsets appear on Mars because fine dust scatters red light away?",
     "options": [
-      "Olympus Scarp",
-      "Verona Rupes",
-      "Maxwell Rupes",
-      "Boosaule Montes"
+      "Green",
+      "Blue",
+      "Violet",
+      "Silver"
     ],
     "correctIndex": 1,
-    "funFact": "In Miranda's feeble gravity, an object dropped off Verona Rupes would take roughly 12 minutes to reach the bottom.",
-    "difficulty": "hard"
+    "funFact": "Whereas Earth’s blue skies turn red at sunset, Mars flips the palette—dusty butterscotch skies by day give way to an eerie blue glow around the setting Sun."
   },
   {
     "id": "spc-158",
     "category": "space",
-    "prompt": "Which binary X-ray source in the constellation Cygnus became the first celestial object widely accepted as a stellar-mass black hole?",
+    "difficulty": "hard",
+    "prompt": "Which planet is the only major planet in our Solar System named after a Greek god instead of a Roman one?",
     "options": [
-      "Cygnus X-1",
-      "Vela X-1",
-      "Sagittarius A*",
-      "Scorpius X-1"
+      "Neptune",
+      "Saturn",
+      "Uranus",
+      "Mercury"
     ],
-    "correctIndex": 0,
-    "funFact": "Stephen Hawking famously lost a playful bet with Kip Thorne in 1990 when mounting evidence confirmed Cygnus X-1 truly harbors a black hole.",
-    "difficulty": "hard"
+    "correctIndex": 2,
+    "funFact": "Uranus is named after Ouranos, the ancient Greek personification of the sky—and grandfather of Zeus—rather than his Roman counterpart, Caelus."
   },
   {
     "id": "spc-159",
     "category": "space",
-    "prompt": "Which giant supercluster of roughly 100,000 galaxies—meaning 'immeasurable heaven' in Hawaiian—is home to the Milky Way?",
+    "difficulty": "hard",
+    "prompt": "What was the name of NASA’s first test Space Shuttle, named after a starship from \"Star Trek\"?",
     "options": [
-      "Perseus-Pisces Supercluster",
-      "Laniakea Supercluster",
-      "Shapley Supercluster",
-      "Hercules Supercluster"
+      "Challenger",
+      "Atlantis",
+      "Endeavour",
+      "Enterprise"
     ],
-    "correctIndex": 1,
-    "funFact": "Mapped by Brent Tully and colleagues in 2014, Laniakea spans over 500 million light-years and flows toward a gravitational hub called the Great Attractor.",
-    "difficulty": "hard"
+    "correctIndex": 3,
+    "funFact": "After hundreds of thousands of \"Star Trek\" fans wrote letters to the White House in 1976, President Gerald Ford agreed to name the glide-test orbiter Enterprise."
   },
   {
     "id": "spc-160",
     "category": "space",
-    "prompt": "Which Saturnian moon is strikingly two-toned, with one hemisphere dark as coal and the other bright as fresh snow?",
+    "difficulty": "hard",
+    "prompt": "Which Apollo mission was the first to drive a battery-powered Lunar Roving Vehicle (\"Moon buggy\") on the Moon?",
     "options": [
-      "Phoebe",
-      "Tethys",
-      "Hyperion",
-      "Iapetus"
+      "Apollo 15",
+      "Apollo 12",
+      "Apollo 14",
+      "Apollo 16"
     ],
-    "correctIndex": 3,
-    "funFact": "Iapetus also sports a 20-kilometer-high equatorial ridge running halfway around the moon, giving it the profile of a giant walnut.",
-    "difficulty": "hard"
+    "correctIndex": 0,
+    "funFact": "Folded neatly inside the lunar lander, the Apollo 15 rover let astronauts David Scott and James Irwin explore nearly 28 kilometers of lunar terrain."
   },
   {
     "id": "spc-161",
     "category": "space",
-    "prompt": "What is the name of the quantum effect predicted in 1974 that causes black holes to emit faint thermal radiation and slowly evaporate?",
+    "prompt": "What quantum effect predicted in 1974 causes black holes to emit faint thermal radiation and slowly evaporate?",
     "options": [
       "Cherenkov radiation",
       "Synchrotron radiation",
@@ -2251,63 +2251,63 @@
     ],
     "correctIndex": 2,
     "funFact": "Virtual particle pairs near the event horizon steal tiny amounts of mass-energy, though stellar black holes will take trillions of trillions of years to vanish.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "id": "spc-162",
     "category": "space",
-    "prompt": "Which December meteor shower is unusual because its parent body is the rocky asteroid 3200 Phaethon rather than a classic icy comet?",
+    "difficulty": "hard",
+    "prompt": "Which famous astronomer hosted the 1980 TV series \"Cosmos\" and helped create Voyager’s Golden Record?",
     "options": [
-      "Perseids",
-      "Geminids",
-      "Orionids",
-      "Draconids"
+      "Neil deGrasse Tyson",
+      "Carl Sagan",
+      "Frank Drake",
+      "Brian Cox"
     ],
     "correctIndex": 1,
-    "funFact": "Phaethon swings so close to the Sun that thermal fracturing sheds rocky debris, producing up to 120 bright Geminid meteors per hour.",
-    "difficulty": "hard"
+    "funFact": "More than 500 million viewers across 60 countries watched Sagan’s original \"Cosmos\" series, making it one of the most popular science broadcasts in television history."
   },
   {
     "id": "spc-163",
     "category": "space",
-    "prompt": "Which fast-spinning, elongated dwarf planet in the Kuiper Belt completes a full rotation every 3.9 hours and even possesses its own ring?",
+    "difficulty": "hard",
+    "prompt": "Which twin NASA Mars rovers landed in 2004 for a 90-day mission, with one exploring for nearly 15 years?",
     "options": [
-      "Quaoar",
-      "Haumea",
-      "Sedna",
-      "Makemake"
+      "Viking 1 and 2",
+      "Curiosity and Perseverance",
+      "Spirit and Opportunity",
+      "Pathfinder and Sojourner"
     ],
-    "correctIndex": 1,
-    "funFact": "Haumea spins so rapidly that centrifugal force stretches the icy world into the shape of a flattened rugby ball.",
-    "difficulty": "hard"
+    "correctIndex": 2,
+    "funFact": "Opportunity outlasted its planned 90-day lifespan by more than 50 times, driving over 45 kilometers—longer than a marathon—before a global dust storm silenced it in 2018."
   },
   {
     "id": "spc-164",
     "category": "space",
-    "prompt": "What is the name of the fuel-efficient elliptical flight path commonly used to transfer a spacecraft from Earth's orbit to Mars's orbit?",
+    "difficulty": "hard",
+    "prompt": "Which 1997 NASA Mars mission deployed Sojourner, the very first wheeled rover to roll across another planet?",
     "options": [
-      "Oberth spiral",
-      "Molniya transfer",
-      "Hohmann transfer orbit",
-      "Lissajous loop"
+      "Mars Phoenix",
+      "Mars Global Surveyor",
+      "Mars Odyssey",
+      "Mars Pathfinder"
     ],
-    "correctIndex": 2,
-    "funFact": "Published by German engineer Walter Hohmann in 1925, the maneuver uses two brief engine burns—one to leave Earth and one to match Mars.",
-    "difficulty": "hard"
+    "correctIndex": 3,
+    "funFact": "Microwave-sized Sojourner bounced safely onto Mars cushioned inside giant airbags and proved that nimble robotic rovers could explore distant worlds."
   },
   {
     "id": "spc-165",
     "category": "space",
-    "prompt": "Which Japanese spacecraft returned pristine subsurface samples from carbonaceous asteroid Ryugu to Australia in December 2020?",
+    "difficulty": "hard",
+    "prompt": "Which Apollo mission—two months before Apollo 11—descended within 15 kilometers of the Moon as a dress rehearsal?",
     "options": [
-      "Kaguya",
-      "Akatsuki",
-      "SLIM",
-      "Hayabusa2"
+      "Apollo 10",
+      "Apollo 7",
+      "Apollo 9",
+      "Apollo 12"
     ],
-    "correctIndex": 3,
-    "funFact": "Hayabusa2 even fired a copper impactor into Ryugu to blast open an artificial crater and sample unweathered material beneath the crust.",
-    "difficulty": "hard"
+    "correctIndex": 0,
+    "funFact": "NASA deliberately under-fueled Apollo 10’s lunar module Snoopy so its crew wouldn’t be tempted to make an unauthorized landing ahead of Apollo 11."
   },
   {
     "id": "spc-166",
@@ -2321,7 +2321,7 @@
     ],
     "correctIndex": 3,
     "funFact": "Using simple geometry and the distance paced between the two Egyptian cities, Eratosthenes came within a few percent of Earth's true circumference.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "id": "spc-167",
@@ -2340,16 +2340,16 @@
   {
     "id": "spc-168",
     "category": "space",
-    "prompt": "Which star in the constellation Ophiuchus exhibits the fastest proper motion across Earth's sky, shifting noticeably over a human lifetime?",
+    "difficulty": "hard",
+    "prompt": "Approximately how many Earths could fit inside the volume of our Sun?",
     "options": [
-      "Barnard's Star",
-      "Wolf 359",
-      "Kapteyn's Star",
-      "Lalande 21185"
+      "About 10,000",
+      "About 1.3 million",
+      "About 100,000",
+      "About 50 million"
     ],
-    "correctIndex": 0,
-    "funFact": "Located just six light-years away, Barnard's Star zips across the sky by the width of a full Moon roughly every 180 years.",
-    "difficulty": "hard"
+    "correctIndex": 1,
+    "funFact": "The Sun’s diameter is roughly 109 times wider than Earth’s—so huge that over a million Earth-sized spheres would easily fit inside it."
   },
   {
     "id": "spc-169",
@@ -2368,58 +2368,58 @@
   {
     "id": "spc-170",
     "category": "space",
-    "prompt": "What is the name of the massive radio-telescope array of 66 high-precision dishes perched 5,000 meters high in Chile's Atacama Desert?",
+    "difficulty": "hard",
+    "prompt": "How many official constellations divide the entire night sky according to the International Astronomical Union?",
     "options": [
-      "VLA",
-      "MeerKAT",
-      "FAST",
-      "ALMA"
+      "48",
+      "64",
+      "88",
+      "108"
     ],
-    "correctIndex": 3,
-    "funFact": "ALMA's dry high-altitude site lets it observe faint millimeter waves emitted by cold planet-forming disks around newborn stars.",
-    "difficulty": "hard"
+    "correctIndex": 2,
+    "funFact": "In 1922, the IAU standardized 88 official constellations with crisp map boundaries so every single point in the sky belongs to exactly one constellation."
   },
   {
     "id": "spc-171",
     "category": "space",
-    "prompt": "What astronomical paradox asks why the night sky is dark if the universe were infinite, eternal, and uniformly filled with stars?",
+    "difficulty": "hard",
+    "prompt": "Which historic 1968 flight was the first crewed mission to leave Earth orbit and circle the Moon?",
     "options": [
-      "Fermi paradox",
-      "Schwarzschild paradox",
-      "Twin paradox",
-      "Olbers' paradox"
+      "Apollo 7",
+      "Apollo 9",
+      "Apollo 10",
+      "Apollo 8"
     ],
     "correctIndex": 3,
-    "funFact": "The night sky is dark because the universe has a finite age of 13.8 billion years and cosmic expansion redshifts distant starlight beyond visible wavelengths.",
-    "difficulty": "hard"
+    "funFact": "On Christmas Eve 1968, the three Apollo 8 astronauts broadcast live television from lunar orbit to an estimated one billion people back on Earth."
   },
   {
     "id": "spc-172",
     "category": "space",
-    "prompt": "Which astronomer created the O-B-A-F-G-K-M spectral classification system still used to categorize stars by temperature?",
+    "difficulty": "hard",
+    "prompt": "What was the name of the 1960s NASA program between Mercury and Apollo that perfected spacewalks and docking?",
     "options": [
-      "Annie Jump Cannon",
-      "Henrietta Swan Leavitt",
-      "Maria Mitchell",
-      "Caroline Herschel"
+      "Project Gemini",
+      "Project Ranger",
+      "Project Vanguard",
+      "Project Skylab"
     ],
     "correctIndex": 0,
-    "funFact": "Over her career at Harvard College Observatory, Cannon personally classified the spectra of roughly 350,000 stars.",
-    "difficulty": "hard"
+    "funFact": "Named after the zodiac twins because its capsule carried two astronauts, Project Gemini flew ten crewed missions in less than two years during 1965–1966."
   },
   {
     "id": "spc-173",
     "category": "space",
-    "prompt": "What is the name of the critical distance inside which a moon or comet will be torn apart into rings by a planet's tidal forces?",
+    "difficulty": "hard",
+    "prompt": "Which 1975 orbital mission saw an American and a Soviet spacecraft dock in space for a historic handshake?",
     "options": [
-      "Roche limit",
-      "Lagrange boundary",
-      "Schwarzschild radius",
-      "Hill sphere"
+      "Shuttle-Mir",
+      "Apollo-Soyuz",
+      "Vostok-Mercury",
+      "Gemini-Salyut"
     ],
-    "correctIndex": 0,
-    "funFact": "Comet Shoemaker-Levy 9 shattered into a 'string of pearls' in 1992 after straying inside Jupiter's Roche limit.",
-    "difficulty": "hard"
+    "correctIndex": 1,
+    "funFact": "Commanders Thomas Stafford and Alexei Leonov shook hands through an open hatch high above Europe, symbolizing a thaw in the Cold War Space Race."
   },
   {
     "id": "spc-174",
@@ -2433,12 +2433,12 @@
     ],
     "correctIndex": 1,
     "funFact": "Short for 'quasi-stellar radio source,' a single quasar can outshine hundreds of entire Milky Way galaxies combined.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "id": "spc-175",
     "category": "space",
-    "prompt": "Which U.S. spacecraft was the first to fly closely past Mars in July 1965, dashing dreams of Martian canals by showing a cratered desert?",
+    "prompt": "Which U.S. probe made the first close Mars flyby in 1965, dashing hopes of Martian canals with cratered photos?",
     "options": [
       "Mariner 2",
       "Viking 1",
@@ -2452,58 +2452,58 @@
   {
     "id": "spc-176",
     "category": "space",
-    "prompt": "Which extreme subtype of neutron star possesses magnetic fields up to a thousand trillion times stronger than Earth's?",
+    "difficulty": "hard",
+    "prompt": "Which U.S. president signed the 1958 law that officially established NASA?",
     "options": [
-      "T Tauri star",
-      "Magnetar",
-      "Wolf-Rayet star",
-      "White dwarf"
+      "Harry S. Truman",
+      "John F. Kennedy",
+      "Dwight D. Eisenhower",
+      "Lyndon B. Johnson"
     ],
-    "correctIndex": 1,
-    "funFact": "A magnetar's magnetic field is so intense that passing within a thousand kilometers would distort the very atoms inside a human body.",
-    "difficulty": "hard"
+    "correctIndex": 2,
+    "funFact": "Prompted by the Soviet launch of Sputnik 1 in October 1957, Eisenhower signed the National Aeronautics and Space Act less than ten months later."
   },
   {
     "id": "spc-177",
     "category": "space",
-    "prompt": "What is the name of the first confirmed interstellar comet, discovered by an amateur Crimean astronomer in August 2019?",
+    "difficulty": "hard",
+    "prompt": "At which Texas university did President John F. Kennedy deliver his famous 1962 \"We choose to go to the Moon\" speech?",
     "options": [
-      "1I/'Oumuamua",
-      "Comet McNaught",
-      "2I/Borisov",
-      "Comet Hale-Bopp"
+      "University of Texas",
+      "Baylor University",
+      "Texas A&M University",
+      "Rice University"
     ],
-    "correctIndex": 2,
-    "funFact": "Unlike enigmatic 'Oumuamua, 2I/Borisov sprouted a classic icy coma rich in carbon monoxide before heading back into interstellar space.",
-    "difficulty": "hard"
+    "correctIndex": 3,
+    "funFact": "Speaking in the scorching heat at Rice Stadium in Houston, Kennedy quipped about the challenge: \"Why does Rice play Texas? We choose to go to the Moon!\""
   },
   {
     "id": "spc-178",
     "category": "space",
-    "prompt": "Which ion-propelled NASA spacecraft became the first mission to orbit two distinct extraterrestrial worlds, visiting both Vesta and Ceres?",
+    "difficulty": "hard",
+    "prompt": "Which NASA mathematician—celebrated in the film \"Hidden Figures\"—verified the orbital trajectories for John Glenn’s flight?",
     "options": [
-      "Lucy",
-      "NEAR Shoemaker",
-      "Dawn",
-      "Psyche"
+      "Katherine Johnson",
+      "Margaret Hamilton",
+      "Dorothy Vaughan",
+      "Mary Jackson"
     ],
-    "correctIndex": 2,
-    "funFact": "Dawn's xenon ion thrusters gave it an unprecedented velocity change, letting it break orbit from Vesta and cruise on to Ceres.",
-    "difficulty": "hard"
+    "correctIndex": 0,
+    "funFact": "Before his 1962 orbital flight, John Glenn famously asked NASA to \"get the girl\" to double-check the new IBM computer’s numbers by hand before he would launch."
   },
   {
     "id": "spc-179",
     "category": "space",
-    "prompt": "What is the name of the famous astronomy graph that plots stars' luminosity against their surface temperature?",
+    "difficulty": "hard",
+    "prompt": "Which German-born rocket engineer led the development of NASA’s towering Saturn V Moon rocket?",
     "options": [
-      "Planck spectrum",
-      "Hubble tuning fork",
-      "Hertzsprung-Russell diagram",
-      "Kepler phase curve"
+      "Hermann Oberth",
+      "Wernher von Braun",
+      "Robert Goddard",
+      "Sergei Korolev"
     ],
-    "correctIndex": 2,
-    "funFact": "Most stars—including our Sun—fall along a diagonal band called the Main Sequence running across the Hertzsprung-Russell diagram.",
-    "difficulty": "hard"
+    "correctIndex": 1,
+    "funFact": "Standing 111 meters tall, von Braun’s Saturn V remains the only launch vehicle to have carried human beings beyond low Earth orbit."
   },
   {
     "id": "spc-180",
@@ -2550,16 +2550,16 @@
   {
     "id": "spc-183",
     "category": "space",
-    "prompt": "Which enormous impact basin on the Moon's far side is one of the largest and oldest impact craters in the entire Solar System?",
+    "difficulty": "hard",
+    "prompt": "Which NASA spacecraft orbited Saturn for 13 years before making a planned fiery plunge into the planet in 2017?",
     "options": [
-      "Mare Imbrium",
-      "South Pole-Aitken basin",
-      "Caloris Basin",
-      "Tycho crater"
+      "Galileo",
+      "Juno",
+      "Cassini",
+      "Pioneer 11"
     ],
-    "correctIndex": 1,
-    "funFact": "Stretching roughly 2,500 kilometers wide and up to eight kilometers deep, the basin exposed deep material from the Moon's lower crust and mantle.",
-    "difficulty": "hard"
+    "correctIndex": 2,
+    "funFact": "NASA intentionally destroyed Cassini in Saturn’s atmosphere so the dying probe could never accidentally crash onto and contaminate potentially habitable moons like Enceladus."
   },
   {
     "id": "spc-184",
@@ -2578,7 +2578,7 @@
   {
     "id": "spc-185",
     "category": "space",
-    "prompt": "What is the exact value of one parsec—the distance at which one astronomical unit subtends an angle of one arcsecond?",
+    "prompt": "Roughly how many light-years equal one parsec, a unit astronomers use to measure interstellar distances?",
     "options": [
       "1.50 light-years",
       "6.42 light-years",
@@ -2592,49 +2592,49 @@
   {
     "id": "spc-186",
     "category": "space",
-    "prompt": "Which European Space Agency space observatory launched in 2013 has mapped the precise 3D positions and motions of nearly two billion Milky Way stars?",
+    "difficulty": "hard",
+    "prompt": "Whose plays inspired the names of almost all of Uranus’s moons, including Titania, Oberon, and Miranda?",
     "options": [
-      "Hipparcos",
-      "Planck",
-      "Euclid",
-      "Gaia"
+      "Homer",
+      "Sophocles",
+      "Christopher Marlowe",
+      "William Shakespeare"
     ],
     "correctIndex": 3,
-    "funFact": "Gaia's measurements are so sharp they are equivalent to gauging the width of a human hair from 1,000 kilometers away.",
-    "difficulty": "hard"
+    "funFact": "John Herschel broke the mythological naming tradition in 1852 by naming Uranus’s moons after magical spirits from Shakespeare’s plays and Alexander Pope’s poetry."
   },
   {
     "id": "spc-187",
     "category": "space",
-    "prompt": "Which specific class of exploding white dwarf stars always reaches nearly the same peak brightness, serving as cosmic 'standard candles'?",
+    "difficulty": "hard",
+    "prompt": "Which massive 1908 Siberian explosion flattened 2,000 square kilometers of forest, likely from an airbursting asteroid?",
     "options": [
-      "Kilonova",
-      "Type II supernova",
-      "Hypernova",
-      "Type Ia supernova"
+      "Tunguska event",
+      "Chelyabinsk meteor",
+      "Barringer impact",
+      "Sikhote-Alin fall"
     ],
-    "correctIndex": 3,
-    "funFact": "Because Type Ia supernovae detonate near the Chandrasekhar limit, comparing their apparent dimness lets astronomers measure distances billions of light-years away.",
-    "difficulty": "hard"
+    "correctIndex": 0,
+    "funFact": "The shockwave knocked people off their feet 60 kilometers away and lit up night skies across Europe, yet left no impact crater because the object exploded mid-air."
   },
   {
     "id": "spc-188",
     "category": "space",
-    "prompt": "What is the name of the colossal volcanic basin on Mercury spanning 1,550 kilometers across, ringed by two-kilometer-tall mountains?",
+    "difficulty": "hard",
+    "prompt": "Which dazzling comet remained visible to the naked eye for a record 18 months during 1996 and 1997?",
     "options": [
-      "Sputnik Planitia",
-      "Caloris Basin",
-      "Hellas Basin",
-      "Valles Marineris"
+      "Comet Hyakutake",
+      "Comet Hale-Bopp",
+      "Comet NEOWISE",
+      "Comet Kohoutek"
     ],
     "correctIndex": 1,
-    "funFact": "The impact that carved Caloris was so violent that seismic shockwaves focused on the exact opposite side of Mercury, buckling the ground into chaotic hills.",
-    "difficulty": "hard"
+    "funFact": "Discovered independently by amateur astronomers Alan Hale and Thomas Bopp on the same night in 1995, Hale-Bopp won’t return to the inner Solar System until around the year 4385."
   },
   {
     "id": "spc-189",
     "category": "space",
-    "prompt": "Which American biochemist became the first woman to command the International Space Station and set the U.S. record for cumulative time in space?",
+    "prompt": "Which American biochemist became the first woman to command the International Space Station and set U.S. spaceflight endurance records?",
     "options": [
       "Peggy Whitson",
       "Sunita Williams",
@@ -2648,35 +2648,35 @@
   {
     "id": "spc-190",
     "category": "space",
-    "prompt": "What is the name of the radius formula—equal to 2GM/c²—that defines the event horizon size of a non-rotating, uncharged black hole?",
+    "difficulty": "hard",
+    "prompt": "Which Apollo 15 astronaut dropped a hammer and a falcon feather on the Moon to prove Galileo’s law of gravity?",
     "options": [
-      "Schwarzschild radius",
-      "Chandrasekhar radius",
-      "Jeans length",
-      "Kerr radius"
+      "Buzz Aldrin",
+      "Pete Conrad",
+      "David Scott",
+      "John Young"
     ],
-    "correctIndex": 0,
-    "funFact": "Karl Schwarzschild solved Einstein's field equations in 1916 while serving on the Russian front during World War I—Earth's Schwarzschild radius is just 9 millimeters.",
-    "difficulty": "hard"
+    "correctIndex": 2,
+    "funFact": "With no air resistance on the Moon, both the aluminum hammer and the feather hit the lunar dust at the exact same instant on live television."
   },
   {
     "id": "spc-191",
     "category": "space",
-    "prompt": "Which colossal radio telescope in southwestern China became the world's largest filled-aperture single dish upon opening in 2016?",
+    "difficulty": "hard",
+    "prompt": "Which famous chimpanzee launched aboard a Mercury capsule in January 1961, becoming the first great ape in space?",
     "options": [
-      "SKA",
-      "Parkes",
-      "FAST",
-      "LOFAR"
+      "Enos",
+      "Albert",
+      "Yorick",
+      "Ham"
     ],
-    "correctIndex": 2,
-    "funFact": "Nicknamed 'Tianyan' ('Eye of Heaven'), the Five-hundred-meter Aperture Spherical Telescope uses 4,450 movable panels to steer its focus.",
-    "difficulty": "hard"
+    "correctIndex": 3,
+    "funFact": "Trained to pull levers in response to flashing lights during weightlessness, Ham’s successful 16-minute flight cleared the way for Alan Shepard three months later."
   },
   {
     "id": "spc-192",
     "category": "space",
-    "prompt": "Which NASA lander touched down on Mars's Elysium Planitia in 2018 and recorded more than 1,300 marsquakes to map the planet's liquid core?",
+    "prompt": "Which NASA Mars lander touched down in 2018 and recorded over 1,300 marsquakes to map the planet’s liquid core?",
     "options": [
       "Beagle 2",
       "Spirit",
@@ -2704,30 +2704,30 @@
   {
     "id": "spc-194",
     "category": "space",
-    "prompt": "Which milestone made the exoplanet Kepler-186f famous when NASA announced its discovery in April 2014?",
+    "difficulty": "hard",
+    "prompt": "Which Mercury astronaut returned to orbit aboard Space Shuttle Discovery in 1998 at age 77?",
     "options": [
-      "First validated Earth-sized planet in a star's habitable zone",
-      "First exoplanet photographed directly",
-      "First exoplanet confirmed to have rings",
-      "Closest exoplanet to Earth"
+      "John Glenn",
+      "Scott Carpenter",
+      "Gordon Cooper",
+      "Wally Schirra"
     ],
     "correctIndex": 0,
-    "funFact": "Orbiting a cool red dwarf roughly 580 light-years away in Cygnus, Kepler-186f is only about 10% wider than Earth.",
-    "difficulty": "hard"
+    "funFact": "Thirty-six years after becoming the first American to orbit Earth, then-Senator John Glenn flew a nine-day shuttle mission studying how microgravity affects aging."
   },
   {
     "id": "spc-195",
     "category": "space",
-    "prompt": "Which bright galaxy in Virgo is nicknamed the Sombrero Galaxy for its luminous central bulge and crisp equatorial dust lane?",
+    "difficulty": "hard",
+    "prompt": "Which NASA astronaut spent 340 days aboard the ISS in 2015–2016 while his identical twin stayed on Earth?",
     "options": [
-      "Messier 81",
-      "Messier 101",
-      "Messier 104",
-      "Messier 51"
+      "Mark Kelly",
+      "Scott Kelly",
+      "Chris Hadfield",
+      "Mike Massimino"
     ],
-    "correctIndex": 2,
-    "funFact": "Located about 31 million light-years away, Messier 104 hosts roughly 2,000 globular clusters—ten times as many as the Milky Way.",
-    "difficulty": "hard"
+    "correctIndex": 1,
+    "funFact": "NASA’s famous Twins Study compared Scott Kelly in space against his brother Mark on Earth, revealing temporary shifts in gene expression, gut microbes, and height."
   },
   {
     "id": "spc-196",
@@ -2741,35 +2741,35 @@
     ],
     "correctIndex": 1,
     "funFact": "Galileo's earlier telescope had blurred Saturn's rings into mysterious 'ears' on either side of the planet.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "id": "spc-197",
     "category": "space",
-    "prompt": "What is the name of the luminous region of heart-shaped nitrogen ice dominating Pluto's New Horizons portrait?",
+    "difficulty": "hard",
+    "prompt": "Which Apollo 13 astronaut actually spoke the real-life words \"Houston, we’ve had a problem here\"?",
     "options": [
-      "Sputnik Planitia",
-      "Caloris Planitia",
-      "Utopia Planitia",
-      "Chryse Planitia"
+      "Jim Lovell",
+      "Fred Haise",
+      "Jack Swigert",
+      "Ken Mattingly"
     ],
-    "correctIndex": 0,
-    "funFact": "Sputnik Planitia's smooth nitrogen-ice plains slowly churn like a glacial lava lamp, erasing all old impact craters.",
-    "difficulty": "hard"
+    "correctIndex": 2,
+    "funFact": "Command Module Pilot Jack Swigert spoke the line first after the oxygen tank burst; Commander Jim Lovell then repeated it—and Hollywood tweaked it to present tense for the 1995 movie."
   },
   {
     "id": "spc-198",
     "category": "space",
-    "prompt": "Which space mission launched in 1999 has spent more than two decades peering at hot black-hole accretion disks and galaxy clusters in X-rays?",
+    "difficulty": "hard",
+    "prompt": "Which physicist wrote the 1988 bestseller \"A Brief History of Time,\" bringing black holes to millions of readers?",
     "options": [
-      "Compton Observatory",
-      "Spitzer Space Telescope",
-      "Swift Observatory",
-      "Chandra X-ray Observatory"
+      "Richard Feynman",
+      "Michio Kaku",
+      "Roger Penrose",
+      "Stephen Hawking"
     ],
     "correctIndex": 3,
-    "funFact": "Named after Nobel laureate Subrahmanyan Chandrasekhar, Chandra orbits in an elongated loop reaching a third of the way to the Moon.",
-    "difficulty": "hard"
+    "funFact": "Hawking’s publisher warned him that every equation in the book would cut sales in half—so he included only one: Einstein’s famous E = mc²."
   },
   {
     "id": "spc-199",
@@ -2783,7 +2783,7 @@
     ],
     "correctIndex": 0,
     "funFact": "Brahe's observation of the bright 1572 supernova shattered Aristotle's ancient dogma that the distant heavens never change.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "id": "spc-200",
@@ -2797,26 +2797,26 @@
     ],
     "correctIndex": 1,
     "funFact": "Because gravity pulls much harder on your feet than your head near a small black hole, tidal forces stretch matter into a thin strand.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "id": "spc-201",
     "category": "space",
-    "prompt": "Which planet's orbit displays a subtle precession of its perihelion that defied Newtonian physics until Einstein's general relativity explained it in 1915?",
+    "difficulty": "hard",
+    "prompt": "What is the point in Earth’s orbit when our planet is closest to the Sun—occurring each early January?",
     "options": [
-      "Uranus",
-      "Mars",
-      "Mercury",
-      "Venus"
+      "Perihelion",
+      "Aphelion",
+      "Equinox",
+      "Solstice"
     ],
-    "correctIndex": 2,
-    "funFact": "Before Einstein solved the 43-arcseconds-per-century anomaly, 19th-century astronomers searched in vain for a hypothetical inner planet named Vulcan.",
-    "difficulty": "hard"
+    "correctIndex": 0,
+    "funFact": "Earth actually passes roughly five million kilometers closer to the Sun during Northern Hemisphere winter than during July—proving seasons come from axial tilt, not distance."
   },
   {
     "id": "spc-202",
     "category": "space",
-    "prompt": "Which famous 1972 spacecraft was the first to cross the Asteroid Belt, fly past Jupiter, and carry an engraved gold-anodized plaque for alien finders?",
+    "prompt": "Which 1972 spacecraft became the first to cross the Asteroid Belt, fly past Jupiter, and carry an engraved gold plaque?",
     "options": [
       "Mariner 10",
       "Galileo",
@@ -2830,21 +2830,21 @@
   {
     "id": "spc-203",
     "category": "space",
-    "prompt": "What is the name of the massive rocky plateau on Venus that rises 11 kilometers above mean surface level, hosting Maxwell Montes?",
+    "difficulty": "hard",
+    "prompt": "Approximately how far away is the Moon from Earth on average?",
     "options": [
-      "Tharsis Bulge",
-      "Ishtar Terra",
-      "Elysium Mons",
-      "Aphrodite Terra"
+      "38,400 kilometers",
+      "384,400 kilometers",
+      "1.5 million kilometers",
+      "150 million kilometers"
     ],
     "correctIndex": 1,
-    "funFact": "Nearly every geological feature on Venus is named after famous real or mythological women—Maxwell Montes is the lone male exception, honoring James Clerk Maxwell.",
-    "difficulty": "hard"
+    "funFact": "The gap between Earth and the Moon is wide enough that all seven other major planets in our Solar System could line up side by side right in between them."
   },
   {
     "id": "spc-204",
     "category": "space",
-    "prompt": "Which distant dwarf planet discovered in 2005 is nearly the same size as Pluto and more massive, directly sparking the 2006 planet redefinition?",
+    "prompt": "Which distant dwarf planet discovered in 2005 is more massive than Pluto and sparked the 2006 planet redefinition?",
     "options": [
       "Sedna",
       "Ceres",
@@ -2858,7 +2858,7 @@
   {
     "id": "spc-205",
     "category": "space",
-    "prompt": "Which famous Danish astronomer made the first quantitative measurement of the speed of light in 1676 by timing eclipses of Jupiter's moon Io?",
+    "prompt": "Which Danish astronomer made the first quantitative measurement of light’s speed in 1676 by timing Jupiter’s moon Io?",
     "options": [
       "Ole Romer",
       "James Bradley",
@@ -2872,21 +2872,21 @@
   {
     "id": "spc-206",
     "category": "space",
-    "prompt": "What is the name of the twin-lobed Kuiper Belt object visited by New Horizons in 2019—the farthest world ever explored up close?",
+    "difficulty": "hard",
+    "prompt": "What are the cooler, darker magnetic patches on the Sun’s surface that peak and fade in 11-year cycles?",
     "options": [
-      "Vesta",
-      "Arrokoth",
-      "Psyche",
-      "Bennu"
+      "Solar flares",
+      "Prominences",
+      "Sunspots",
+      "Coronal holes"
     ],
-    "correctIndex": 1,
-    "funFact": "Located 6.5 billion kilometers from Earth, Arrokoth formed when two icy planetesimals gently merged at walking speed 4.5 billion years ago.",
-    "difficulty": "hard"
+    "correctIndex": 2,
+    "funFact": "Even though sunspots look dark against the blazing solar surface, they still burn at roughly 3,500°C—brighter than a welder’s arc if viewed on their own."
   },
   {
     "id": "spc-207",
     "category": "space",
-    "prompt": "Which NASA mission launched in 2011 entered polar orbit around Jupiter in 2016 to peer beneath its clouds and map its deep magnetic field?",
+    "prompt": "Which NASA spacecraft entered polar orbit around Jupiter in 2016 to peer beneath its clouds and map its magnetic field?",
     "options": [
       "Cassini",
       "Juno",
@@ -2900,15 +2900,15 @@
   {
     "id": "spc-208",
     "category": "space",
-    "prompt": "What term describes the violent merger of two neutron stars, which forges heavy elements like gold and platinum while emitting gravitational waves?",
+    "difficulty": "hard",
+    "prompt": "What nickname is given to the coppery-red Moon visible when Earth’s shadow completely covers it during a total lunar eclipse?",
     "options": [
-      "Microquasar",
-      "Kilonova",
-      "Magnetar flare",
-      "Type Ia supernova"
+      "Blue moon",
+      "Harvest moon",
+      "Supermoon",
+      "Blood moon"
     ],
-    "correctIndex": 1,
-    "funFact": "In August 2017, LIGO and telescopes worldwide witnessed kilonova GW170817 simultaneously in both gravitational waves and light for the first time.",
-    "difficulty": "hard"
+    "correctIndex": 3,
+    "funFact": "During a total lunar eclipse, Earth’s atmosphere filters out blue light and bends red sunrise-and-sunset light onto the Moon’s surface."
   }
 ]

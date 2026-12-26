@@ -235,7 +235,7 @@
     ],
     "correctIndex": 3,
     "funFact": "Unlike elephant tusks, which are modified teeth, rhino horns have no bony core and continue growing throughout the animal's life.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "ani-18",
@@ -291,7 +291,7 @@
     ],
     "correctIndex": 3,
     "funFact": "Often nicknamed 'blood sweat,' hipposudoric acid contains neither blood nor true sweat—it turns red as it oxidizes in sunlight.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "ani-22",
@@ -319,7 +319,7 @@
     ],
     "correctIndex": 2,
     "funFact": "Male platypuses also pack venomous spurs on their hind ankles—one of the very few venomous mammals on Earth.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "id": "ani-24",
@@ -338,7 +338,7 @@
   {
     "id": "ani-25",
     "category": "animals",
-    "prompt": "Which elusive big cat of Central Asia's high mountains is the only member of the genus Panthera that cannot roar?",
+    "prompt": "Which elusive big cat of Central Asia’s high mountains is the only roaring-cat relative that cannot actually roar?",
     "options": [
       "Jaguar",
       "Clouded leopard",
@@ -374,7 +374,7 @@
       "Okapi"
     ],
     "correctIndex": 3,
-    "funFact": "Shy okapis live deep in Congo's rainforests and remained unknown to Western science until 1901—using long tongues to lick their own eyes clean.",
+    "funFact": "Shy okapis remained unknown to Western science until 1901 and use their extra-long tongues to lick their own eyes clean.",
     "difficulty": "medium"
   },
   {
@@ -389,7 +389,7 @@
     ],
     "correctIndex": 2,
     "funFact": "Relative to body size, the jaguar boasts the strongest bite force of any living cat and readily swims to hunt caimans.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "id": "ani-29",
@@ -417,7 +417,7 @@
     ],
     "correctIndex": 3,
     "funFact": "Honey badgers show partial resistance to cobra and puff adder venom, sometimes shrugging off bites after a brief nap.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "id": "ani-31",
@@ -459,12 +459,12 @@
     ],
     "correctIndex": 0,
     "funFact": "Spotted hyenas are skilled pack hunters—not mere scavengers—and their bone-crushing jaws digest almost every scrap of a carcass.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "id": "ani-34",
     "category": "animals",
-    "prompt": "Which small, furry mammal of the Himalayas has a false thumb for gripping bamboo yet belongs to its own distinct family, Ailuridae?",
+    "prompt": "Which furry Himalayan mammal uses a false thumb to grip bamboo and belongs to its own unique animal family?",
     "options": [
       "Binturong",
       "Giant panda",
@@ -473,20 +473,20 @@
     ],
     "correctIndex": 2,
     "funFact": "Red pandas were actually described and named 'panda' in 1825—nearly 45 years before the black-and-white giant panda got the name.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "id": "ani-35",
     "category": "animals",
-    "prompt": "Which order of egg-laying mammals consists today solely of the platypus and four species of echidna?",
+    "prompt": "Which nocturnal North American mammal is the only marsupial naturally found in the United States and Canada?",
     "options": [
-      "Monotremata",
-      "Sirenia",
-      "Xenarthra",
-      "Marsupialia"
+      "Opossum",
+      "Raccoon",
+      "Badger",
+      "Armadillo"
     ],
     "correctIndex": 0,
-    "funFact": "Monotremes have no nipples; instead, mothers ooze nutritious milk through specialized skin patches on their bellies for their young to lap up.",
+    "funFact": "When terrified, an opossum involuntarily faints and releases a foul odor to convince predators it is already dead.",
     "difficulty": "hard"
   },
   {
@@ -500,13 +500,13 @@
       "Nine-banded armadillo"
     ],
     "correctIndex": 3,
-    "funFact": "Nine-banded armadillos can also gulp air to inflate their intestines, letting them swim across rivers—or hold their breath and walk across the bottom.",
+    "funFact": "Nine-banded armadillos can swallow air to float across rivers—or hold their breath and walk right along the riverbed.",
     "difficulty": "hard"
   },
   {
     "id": "ani-37",
     "category": "animals",
-    "prompt": "Which nocturnal Southeast Asian primate is the world's only known venomous primate, mixing brachial-gland secretions with saliva?",
+    "prompt": "Which wide-eyed, nocturnal Southeast Asian primate is the world’s only known venomous primate?",
     "options": [
       "Slow loris",
       "Galago",
@@ -570,7 +570,7 @@
       "To catch passing crabs"
     ],
     "correctIndex": 0,
-    "funFact": "Sea otters also have a handy loose pocket of skin under each forearm where they stash their favorite rocks for cracking open clams.",
+    "funFact": "Sea otters also have a loose skin pocket under each forearm where they stash their favorite rock for cracking clams.",
     "difficulty": "easy"
   },
   {
@@ -632,16 +632,16 @@
   {
     "id": "ani-46",
     "category": "animals",
-    "prompt": "What color is the oxygen-carrying blood of octopuses, squids, and horseshoe crabs due to copper-based hemocyanin?",
+    "prompt": "Which gentle, spotted ocean filter-feeder is the largest living fish species on Earth, growing over 12 meters long?",
     "options": [
-      "Clear",
-      "Green",
-      "Yellow",
-      "Blue"
+      "Great white shark",
+      "Basking shark",
+      "Manta ray",
+      "Whale shark"
     ],
     "correctIndex": 3,
-    "funFact": "Copper-based hemocyanin transports oxygen more efficiently than iron-based hemoglobin in icy, low-oxygen deep ocean waters.",
-    "difficulty": "medium"
+    "funFact": "Despite its colossal size and 300 rows of tiny teeth, the whale shark feeds harmlessly on plankton and small fish.",
+    "difficulty": "easy"
   },
   {
     "id": "ani-47",
@@ -660,7 +660,7 @@
   {
     "id": "ani-48",
     "category": "animals",
-    "prompt": "Which biological superpower earned the tiny jellyfish Turritopsis dohrnii the nickname 'the immortal jellyfish'?",
+    "prompt": "What biological superpower earned a tiny ocean species the nickname \"the immortal jellyfish\"?",
     "options": [
       "Living without oxygen",
       "Surviving boiling vents",
@@ -697,20 +697,20 @@
     ],
     "correctIndex": 3,
     "funFact": "Nearly 80% of an electric eel's body is packed with specialized battery-like cells called electrocytes stacked in series.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "id": "ani-51",
     "category": "animals",
-    "prompt": "What potent neurotoxin—over 1,000 times deadlier than cyanide—makes improperly prepared fugu pufferfish potentially lethal?",
+    "prompt": "Which giant ocean ray with wing-like fins can leap completely out of the water and has the largest brain of any fish?",
     "options": [
-      "Ricin",
-      "Saxitoxin",
-      "Tetrodotoxin",
-      "Batrachotoxin"
+      "Stingray",
+      "Electric ray",
+      "Manta ray",
+      "Eagle ray"
     ],
     "correctIndex": 2,
-    "funFact": "Pufferfish don't manufacture tetrodotoxin themselves; they accumulate it from symbiotic marine bacteria in their diet.",
+    "funFact": "With wingspans reaching seven meters, giant oceanic manta rays can recognize themselves in mirrors during behavioral tests.",
     "difficulty": "medium"
   },
   {
@@ -766,7 +766,7 @@
       "Goliath grouper"
     ],
     "correctIndex": 1,
-    "funFact": "Moray eels cannot use suction feeding like most fish, so their inner pharyngeal jaws grab struggling prey and drag it down the gullet.",
+    "funFact": "Unable to suction-feed like most fish, moray eels use their hidden inner jaws to drag struggling prey down their throat.",
     "difficulty": "hard"
   },
   {
@@ -828,15 +828,15 @@
   {
     "id": "ani-60",
     "category": "animals",
-    "prompt": "Why are flamingos naturally pink or coral-orange rather than the gray-white color they hatch with?",
+    "prompt": "Which colorful tropical birds are famous for their oversized bills that help them pluck fruit and shed excess body heat?",
     "options": [
-      "Genetic iridescent scales",
-      "Carotenoid pigments in food",
-      "Iron-rich volcanic mud",
-      "Sunburn on pale feathers"
+      "Macaws",
+      "Toucans",
+      "Hornbills",
+      "Cockatoos"
     ],
     "correctIndex": 1,
-    "funFact": "Flamingos absorb carotenoid pigments from algae and brine shrimp—in zoos, keepers add beta-carotene supplements so they stay rosy.",
+    "funFact": "Despite looking heavy, a toucan’s giant bill is mostly hollow keratin—making it as light as a spongy honeycomb.",
     "difficulty": "easy"
   },
   {
@@ -884,7 +884,7 @@
   {
     "id": "ani-64",
     "category": "animals",
-    "prompt": "Which famous European bird practices 'brood parasitism,' sneaking its eggs into other birds' nests so foster parents raise its chick?",
+    "prompt": "Which famous European bird sneaks its eggs into other birds’ nests so foster parents raise its chick?",
     "options": [
       "Common cuckoo",
       "Swallow",
@@ -934,7 +934,7 @@
       "Gannet"
     ],
     "correctIndex": 2,
-    "funFact": "A puffin's hinged beak and backward-facing tongue spines let it hold a dozen slippery sand eels at once—the record is over 60 fish.",
+    "funFact": "A puffin’s hinged beak and spiky tongue let it carry dozens of slippery fish at once—the record is over 60.",
     "difficulty": "easy"
   },
   {
@@ -976,7 +976,7 @@
       "Shoebill"
     ],
     "correctIndex": 0,
-    "funFact": "A secretarybird's kick strikes with a force five times its own body weight in just 15 milliseconds—too fast for a puff adder to retaliate.",
+    "funFact": "A secretarybird kicks with five times its own body weight in 15 milliseconds—too fast for a venomous snake to strike back.",
     "difficulty": "medium"
   },
   {
@@ -1004,7 +1004,7 @@
       "Magnetic beak sensors"
     ],
     "correctIndex": 2,
-    "funFact": "With one ear opening higher than the other, tiny microsecond differences in when a sound arrives let the owl triangulate both horizontal and vertical position.",
+    "funFact": "With one ear opening higher than the other, tiny arrival-time differences let barn owls pinpoint prey in 3D darkness.",
     "difficulty": "medium"
   },
   {
@@ -1018,7 +1018,7 @@
       "Moa"
     ],
     "correctIndex": 2,
-    "funFact": "Often called a living dinosaur for its bony head casque, the southern cassowary is vital to rainforests as the main disperser of large tree seeds.",
+    "funFact": "Often called a living dinosaur for its bony head crest, the southern cassowary spreads vital large rainforest tree seeds.",
     "difficulty": "medium"
   },
   {
@@ -1046,7 +1046,7 @@
       "Ruby-throated hummingbird"
     ],
     "correctIndex": 1,
-    "funFact": "Before takeoff, bar-tailed godwits actually shrink their own digestive organs to pack in extra fat fuel for eleven straight days in the air.",
+    "funFact": "Before takeoff, bar-tailed godwits shrink their own digestive organs to pack extra fat fuel for eleven straight days aloft.",
     "difficulty": "hard"
   },
   {
@@ -1060,7 +1060,7 @@
       "Kakapo"
     ],
     "correctIndex": 3,
-    "funFact": "Weighing up to 4 kilograms, male kakapos inflate thoracic air sacs to emit deep booming calls that carry up to 5 kilometers through mountain valleys.",
+    "funFact": "Male kakapos inflate chest air sacs to emit deep booming calls that echo up to five kilometers across mountain valleys.",
     "difficulty": "hard"
   },
   {
@@ -1108,15 +1108,15 @@
   {
     "id": "ani-80",
     "category": "animals",
-    "prompt": "Which tiny South American bird—the only living bird with a fermented-leaf digestive system like a cow—has chicks born with clawed wings?",
+    "prompt": "Which North American bird plunged from billions in the 1800s to extinction in 1914 when the last bird, Martha, died?",
     "options": [
-      "Trogon",
-      "Tinamou",
-      "Hoatzin",
-      "Jacana"
+      "Carolina parakeet",
+      "Ivory-billed woodpecker",
+      "Passenger pigeon",
+      "Heath hen"
     ],
     "correctIndex": 2,
-    "funFact": "Young hoatzins drop into river water to escape predators, then use their dinosaur-like wing claws to clamber right back up into the branches.",
+    "funFact": "Historic flocks of passenger pigeons were so gigantic they reportedly darkened midday skies for hours as they flew overhead.",
     "difficulty": "hard"
   },
   {
@@ -1158,7 +1158,7 @@
       "Its jet-black scales"
     ],
     "correctIndex": 1,
-    "funFact": "Black mambas are actually olive-gray to brown on the outside; when cornered, they gape wide to flash their pitch-black mouth lining as a warning.",
+    "funFact": "Black mambas are actually olive-gray outside, gaping wide when cornered to flash their pitch-black mouth lining as a warning.",
     "difficulty": "easy"
   },
   {
@@ -1200,7 +1200,7 @@
       "Once every calendar year"
     ],
     "correctIndex": 1,
-    "funFact": "Because healthy snakes can molt several times a year and old segments often break off, counting rattle rings cannot tell you a snake's exact age.",
+    "funFact": "Because snakes molt multiple times a year and segments often break off, counting rattle rings never reveals a snake’s age.",
     "difficulty": "easy"
   },
   {
@@ -1220,15 +1220,15 @@
   {
     "id": "ani-88",
     "category": "animals",
-    "prompt": "What unusual physical force lets geckos scamper effortlessly upside down across smooth glass ceilings?",
+    "prompt": "What feature on a gecko’s feet lets it scamper effortlessly upside down across smooth glass without sticky glue?",
     "options": [
-      "Microscopic van der Waals forces",
-      "Tiny suction cups",
-      "Sticky toe mucus",
-      "Microscopic hook claws"
+      "Millions of microscopic toe hairs",
+      "Tiny wet suction cups",
+      "Sticky mucus glands",
+      "Curved microscopic hook claws"
     ],
     "correctIndex": 0,
-    "funFact": "Millions of nanoscale hairs called setae split into spatula tips so close to the wall that weak intermolecular attraction holds hundreds of times a gecko's weight.",
+    "funFact": "Those nanoscale toe hairs cling to glass through tiny molecular attractions strong enough to support hundreds of times the gecko’s weight.",
     "difficulty": "medium"
   },
   {
@@ -1270,7 +1270,7 @@
       "Black mamba"
     ],
     "correctIndex": 2,
-    "funFact": "Despite venom potent enough to kill 100 adult humans from a single bite, the shy 'fierce snake' lives in remote outback burrows and has zero recorded modern fatalities.",
+    "funFact": "Despite venom strong enough to kill 100 humans, the shy outback \"fierce snake\" has zero recorded modern human fatalities.",
     "difficulty": "medium"
   },
   {
@@ -1284,7 +1284,7 @@
       "By generating metabolic heat"
     ],
     "correctIndex": 1,
-    "funFact": "A wood frog's heart stops beating and up to 65% of its body water turns to ice, yet high blood sugar protects its cells until it thaws back to life in spring.",
+    "funFact": "Its heart stops and 65% of its body freezes solid, yet blood-sugar antifreeze lets it thaw back to life in spring.",
     "difficulty": "medium"
   },
   {
@@ -1298,13 +1298,13 @@
       "Thorny devil"
     ],
     "correctIndex": 0,
-    "funFact": "Fringed scales on the basilisk's toes slap downward fast enough to trap tiny pockets of air, keeping it afloat for several meters before it swims.",
+    "funFact": "Fringed toe scales slap the water fast enough to trap air pockets, keeping the basilisk running across streams for meters.",
     "difficulty": "medium"
   },
   {
     "id": "ani-94",
     "category": "animals",
-    "prompt": "Which ancient New Zealand reptile—not actually a lizard—possesses a light-sensitive 'third eye' atop its head and is the sole survivor of order Rhynchocephalia?",
+    "prompt": "Which ancient New Zealand reptile—not actually a lizard—has a light-sensitive \"third eye\" atop its head?",
     "options": [
       "Gharial",
       "Slow worm",
@@ -1312,7 +1312,7 @@
       "Tuatara"
     ],
     "correctIndex": 3,
-    "funFact": "Tuataras thrive in cool temperatures that put true lizards to sleep and can live well past 100 years while chewing with a double row of upper teeth.",
+    "funFact": "Tuataras thrive in cool weather that puts lizards to sleep and can live past 100 years with double upper teeth.",
     "difficulty": "hard"
   },
   {
@@ -1374,29 +1374,29 @@
   {
     "id": "ani-99",
     "category": "animals",
-    "prompt": "What specialized facial organs allow rattlesnakes, copperheads, and boas to detect warm-blooded prey in pitch blackness?",
+    "prompt": "Which iconic hooded snake of South and Southeast Asia is the longest venomous snake in the world, exceeding five meters?",
     "options": [
-      "Jacobson's organs",
-      "Ampullae of Lorenzini",
-      "Lateral lines",
-      "Infrared loreal pits"
+      "Black mamba",
+      "Reticulated python",
+      "Inland taipan",
+      "King cobra"
     ],
     "correctIndex": 3,
-    "funFact": "Heat-sensitive pit membranes detect temperature shifts as small as 0.003°C, merging thermal images straight into the snake's visual cortex.",
-    "difficulty": "hard"
+    "funFact": "True to its \"king\" title, the king cobra primarily hunts and eats other snakes—and builds a leafy nest for its eggs.",
+    "difficulty": "medium"
   },
   {
     "id": "ani-100",
     "category": "animals",
-    "prompt": "Which legless, burrowing order of tropical amphibians—easily mistaken for giant earthworms—is the least known of the three living amphibian groups?",
+    "prompt": "Which remarkable amphibious fish walks across muddy tidal flats using its pectoral fins and breathes through its wet skin?",
     "options": [
-      "Anura",
-      "Amphisbaenia",
-      "Caudata",
-      "Caecilians"
+      "Lungfish",
+      "Coelacanth",
+      "Archerfish",
+      "Mudskipper"
     ],
     "correctIndex": 3,
-    "funFact": "Some mother caecilians grow an extra nutrient-rich outer layer of skin that their newly hatched babies peel off and eat with specialized baby teeth.",
+    "funFact": "Mudskippers even roll their bulging eyes back into water-filled sockets to blink and keep them moist on land.",
     "difficulty": "hard"
   },
   {
@@ -1410,7 +1410,7 @@
       "Scent trails on the ground"
     ],
     "correctIndex": 0,
-    "funFact": "The angle of the bee's waggle run relative to straight up on the vertical honeycomb translates directly into the flower's angle relative to the Sun.",
+    "funFact": "The angle of the waggle run on the vertical honeycomb directly encodes the flower patch’s angle relative to the Sun.",
     "difficulty": "easy"
   },
   {
@@ -1424,7 +1424,7 @@
       "Painted lady"
     ],
     "correctIndex": 2,
-    "funFact": "It takes up to four short-lived summer generations to travel north, followed by one long-lived 'super generation' that flies all the way back to Mexico.",
+    "funFact": "Four short-lived generations fly north each summer before one long-lived \"super generation\" makes the entire journey back to Mexico.",
     "difficulty": "easy"
   },
   {
@@ -1444,7 +1444,7 @@
   {
     "id": "ani-104",
     "category": "animals",
-    "prompt": "Which nocturnal beetles flash coded light patterns using the chemical luciferin to attract mates on summer evenings?",
+    "prompt": "Which nocturnal beetles flash coded glowing patterns from their abdomens to attract mates on summer evenings?",
     "options": [
       "Stag beetles",
       "Click beetles",
@@ -1494,13 +1494,13 @@
       "A crescent moon"
     ],
     "correctIndex": 0,
-    "funFact": "Despite their ominous name, female black widows only occasionally devour their mates in the wild—it happens far more often in cramped lab cages.",
+    "funFact": "Despite their infamous name, wild female black widows rarely eat their mates—that mostly happens in cramped lab cages.",
     "difficulty": "easy"
   },
   {
     "id": "ani-108",
     "category": "animals",
-    "prompt": "What microscopic eight-legged 'water bears' can enter cryptobiosis to survive boiling heat, crushing ocean trenches, and even the vacuum of outer space?",
+    "prompt": "What microscopic eight-legged \"water bears\" can survive boiling heat, crushing ocean trenches, and even the vacuum of space?",
     "options": [
       "Springtails",
       "Tardigrades",
@@ -1508,7 +1508,7 @@
       "Rotifers"
     ],
     "correctIndex": 1,
-    "funFact": "When dried out into a barrel-shaped 'tun,' tardigrades drop their metabolism below 0.01% of normal and can revive decades later with a drop of water.",
+    "funFact": "Dried into a tiny dormant \"tun,\" tardigrades slash metabolism below 0.01% and can revive decades later with one drop of water.",
     "difficulty": "medium"
   },
   {
@@ -1536,7 +1536,7 @@
       "Goliath beetle"
     ],
     "correctIndex": 1,
-    "funFact": "Rather than a steady stream, a bombardier beetle fires up to 500 rapid micro-pulses per second so the boiling chamber never overheats its own tissues.",
+    "funFact": "Instead of one steady jet, a bombardier beetle fires 500 micro-pulses per second so the boiling spray never burns itself.",
     "difficulty": "medium"
   },
   {
@@ -1578,13 +1578,13 @@
       "Following wind odors"
     ],
     "correctIndex": 2,
-    "funFact": "Researchers confirmed this in a planetarium—dung beetles are the only known animals proven to orient themselves using the faint glow of our galaxy.",
+    "funFact": "Planetarium experiments proved dung beetles are the only known animals that orient themselves using the faint band of our galaxy.",
     "difficulty": "medium"
   },
   {
     "id": "ani-114",
     "category": "animals",
-    "prompt": "Which Central and South American stinging ant tops the Schmidt Sting Pain Index, with pain famously compared to walking over flaming charcoal with a nail in your heel?",
+    "prompt": "Which Central and South American ant tops the insect sting pain scale, likened to walking on hot coals with a nail?",
     "options": [
       "Jack jumper ant",
       "Bullet ant",
@@ -1606,7 +1606,7 @@
       "Death's-head hawkmoth"
     ],
     "correctIndex": 1,
-    "funFact": "Its wingtips uncannily resemble the profile of a cobra's head, helping the helpless adult moth bluff hungry birds during its brief one-week life.",
+    "funFact": "Its wingtips uncannily mimic cobra heads, helping the mouthless adult moth bluff hungry birds during its brief one-week life.",
     "difficulty": "hard"
   },
   {
@@ -1620,7 +1620,7 @@
       "Orb-weaver spiders"
     ],
     "correctIndex": 2,
-    "funFact": "Barely the size of a grain of rice, male peacock spiders also drum tiny seismic rhythms through leaves—and risk being eaten if their routine flops.",
+    "funFact": "Barely rice-grain-sized, male peacock spiders also drum vibrations through leaves—and risk being eaten if their dance flops.",
     "difficulty": "hard"
   },
   {
@@ -1640,16 +1640,16 @@
   {
     "id": "ani-118",
     "category": "animals",
-    "prompt": "How many muscular heart-like arches—called aortic arches—pump blood through a common earthworm's circulatory system?",
+    "prompt": "What is the name of the hardened protective casing a butterfly caterpillar forms during metamorphosis, unlike a moth’s silk cocoon?",
     "options": [
-      "One",
-      "Three",
-      "Five pairs",
-      "Twelve pairs"
+      "Pupa shell",
+      "Larva pod",
+      "Chrysalis",
+      "Carapace"
     ],
     "correctIndex": 2,
-    "funFact": "Earthworms lack lungs altogether, absorbing oxygen straight through their moist skin—which is why they risk suffocating if they dry out on hot pavement.",
-    "difficulty": "hard"
+    "funFact": "Inside the chrysalis, most of the caterpillar’s tissues dissolve into a nutrient soup that reorganizes into wings and antennae.",
+    "difficulty": "medium"
   },
   {
     "id": "ani-119",
@@ -1668,7 +1668,7 @@
   {
     "id": "ani-120",
     "category": "animals",
-    "prompt": "What is the world's heaviest known spider, a South American tarantula with a leg span up to 30 centimeters that can weigh as much as a puppy?",
+    "prompt": "What is the world’s heaviest spider, a South American tarantula with a 30-centimeter leg span that can weigh like a puppy?",
     "options": [
       "Giant huntsman spider",
       "Goliath birdeater",
@@ -1719,7 +1719,7 @@
     ],
     "correctIndex": 1,
     "funFact": "A thin global clay layer rich in space-borne iridium marks the exact boundary of that apocalyptic day across every continent.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "ani-124",
@@ -1732,7 +1732,7 @@
       "Roughly the size of a turkey"
     ],
     "correctIndex": 3,
-    "funFact": "Real Velociraptors were feathered Mongolian predators about half a meter tall at the hip; the film version was modeled more closely on larger Deinonychus.",
+    "funFact": "Real Velociraptors were feathered Mongolian predators standing knee-high; Hollywood modeled its movie monsters on larger Deinonychus.",
     "difficulty": "easy"
   },
   {
@@ -1760,7 +1760,7 @@
       "Tasmania"
     ],
     "correctIndex": 1,
-    "funFact": "Contrary to its reputation as clumsy and dim, the dodo was a sleek, fast-running relative of pigeons wiped out mainly by introduced pigs, rats, and monkeys.",
+    "funFact": "Far from clumsy, the dodo was a swift pigeon relative wiped out mainly by introduced pigs, rats, and monkeys.",
     "difficulty": "easy"
   },
   {
@@ -1802,8 +1802,8 @@
       "Caudalaxe"
     ],
     "correctIndex": 0,
-    "funFact": "Gary Larson's caveman lecturer called it the thagomizer 'after the late Thag Simmons,' and scientists realized the anatomical structure had never had a real name.",
-    "difficulty": "medium"
+    "funFact": "Gary Larson’s cartoon caveman named it \"after the late Thag Simmons,\" and paleontologists realized the spikes had no real name.",
+    "difficulty": "hard"
   },
   {
     "id": "ani-130",
@@ -1844,8 +1844,8 @@
       "Wrangel Island"
     ],
     "correctIndex": 3,
-    "funFact": "Rising sea levels trapped a small herd on Wrangel Island in the Arctic Ocean off Siberia, thousands of years after mainland mammoths vanished.",
-    "difficulty": "medium"
+    "funFact": "Rising sea levels marooned a small herd on Arctic Wrangel Island thousands of years after mainland woolly mammoths died out.",
+    "difficulty": "hard"
   },
   {
     "id": "ani-133",
@@ -1864,15 +1864,15 @@
   {
     "id": "ani-134",
     "category": "animals",
-    "prompt": "Often mistakenly lumped into dinosaur toy sets, what evolutionary group did the sail-backed Permian predator Dimetrodon actually belong to?",
+    "prompt": "Which pioneering 19th-century English fossil hunter discovered the first complete Ichthyosaur and Plesiosaur skeletons along Dorset’s coast?",
     "options": [
-      "Synapsids",
-      "Crocodilians",
-      "Amphibians",
-      "Plesiosaurs"
+      "Mary Anning",
+      "Richard Owen",
+      "Gideon Mantell",
+      "Charles Lyell"
     ],
     "correctIndex": 0,
-    "funFact": "As an early synapsid (mammal relative), Dimetrodon walked Earth 40 million years before dinosaurs and sits closer to humans than to T. rex.",
+    "funFact": "Anning began hunting fossils as a child to support her family and inspired the tongue twister \"She sells seashells.\"",
     "difficulty": "hard"
   },
   {
@@ -1892,7 +1892,7 @@
   {
     "id": "ani-136",
     "category": "animals",
-    "prompt": "What is the scientific genus name of the iconic Ice Age saber-toothed cat famously preserved by the thousands in Los Angeles's La Brea Tar Pits?",
+    "prompt": "What is the scientific name of the Ice Age saber-toothed cat famously preserved in Los Angeles’s La Brea Tar Pits?",
     "options": [
       "Thylacosmilus",
       "Homotherium",
@@ -1900,7 +1900,7 @@
       "Smilodon"
     ],
     "correctIndex": 3,
-    "funFact": "Despite its fearsome 20-centimeter canines, Smilodon had a weaker bite than a modern lion—using powerful forelimbs to pin prey before delivering a precise throat slash.",
+    "funFact": "Despite 20-centimeter fangs, Smilodon had a weaker bite than a lion, using muscular forelimbs to pin prey before slashing.",
     "difficulty": "hard"
   },
   {
@@ -1920,15 +1920,15 @@
   {
     "id": "ani-138",
     "category": "animals",
-    "prompt": "Which armored Devonian apex predator fish lacked true teeth, instead slicing prey with self-sharpening bony jaw plates up to 4 meters long?",
+    "prompt": "Which colossal flightless bird of Madagascar stood three meters tall and laid football-sized eggs before vanishing about 1,000 years ago?",
     "options": [
-      "Megalodon",
-      "Leedsichthys",
-      "Dunkleosteus",
-      "Tiktaalik"
+      "Giant moa",
+      "Dodo",
+      "Elephant bird",
+      "Terror bird"
     ],
     "correctIndex": 2,
-    "funFact": "Dunkleosteus snapped its massive jaws open in just 20 milliseconds, generating a powerful vacuum suction that pulled prey straight inside.",
+    "funFact": "A single elephant bird egg held the equivalent volume of roughly 150 chicken eggs—the largest eggs ever laid by any bird.",
     "difficulty": "hard"
   },
   {
@@ -1970,7 +1970,7 @@
       "Hippopotamus"
     ],
     "correctIndex": 0,
-    "funFact": "A large saltwater crocodile clamps down with over 16,000 newtons of force—yet the muscles that open its jaws are weak enough to hold shut with rubber bands.",
+    "funFact": "A saltwater crocodile clamps down with crushing force, yet the muscles opening its jaws can be held shut with rubber bands.",
     "difficulty": "easy"
   },
   {
@@ -2013,20 +2013,20 @@
     ],
     "correctIndex": 3,
     "funFact": "Biologists believe the pronghorn evolved its blistering endurance to outrun the now-extinct American cheetah during the Ice Age.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "ani-145",
     "category": "animals",
-    "prompt": "Which microscopic gel-filled pores dotted across a shark's snout detect the faint electrical fields generated by a hidden prey's heartbeat?",
+    "prompt": "Which sixth sense lets sharks detect the faint electrical impulses from a hidden fish’s beating heart beneath the sand?",
     "options": [
-      "Lateral lines",
-      "Ampullae of Lorenzini",
-      "Otoliths",
-      "Vomeronasal pits"
+      "Echolocation",
+      "Electroreception",
+      "Magnetoreception",
+      "Thermoreception"
     ],
     "correctIndex": 1,
-    "funFact": "Sharks can sense electrical gradients as weak as five billionths of a volt per centimeter—like spotting a AA battery hooked up 1,600 km away.",
+    "funFact": "Gel-filled pores on a shark’s snout can sense electrical signals as tiny as a AA battery hooked up 1,600 km away.",
     "difficulty": "medium"
   },
   {
@@ -2040,7 +2040,7 @@
       "Through hollow ivory tusks"
     ],
     "correctIndex": 0,
-    "funFact": "Seismic waves travel faster through soil than sound moves through air, so elephants freeze and lean onto their front toes to 'read' ground messages.",
+    "funFact": "Because seismic waves outpace airborne sound, elephants freeze and lean onto their front toes to \"read\" messages through the soil.",
     "difficulty": "medium"
   },
   {
@@ -2096,7 +2096,7 @@
       "About 100 times"
     ],
     "correctIndex": 1,
-    "funFact": "Packed with roughly a million cone cells per square millimeter, a wedge-tailed or golden eagle can spot a rabbit scampering over three kilometers away.",
+    "funFact": "Packed with a million cone cells per square millimeter, a golden eagle can spot a scampering rabbit three kilometers away.",
     "difficulty": "medium"
   },
   {
@@ -2130,15 +2130,15 @@
   {
     "id": "ani-153",
     "category": "animals",
-    "prompt": "Which miniature mammal holds the record for the fastest heartbeat on Earth, pulsing up to 1,500 times per minute?",
+    "prompt": "Roughly how many individual muscles work together inside an elephant’s boneless, ultra-flexible trunk?",
     "options": [
-      "Least weasel",
-      "Harvest mouse",
-      "Pygmy jerboa",
-      "Etruscan shrew"
+      "About 400",
+      "About 4,000",
+      "About 15,000",
+      "About 40,000"
     ],
     "correctIndex": 3,
-    "funFact": "With a furnace-like metabolism, an Etruscan shrew must eat nearly twice its own body weight in insects every single day or starve within hours.",
+    "funFact": "That muscular marvel lets an elephant uproot a heavy tree or delicately pick up a single peanut without crushing it.",
     "difficulty": "hard"
   },
   {
@@ -2158,29 +2158,29 @@
   {
     "id": "ani-155",
     "category": "animals",
-    "prompt": "Which deep-diving marine mammal holds the verified dive-depth record for any mammal, plunging nearly 3,000 meters beneath the waves?",
+    "prompt": "Which ancient Chinese dog breed is instantly recognizable by its fluffy lion-like mane and distinctive blue-black tongue?",
     "options": [
-      "Cuvier's beaked whale",
-      "Sperm whale",
-      "Narwhal",
-      "Southern elephant seal"
+      "Chow Chow",
+      "Pekingese",
+      "Shiba Inu",
+      "Tibetan Mastiff"
     ],
     "correctIndex": 0,
-    "funFact": "Satellite tags recorded a Cuvier's beaked whale diving 2,992 meters and holding its breath for an astonishing 3 hours and 42 minutes.",
+    "funFact": "Chow Chow puppies are actually born with pink tongues that gradually darken to deep blue-black within their first two months.",
     "difficulty": "hard"
   },
   {
     "id": "ani-156",
     "category": "animals",
-    "prompt": "What specialized roof-of-the-mouth scent organ lets snakes, cats, and horses analyze pheromones—causing horses to curl their upper lip in the 'Flehmen response'?",
+    "prompt": "Which domestic cat breed originating on an island in the Irish Sea is famous for naturally having no tail at all?",
     "options": [
-      "Jacobson's organ",
-      "Syrinx",
-      "Tympanic organ",
-      "Weberian apparatus"
+      "Manx",
+      "Abyssinian",
+      "Scottish Fold",
+      "Sphynx"
     ],
     "correctIndex": 0,
-    "funFact": "When a snake flicks its forked tongue, it delivers airborne odor molecules straight to the two openings of its Jacobson's (vomeronasal) organ to tell left from right.",
+    "funFact": "A natural genetic mutation on the isolated Isle of Man gave Manx cats their signature rounded rumps and powerful bunny-like hops.",
     "difficulty": "hard"
   },
   {
@@ -2265,7 +2265,7 @@
     ],
     "correctIndex": 1,
     "funFact": "The phrase traces back to a 15th-century hunting manuscript—originally spelled 'besynes,' capturing the ferrets' restless, bustling energy.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "ani-163",
@@ -2278,7 +2278,7 @@
       "Archerfish"
     ],
     "correctIndex": 3,
-    "funFact": "Archerfish automatically compensate for light refraction at the water's surface and adjust water pressure based on how tightly a bug grips its branch.",
+    "funFact": "Archerfish automatically correct for underwater light refraction and adjust jet power based on how tightly a bug grips its leaf.",
     "difficulty": "medium"
   },
   {
@@ -2320,7 +2320,7 @@
       "Keas"
     ],
     "correctIndex": 0,
-    "funFact": "New Caledonian crows can even assemble compound tools by fitting two short sticks together to reach hidden food—a feat once thought uniquely human.",
+    "funFact": "New Caledonian crows even snap two short sticks together into one longer tool—an ability once thought uniquely human.",
     "difficulty": "medium"
   },
   {
@@ -2349,16 +2349,16 @@
     ],
     "correctIndex": 3,
     "funFact": "Meanwhile, a group of baboons is called a 'troop' or 'congress,' and a group of lemurs is known as a 'conspiracy.'",
-    "difficulty": "medium"
+    "difficulty": "hard"
   },
   {
     "id": "ani-169",
     "category": "animals",
-    "prompt": "Which burrowing North American rodents broadcast alarm barks so detailed they specify a predator's species, size, speed, and even the color of a human's shirt?",
+    "prompt": "Which burrowing North American rodents bark detailed alarms specifying a predator’s species, size, speed, and even shirt color?",
     "options": [
       "Meerkats",
       "Groundhogs",
-      "Gunnison's prairie dogs",
+      "Prairie dogs",
       "Marmots"
     ],
     "correctIndex": 2,
@@ -2382,15 +2382,15 @@
   {
     "id": "ani-171",
     "category": "animals",
-    "prompt": "Which unexpected marine fish passed a modified version of the classic mirror self-recognition test, scraping off a brown mark on its throat after seeing its reflection?",
+    "prompt": "What was the name of the famous western lowland gorilla who learned over 1,000 sign-language signs and cared for a pet kitten?",
     "options": [
-      "Bluestreak cleaner wrasse",
-      "Manta ray",
-      "Clownfish",
-      "Angelfish"
+      "Koko",
+      "Washoe",
+      "Kanzi",
+      "Harambe"
     ],
     "correctIndex": 0,
-    "funFact": "Previously passed only by great apes, dolphins, elephants, and magpies, the tiny wrasse's success sparked lively debate over animal self-awareness.",
+    "funFact": "Koko named her beloved tailless Manx kitten \"All Ball\" and helped reshape public appreciation for great ape emotions.",
     "difficulty": "hard"
   },
   {
@@ -2432,21 +2432,21 @@
       "Quiver"
     ],
     "correctIndex": 3,
-    "funFact": "Unlike rattlesnakes that sometimes hibernate together in dens, cobras are mostly solitary, so spotting a real quiver in the wild is exceedingly rare.",
+    "funFact": "Because cobras are largely solitary rather than denning together like rattlesnakes, spotting a real wild quiver is exceedingly rare.",
     "difficulty": "hard"
   },
   {
     "id": "ani-175",
     "category": "animals",
-    "prompt": "On which large African island nation are all wild lemur species exclusively found?",
+    "prompt": "Which sleek, long-legged breed is the fastest domestic dog on Earth, capable of sprinting over 70 km/h?",
     "options": [
-      "Borneo",
-      "Madagascar",
-      "Sri Lanka",
-      "Sumatra"
+      "Whippet",
+      "Greyhound",
+      "Border Collie",
+      "Dalmatian"
     ],
     "correctIndex": 1,
-    "funFact": "More than 90% of Madagascar's wildlife—from fossa predators to ring-tailed lemurs—exists nowhere else on the planet.",
+    "funFact": "Despite their lightning speed on the track, greyhounds are famous among pet owners as affectionate \"45-mph couch potatoes.\"",
     "difficulty": "easy"
   },
   {
@@ -2494,15 +2494,15 @@
   {
     "id": "ani-179",
     "category": "animals",
-    "prompt": "Which giant island tortoises of the Galápagos and Aldabra can easily live past 150 years—including Jonathan, the oldest known living land animal?",
+    "prompt": "Which gentle, plant-eating marine mammal is affectionately nicknamed the \"sea cow\" as it grazes in warm coastal waters?",
     "options": [
-      "Box turtles",
-      "Giant tortoises",
-      "Radiated tortoises",
-      "Sulcata tortoises"
+      "Walrus",
+      "Manatee",
+      "Sea lion",
+      "Narwhal"
     ],
     "correctIndex": 1,
-    "funFact": "Jonathan, a Seychelles giant tortoise living on Saint Helena Island, hatched around 1832—before the invention of the lightbulb or telephone.",
+    "funFact": "Surprisingly, a manatee’s closest living land relatives are not seals or whales, but elephants and tiny furry hyraxes.",
     "difficulty": "easy"
   },
   {
@@ -2531,7 +2531,7 @@
     ],
     "correctIndex": 1,
     "funFact": "Vaquitas aren't hunted directly—they drown as accidental bycatch in illegal gillnets set for the endangered totoaba fish.",
-    "difficulty": "medium"
+    "difficulty": "hard"
   },
   {
     "id": "ani-182",
@@ -2558,7 +2558,7 @@
       "Java and Sulawesi"
     ],
     "correctIndex": 0,
-    "funFact": "The Tapanuli orangutan of Sumatra was only recognized as a distinct third species in 2017—making it immediately the rarest great ape on Earth.",
+    "funFact": "Sumatra’s Tapanuli orangutan was identified as a distinct third species in 2017, instantly becoming Earth’s rarest great ape.",
     "difficulty": "medium"
   },
   {
@@ -2578,7 +2578,7 @@
   {
     "id": "ani-185",
     "category": "animals",
-    "prompt": "Which spotted wildcat of Spain and Portugal rebounded from fewer than 100 individuals in 2002 to over 2,000 today in one of Europe's greatest conservation wins?",
+    "prompt": "Which spotted wildcat of Spain and Portugal rebounded from under 100 individuals in 2002 to over 2,000 today?",
     "options": [
       "Eurasian lynx",
       "Scottish wildcat",
@@ -2592,15 +2592,15 @@
   {
     "id": "ani-186",
     "category": "animals",
-    "prompt": "Which elusive, long-horned forest bovine discovered in the Annamite Mountains of Vietnam and Laos in 1992 is nicknamed the 'Asian unicorn'?",
+    "prompt": "Which stocky, dun-colored Mongolian species is widely considered the last truly wild horse left on Earth?",
     "options": [
-      "Anoa",
-      "Kouprey",
-      "Takin",
-      "Saola"
+      "Mustang",
+      "Onager",
+      "Tarpan",
+      "Przewalski’s horse"
     ],
     "correctIndex": 3,
-    "funFact": "The saola was the first large mammal new to science in over 50 years—yet no biologist has ever confirmed seeing one directly in the wild.",
+    "funFact": "Once extinct in the wild, Przewalski’s horses were rescued from just a dozen zoo survivors and reintroduced to Mongolia’s steppes.",
     "difficulty": "hard"
   },
   {
@@ -2634,21 +2634,21 @@
   {
     "id": "ani-189",
     "category": "animals",
-    "prompt": "Which nocturnal flightless Caribbean insectivore—found only on Hispaniola and Cuba—is one of the rare mammals equipped with venomous grooved teeth?",
+    "prompt": "Which North American songbird can imitate up to 200 bird songs and car alarms, and is the state bird of five U.S. states?",
     "options": [
-      "Tenrec",
-      "Hutia",
-      "Solenodon",
-      "Desman"
+      "Blue jay",
+      "Starling",
+      "Northern mockingbird",
+      "Catbird"
     ],
     "correctIndex": 2,
-    "funFact": "Often called a living fossil, solenodons diverged from other placental mammals roughly 76 million years ago—while dinosaurs still roamed Earth.",
+    "funFact": "Unmated male mockingbirds sometimes sing nonstop through moonlit spring nights to advertise their massive vocal repertoire.",
     "difficulty": "hard"
   },
   {
     "id": "ani-190",
     "category": "animals",
-    "prompt": "Which enormous wingless insect—nicknamed the 'tree lobster'—was declared extinct on Lord Howe Island until 24 survivors were found clinging to a sheer ocean spire in 2001?",
+    "prompt": "Which huge wingless \"tree lobster\" insect was thought extinct until 24 survivors were found on a volcanic spire in 2001?",
     "options": [
       "Lord Howe Island stick insect",
       "Giant weta",
@@ -2662,16 +2662,16 @@
   {
     "id": "ani-191",
     "category": "animals",
-    "prompt": "Which critically endangered, bald-headed North African and Middle Eastern bird nests on sheer desert cliffs and was revered as an ancient Egyptian hieroglyph?",
+    "prompt": "Which tiny North African desert fox uses its enormous 15-centimeter ears to radiate heat and hear insects crawling underground?",
     "options": [
-      "Northern bald ibis",
-      "Sacred ibis",
-      "Spoonbill",
-      "Egyptian vulture"
+      "Fennec fox",
+      "Kit fox",
+      "Arctic fox",
+      "Red fox"
     ],
     "correctIndex": 0,
-    "funFact": "European conservationists have even taught hand-raised northern bald ibis chicks new migration routes by leading them across the Alps in ultralight aircraft.",
-    "difficulty": "hard"
+    "funFact": "The smallest wild fox, a fennec fox weighs like a Chihuahua and sports furry paw soles for walking on hot sand.",
+    "difficulty": "medium"
   },
   {
     "id": "ani-192",
@@ -2698,7 +2698,7 @@
       "Wolverine"
     ],
     "correctIndex": 0,
-    "funFact": "Triggered by shrinking autumn daylight rather than cold temperatures alone, the Arctic fox also grows furry soles on its paws like built-in snowshoes.",
+    "funFact": "Triggered by shrinking autumn daylight, the Arctic fox also grows thick furry paw pads that act like built-in snowshoes.",
     "difficulty": "easy"
   },
   {
@@ -2713,7 +2713,7 @@
     ],
     "correctIndex": 3,
     "funFact": "In addition to dining on leftover shark scraps, remoras earn their keep by picking annoying parasitic copepods off their host's skin.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "ani-195",
@@ -2740,8 +2740,8 @@
       "Hornbills"
     ],
     "correctIndex": 1,
-    "funFact": "Researchers found red-billed oxpeckers boost a black rhino's ability to detect approaching humans from afar—though the birds also sneak sips of blood from open sores.",
-    "difficulty": "easy"
+    "funFact": "Red-billed oxpeckers help rhinos spot approaching danger from afar—though the sneaky birds also sip blood from open sores.",
+    "difficulty": "medium"
   },
   {
     "id": "ani-197",
@@ -2782,7 +2782,7 @@
       "The goby digs while the shrimp hunts"
     ],
     "correctIndex": 1,
-    "funFact": "While bulldozing sand outside, the shrimp keeps one antenna resting on the goby's tail—the instant the goby flicks a warning, both vanish underground.",
+    "funFact": "While bulldozing sand, the shrimp keeps one antenna on the goby’s tail so both dart underground at the slightest flick.",
     "difficulty": "medium"
   },
   {
@@ -2796,7 +2796,7 @@
       "Moss growing on their claws"
     ],
     "correctIndex": 1,
-    "funFact": "A sloth's grooved hairs host an entire miniature ecosystem of green algae and moths—giving the sloth both camouflage and a nutrient-rich snack when it grooms.",
+    "funFact": "A sloth’s grooved hairs host algae and moths, providing both green canopy camouflage and a handy snack during grooming.",
     "difficulty": "medium"
   },
   {
@@ -2810,22 +2810,22 @@
       "Drongo"
     ],
     "correctIndex": 1,
-    "funFact": "In Mozambique, Yao honey-hunters use a traditional trilling call ('brrr-hm') that wild honeyguides recognize and answer—a rare mutualism between wild birds and humans.",
+    "funFact": "In Mozambique, honey-hunters give a special trilling call that wild honeyguides recognize and answer—a rare human-wildlife partnership.",
     "difficulty": "medium"
   },
   {
     "id": "ani-202",
     "category": "animals",
-    "prompt": "What evolutionary strategy does a harmless scarlet milk snake use when it copies the bright red, yellow, and black warning bands of a venomous coral snake?",
+    "prompt": "Which clever, black-masked North American mammal uses nimble, ultra-sensitive front paws to feel and \"wash\" food in water?",
     "options": [
-      "Aposematism",
-      "Müllerian mimicry",
-      "Countershading",
-      "Batesian mimicry"
+      "Badger",
+      "Skunk",
+      "Wolverine",
+      "Raccoon"
     ],
     "correctIndex": 3,
-    "funFact": "Named after naturalist Henry Walter Bates, Batesian mimicry lets an edible bluff-artist borrow the hard-earned reputation of a genuinely dangerous species.",
-    "difficulty": "medium"
+    "funFact": "Wetting their paws softens the skin and boosts nerve sensitivity, letting raccoons practically \"see\" objects with their hands.",
+    "difficulty": "easy"
   },
   {
     "id": "ani-203",
@@ -2838,21 +2838,21 @@
       "Horseshoe crabs"
     ],
     "correctIndex": 1,
-    "funFact": "If moved from a red-algae reef to a green-algae reef, some decorator crabs carefully strip off their old wardrobe and redecorate to match their new home.",
+    "funFact": "Moved from red algae to green algae, some decorator crabs strip off their old disguises and redecorate to match.",
     "difficulty": "medium"
   },
   {
     "id": "ani-204",
     "category": "animals",
-    "prompt": "Long thought to be a harmless Batesian mimic of the toxic monarch butterfly, why is the North American viceroy butterfly now classified as a Müllerian mimic?",
+    "prompt": "Which familiar farm animal has eerie horizontal rectangular pupils that give it a nearly 320-degree panoramic view to spot predators?",
     "options": [
-      "Its caterpillars eat milkweed too",
-      "Both viceroys and monarchs are genuinely distasteful to birds",
-      "It migrates alongside monarchs",
-      "It only mimics monarchs in winter"
+      "Pig",
+      "Goat",
+      "Chicken",
+      "Donkey"
     ],
     "correctIndex": 1,
-    "funFact": "In Müllerian mimicry, two unpalatable species share the same warning uniform so local birds learn twice as fast to leave both alone.",
+    "funFact": "Even when a goat lowers its head to graze, its eyeballs rotate automatically to keep those rectangular pupils level with the horizon.",
     "difficulty": "hard"
   },
   {
@@ -2866,49 +2866,49 @@
       "Vampire bats"
     ],
     "correctIndex": 0,
-    "funFact": "When scientists draped zebra-striped coats onto ordinary horses, horseflies and tsetse flies grew dizzy on final approach and bounced off instead of landing.",
+    "funFact": "When scientists dressed horses in zebra-striped coats, biting horseflies got confused on approach and bounced off instead of landing.",
     "difficulty": "hard"
   },
   {
     "id": "ani-206",
     "category": "animals",
-    "prompt": "Which specialized skin cells expand and contract in milliseconds to let octopuses, squids, and cuttlefish flash dynamic camouflage patterns?",
+    "prompt": "Which stocky, nocturnal Australian animal is the largest surviving carnivorous marsupial in the world today?",
     "options": [
-      "Melanocytes",
-      "Nematocysts",
-      "Chromatophores",
-      "Cnidocytes"
+      "Quoll",
+      "Dingo",
+      "Tasmanian devil",
+      "Wombat"
     ],
     "correctIndex": 2,
-    "funFact": "Working alongside reflective iridophores and shape-shifting skin bumps called papillae, cephalopods can mimic jagged coral textures as well as colors.",
+    "funFact": "Named by early settlers for its spine-chilling nighttime screeches, a Tasmanian devil packs one of nature’s strongest bites for its size.",
     "difficulty": "hard"
   },
   {
     "id": "ani-207",
     "category": "animals",
-    "prompt": "What clever optical camouflage—dark backs and pale bellies seen in sharks, penguins, and deer—flattens an animal's 3D shadow in sunlight?",
+    "prompt": "Which famous Galápagos seabird performs a comical high-stepping dance to show off its bright turquoise feet to potential mates?",
     "options": [
-      "Countershading",
-      "Crypsis",
-      "Bioluminescence",
-      "Disruptive coloration"
+      "Blue-footed booby",
+      "Frigatebird",
+      "Albatross",
+      "Cormorant"
     ],
     "correctIndex": 0,
-    "funFact": "Looking down into dark ocean depths, a shark's dark back disappears; looking up toward bright sunlit waves, its pale belly vanishes into the glare.",
-    "difficulty": "hard"
+    "funFact": "A male’s feet glow brighter blue when he is well-fed on fresh fish, advertising his health and fishing skills to females.",
+    "difficulty": "medium"
   },
   {
     "id": "ani-208",
     "category": "animals",
-    "prompt": "Which crafty Kalahari Desert songbird plays sentry for meerkats—giving honest hawk warnings most of the time, then occasionally faking an alarm to steal their dropped scorpions?",
+    "prompt": "Which pure-white Arctic whale is nicknamed the \"canary of the sea\" for its rich repertoire of chirps, whistles, and clicks?",
     "options": [
-      "Southern fiscal shrike",
-      "Secretarybird",
-      "Fork-tailed drongo",
-      "Oxpecker"
+      "Narwhal",
+      "Pilot whale",
+      "Beluga whale",
+      "Minke whale"
     ],
     "correctIndex": 2,
-    "funFact": "When meerkats catch onto its own voice crying wolf, the fork-tailed drongo switches to mimicking the meerkats' own alarm call or a glossy starling's shriek.",
-    "difficulty": "hard"
+    "funFact": "Unlike most whales, belugas have unfused neck vertebrae that let them nod, turn their heads, and make expressive faces.",
+    "difficulty": "medium"
   }
 ]

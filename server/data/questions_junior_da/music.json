@@ -1,0 +1,452 @@
+[
+  {
+    "id": "jmus-1",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Hvor mange strenge har en almindelig akustisk guitar?",
+    "options": ["4", "5", "6", "8"],
+    "correctIndex": 2,
+    "funFact": "En almindelig guitars seks strenge er som regel stemt i tonerne E, A, D, G, H (B) og E fra tykkest til tyndest."
+  },
+  {
+    "id": "jmus-2",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "I hvilken Disney-film finder man kæmpehittet 'Lad det ske' ('Let It Go')?",
+    "options": ["Frost", "To på flugt", "Vaiana", "Modig"],
+    "correctIndex": 0,
+    "funFact": "'Let It Go' blev indspillet på mere end 40 forskellige sprog til biografer verden over og vandt en Oscar."
+  },
+  {
+    "id": "jmus-3",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Hvilket klassisk tangentinstrument har sorte og hvide tangenter, der slår på skjulte strenge indeni?",
+    "options": ["Harmonika", "Trompet", "Harpe", "Klaver"],
+    "correctIndex": 3,
+    "funFact": "Fordi små filthamre slår mod strengene, når man trykker på en tangent, er klaveret faktisk både et strenge- og slagtøjsinstrument."
+  },
+  {
+    "id": "jmus-4",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Hvad kaldes den person, der står foran et orkester og svinger en taktstok?",
+    "options": ["Komponist", "Dirigent", "Solist", "Producer"],
+    "correctIndex": 1,
+    "funFact": "En dirigent bruger håndbevægelser og ansigtsudtryk til at få snesevis af musikere til at spille i nøjagtig samme tempo og styrke."
+  },
+  {
+    "id": "jmus-5",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Hvilken popstjerne er berømt for hits som 'Shake It Off', 'Anti-Hero' og Eras Tour?",
+    "options": ["Katy Perry", "Ariana Grande", "Taylor Swift", "Dua Lipa"],
+    "correctIndex": 2,
+    "funFact": "Taylor Swift lærte sine første guitarakkorder som 12-årig og skrev sin allerførste sang lige bagefter."
+  },
+  {
+    "id": "jmus-6",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Hvad kaldes de skrevne eller sungne ord i en sang?",
+    "options": ["Sangtekst", "Akkorder", "Melodier", "Rytmer"],
+    "correctIndex": 0,
+    "funFact": "Det engelske ord 'lyrics' kommer fra oldgræsk 'lyre' — en lille harpe, som digtere spillede på, mens de sang deres digte."
+  },
+  {
+    "id": "jmus-7",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Hvilket legendarisk britisk band bestod af John Lennon, Paul McCartney, George Harrison og Ringo Starr?",
+    "options": ["The Rolling Stones", "Queen", "Coldplay", "The Beatles"],
+    "correctIndex": 3,
+    "funFact": "The Beatles kom fra Liverpool i England og er stadig den bedst sælgende musikgruppe i historien."
+  },
+  {
+    "id": "jmus-8",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Hvilket lille firestrenget instrument forbindes især med Hawaii?",
+    "options": ["Banjo", "Ukulele", "Mandolin", "Balalajka"],
+    "correctIndex": 1,
+    "funFact": "Det hawaiianske ord 'ukulele' betyder omtrent 'hoppende loppe' — efter hvor hurtigt fingrene danser hen over strengene."
+  },
+  {
+    "id": "jmus-9",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Hvad kalder musikere den iørefaldende hoveddel af en sang, som gentages flere gange?",
+    "options": ["Intro", "Vers", "Omkvæd", "Outro"],
+    "correctIndex": 2,
+    "funFact": "Sangskrivere placerer som regel sangens titel lige i omkvædet, så lytterne husker den med det samme."
+  },
+  {
+    "id": "jmus-10",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Hvilken ikonisk sanger fik tilnavnet 'Kongen af Pop' og gjorde moonwalk-dansen verdenskendt?",
+    "options": ["Michael Jackson", "Elvis Presley", "Justin Timberlake", "Stevie Wonder"],
+    "correctIndex": 0,
+    "funFact": "Michael Jacksons album 'Thriller' fra 1982 er det bedst sælgende studiealbum i verdenshistorien."
+  },
+  {
+    "id": "jmus-11",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "I hvilken Disney-animationsfilm synger man kæmpehittet 'Vi taler ikke om Bruno'?",
+    "options": ["Coco", "Vaiana", "Raya og den sidste drage", "Encanto"],
+    "correctIndex": 3,
+    "funFact": "'We Don't Talk About Bruno' blev Disneys første tegnefilmssang på toppen af den amerikanske hitliste siden 'Et helt nyt liv' fra Aladdin."
+  },
+  {
+    "id": "jmus-12",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Hvilket blankt messingblæseinstrument bruger et langt metaltræk i stedet for ventiler til at skifte toner?",
+    "options": ["Trompet", "Trækbasun (trombone)", "Tuba", "Waldhorn"],
+    "correctIndex": 1,
+    "funFact": "Navnet 'trombone' stammer fra italiensk og betyder bogstaveligt talt 'stor trompet'."
+  },
+  {
+    "id": "jmus-13",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Hvilken global musikgenre er den sydkoreanske syvmandsgruppe BTS berømt for?",
+    "options": ["Country", "Jazz", "K-pop", "Klassisk"],
+    "correctIndex": 2,
+    "funFact": "BTS' kæmpe verdensomspændende fanklub hedder ARMY, og gruppen synger både på koreansk, japansk og engelsk."
+  },
+  {
+    "id": "jmus-14",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Hvilket firestrenget instrument hviler man under hagen og spiller på med en bue af træ?",
+    "options": ["Violin", "Cello", "Kontrabas", "Harpe"],
+    "correctIndex": 0,
+    "funFact": "En traditionel violinbue er spændt op med omkring 150 til 200 ægte hestehår smurt ind i klistret harpiks."
+  },
+  {
+    "id": "jmus-15",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Hvilken stadionrock-klassiker af Queen begynder med en berømt 'trampe-trampe-klappe'-rytme?",
+    "options": ["Bohemian Rhapsody", "Don't Stop Me Now", "Another One Bites the Dust", "We Will Rock You"],
+    "correctIndex": 3,
+    "funFact": "Guitaristen Brian May skrev 'We Will Rock You' netop så publikum på kæmpe stadioner kunne trampe og klappe med."
+  },
+  {
+    "id": "jmus-16",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Hvilken instrumentfamilie rummer trommer, bækkener, tamburiner og xylofoner?",
+    "options": ["Messingblæsere", "Slagtøj", "Strygere", "Træblæsere"],
+    "correctIndex": 1,
+    "funFact": "Slagtøj er verdens ældste type musikinstrumenter — alt, man slår på, ryster eller skraber på, hører med."
+  },
+  {
+    "id": "jmus-17",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Hvilken instrumentfamilie tilhører fløjter, klarinetter og oboer?",
+    "options": ["Messingblæsere", "Strygere", "Træblæsere", "Tangentinstrumenter"],
+    "correctIndex": 2,
+    "funFact": "Selvom moderne tværfløjter oftest er af blankt sølv eller guld, kaldes de stadig træblæsere, fordi de første var skåret i træ."
+  },
+  {
+    "id": "jmus-18",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Hvilken munter swahili-sang fra 'Løvernes Konge' betyder bogstaveligt talt 'ingen bekymringer'?",
+    "options": ["Hakuna Matata", "En verden af liv", "Vær beredt", "Føl hvordan dit liv bli'r fyldt"],
+    "correctIndex": 0,
+    "funFact": "Surikaten Timon og vortesvinet Pumba synger 'Hakuna Matata' for at opmuntre den unge Simba i junglen."
+  },
+  {
+    "id": "jmus-19",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Hvilket traditionelt skotsk blæseinstrument sender luft fra en ternet sæk gennem træpiber?",
+    "options": ["Harmonika", "Mundharmonika", "Okarina", "Sækkepibe"],
+    "correctIndex": 3,
+    "funFact": "Skotske sækkepiber spiller så højt, at de nemt kan høres mere end en kilometer væk udendørs."
+  },
+  {
+    "id": "jmus-20",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Hvilken britisk sanger og sangskriver er berømt for akustiske pophits som 'Shape of You' og 'Perfect'?",
+    "options": ["Harry Styles", "Ed Sheeran", "Shawn Mendes", "Sam Smith"],
+    "correctIndex": 1,
+    "funFact": "Ed Sheeran spiller mange af sine kæmpe stadionkoncerter helt alene på scenen med kun en guitar og en loop-pedal."
+  },
+  {
+    "id": "jmus-21",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Hvad kalder man en musikgruppe, der består af præcis fire musikere?",
+    "options": ["En duet", "En trio", "En kvartet", "Et kor"],
+    "correctIndex": 2,
+    "funFact": "En klassisk strygekvartet består af to violiner, én bratsch og én cello."
+  },
+  {
+    "id": "jmus-22",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Hvilken berømt vintersang starter på engelsk med 'Dashing through the snow, in a one-horse open sleigh'?",
+    "options": ["Bjældeklang (Jingle Bells)", "Glade jul", "Snemanden Frosty", "Deck the Halls"],
+    "correctIndex": 0,
+    "funFact": "I 1965 spillede astronauterne på Gemini 6 'Jingle Bells' på en lille mundharmonika og bjælder — den første sang spillet i rummet!"
+  },
+  {
+    "id": "jmus-23",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Hvor mange sorte og hvide tangenter er der på et standard fuldstørrelses klaver?",
+    "options": ["64", "72", "80", "88"],
+    "correctIndex": 3,
+    "funFact": "Et almindeligt klaver med 88 tangenter har 52 hvide og 36 sorte tangenter fordelt over mere end syv oktaver."
+  },
+  {
+    "id": "jmus-24",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Hvilken berømt klassisk komponist fortsatte med at skrive mesterværker, selv efter han blev helt døv?",
+    "options": ["Johann Sebastian Bach", "Ludwig van Beethoven", "Frédéric Chopin", "Pjotr Tjajkovskij"],
+    "correctIndex": 1,
+    "funFact": "Beethoven komponerede sin berømte 9. symfoni — med 'An die Freude' — da han slet ikke længere kunne høre en eneste tone."
+  },
+  {
+    "id": "jmus-25",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Hvilket italiensk musikudtryk betegner farten eller hastigheden på en sang?",
+    "options": ["Tonehøjde", "Harmoni", "Tempo", "Lydstyrke"],
+    "correctIndex": 2,
+    "funFact": "Tempo måles ofte i slag per minut (BPM), og italienske ord som 'allegro' betyder hurtigt, mens 'adagio' betyder langsomt."
+  },
+  {
+    "id": "jmus-26",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Hvilken legendarisk svensk popgruppe skabte klassikerne 'Dancing Queen' og 'Mamma Mia'?",
+    "options": ["ABBA", "Fleetwood Mac", "Bee Gees", "Roxette"],
+    "correctIndex": 0,
+    "funFact": "Navnet ABBA er sat sammen af forbogstaverne i de fire medlemmers navne: Agnetha, Björn, Benny og Anni-Frid."
+  },
+  {
+    "id": "jmus-27",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Hvad hedder den berømte gyldne grammofon-pris, der uddeles for årets bedste musik?",
+    "options": ["Oscar", "Emmy", "Tony", "Grammy"],
+    "correctIndex": 3,
+    "funFact": "Grammy-prisen fik sit navn efter grammofonen — en tidlig pladespiller fra slutningen af 1800-tallet."
+  },
+  {
+    "id": "jmus-28",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Hvilken ung amerikansk popstjerne sang 'Bad Guy' og vandt en Oscar for 'What Was I Made For?'?",
+    "options": ["Sabrina Carpenter", "Billie Eilish", "Lorde", "Dua Lipa"],
+    "correctIndex": 1,
+    "funFact": "Billie Eilish indspillede sit store debutalbum hjemme på sin storebror Finneas' soveværelse."
+  },
+  {
+    "id": "jmus-29",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Hvad kaldes de fem vandrette linjer i noder, som tonerne skrives på?",
+    "options": ["En skala", "En nøgle", "Et nodesystem", "En akkord"],
+    "correctIndex": 2,
+    "funFact": "De fem linjer i et nodesystem med G-nøgle svarer til tonerne E, G, H, D og F nedefra og op."
+  },
+  {
+    "id": "jmus-30",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Hvilket buet instrument af blankt messing tilhører træblæserne og er stjernen i jazzmusik?",
+    "options": ["Saxofon", "Klarinet", "Kornet", "Fagot"],
+    "correctIndex": 0,
+    "funFact": "Saxofonen blev opfundet i 1840'erne af belgieren Adolphe Sax og bruger et vibrerende blad af træ til at lave lyd."
+  },
+  {
+    "id": "jmus-31",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Hvad kaldes det at synge musik udelukkende med menneskestemmer og helt uden instrumenter?",
+    "options": ["Akustisk", "Karaoke", "Falset", "A cappella"],
+    "correctIndex": 3,
+    "funFact": "På italiensk betyder 'a cappella' 'i kapellets stil', fra dengang kor sang i kirker uden instrumenter."
+  },
+  {
+    "id": "jmus-32",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Hvilket pop-rockband står bag de energiske hits 'Believer', 'Thunder' og 'Radioactive'?",
+    "options": ["OneRepublic", "Imagine Dragons", "Maroon 5", "Linkin Park"],
+    "correctIndex": 1,
+    "funFact": "Bandnavnet 'Imagine Dragons' er faktisk et hemmeligt anagram af en anden sætning, som kun bandmedlemmerne kender."
+  },
+  {
+    "id": "jmus-33",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Hvilket østrigsk vidunderbarn begyndte at komponere sin egen musik som blot femårig?",
+    "options": ["Johann Sebastian Bach", "Antonio Vivaldi", "Wolfgang Amadeus Mozart", "Richard Wagner"],
+    "correctIndex": 2,
+    "funFact": "I løbet af sit korte 35-årige liv skrev Mozart mere end 600 musikværker, herunder berømte symfonier og operaer."
+  },
+  {
+    "id": "jmus-34",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Hvor mange skalatoner spænder en musikalsk oktav over — for eksempel fra ét C op til det næste C?",
+    "options": ["8", "6", "10", "12"],
+    "correctIndex": 0,
+    "funFact": "Ligesom 'oktagon' betyder ottekant, stammer ordet 'oktav' fra det latinske ord for otte."
+  },
+  {
+    "id": "jmus-35",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Hvilken sangerinde strøg til tops verden over med gennembrudshittet 'Drivers License' og 'Good 4 U'?",
+    "options": ["Camila Cabello", "Selena Gomez", "Miley Cyrus", "Olivia Rodrigo"],
+    "correctIndex": 3,
+    "funFact": "Olivia Rodrigos debutalbum 'SOUR' gav hende tre Grammy-priser, blandt andet som Bedste Nye Kunstner."
+  },
+  {
+    "id": "jmus-36",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Hvilket stort strygeinstrument står oprejst på en metalpind mellem knæene på en siddende musiker?",
+    "options": ["Bratsch", "Cello", "Lut", "Banjo"],
+    "correctIndex": 1,
+    "funFact": "Mange musikere elsker celloen, fordi dens varme klang ligger tættere på den menneskelige sangstemme end næsten noget andet instrument."
+  },
+  {
+    "id": "jmus-37",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Hvilken musikstil med rap, DJ'ing og tunge beats opstod til gadefester i Bronx i New York?",
+    "options": ["Rock and roll", "Disco", "Hip-hop", "Blues"],
+    "correctIndex": 2,
+    "funFact": "Hip-hop-kulturen begyndte i august 1973, da DJ Kool Herc gentog funky trommerytmer på to pladespillere til en skolefest."
+  },
+  {
+    "id": "jmus-38",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Hvilken energisk sanger slog sig sammen med Mark Ronson på 'Uptown Funk' og sang '24K Magic'?",
+    "options": ["Bruno Mars", "The Weeknd", "Pharrell Williams", "Charlie Puth"],
+    "correctIndex": 0,
+    "funFact": "Da Bruno Mars voksede op på Hawaii, optrådte han på scenen som en mini-Elvis, da han kun var fire år gammel."
+  },
+  {
+    "id": "jmus-39",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Hvilken Pixar-film rummer den rørende Oscar-vindende guitarsang 'Husk på mig' ('Remember Me')?",
+    "options": ["Sjæl", "Luca", "Op", "Coco"],
+    "correctIndex": 3,
+    "funFact": "'Remember Me' blev skrevet af ægteparret Kristen Anderson-Lopez og Robert Lopez — det samme par, som skrev 'Let It Go'."
+  },
+  {
+    "id": "jmus-40",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Hvad fortæller det fede bogstav 'f' (for 'forte') i et nodeark musikeren at gøre?",
+    "options": ["Spil svagt", "Spil kraftigt", "Spil dobbelt så hurtigt", "Stop med at spille"],
+    "correctIndex": 1,
+    "funFact": "Det modsatte tegn 'p' står for 'piano' (svagt) — og det er faktisk sådan, instrumentet pianoforte (klaver) fik sit fulde navn."
+  },
+  {
+    "id": "jmus-41",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Hvilken tilbagelænet musikstil opstod på Jamaica og blev gjort verdensberømt af Bob Marley?",
+    "options": ["Salsa", "Jazz", "Reggae", "Country"],
+    "correctIndex": 2,
+    "funFact": "UNESCO optog officielt jamaicansk reggaemusik på sin verdensliste over beskyttet kulturarv i 2018."
+  },
+  {
+    "id": "jmus-42",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Hvilket højt trekantet orkesterinstrument har 47 strenge, som knipses med begge hænder?",
+    "options": ["Koncertharpe", "Cembalo", "Sitar", "Citer"],
+    "correctIndex": 0,
+    "funFact": "For at hjælpe musikeren med at finde rundt i de 47 strenge er alle C-strenge på en harpe røde, og alle F-strenge er blå eller sorte."
+  },
+  {
+    "id": "jmus-43",
+    "category": "music",
+    "difficulty": "hard",
+    "prompt": "Hvilken legendarisk filmkomponist skrev de ikoniske temaer til 'Star Wars', 'Jurassic Park' og 'Harry Potter'?",
+    "options": ["Hans Zimmer", "Alan Menken", "Danny Elfman", "John Williams"],
+    "correctIndex": 3,
+    "funFact": "John Williams har modtaget mere end 50 Oscar-nomineringer — flere end nogen anden nulevende person."
+  },
+  {
+    "id": "jmus-44",
+    "category": "music",
+    "difficulty": "hard",
+    "prompt": "Hvilke bogstaver i alfabetet bruges på engelsk til at navngive de syv stamtoner i vestlig musik?",
+    "options": ["A til F", "A til G", "A til H", "C til J"],
+    "correctIndex": 1,
+    "funFact": "Efter G begynder det musikalske alfabet forfra ved A i en højere tonehøjde (på dansk kaldes tonen B ofte H)."
+  },
+  {
+    "id": "jmus-45",
+    "category": "music",
+    "difficulty": "hard",
+    "prompt": "Hvilken italiensk mesterhåndværker fra 1700-tallet byggede violiner, som i dag er millioner af kroner værd?",
+    "options": ["Leonardo da Vinci", "Giuseppe Verdi", "Antonio Stradivari", "Niccolò Paganini"],
+    "correctIndex": 2,
+    "funFact": "Omkring 650 Stradivarius-instrumenter findes stadig i dag, og forskere undersøger endnu deres træ og lak for at forstå klangen."
+  },
+  {
+    "id": "jmus-46",
+    "category": "music",
+    "difficulty": "hard",
+    "prompt": "Hvilken europæisk hovedstad kaldes 'Musikkens By', fordi Mozart, Beethoven og Haydn boede der?",
+    "options": ["Wien", "Prag", "Rom", "Zürich"],
+    "correctIndex": 0,
+    "funFact": "Wien er vært for over 10.000 koncerter om året, herunder den verdensberømte nytårskoncert."
+  },
+  {
+    "id": "jmus-47",
+    "category": "music",
+    "difficulty": "hard",
+    "prompt": "Hvad gør et kryds-fortegn (#) foran en node i nodeskrift?",
+    "options": ["Gør tonen dobbelt så lang", "Sænker tonen et halvt trin", "Gør tonen helt stille", "Hæver tonen et halvt trin"],
+    "correctIndex": 3,
+    "funFact": "På et klaver betyder det at hæve en hvid tangent et halvt trin som regel, at man spiller på den sorte tangent lige til højre."
+  },
+  {
+    "id": "jmus-48",
+    "category": "music",
+    "difficulty": "hard",
+    "prompt": "Hvilket kæmpe tangentinstrument med hundredvis af luftpiber har fået tilnavnet 'Instrumenternes Konge'?",
+    "options": ["Synthesizer", "Pibeorgel", "Flygel", "Harmonika"],
+    "correctIndex": 1,
+    "funFact": "Verdens største pibeorgler har tusindvis af piber og flere klaviaturer — plus et kæmpe pedalbræt, der spilles med fødderne."
+  },
+  {
+    "id": "jmus-49",
+    "category": "music",
+    "difficulty": "hard",
+    "prompt": "Hvilken italiensk barokkomponist skrev de berømte violinkoncerter kendt som 'De fire årstider'?",
+    "options": ["Ludwig van Beethoven", "Johann Sebastian Bach", "Antonio Vivaldi", "Georg Friedrich Händel"],
+    "correctIndex": 2,
+    "funFact": "Vivaldi skrev endda små digte til hver årstid og lod violinerne efterligne kvidrende fugle, gøende hunde og sommeruvejr."
+  },
+  {
+    "id": "jmus-50",
+    "category": "music",
+    "difficulty": "hard",
+    "prompt": "Hvilket dybtklingende slagtøjsinstrument ligner en stor træxylofon med metalrør nedenunder?",
+    "options": ["Marimba", "Klokkespil", "Steelpan", "Bækken"],
+    "correctIndex": 0,
+    "funFact": "Dygtige marimbaspillere holder ofte to bløde køller i hver hånd, så de kan spille akkorder med fire toner på én gang."
+  }
+]

@@ -1,6 +1,12 @@
 import { describe, it, expect, afterEach } from 'vitest';
 import { GameManager, PYRAMID_SUMMIT } from '../server/gameEngine.js';
-import { CATEGORIES, QUESTIONS } from '../server/questions.js';
+import {
+  CATEGORIES,
+  QUESTIONS,
+  QUESTIONS_DA,
+  JUNIOR_QUESTIONS_EN,
+  JUNIOR_QUESTIONS_DA,
+} from '../server/questions.js';
 
 function wait(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
@@ -27,6 +33,29 @@ describe('question bank', () => {
     for (const c of CATEGORIES) {
       const count = QUESTIONS.filter((q) => q.category === c.id).length;
       expect(count).toBeGreaterThanOrEqual(200);
+    }
+  });
+
+  it('loads all 4 banks (Standard EN/DA + Junior EN/DA) with strict 1-to-1 EN/DA parity', () => {
+    expect(QUESTIONS.length).toBe(2496);
+    expect(QUESTIONS_DA.length).toBe(2496);
+    expect(JUNIOR_QUESTIONS_EN.length).toBe(600);
+    expect(JUNIOR_QUESTIONS_DA.length).toBe(600);
+
+    for (let i = 0; i < QUESTIONS.length; i++) {
+      expect(QUESTIONS_DA[i].id).toBe(QUESTIONS[i].id);
+      expect(QUESTIONS_DA[i].category).toBe(QUESTIONS[i].category);
+      expect(QUESTIONS_DA[i].difficulty).toBe(QUESTIONS[i].difficulty);
+      expect(QUESTIONS_DA[i].correctIndex).toBe(QUESTIONS[i].correctIndex);
+      expect(QUESTIONS_DA[i].options.length).toBe(4);
+    }
+
+    for (let i = 0; i < JUNIOR_QUESTIONS_EN.length; i++) {
+      expect(JUNIOR_QUESTIONS_DA[i].id).toBe(JUNIOR_QUESTIONS_EN[i].id);
+      expect(JUNIOR_QUESTIONS_DA[i].category).toBe(JUNIOR_QUESTIONS_EN[i].category);
+      expect(JUNIOR_QUESTIONS_DA[i].difficulty).toBe(JUNIOR_QUESTIONS_EN[i].difficulty);
+      expect(JUNIOR_QUESTIONS_DA[i].correctIndex).toBe(JUNIOR_QUESTIONS_EN[i].correctIndex);
+      expect(JUNIOR_QUESTIONS_DA[i].options.length).toBe(4);
     }
   });
 });
@@ -399,7 +428,7 @@ describe('GameManager (Classic + Buzz x Knowledge is Power Game Show)', () => {
     );
     expect(rev.storyEvent?.type).toBe('lineup4xHit');
 
-    // 2. Test Crown Quest Mode (Simultaneous 18-Space Ring Board!)
+    // 2. Test Crown Quest 2.0 Mode (Simultaneous 24-Space Dynamic Board!)
     const { roomCode: crownCode } = manager.createRoom('tv-crown');
     const c1 = manager.joinRoom({ roomCode: crownCode, name: 'Hoot', avatarId: 'owl', socketId: 'c1' });
     const c2 = manager.joinRoom({ roomCode: crownCode, name: 'Pip', avatarId: 'panda', socketId: 'c2' });
@@ -414,14 +443,36 @@ describe('GameManager (Classic + Buzz x Knowledge is Power Game Show)', () => {
     manager.nextPhase(crownCode); // -> CROWN_STRIDE
     const strideTv = manager.getTvState(crownCode);
     expect(strideTv.phase).toBe('CROWN_STRIDE');
-    expect(strideTv.crown.boardSpaces.length).toBe(18);
+    expect(strideTv.crown.boardSpaces.length).toBe(24);
+    expect(strideTv.crown.boardSpaces.filter((s) => s.tileType === 'hub').length).toBe(6);
+    expect(strideTv.crown.boardSpaces.filter((s) => s.tileType === 'portal').length).toBe(3);
+    expect(strideTv.crown.boardSpaces.filter((s) => s.tileType === 'chest').length).toBe(3);
+    expect(strideTv.crown.boardSpaces.filter((s) => s.tileType === 'event').length).toBe(3);
 
-    // c1 picks Vault Leap +3 CW (forges a Shard if right!), c2 picks Steady +1 CCW
-    expect(manager.submitCrownStride(crownCode, c1.playerId, { direction: 'cw', strideRisk: 3 }).ok).toBe(true);
-    expect(manager.submitCrownStride(crownCode, c2.playerId, { direction: 'ccw', strideRisk: 1 }).ok).toBe(true);
+    // Give c1 Turbo Boots (+2 extra spaces -> 5 total, crossing Hub 4!) and c2 Safety Net (+1 even if wrong)
+    const crownRoom = manager.rooms.get(crownCode);
+    const pC1 = crownRoom.players.find((p) => p.id === c1.playerId);
+    const pC2 = crownRoom.players.find((p) => p.id === c2.playerId);
+    pC1.tacticalHand = ['turbo'];
+    pC2.tacticalHand = ['shield'];
+    expect(pC1.secretMission).toBeTruthy();
+
+    expect(
+      manager.submitCrownStride(crownCode, c1.playerId, {
+        direction: 'cw',
+        strideRisk: 3,
+        tacticalCard: 'turbo',
+      }).ok,
+    ).toBe(true);
+    expect(
+      manager.submitCrownStride(crownCode, c2.playerId, {
+        direction: 'ccw',
+        strideRisk: 2,
+        tacticalCard: 'shield',
+      }).ok,
+    ).toBe(true);
     await wait(60);
 
-    const crownRoom = manager.rooms.get(crownCode);
     expect(manager.getTvState(crownCode).phase).toBe('CROWN_QUESTION');
     const qCorrect = crownRoom.currentQuestion.correctIndex;
     manager.submitAnswer(crownCode, c1.playerId, qCorrect);
@@ -430,9 +481,118 @@ describe('GameManager (Classic + Buzz x Knowledge is Power Game Show)', () => {
 
     const moveTv = manager.getTvState(crownCode);
     expect(moveTv.phase).toBe('CROWN_MOVE');
-    expect(moveTv.crown.moveReveal.results[c1.playerId].stepsMoved).toBe(3);
+    expect(moveTv.crown.moveReveal.results[c1.playerId].stepsMoved).toBe(5);
     expect(moveTv.crown.moveReveal.results[c1.playerId].shardForged).toBeTruthy();
-    expect(moveTv.crown.moveReveal.results[c2.playerId].stepsMoved).toBe(0);
+    // Safety Net moves c2 +1 even on a wrong answer!
+    expect(moveTv.crown.moveReveal.results[c2.playerId].stepsMoved).toBe(1);
     expect(moveTv.players.find((p) => p.id === c1.playerId)?.crownShards.length).toBe(1);
+
+    // Test Treasure Chest Push-Your-Luck flow (land c1 on chest tile 6, c2 on chest tile 14)
+    manager.nextPhase(crownCode); // -> Turn 2 CROWN_STRIDE
+    expect(manager.getTvState(crownCode).phase).toBe('CROWN_STRIDE');
+    pC1.crownPos = 5;
+    pC2.crownPos = 13;
+    manager.submitCrownStride(crownCode, c1.playerId, { direction: 'cw', strideRisk: 1 });
+    manager.submitCrownStride(crownCode, c2.playerId, { direction: 'cw', strideRisk: 1 });
+    await wait(60);
+    const qCorrect2 = crownRoom.currentQuestion.correctIndex;
+    manager.submitAnswer(crownCode, c1.playerId, qCorrect2);
+    manager.submitAnswer(crownCode, c2.playerId, qCorrect2);
+    await wait(60);
+    expect(manager.getTvState(crownCode).phase).toBe('CROWN_MOVE');
+    manager.nextPhase(crownCode); // -> CROWN_CHEST!
+    expect(manager.getTvState(crownCode).phase).toBe('CROWN_CHEST');
+
+    // c1 banks safe loot (+400 pts & +1 card), c2 pushes luck -> CROWN_CHEST_QUESTION
+    const c1ScoreBefore = pC1.score;
+    expect(manager.submitCrownChestChoice(crownCode, c1.playerId, 'bank').ok).toBe(true);
+    expect(manager.submitCrownChestChoice(crownCode, c2.playerId, 'risk').ok).toBe(true);
+    await wait(60);
+    expect(pC1.score).toBe(c1ScoreBefore + 400);
+    expect(manager.getTvState(crownCode).phase).toBe('CROWN_CHEST_QUESTION');
+
+    // c2 answers bonus chest question right -> +1200 pts & Wild Shard, revealed on CROWN_MOVE
+    const c2ShardsBefore = pC2.crownShards.length;
+    manager.submitAnswer(crownCode, c2.playerId, crownRoom.currentQuestion.correctIndex);
+    await wait(60);
+    expect(manager.getTvState(crownCode).phase).toBe('CROWN_MOVE');
+    expect(pC2.crownShards.length).toBe(c2ShardsBefore + 1);
+
+    // Give c1 enough shards to trigger CROWN_MISSION_REVEAL -> PYRAMID_INTRO
+    pC1.crownShards = ['space', 'geography', 'history', 'science'];
+    manager.nextPhase(crownCode);
+    expect(manager.getTvState(crownCode).phase).toBe('CROWN_MISSION_REVEAL');
+    expect(manager.getTvState(crownCode).crown.missionReveal).toBeTruthy();
+    manager.nextPhase(crownCode);
+    expect(manager.getTvState(crownCode).phase).toBe('PYRAMID_INTRO');
+  });
+
+  it('supports Family / Junior (10-13) dual-question delivery and Danish (DA) language mode', async () => {
+    manager = new GameManager(() => {}, {
+      introMs: 5000,
+      categoryVoteMs: 5000,
+      revealMs: 5000,
+      standingsMs: 5000,
+      earlyAdvanceMs: 25,
+    });
+    const { roomCode } = manager.createRoom('tv-fam');
+    const parent = manager.joinRoom({
+      roomCode,
+      name: 'Mor',
+      avatarId: 'owl',
+      tier: 'standard',
+      socketId: 'fam-1',
+    });
+    const kid = manager.joinRoom({
+      roomCode,
+      name: 'Sofie',
+      avatarId: 'panda',
+      tier: 'junior',
+      socketId: 'fam-2',
+    });
+
+    expect(manager.updateSettings(roomCode, { language: 'da', mode: 'classic', totalRounds: 1 }).ok).toBe(true);
+    const lobbyTv = manager.getTvState(roomCode);
+    expect(lobbyTv.settings.language).toBe('da');
+    expect(lobbyTv.allCategories.find((c) => c.id === 'geography')?.label).toBe('Verdensgeografi');
+    expect(lobbyTv.players.find((p) => p.id === kid.playerId)?.tier).toBe('junior');
+
+    // Toggle tier via host API and switch back to junior
+    expect(manager.setPlayerTier(roomCode, kid.playerId, 'standard').ok).toBe(true);
+    expect(manager.getTvState(roomCode).players.find((p) => p.id === kid.playerId)?.tier).toBe('standard');
+    expect(manager.setPlayerTier(roomCode, kid.playerId, 'junior', kid.playerId).ok).toBe(true);
+    expect(manager.getTvState(roomCode).players.find((p) => p.id === kid.playerId)?.tier).toBe('junior');
+
+    expect(manager.startGame(roomCode).ok).toBe(true);
+    const voteTv = manager.getTvState(roomCode);
+    expect(voteTv.phase).toBe('CATEGORY_VOTE');
+    const picked = voteTv.categoryOptions[0].id;
+    manager.voteCategory(roomCode, parent.playerId, picked);
+    manager.voteCategory(roomCode, kid.playerId, picked);
+    await wait(60);
+
+    const room = manager.rooms.get(roomCode);
+    const tvQ = manager.getTvState(roomCode);
+    const parentQ = manager.getPlayerState(roomCode, parent.playerId);
+    const kidQ = manager.getPlayerState(roomCode, kid.playerId);
+    expect(tvQ.phase).toBe('QUESTION_ACTIVE');
+    expect(tvQ.hasJuniorPlayers).toBe(true);
+    expect(parentQ.question.id).toBe(room.currentQuestion.id);
+    expect(kidQ.question.tier).toBe('junior');
+    expect(kidQ.question.id).toBe(room.currentJuniorQuestion.id);
+    expect(kidQ.question.id).not.toBe(parentQ.question.id);
+
+    // Grade each player against their own tier's question!
+    manager.submitAnswer(roomCode, parent.playerId, room.currentQuestion.correctIndex);
+    manager.submitAnswer(roomCode, kid.playerId, room.currentJuniorQuestion.correctIndex);
+    await wait(60);
+
+    const revTv = manager.getTvState(roomCode);
+    expect(revTv.phase).toBe('ANSWER_REVEAL');
+    expect(revTv.reveal.results[parent.playerId].correct).toBe(true);
+    expect(revTv.reveal.results[kid.playerId].correct).toBe(true);
+    expect(revTv.reveal.juniorSummary).toBeTruthy();
+    expect(revTv.reveal.juniorSummary.correctIndex).toBe(room.currentJuniorQuestion.correctIndex);
   });
 });
+

@@ -1,0 +1,452 @@
+[
+  {
+    "id": "jart-1",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "Hvad hedder den magiske kostskole, som Harry Potter går på i bøgerne?",
+    "options": ["Hogwarts", "Beauxbatons", "Durmstrang", "Narnia"],
+    "correctIndex": 0,
+    "funFact": "Hogwarts Slot ligger skjult i det skotske højland og ligner farlige gamle ruiner for ikke-magiske mugglere."
+  },
+  {
+    "id": "jart-2",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "Hvem ejer den fantastiske slikfabrik i 'Charlie og chokoladefabrikken'?",
+    "options": ["Bedstefar Joe", "Willy Wonka", "Hr. Idiot", "Roald Dahl"],
+    "correctIndex": 1,
+    "funFact": "Fem heldige børn vinder en rundvisning på Willy Wonkas fabrik ved at finde sjældne gyldne billetter i chokoladebarer."
+  },
+  {
+    "id": "jart-3",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "Hvilken berømt trædukke får en længere næse, hver gang han fortæller en løgn?",
+    "options": ["Geppetto", "Gulliver", "Pinocchio", "Rumleskaft"],
+    "correctIndex": 2,
+    "funFact": "Den italienske forfatter Carlo Collodi udgav første gang 'Pinocchio' som føljeton i en avis i 1881."
+  },
+  {
+    "id": "jart-4",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "Hvem er den flyvende dreng, som nægter at blive voksen og fører De Glemte Drenge på Ønskeøen?",
+    "options": ["Oliver Twist", "Robin Hood", "Tom Sawyer", "Peter Pan"],
+    "correctIndex": 3,
+    "funFact": "Forfatteren J.M. Barrie gav rettighederne til 'Peter Pan' til et berømt børnehospital i London, så historien altid hjælper syge børn."
+  },
+  {
+    "id": "jart-5",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "Hvilke tre grundfarver i traditionel malerkunst kan blandes for at skabe mange andre farver?",
+    "options": ["Rød, gul og blå", "Grøn, orange og lilla", "Sort, hvid og grå", "Lyserød, brun og sølv"],
+    "correctIndex": 0,
+    "funFact": "Blander man to grundfarver, får man sekundærfarverne orange, grøn og lilla!"
+  },
+  {
+    "id": "jart-6",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "Hvad taber Askepot ved et uheld på slottets trappe i eventyret?",
+    "options": ["En gulddiadem", "En glassko", "En tryllestav", "En fløjlskappe"],
+    "correctIndex": 1,
+    "funFact": "Udgaver af Askepot-historien er blevet fortalt i kulturer over hele verden i mere end tusind år."
+  },
+  {
+    "id": "jart-7",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "Hvem skriver og tegner den populære bogserie 'Wimpy Kid' ('Diary of a Wimpy Kid')?",
+    "options": ["Rick Riordan", "R.L. Stine", "Jeff Kinney", "Raina Telgemeier"],
+    "correctIndex": 2,
+    "funFact": "Jeff Kinney udgav oprindeligt 'Wimpy Kid' på nettet i 2004, før serien blev et verdensomspændende bogfænomen."
+  },
+  {
+    "id": "jart-8",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "Hvilken græsk gud er Percys far i bogserien 'Percy Jackson og Olymperne'?",
+    "options": ["Zeus", "Hades", "Apollon", "Poseidon"],
+    "correctIndex": 3,
+    "funFact": "Fordi Poseidon er havets gud, kan Percy trække vejret under vand, tale med heste og hele sig selv med vand."
+  },
+  {
+    "id": "jart-9",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "Hvilket berømt portræt malet af Leonardo da Vinci forestiller en kvinde med et gådefuldt smil?",
+    "options": ["Mona Lisa", "Stjernenat", "Pige med perleørering", "American Gothic"],
+    "correctIndex": 0,
+    "funFact": "Mona Lisa er overraskende lille — kun 77 gange 53 centimeter — og hænger beskyttet bag skudsikkert glas i Paris."
+  },
+  {
+    "id": "jart-10",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "Hvilket møbel fungerer som portal til det snedækkede land Narnia i 'Narnia-fortællingerne'?",
+    "options": ["Et standur", "Et klædeskab", "En bogreol", "En trækiste"],
+    "correctIndex": 1,
+    "funFact": "I fortællingen blev det magiske klædeskab skåret af træ fra et fortryllet æbletræ fra selve Narnia."
+  },
+  {
+    "id": "jart-11",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "Hvilken slags dyr er Charlotte i E.B. Whites klassiske børnebog 'Charlottes tryllespind'?",
+    "options": ["En gris", "En mus", "En edderkop", "En gås"],
+    "correctIndex": 2,
+    "funFact": "Charlotte redder sin ven grisen Wilbur ved at spinde rosende ord ind i sit edderkoppespind."
+  },
+  {
+    "id": "jart-12",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "Hvilket kollegium på Hogwarts placerer Fordelingshatten Harry Potter på?",
+    "options": ["Slytherin", "Hufflepuff", "Ravenclaw", "Gryffindor"],
+    "correctIndex": 3,
+    "funFact": "Gryffindors symbol er en gylden løve på rød baggrund, som står for mod og tapperhed."
+  },
+  {
+    "id": "jart-13",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "Hvilken eventyrpige med utroligt langt gyldent hår holdes fanget i et højt tårn?",
+    "options": ["Rapunzel", "Tornerose", "Snehvide", "Guldlok"],
+    "correctIndex": 0,
+    "funFact": "I det oprindelige tyske eventyr er Rapunzel faktisk opkaldt efter en salatplante, som hendes far stjal fra en heks' have!"
+  },
+  {
+    "id": "jart-14",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "Hvilken britisk forfatter skrev 'Matilda', 'SVK' ('Den Store Venlige Kæmpe') og 'Verdens største fersken'?",
+    "options": ["Enid Blyton", "Roald Dahl", "Lewis Carroll", "Beatrix Potter"],
+    "correctIndex": 1,
+    "funFact": "Roald Dahl skrev de fleste af sine bøger i en gammel lænestol inde i en lille skrivehytte bagerst i haven."
+  },
+  {
+    "id": "jart-15",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "Hvad kaldes den traditionelle japanske kunst, hvor man folder fladt papir til figurer som traner og frøer?",
+    "options": ["Kalligrafi", "Mosaik", "Origami", "Skulptur"],
+    "correctIndex": 2,
+    "funFact": "I japansk tradition er det at folde 1.000 papirtraner et symbol på håb, fred og held."
+  },
+  {
+    "id": "jart-16",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "Hvilket nervøst dyr med et lommeur følger Alice efter i 'Alice i Eventyrland'?",
+    "options": ["Filurkatten", "Syvsoveren", "Den Forlorne Skildpadde", "Den Hvide Kanin"],
+    "correctIndex": 3,
+    "funFact": "Lewis Carroll fandt oprindeligt på historien om Eventyrland højt på en rotur for at underholde tre unge søstre."
+  },
+  {
+    "id": "jart-17",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "Hvilken farve har den brolagte vej, som Dorothy følger til Smaragdbyen i 'Troldmanden fra Oz'?",
+    "options": ["Gul", "Smaragdgrøn", "Rubinrød", "Sølv"],
+    "correctIndex": 0,
+    "funFact": "I L. Frank Baums bog fra 1900 var Dorothys magiske sko faktisk af sølv — de blev først lavet rubinrøde til filmen i 1939!"
+  },
+  {
+    "id": "jart-18",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "Hvilken høflig eventyrbjørn fra Peru går med rød hat og elsker marmelademadder?",
+    "options": ["Peter Plys", "Paddington", "Corduroy", "Baloo"],
+    "correctIndex": 1,
+    "funFact": "Forfatteren Michael Bond opkaldte Paddington efter den travle togstation i London, hvor bjørnen bliver fundet."
+  },
+  {
+    "id": "jart-19",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "Hvilken gnaven grøn skabning forsøger at stjæle julen fra Whoville i Dr. Seuss' berømte julehistorie?",
+    "options": ["Lorax", "Horton", "Grinchen", "Katten med hatten"],
+    "correctIndex": 2,
+    "funFact": "Til sidst i historien opdager Grinchen, at julen handler om mere end gaver — og hans lille hjerte vokser tre størrelser!"
+  },
+  {
+    "id": "jart-20",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "Hvilken Marvel-tegneseriehelt er i virkeligheden teenageren Peter Parker fra New York?",
+    "options": ["Iron Man", "Batman", "Superman", "Spider-Man"],
+    "correctIndex": 3,
+    "funFact": "Stan Lee og Steve Ditko introducerede Spider-Man i 1962 som en af de første unge superhelte, der ikke bare var en hjælper."
+  },
+  {
+    "id": "jart-21",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "Hvad hedder den ædle talende løve i 'Narnia-fortællingerne'?",
+    "options": ["Aslan", "Simba", "Mufasa", "Tumnus"],
+    "correctIndex": 0,
+    "funFact": "Navnet 'Aslan' er faktisk det tyrkiske ord for 'løve'."
+  },
+  {
+    "id": "jart-22",
+    "category": "literature",
+    "difficulty": "easy",
+    "prompt": "Hvad hedder Harry Potters trofaste sneugle i bøgerne?",
+    "options": ["Errol", "Hedvig", "Skævben", "Fawkes"],
+    "correctIndex": 1,
+    "funFact": "Hagrid køber Hedvig i Diagonalstræde som Harrys ellevte fødselsdagsgave."
+  },
+  {
+    "id": "jart-23",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "Hvilken hollandsk maler skabte 'Stjernenat', berømt for sin hvirvlende blå himmel og lysende stjerner?",
+    "options": ["Claude Monet", "Pablo Picasso", "Vincent van Gogh", "Salvador Dalí"],
+    "correctIndex": 2,
+    "funFact": "Vincent van Gogh malede 'Stjernenat' i 1889 ud fra udsigten fra sit soveværelsesvindue i Sydfrankrig."
+  },
+  {
+    "id": "jart-24",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "Hvem er den tøvende hobbit, der drager på eventyr med tretten dværge i 'Hobbitten'?",
+    "options": ["Frodo Sækker", "Samvis Gammegod", "Gandalf", "Bilbo Sækker"],
+    "correctIndex": 3,
+    "funFact": "J.R.R. Tolkien fandt på den berømte åbningslinje til 'Hobbitten', mens han rettede skoleopgaver, og skrev den på et blankt ark!"
+  },
+  {
+    "id": "jart-25",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "Hvilken dansk eventyrforfatter skabte 'Den lille havfrue' og 'Den grimme ælling'?",
+    "options": ["H.C. Andersen", "Astrid Lindgren", "Charles Perrault", "Æsop"],
+    "correctIndex": 0,
+    "funFact": "En verdensberømt bronzestatue af Den lille havfrue sidder på en sten i Københavns havn til ære for hans eventyr."
+  },
+  {
+    "id": "jart-26",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "Hvad hedder den hemmelige træningslejr for halvguder på Long Island i Percy Jackson-serien?",
+    "options": ["Olympen-lejren", "Halvblodslejren", "Titan-lejren", "Athene-lejren"],
+    "correctIndex": 1,
+    "funFact": "I Halvblodslejren bor børnene i hytter efter deres guddommelige forældre og spiller 'Capture the Flag' i fuld rustning!"
+  },
+  {
+    "id": "jart-27",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "Hvad hedder drengen, der er hovedperson og fortæller i 'Wimpy Kid'-bøgerne?",
+    "options": ["Rowley Jefferson", "Nate Wright", "Greg Heffley", "Rodrick Heffley"],
+    "correctIndex": 2,
+    "funFact": "Greg slår allerede på side ét fast, at hans bog er en 'journal' — bestemt IKKE en dagbog!"
+  },
+  {
+    "id": "jart-28",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "Hvilken utrolig superkraft opdager Matilda, at hun har i Roald Dahls bog 'Matilda'?",
+    "options": ["At blive usynlig", "At flyve gennem luften", "At tale med dyr", "At flytte ting med tankens kraft"],
+    "correctIndex": 3,
+    "funFact": "Matilda bruger sin evne til at flytte ting med tankerne (telekinese) til at sætte den frygtelige frøken Trunchbull på plads."
+  },
+  {
+    "id": "jart-29",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "Hvad kaldes japanske tegneserier, som traditionelt læses fra højre mod venstre?",
+    "options": ["Manga", "Haiku", "Kabuki", "Fresko"],
+    "correctIndex": 0,
+    "funFact": "Populære mangaserier som 'One Piece', 'Naruto' og 'Pokémon' læses af millioner af børn og unge verden over."
+  },
+  {
+    "id": "jart-30",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "Hvem skrev trilogien 'The Hunger Games' ('Dødsspillet') om bueskytten Katniss Everdeen?",
+    "options": ["Veronica Roth", "Suzanne Collins", "Lois Lowry", "James Dashner"],
+    "correctIndex": 1,
+    "funFact": "Suzanne Collins fik idéen til 'The Hunger Games', mens hun zappede mellem et realityshow og nyhedsudsendelser i TV."
+  },
+  {
+    "id": "jart-31",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "Hvilken gorgon i græsk mytologi har levende slanger som hår og forvandler enhver, der ser hende i øjnene, til sten?",
+    "options": ["Hydra", "Sfinksen", "Medusa", "Minotauren"],
+    "correctIndex": 2,
+    "funFact": "Helten Perseus besejrede Medusa ved at kigge på hendes spejlbillede i sit blanke bronzeskjold i stedet for direkte på hende."
+  },
+  {
+    "id": "jart-32",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "Hvilken britisk forfatter skabte bogserien om 'Harry Potter'?",
+    "options": ["C.S. Lewis", "Philip Pullman", "Eoin Colfer", "J.K. Rowling"],
+    "correctIndex": 3,
+    "funFact": "Idéen om en ung dreng, der ikke vidste, han var troldmand, dukkede op i J.K. Rowlings hoved på en forsinket togtur til London."
+  },
+  {
+    "id": "jart-33",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "Hvilken berømt spansk kunstner var med til at grundlægge kubismen og malede ansigter af geometriske former?",
+    "options": ["Pablo Picasso", "Leonardo da Vinci", "Rembrandt", "Andy Warhol"],
+    "correctIndex": 0,
+    "funFact": "Pablo Picasso var så flittig en kunstner, at han skabte anslået 50.000 malerier, tegninger, skulpturer og keramikværker."
+  },
+  {
+    "id": "jart-34",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "Hvad hedder menneskedrengen, der vokser op hos ulve i Rudyard Kiplings 'Junglebogen'?",
+    "options": ["Tarzan", "Mowgli", "Bagheera", "Shere Khan"],
+    "correctIndex": 1,
+    "funFact": "I bogen lærer Mowgli 'Junglens Lov' af bjørnen Baloo og den sorte panter Bagheera."
+  },
+  {
+    "id": "jart-35",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "Hvad kaldes et traditionelt japansk digt på tre linjer med 5–7–5 stavelser?",
+    "options": ["En limerick", "En sonet", "Et haiku", "En ballade"],
+    "correctIndex": 2,
+    "funFact": "Traditionelle haikudigte indfanger som regel et enkelt levende øjeblik i naturen eller årstidernes skiften."
+  },
+  {
+    "id": "jart-36",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "Hvem skrev 'Lyntyven' og skabte bogserien om Percy Jackson?",
+    "options": ["Brandon Mull", "Chris Colfer", "Tui T. Sutherland", "Rick Riordan"],
+    "correctIndex": 3,
+    "funFact": "Rick Riordan fandt på Percy Jackson som godnathistorie til sin søn, der elskede græske myter og selv havde ADHD og ordblindhed."
+  },
+  {
+    "id": "jart-37",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "Hvad hedder tordenguden Thors magiske hammer i nordisk mytologi?",
+    "options": ["Mjølner", "Excalibur", "Riptide", "Gungner"],
+    "correctIndex": 0,
+    "funFact": "I nordisk mytologi flyver Mjølner altid tilbage til Thors hånd, når han kaster den — og ugedagen torsdag er opkaldt efter Thor!"
+  },
+  {
+    "id": "jart-38",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "På hvilket verdensberømt kunstmuseum i Paris hænger 'Mona Lisa'?",
+    "options": ["British Museum", "Louvre", "Prado-museet", "Tate Modern"],
+    "correctIndex": 1,
+    "funFact": "Louvre er så kæmpestort, at hvis du kun brugte 30 sekunder på hvert kunstværk, ville det tage måneder at se det hele!"
+  },
+  {
+    "id": "jart-39",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "Hvilken forfatter og tegner skabte både tegneserieserierne 'Kaptajn Underhyler' og 'Hundemand'?",
+    "options": ["Lincoln Peirce", "Mo Willems", "Dav Pilkey", "Kazu Kibuishi"],
+    "correctIndex": 2,
+    "funFact": "Dav Pilkey fandt faktisk på Kaptajn Underhyler og Hundemand allerede i 2. klasse, mens han sad ude på skolegangen og tegnede!"
+  },
+  {
+    "id": "jart-40",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "I hvilken by bor mesterdetektiven Sherlock Holmes i Arthur Conan Doyles mysterier?",
+    "options": ["Paris", "New York", "Dublin", "London"],
+    "correctIndex": 3,
+    "funFact": "Sherlock Holmes' opdigtede adresse, 221B Baker Street, huser i dag et rigtigt Sherlock Holmes-museum i London."
+  },
+  {
+    "id": "jart-41",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "Hvilken fransk impressionistisk maler malede mere end 250 billeder af lysende åkander i sin havedam?",
+    "options": ["Claude Monet", "Henri Matisse", "Edgar Degas", "Paul Cézanne"],
+    "correctIndex": 0,
+    "funFact": "Claude Monet anlagde selv sin japansk inspirerede bro og dam i Giverny i Frankrig for at kunne male den i alle årstider."
+  },
+  {
+    "id": "jart-42",
+    "category": "literature",
+    "difficulty": "medium",
+    "prompt": "Hvilken hæsblæsende magisk sport spilles på flyvende kosteskafter i 'Harry Potter'-bøgerne?",
+    "options": ["Kuglespil", "Quidditch", "Troldmandsskak", "Trekampen"],
+    "correctIndex": 1,
+    "funFact": "At fange det lille bevingede Gyldne Lyn giver holdet 150 point og afgør hele Quidditch-kampen."
+  },
+  {
+    "id": "jart-43",
+    "category": "literature",
+    "difficulty": "hard",
+    "prompt": "Hvilket tysk brødrepar indsamlede og udgav klassiske eventyr som 'Hans og Grete' og 'Snehvide'?",
+    "options": ["Brødrene Wright", "Brødrene Lumière", "Brødrene Grimm", "Brødrene Montgolfier"],
+    "correctIndex": 2,
+    "funFact": "Jacob og Wilhelm Grimm udgav deres første eventyrsamling i 1812 for at bevare gamle tyske folkeeventyr."
+  },
+  {
+    "id": "jart-44",
+    "category": "literature",
+    "difficulty": "hard",
+    "prompt": "Hvilken fransk science fiction-pioner skrev 'En verdensomsejling under havet' og 'Jorden rundt i 80 dage'?",
+    "options": ["Victor Hugo", "Alexandre Dumas", "H.G. Wells", "Jules Verne"],
+    "correctIndex": 3,
+    "funFact": "Jules Verne forestillede sig elektriske ubåde og måneraketter allerede i 1860'erne — længe før ingeniører byggede dem!"
+  },
+  {
+    "id": "jart-45",
+    "category": "literature",
+    "difficulty": "hard",
+    "prompt": "Hvilken berømt engelsk dramatiker skrev 'Romeo og Julie', 'Hamlet' og 'En skærsommernatsdrøm'?",
+    "options": ["William Shakespeare", "Charles Dickens", "Jane Austen", "Mark Twain"],
+    "correctIndex": 0,
+    "funFact": "William Shakespeare opfandt eller udbredte hundredvis af engelske hverdagsord som 'eyeball', 'bedroom' og 'alligator'!"
+  },
+  {
+    "id": "jart-46",
+    "category": "literature",
+    "difficulty": "hard",
+    "prompt": "Hvilken norsk kunstner malede det ikoniske, hvirvlende mesterværk 'Skriget'?",
+    "options": ["Gustav Klimt", "Edvard Munch", "Frida Kahlo", "Johannes Vermeer"],
+    "correctIndex": 1,
+    "funFact": "Edvard Munch lavede faktisk fire forskellige udgaver af 'Skriget', inspireret af en dramatisk blodrød solnedgang over Oslo."
+  },
+  {
+    "id": "jart-47",
+    "category": "literature",
+    "difficulty": "hard",
+    "prompt": "Hvem er den berømte enbenede pirat med en papegøje i Robert Louis Stevensons eventyrroman 'Skatteøen'?",
+    "options": ["Kaptajn Klo", "Sortskæg", "Long John Silver", "Kaptajn Jack Sparrow"],
+    "correctIndex": 2,
+    "funFact": "Mange af vores billeder af pirater — skattekort med et X, træben og talende papegøjer — stammer stort set fra 'Skatteøen'!"
+  },
+  {
+    "id": "jart-48",
+    "category": "literature",
+    "difficulty": "hard",
+    "prompt": "Hvad var det rigtige navn på den elskede børnebogsforfatter, der skrev under kunstnernavnet Dr. Seuss?",
+    "options": ["Samuel Clemens", "Eric Blair", "Charles Dodgson", "Theodor Geisel"],
+    "correctIndex": 3,
+    "funFact": "Seuss var faktisk Theodor Geisels mellemnavn og hans mors pigenavn — og han var slet ikke rigtig læge!"
+  },
+  {
+    "id": "jart-49",
+    "category": "literature",
+    "difficulty": "hard",
+    "prompt": "Hvilken italiensk renæssancemester malede det kæmpe loft i Det Sixtinske Kapel i Vatikanstaten?",
+    "options": ["Michelangelo", "Donatello", "Rafael", "Botticelli"],
+    "correctIndex": 0,
+    "funFact": "Michelangelo brugte fire år stående på høje stilladser med nakken bøjet tilbage for at male over 300 figurer i loftet."
+  },
+  {
+    "id": "jart-50",
+    "category": "literature",
+    "difficulty": "hard",
+    "prompt": "Hvad hedder den ildspyende drage, der vogter skatten under Ensomhedsbjerget i 'Hobbitten'?",
+    "options": ["Tandløs", "Smaug", "Falkor", "Mushu"],
+    "correctIndex": 1,
+    "funFact": "Smaugs mave var dækket af diamanter og guld efter at have sovet på skatten i århundreder — undtagen ét lille bart sted."
+  }
+]

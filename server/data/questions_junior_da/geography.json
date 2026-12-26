@@ -1,0 +1,452 @@
+[
+  {
+    "id": "jgeo-1",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvad er det største ocean på Jorden?",
+    "options": ["Atlanterhavet", "Det Indiske Ocean", "Stillehavet", "Ishavet"],
+    "correctIndex": 2,
+    "funFact": "Stillehavet dækker omkring en tredjedel af hele Jordens overflade og er større end alle kontinenterne tilsammen."
+  },
+  {
+    "id": "jgeo-2",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "På hvilket kontinent ligger Egypten?",
+    "options": ["Afrika", "Asien", "Europa", "Sydamerika"],
+    "correctIndex": 0,
+    "funFact": "Selvom det meste af Egypten ligger i Afrika, strækker Sinai-halvøen sig faktisk over i Asien."
+  },
+  {
+    "id": "jgeo-3",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "I hvilket land finder man Eiffeltårnet?",
+    "options": ["Italien", "Spanien", "Belgien", "Frankrig"],
+    "correctIndex": 3,
+    "funFact": "Eiffeltårnet vokser op til 15 centimeter om sommeren, fordi varmen får jernet til at udvide sig."
+  },
+  {
+    "id": "jgeo-4",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvad er hovedstaden i Japan?",
+    "options": ["Kyoto", "Tokyo", "Osaka", "Hiroshima"],
+    "correctIndex": 1,
+    "funFact": "Tokyo er verdens mest folkerige storbyområde med over 37 millioner mennesker i og omkring byen."
+  },
+  {
+    "id": "jgeo-5",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket land er berømt for kænguruer og Great Barrier Reef?",
+    "options": ["New Zealand", "Sydafrika", "Australien", "Indonesien"],
+    "correctIndex": 2,
+    "funFact": "Great Barrier Reef er verdens største levende struktur og kan endda ses helt ude fra rummet."
+  },
+  {
+    "id": "jgeo-6",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket isdækket kontinent har ingen lande og ingen faste indbyggere?",
+    "options": ["Antarktis", "Grønland", "Island", "Arktis"],
+    "correctIndex": 0,
+    "funFact": "Antarktis rummer omkring 90 % af verdens is og er faktisk Jordens største ørken, fordi der falder så lidt nedbør."
+  },
+  {
+    "id": "jgeo-7",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvad er verdens største land målt på areal?",
+    "options": ["Canada", "Rusland", "Kina", "USA"],
+    "correctIndex": 1,
+    "funFact": "Rusland er så bredt, at det strækker sig over 11 forskellige tidszoner fra Europa til Stillehavet."
+  },
+  {
+    "id": "jgeo-8",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket lands flag har et knaldrødt ahornblad i midten?",
+    "options": ["Schweiz", "Østrig", "Danmark", "Canada"],
+    "correctIndex": 3,
+    "funFact": "Canada tog officielt sit berømte flag med ahornbladet i brug i 1965 efter at have diskuteret hundredvis af forslag."
+  },
+  {
+    "id": "jgeo-9",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "I hvilket land ligger Den Kinesiske Mur?",
+    "options": ["Kina", "Mongoliet", "Japan", "Sydkorea"],
+    "correctIndex": 0,
+    "funFact": "Lægger man alle dele af Den Kinesiske Mur sammen, strækker den sig over mere end 21.000 kilometer."
+  },
+  {
+    "id": "jgeo-10",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvad er hovedstaden i Storbritannien?",
+    "options": ["Manchester", "Edinburgh", "London", "Dublin"],
+    "correctIndex": 2,
+    "funFact": "Londons metro, der åbnede i 1863, er verdens ældste undergrundsbane."
+  },
+  {
+    "id": "jgeo-11",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket europæisk land har form som en kæmpe støvle på et landkort?",
+    "options": ["Grækenland", "Italien", "Portugal", "Kroatien"],
+    "correctIndex": 1,
+    "funFact": "På et kort ligner øen Sicilien en fodbold lige ved snuden af den italienske støvle."
+  },
+  {
+    "id": "jgeo-12",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvad er verdens højeste bjerg over havets overflade?",
+    "options": ["Kilimanjaro", "Fuji", "Mont Blanc", "Mount Everest"],
+    "correctIndex": 3,
+    "funFact": "Mount Everest er 8.849 meter højt og vokser stadig med et par millimeter hvert år."
+  },
+  {
+    "id": "jgeo-13",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "I hvilken amerikansk by står Frihedsgudinden?",
+    "options": ["New York City", "Washington, D.C.", "Boston", "Chicago"],
+    "correctIndex": 0,
+    "funFact": "Frankrig gav Frihedsgudinden som gave til USA, og dens kobberoverflade blev grøn med tiden på grund af vejret."
+  },
+  {
+    "id": "jgeo-14",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvad er verdens største varme ørken?",
+    "options": ["Den Arabiske Ørken", "Mojaveørkenen", "Sahara", "Kalahariørkenen"],
+    "correctIndex": 2,
+    "funFact": "Sahara-ørkenen i Nordafrika er omtrent på størrelse med hele USA."
+  },
+  {
+    "id": "jgeo-15",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket sydamerikansk land er berømt for Amazonas-regnskoven og Rio de Janeiro?",
+    "options": ["Argentina", "Brasilien", "Colombia", "Chile"],
+    "correctIndex": 1,
+    "funFact": "Brasilien er det eneste land i Sydamerika, hvor portugisisk er hovedsproget."
+  },
+  {
+    "id": "jgeo-16",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvad hedder den tænkte linje, der deler Jorden i den nordlige og den sydlige halvkugle?",
+    "options": ["Nulmeridianen", "Krebsens vendekreds", "Polarkredsen", "Ækvator"],
+    "correctIndex": 3,
+    "funFact": "Landet Ecuador er opkaldt efter Ækvator, som løber lige tværs gennem landet."
+  },
+  {
+    "id": "jgeo-17",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "I hvilket land kan man besøge det hvide marmormonument Taj Mahal?",
+    "options": ["Indien", "Thailand", "Marokko", "Tyrkiet"],
+    "correctIndex": 0,
+    "funFact": "Taj Mahal ser ud til at skifte farve fra lyserød om morgenen til gylden i måneskin."
+  },
+  {
+    "id": "jgeo-18",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvad er hovedstaden i Spanien?",
+    "options": ["Barcelona", "Sevilla", "Madrid", "Lissabon"],
+    "correctIndex": 2,
+    "funFact": "Madrid ligger over 650 meter over havets overflade, hvilket gør den til en af Europas højest beliggende hovedstæder."
+  },
+  {
+    "id": "jgeo-19",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket ocean adskiller Nordamerika fra Europa?",
+    "options": ["Stillehavet", "Atlanterhavet", "Det Indiske Ocean", "Sydhavet"],
+    "correctIndex": 1,
+    "funFact": "Atlanterhavet bliver langsomt et par centimeter bredere hvert år, fordi jordpladerne driver fra hinanden."
+  },
+  {
+    "id": "jgeo-20",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvilket europæisk land er berømt for vindmøller, tulipanmarker og cykler?",
+    "options": ["Tyskland", "Sverige", "Belgien", "Holland"],
+    "correctIndex": 3,
+    "funFact": "Der er flere cykler end mennesker i Holland — over 22 millioner cykler i hele landet."
+  },
+  {
+    "id": "jgeo-21",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvor mange kontinenter er der på Jorden?",
+    "options": ["7", "5", "6", "8"],
+    "correctIndex": 0,
+    "funFact": "Asien er det største kontinent både på areal og befolkning og huser mere end halvdelen af alle mennesker på Jorden."
+  },
+  {
+    "id": "jgeo-22",
+    "category": "geography",
+    "difficulty": "easy",
+    "prompt": "Hvad er hovedstaden i Tyskland?",
+    "options": ["München", "Hamborg", "Berlin", "Frankfurt"],
+    "correctIndex": 2,
+    "funFact": "Berlin har flere broer end Venedig — omkring 960 broer over byens floder og kanaler."
+  },
+  {
+    "id": "jgeo-23",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken flod fører mere vand end nogen anden flod på Jorden?",
+    "options": ["Nilen", "Amazonfloden", "Mississippifloden", "Yangtze"],
+    "correctIndex": 1,
+    "funFact": "Omkring en femtedel af alt ferskvand fra floder, der løber ud i verdenshavene, kommer fra Amazonfloden alene."
+  },
+  {
+    "id": "jgeo-24",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvad er verdens mindste land målt på areal?",
+    "options": ["Monaco", "San Marino", "Liechtenstein", "Vatikanstaten"],
+    "correctIndex": 3,
+    "funFact": "Vatikanstaten ligger midt i Rom og er så lille, at man kan gå på tværs af landet på under 20 minutter."
+  },
+  {
+    "id": "jgeo-25",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "I hvilket land ligger inkaernes berømte bjergruiner Machu Picchu?",
+    "options": ["Peru", "Mexico", "Brasilien", "Bolivia"],
+    "correctIndex": 0,
+    "funFact": "Inkaernes bygmestre tilpassede stenene i Machu Picchu så præcist, at ikke engang et stykke papir kan klemmes ind imellem dem."
+  },
+  {
+    "id": "jgeo-26",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvad er hovedstaden i Canada?",
+    "options": ["Toronto", "Vancouver", "Ottawa", "Montreal"],
+    "correctIndex": 2,
+    "funFact": "Hver vinter fryser Rideau-kanalen i Ottawa til og bliver en af verdens største udendørs skøjtebaner."
+  },
+  {
+    "id": "jgeo-27",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "I hvilken mægtig bjergkæde ligger Mount Everest?",
+    "options": ["Alperne", "Himalaya", "Rocky Mountains", "Andesbjergene"],
+    "correctIndex": 1,
+    "funFact": "Navnet Himalaya kommer fra sanskrit og betyder 'sneens bolig'."
+  },
+  {
+    "id": "jgeo-28",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvad er hovedstaden i Australien?",
+    "options": ["Sydney", "Melbourne", "Perth", "Canberra"],
+    "correctIndex": 3,
+    "funFact": "Canberra blev bygget specielt som hovedstad i 1913, fordi Sydney og Melbourne ikke kunne blive enige."
+  },
+  {
+    "id": "jgeo-29",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken amerikansk delstat består udelukkende af vulkanøer i Stillehavet?",
+    "options": ["Hawaii", "Alaska", "Florida", "Californien"],
+    "correctIndex": 0,
+    "funFact": "Vulkanen Mauna Kea på Hawaii er faktisk højere end Mount Everest, hvis man måler den fra bunden dybt under havet."
+  },
+  {
+    "id": "jgeo-30",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilket nordisk øland kaldes 'Landet af ild og is'?",
+    "options": ["Norge", "Finland", "Island", "Danmark"],
+    "correctIndex": 2,
+    "funFact": "Island har mere end 130 vulkaner side om side med gigantiske gletsjere, varme kilder og gejsere."
+  },
+  {
+    "id": "jgeo-31",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvad er verdens største ø, der ikke er et kontinent?",
+    "options": ["Madagaskar", "Grønland", "Borneo", "Storbritannien"],
+    "correctIndex": 1,
+    "funFact": "Omkring 80 % af Grønland er dækket af en enorm indlandsis, der er op til 3 kilometer tyk."
+  },
+  {
+    "id": "jgeo-32",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken berømt afrikansk flod løber mod nord ud i Middelhavet?",
+    "options": ["Congofloden", "Zambezi", "Nigerfloden", "Nilen"],
+    "correctIndex": 3,
+    "funFact": "Nilen løber gennem 11 afrikanske lande og er omkring 6.650 kilometer lang."
+  },
+  {
+    "id": "jgeo-33",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken italiensk by er bygget på mere end 100 øer forbundet af kanaler?",
+    "options": ["Venedig", "Firenze", "Milano", "Napoli"],
+    "correctIndex": 0,
+    "funFact": "I stedet for biler og busser kommer man rundt i gamle Venedig med vandbusser, både og gondoler."
+  },
+  {
+    "id": "jgeo-34",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvad er hovedstaden i Sydkorea?",
+    "options": ["Busan", "Pyongyang", "Seoul", "Taipei"],
+    "correctIndex": 2,
+    "funFact": "Seoul blander 600 år gamle kongeslotte lige ved siden af futuristiske skyskrabere og hurtige metrolinjer."
+  },
+  {
+    "id": "jgeo-35",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken kæmpe kløft i Arizona blev skåret ud af Coloradofloden?",
+    "options": ["Bryce Canyon", "Grand Canyon", "Death Valley", "Yosemite Valley"],
+    "correctIndex": 1,
+    "funFact": "Grand Canyon er over 1,6 kilometer dyb visse steder og afslører klippeslag, der er næsten to milliarder år gamle."
+  },
+  {
+    "id": "jgeo-36",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilket land ligger i både Europa og Asien og huser storbyen Istanbul?",
+    "options": ["Grækenland", "Egypten", "Rumænien", "Tyrkiet"],
+    "correctIndex": 3,
+    "funFact": "I Istanbul kan man krydse fra Europa til Asien på få minutter med bro, færge eller tog under havet."
+  },
+  {
+    "id": "jgeo-37",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilke berømte vandfald ligger på grænsen mellem Canada og USA?",
+    "options": ["Niagara Falls", "Victoria Falls", "Angel Falls", "Iguazu-vandfaldene"],
+    "correctIndex": 0,
+    "funFact": "Over 2,8 millioner liter vand fosser ud over Niagara Falls hvert eneste sekund."
+  },
+  {
+    "id": "jgeo-38",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilken vulkan nær Napoli begravede oldtidens romerske by Pompeji?",
+    "options": ["Etna", "Olympen", "Vesuv", "Stromboli"],
+    "correctIndex": 2,
+    "funFact": "Vesuv gik i udbrud i år 79 e.Kr. og begravede Pompeji under flere meter aske, som bevarede gaderne."
+  },
+  {
+    "id": "jgeo-39",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilket land har et kvadratisk rødt flag med et stort hvidt kors i midten?",
+    "options": ["Østrig", "Schweiz", "Polen", "Sverige"],
+    "correctIndex": 1,
+    "funFact": "Schweiz og Vatikanstaten er verdens eneste to lande med helt kvadratiske nationalflag."
+  },
+  {
+    "id": "jgeo-40",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvad er hovedstaden i Egypten?",
+    "options": ["Alexandria", "Luxor", "Rabat", "Kairo"],
+    "correctIndex": 3,
+    "funFact": "De berømte pyramider i Giza står lige i udkanten af storbyen Kairo."
+  },
+  {
+    "id": "jgeo-41",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilket kontinent har flest selvstændige lande?",
+    "options": ["Afrika", "Asien", "Europa", "Nordamerika"],
+    "correctIndex": 0,
+    "funFact": "Afrika har 54 anerkendte selvstændige lande — flere end noget andet kontinent på Jorden."
+  },
+  {
+    "id": "jgeo-42",
+    "category": "geography",
+    "difficulty": "medium",
+    "prompt": "Hvilket skandinavisk land er berømt for sine dybe fjorde og midnatssolen?",
+    "options": ["Danmark", "Tyskland", "Norge", "Irland"],
+    "correctIndex": 2,
+    "funFact": "I Nordnorge går solen slet ikke ned i løbet af sommeren, så den lyser 24 timer i døgnet."
+  },
+  {
+    "id": "jgeo-43",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvad hedder den dybeste kendte grav i verdenshavene?",
+    "options": ["Javagraven", "Marianergraven", "Puerto Rico-graven", "Tongagraven"],
+    "correctIndex": 1,
+    "funFact": "Hvis man satte Mount Everest ned på bunden af Marianergraven, ville toppen stadig være over 2 kilometer under vand."
+  },
+  {
+    "id": "jgeo-44",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvad er verdens længste bjergkæde på land?",
+    "options": ["Himalaya", "Rocky Mountains", "Alperne", "Andesbjergene"],
+    "correctIndex": 3,
+    "funFact": "Andesbjergene strækker sig omkring 7.000 kilometer ned langs vestkysten af Sydamerika gennem syv lande."
+  },
+  {
+    "id": "jgeo-45",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilket land har verdens eneste nationalflag formet som to trekanter oven på hinanden?",
+    "options": ["Nepal", "Bhutan", "Sri Lanka", "Cambodja"],
+    "correctIndex": 0,
+    "funFact": "Nepals unikke flag symboliserer både bjergtoppene i Himalaya samt solen og månen."
+  },
+  {
+    "id": "jgeo-46",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken ekstremt salt sø mellem Jordan og Israel får badende til at flyde helt ubesværet?",
+    "options": ["Det Røde Hav", "Sortehavet", "Det Døde Hav", "Det Kaspiske Hav"],
+    "correctIndex": 2,
+    "funFact": "Det Døde Hav er næsten ti gange mere salt end havvand og ligger over 430 meter under havets overflade."
+  },
+  {
+    "id": "jgeo-47",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvad er hovedstaden i New Zealand?",
+    "options": ["Auckland", "Wellington", "Christchurch", "Queenstown"],
+    "correctIndex": 1,
+    "funFact": "Wellington er verdens sydligste hovedstad i noget selvstændigt land."
+  },
+  {
+    "id": "jgeo-48",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken enorm kold ørken strækker sig over det nordlige Kina og sydlige Mongoliet?",
+    "options": ["Atacamaørkenen", "Kalahariørkenen", "Tharørkenen", "Gobiørkenen"],
+    "correctIndex": 3,
+    "funFact": "Gobiørkenen er berømt blandt dinosaurforskere, fordi den er fyldt med velbevarede fossiler og dinosauræg."
+  },
+  {
+    "id": "jgeo-49",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken stor afrikansk østat er det naturlige hjemsted for vilde lemurer?",
+    "options": ["Madagaskar", "Zanzibar", "Sri Lanka", "Tasmanien"],
+    "correctIndex": 0,
+    "funFact": "Fordi Madagaskar blev skilt fra resten af Afrika for millioner af år siden, findes de fleste af øens dyr ikke andre steder i verden."
+  },
+  {
+    "id": "jgeo-50",
+    "category": "geography",
+    "difficulty": "hard",
+    "prompt": "Hvilken berømt menneskeskabt kanal giver skibe en genvej mellem Atlanterhavet og Stillehavet?",
+    "options": ["Suezkanalen", "Eriekanalen", "Panamakanalen", "Kielerkanalen"],
+    "correctIndex": 2,
+    "funFact": "Ved hjælp af kæmpe sluser, der virker som skibselevatorer, sparer Panamakanalen skibene for en 13.000 kilometer lang omvej rundt om Sydamerika."
+  }
+]

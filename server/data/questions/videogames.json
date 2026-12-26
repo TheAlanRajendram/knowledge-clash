@@ -2,15 +2,15 @@
   {
     "id": "vid-1",
     "category": "videogames",
-    "prompt": "Before becoming Mario, what simple nickname did Nintendo's mustachioed hero go by in the original 1981 'Donkey Kong' arcade cabinet?",
+    "prompt": "Which giant, spiked, fire-breathing turtle king is Mario’s arch-nemesis who repeatedly kidnaps Princess Peach?",
     "options": [
-      "Red Cap",
-      "Plumber Pete",
-      "Jumpman",
-      "Mr. Video"
+      "Wario",
+      "Donkey Kong",
+      "Bowser",
+      "King Boo"
     ],
     "correctIndex": 2,
-    "funFact": "Nintendo of America later renamed him Mario after Mario Segale, the landlord of their Seattle warehouse.",
+    "funFact": "In Japan, Bowser is known as \"Koopa,\" named by Shigeru Miyamoto after the hearty Korean soup dish gukbap.",
     "difficulty": "easy"
   },
   {
@@ -66,7 +66,7 @@
       "Jigglypuff"
     ],
     "correctIndex": 0,
-    "funFact": "Kirby was originally drawn as a simple placeholder blob by 19-year-old creator Masahiro Sakurai, who grew so fond of the doodle that it became final.",
+    "funFact": "Kirby started as a simple placeholder blob by 19-year-old creator Masahiro Sakurai, who grew too attached to replace it.",
     "difficulty": "easy"
   },
   {
@@ -123,7 +123,7 @@
     ],
     "correctIndex": 2,
     "funFact": "Collecting all 120 Stars unlocks a cannon outside Peach's Castle that launches Mario onto the roof to meet Yoshi.",
-    "difficulty": "medium"
+    "difficulty": "hard"
   },
   {
     "id": "vid-10",
@@ -137,7 +137,7 @@
     ],
     "correctIndex": 2,
     "funFact": "Rare built the game's lush visuals on expensive Silicon Graphics workstations, convincing stunned players it was running on next-gen hardware.",
-    "difficulty": "medium"
+    "difficulty": "hard"
   },
   {
     "id": "vid-11",
@@ -240,21 +240,21 @@
   {
     "id": "vid-18",
     "category": "videogames",
-    "prompt": "In the cult-classic SNES RPG 'EarthBound' (Mother 2), what suburban town does the baseball-cap-wearing hero Ness call home?",
+    "prompt": "Which greedy, yellow-capped antihero debuted as Mario’s villainous rival in 1992’s \"Super Mario Land 2\" before starring in his own games?",
     "options": [
-      "Fourside",
-      "Twoson",
-      "Threed",
-      "Onett"
+      "Waluigi",
+      "Bowser Jr.",
+      "Nabbit",
+      "Wario"
     ],
     "correctIndex": 3,
-    "funFact": "Creator Shigesato Itoi cleverly hid English numbers inside the towns' names: Onett (1), Twoson (2), Threed (3), and Fourside (4).",
-    "difficulty": "hard"
+    "funFact": "His name combines \"Mario\" with the Japanese word \"warui\" (bad), and his upside-down M forms a bold W.",
+    "difficulty": "medium"
   },
   {
     "id": "vid-19",
     "category": "videogames",
-    "prompt": "Before Western audiences met Marth and Roy in 'Super Smash Bros. Melee', which tactical Nintendo RPG series was famous in Japan for permanent character death?",
+    "prompt": "Before Marth and Roy debuted in \"Super Smash Bros. Melee,\" which tactical Nintendo RPG series was famed for permanent character death?",
     "options": [
       "Golden Sun",
       "Advance Wars",
@@ -276,13 +276,13 @@
       "King Boo"
     ],
     "correctIndex": 2,
-    "funFact": "K. Rool is a pun on 'cruel', and he adopts fresh personas across sequels including pirate Kaptain K. Rool and mad scientist Baron K. Roolenstein.",
+    "funFact": "K. Rool is a pun on \"cruel,\" adopting wild alter egos like pirate Kaptain K. Rool in later sequels.",
     "difficulty": "hard"
   },
   {
     "id": "vid-21",
     "category": "videogames",
-    "prompt": "In 'Super Mario Bros.', what clever memory-saving graphic trick did Nintendo artists use for both the clouds in the sky and the bushes on the ground?",
+    "prompt": "In \"Super Mario Bros.,\" what clever memory-saving graphic trick did Nintendo artists use for both sky clouds and ground bushes?",
     "options": [
       "Recolored Bowser shells as floating clouds",
       "Flipped upside-down Goombas into shrubs",
@@ -290,7 +290,7 @@
       "Stretched Warp Pipe tiles into bushes"
     ],
     "correctIndex": 2,
-    "funFact": "Because the entire original game had to squeeze into just 40 kilobytes, artists recycled shapes wherever possible—a tiny fraction of a modern photo.",
+    "funFact": "Because the entire NES classic had to fit inside just 40 kilobytes, artists recycled every sprite they possibly could.",
     "difficulty": "hard"
   },
   {
@@ -305,7 +305,7 @@
     ],
     "correctIndex": 2,
     "funFact": "Players can even grow money trees by burying bags of Bells inside glowing golden spots on the ground.",
-    "difficulty": "hard"
+    "difficulty": "easy"
   },
   {
     "id": "vid-23",
@@ -374,7 +374,7 @@
       "Master Ball"
     ],
     "correctIndex": 3,
-    "funFact": "Players typically receive only one Master Ball per main-series game, inspiring decades of debates over whether to save it for Mewtwo or a roaming legendary.",
+    "funFact": "Players usually get just one Master Ball per game, sparking decades of debate over whether to save it for Mewtwo.",
     "difficulty": "easy"
   },
   {
@@ -388,7 +388,7 @@
       "Pikmin Bloom"
     ],
     "correctIndex": 2,
-    "funFact": "Pokémon GO evolved directly out of a viral 2014 Google Maps April Fools' Day prank that let users catch Pokémon on map pins.",
+    "funFact": "Pokémon GO evolved directly from a viral 2014 Google Maps April Fools’ prank that let users catch Pokémon on maps.",
     "difficulty": "easy"
   },
   {
@@ -431,7 +431,7 @@
     ],
     "correctIndex": 3,
     "funFact": "In Japan, the animated series protagonist Ash Ketchum is named 'Satoshi' in tribute to Tajiri.",
-    "difficulty": "medium"
+    "difficulty": "hard"
   },
   {
     "id": "vid-32",
@@ -501,7 +501,7 @@
     ],
     "correctIndex": 2,
     "funFact": "Chozo statues holding glowing power-up spheres remain one of the most recognizable landmarks across the Metroid universe.",
-    "difficulty": "medium"
+    "difficulty": "hard"
   },
   {
     "id": "vid-37",
@@ -528,27 +528,27 @@
       "Crimson Tide"
     ],
     "correctIndex": 2,
-    "funFact": "Early fans initially scoffed at Wind Waker's bright cel-shaded cartoon style, yet it aged far more gracefully than darker games from the same era.",
+    "funFact": "Fans initially mocked Wind Waker’s bright cartoon art, yet its cel-shaded look aged far better than grittier contemporaries.",
     "difficulty": "medium"
   },
   {
     "id": "vid-39",
     "category": "videogames",
-    "prompt": "Which Austin, Texas studio—initially a risky newcomer—surprised critics in 2002 by successfully reinventing Metroid in first-person with 'Metroid Prime'?",
+    "prompt": "In the original 1996 Pokémon Red and Blue games, how many distinct species made up the complete first-generation Pokédex?",
     "options": [
-      "MercurySteam",
-      "Silicon Knights",
-      "Retro Studios",
-      "Next Level Games"
+      "100",
+      "125",
+      "151",
+      "200"
     ],
     "correctIndex": 2,
-    "funFact": "Metroid Prime won widespread Game of the Year honors and remains one of the highest-rated titles on Metacritic.",
-    "difficulty": "hard"
+    "funFact": "Programmer Shigeki Morimoto secretly slipped #151, the mythical Pokémon Mew, into leftover cartridge memory just weeks before launch.",
+    "difficulty": "medium"
   },
   {
     "id": "vid-40",
     "category": "videogames",
-    "prompt": "In the original 'Pokémon Red and Blue' for Game Boy, what infamous glitch creature appears along Cinnabar Island's coast as a scrambled block of pixels?",
+    "prompt": "In the original \"Pokémon Red and Blue,\" what infamous glitch creature appears along Cinnabar Island’s coast as scrambled pixels?",
     "options": [
       "MissingNo.",
       "Glitch Mew",
@@ -599,7 +599,7 @@
     ],
     "correctIndex": 1,
     "funFact": "In the Japanese diaries found inside the ruined mansion, scientists note that Mewtwo was born on February 6.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "id": "vid-44",
@@ -612,7 +612,7 @@
       "Koji Kondo"
     ],
     "correctIndex": 3,
-    "funFact": "Kondo originally planned to use Maurice Ravel's 'Boléro' for Zelda's title screen until realizing copyright rules forced him to compose an original anthem overnight.",
+    "funFact": "Kondo planned to use Ravel’s \"Boléro\" for Zelda until copyright rules forced him to write an original anthem overnight.",
     "difficulty": "hard"
   },
   {
@@ -655,7 +655,7 @@
     ],
     "correctIndex": 0,
     "funFact": "Creators Neil Druckmann and Bruce Straley were inspired by a BBC 'Planet Earth' clip showing Cordyceps hijacking ants in the rainforest.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "vid-48",
@@ -724,7 +724,7 @@
       "Hideki Kamiya"
     ],
     "correctIndex": 0,
-    "funFact": "In the 1998 PlayStation classic, players had to physically plug their controller into Port 2 so telepathic boss Psycho Mantis couldn't 'read their mind'.",
+    "funFact": "In the 1998 PlayStation classic, players plugged their controller into Port 2 so telepathic boss Psycho Mantis couldn’t read inputs.",
     "difficulty": "medium"
   },
   {
@@ -752,7 +752,7 @@
       "Gran Turismo"
     ],
     "correctIndex": 3,
-    "funFact": "Gran Turismo's GT Academy program proved so realistic that top gamers actually graduated to race real cars at the 24 Hours of Le Mans.",
+    "funFact": "Gran Turismo’s GT Academy proved so authentic that top gamers actually graduated to race real cars at Le Mans.",
     "difficulty": "medium"
   },
   {
@@ -836,7 +836,7 @@
       "Ridley"
     ],
     "correctIndex": 1,
-    "funFact": "Copeland actually played through early builds of every Spyro level so he could tailor each upbeat track to the pace of gliding and charging.",
+    "funFact": "Copeland played through early builds of every Spyro level to tailor each upbeat track to the pace of gliding.",
     "difficulty": "hard"
   },
   {
@@ -850,7 +850,7 @@
       "Big Daddy"
     ],
     "correctIndex": 1,
-    "funFact": "Creature designer Masahiro Ito modeled Pyramid Head's sharp geometric helm partly on the angled armor of World War II German King Tiger tanks.",
+    "funFact": "Designer Masahiro Ito modeled Pyramid Head’s angular helmet partly on the sloped armor of WWII German King Tiger tanks.",
     "difficulty": "hard"
   },
   {
@@ -878,7 +878,7 @@
       "Sega Dreamcast"
     ],
     "correctIndex": 0,
-    "funFact": "Halo also began life as a real-time strategy game before evolving into a third-person shooter and finally the FPS that defined console gaming.",
+    "funFact": "Halo began as a real-time strategy game before shifting to a third-person shooter and finally an iconic console FPS.",
     "difficulty": "hard"
   },
   {
@@ -898,7 +898,7 @@
   {
     "id": "vid-65",
     "category": "videogames",
-    "prompt": "Which delightful 2024 PlayStation 5 platformer starring a tiny white-and-blue robot celebrating 30 years of PlayStation history won Game of the Year at The Game Awards?",
+    "prompt": "Which 2024 PlayStation 5 platformer starring a tiny white-and-blue robot celebrating 30 years of PlayStation won Game of the Year?",
     "options": [
       "Returnal",
       "Sackboy: A Big Adventure",
@@ -949,7 +949,7 @@
     ],
     "correctIndex": 2,
     "funFact": "Its name comes from a real carpenter's 'plumb bob'—a weighted pointed metal pendant suspended from a string to check vertical alignment.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "vid-69",
@@ -976,7 +976,7 @@
       "World of Warcraft"
     ],
     "correctIndex": 3,
-    "funFact": "In 2005, an accidental 'Corrupted Blood' plague bug inside World of Warcraft was so realistic that real-world epidemiologists published academic studies on it.",
+    "funFact": "In 2005, an accidental in-game plague bug in World of Warcraft was so realistic that real epidemiologists studied it.",
     "difficulty": "easy"
   },
   {
@@ -1046,8 +1046,8 @@
       "Myst"
     ],
     "correctIndex": 3,
-    "funFact": "Myst's gorgeous pre-rendered island worlds were a major reason families rushed out to buy CD-ROM drives for their home PCs in the 1990s.",
-    "difficulty": "medium"
+    "funFact": "Myst’s lush pre-rendered island worlds convinced millions of 1990s families to buy CD-ROM drives for their home PCs.",
+    "difficulty": "hard"
   },
   {
     "id": "vid-76",
@@ -1130,13 +1130,13 @@
       "Abraham Lincoln"
     ],
     "correctIndex": 1,
-    "funFact": "Sid Meier later confirmed in his 2020 memoir that the original integer-underflow bug never actually existed—though Firaxis intentionally added 'Nuclear Gandhi' as an Easter egg in 'Civilization V'!",
+    "funFact": "Sid Meier later revealed the original underflow bug was a myth—though Firaxis intentionally added \"Nuclear Gandhi\" in Civilization V.",
     "difficulty": "hard"
   },
   {
     "id": "vid-82",
     "category": "videogames",
-    "prompt": "In 2005, what viral 'World of Warcraft' raid clip featured a player recklessly charging into a room of dragon whelps while screaming his own character's name?",
+    "prompt": "In 2005, what viral \"World of Warcraft\" raid clip showed a player recklessly charging into dragon whelps while screaming his own name?",
     "options": [
       "Corrupted Blood",
       "South Park Sword",
@@ -1256,7 +1256,7 @@
       "Slime Rancher"
     ],
     "correctIndex": 1,
-    "funFact": "Barone spent over four years working 10-hour days on Stardew Valley to polish his résumé, only for it to sell more than 40 million copies.",
+    "funFact": "Barone worked 10-hour days for four years to polish his résumé, only for Stardew Valley to sell over 40 million copies.",
     "difficulty": "easy"
   },
   {
@@ -1340,7 +1340,7 @@
       "Ontario"
     ],
     "correctIndex": 0,
-    "funFact": "Mount Celeste is inspired by real-life Mount Celeste on Vancouver Island, and the game includes generous Assist Mode options so anyone can finish the story.",
+    "funFact": "Inspired by real Mount Celeste on Vancouver Island, the game includes generous Assist Mode options so anyone can finish.",
     "difficulty": "medium"
   },
   {
@@ -1369,7 +1369,7 @@
     ],
     "correctIndex": 0,
     "funFact": "The game turns tedious bureaucratic paperwork into gripping moral drama, forcing you to balance feeding your family against helping desperate refugees.",
-    "difficulty": "medium"
+    "difficulty": "hard"
   },
   {
     "id": "vid-99",
@@ -1410,21 +1410,21 @@
       "30 minutes"
     ],
     "correctIndex": 2,
-    "funFact": "Outer Wilds simulates an entire miniature solar system with real-time orbital physics—sand literally drains from one twin planet onto the other each loop.",
+    "funFact": "Outer Wilds simulates a miniature solar system in real time, with sand physically draining between twin planets each loop.",
     "difficulty": "hard"
   },
   {
     "id": "vid-102",
     "category": "videogames",
-    "prompt": "In ZA/UM's literary detective RPG 'Disco Elysium', what is the name of the decaying coastal city where an amnesiac detective investigates a hanging?",
+    "prompt": "Which legendary 1997 Nintendo 64 James Bond shooter by Rare revolutionized four-player split-screen console multiplayer?",
     "options": [
-      "Revachol",
-      "Novigrad",
-      "Dunwall",
-      "Yara"
+      "GoldenEye 007",
+      "Perfect Dark",
+      "TimeSplitters",
+      "Turok: Dinosaur Hunter"
     ],
     "correctIndex": 0,
-    "funFact": "Rather than traditional combat, Disco Elysium features over one million words of dialogue and 24 warring facets of the detective's own psyche.",
+    "funFact": "Multiplayer mode was actually added as an unplanned afterthought by programmer Steve Ellis during the final six weeks of development.",
     "difficulty": "hard"
   },
   {
@@ -1438,7 +1438,7 @@
       "Vampire Survivors"
     ],
     "correctIndex": 3,
-    "funFact": "Galante previously worked in online gambling software, which taught him how to make opening treasure chests feel irresistibly flashy with fanfare and confetti.",
+    "funFact": "Galante’s past work in casino software taught him how to make treasure chests explode with irresistibly flashy fanfare.",
     "difficulty": "hard"
   },
   {
@@ -1453,7 +1453,7 @@
     ],
     "correctIndex": 0,
     "funFact": "Endermen speech is actually reversed, pitch-shifted English phrases like 'Hey!', 'What's up?', and 'Look for the eye!'.",
-    "difficulty": "hard"
+    "difficulty": "easy"
   },
   {
     "id": "vid-105",
@@ -1495,7 +1495,7 @@
     ],
     "correctIndex": 1,
     "funFact": "'Mojang' comes from the Swedish word 'mojäng', which translates roughly to 'gadget' or 'thingamajig'.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "id": "vid-108",
@@ -1508,7 +1508,7 @@
       "Spacewar!"
     ],
     "correctIndex": 1,
-    "funFact": "When Atari tested the first Pong cabinet at Andy Capp's Tavern in Sunnyvale, it stopped working after two days—only because the coin box was jammed full of quarters.",
+    "funFact": "Atari’s first Pong test cabinet broke down after just two days—simply because the coin box was jammed full of quarters.",
     "difficulty": "easy"
   },
   {
@@ -1522,7 +1522,7 @@
       "Bub"
     ],
     "correctIndex": 2,
-    "funFact": "Originally named 'Puck Man' in Japan after 'paku-paku' (chomping), Midway renamed it Pac-Man in North America so vandals couldn't scratch the 'P' into an 'F'.",
+    "funFact": "Named \"Puck Man\" in Japan, Midway renamed it Pac-Man in North America so vandals couldn’t scratch the P into an F.",
     "difficulty": "easy"
   },
   {
@@ -1537,7 +1537,7 @@
     ],
     "correctIndex": 1,
     "funFact": "Because he developed it while employed by the Soviet government, Pajitnov didn't begin earning royalties from Tetris until 1996.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "vid-111",
@@ -1550,7 +1550,7 @@
       "Knuckles"
     ],
     "correctIndex": 2,
-    "funFact": "Artist Naoto Ohshima designed Sonic's red sneakers with a white buckle partly inspired by Michael Jackson's boots on the 'Bad' album cover and Santa Claus.",
+    "funFact": "Artist Naoto Ohshima modeled Sonic’s buckled red sneakers partly after Santa Claus and Michael Jackson’s \"Bad\" album boots.",
     "difficulty": "easy"
   },
   {
@@ -1564,7 +1564,7 @@
       "The Atari Cipher"
     ],
     "correctIndex": 0,
-    "funFact": "Programmer Kazuhisa Hashimoto originally created the cheat while testing the NES port of 'Gradius' because he found the game too difficult to beat himself.",
+    "funFact": "Programmer Kazuhisa Hashimoto invented the cheat while testing \"Gradius\" on NES because he found the game too hard himself.",
     "difficulty": "easy"
   },
   {
@@ -1578,7 +1578,7 @@
       "Hadouken"
     ],
     "correctIndex": 3,
-    "funFact": "Street Fighter II's famous combo system actually started as a programming bug that let players cancel one attack's animation into a special move.",
+    "funFact": "Street Fighter II’s famous combo system began as an accidental programming bug letting players cancel one move into another.",
     "difficulty": "easy"
   },
   {
@@ -1634,7 +1634,7 @@
       "Mortal Kombat"
     ],
     "correctIndex": 3,
-    "funFact": "Nintendo censored blood into gray 'sweat' on the SNES port of Mortal Kombat, while Sega's uncensored Genesis version outsold it by a huge margin.",
+    "funFact": "Nintendo turned Mortal Kombat’s blood into gray \"sweat\" on SNES, while Sega’s uncensored Genesis version vastly outsold it.",
     "difficulty": "medium"
   },
   {
@@ -1648,7 +1648,7 @@
       "Aperture Science"
     ],
     "correctIndex": 0,
-    "funFact": "In Japan, the franchise is known as 'Biohazard', but Capcom renamed it 'Resident Evil' in the West to avoid a trademark clash with a New York punk band.",
+    "funFact": "Called \"Biohazard\" in Japan, Capcom renamed it \"Resident Evil\" in the West to avoid a trademark clash with a band.",
     "difficulty": "medium"
   },
   {
@@ -1691,7 +1691,7 @@
     ],
     "correctIndex": 1,
     "funFact": "Guitar Hero was directly inspired by Konami's Japanese arcade game 'GuitarFreaks', which had already been rocking Tokyo arcades since 1999.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "id": "vid-122",
@@ -1704,27 +1704,27 @@
       "Frogger"
     ],
     "correctIndex": 3,
-    "funFact": "Frogger was immortalized in a classic 1998 episode of 'Seinfeld' where George Costanza tries to move an arcade cabinet across Manhattan traffic without unplugging his high score.",
-    "difficulty": "medium"
+    "funFact": "Frogger inspired a classic \"Seinfeld\" episode where George Costanza tries pushing an arcade cabinet across traffic without losing power.",
+    "difficulty": "easy"
   },
   {
     "id": "vid-123",
     "category": "videogames",
-    "prompt": "Who was the pioneering Atari programmer who co-created the 1981 arcade hit 'Centipede', becoming one of the very first female arcade game developers?",
+    "prompt": "Which classic 1979 Atari vector-graphics arcade game challenges players to blast drifting space rocks while dodging flying saucers?",
     "options": [
-      "Jade Raymond",
-      "Carol Shaw",
-      "Dona Bailey",
-      "Roberta Williams"
+      "Galaga",
+      "Defender",
+      "Asteroids",
+      "Tempest"
     ],
     "correctIndex": 2,
-    "funFact": "Bailey and co-creator Ed Logg gave Centipede vibrant pastel colors and a trackball controller, making it one of the first arcade hits with a huge female audience.",
-    "difficulty": "hard"
+    "funFact": "Asteroids became so wildly popular that arcade operators had to install larger coin boxes to keep cabinets from overflowing.",
+    "difficulty": "medium"
   },
   {
     "id": "vid-124",
     "category": "videogames",
-    "prompt": "What is the geometric name for the seven distinct four-square puzzle blocks—I, J, L, O, S, T, and Z—that fall down the well in 'Tetris'?",
+    "prompt": "What is the geometric name for the seven four-square shapes—I, J, L, O, S, T, and Z—that fall in \"Tetris\"?",
     "options": [
       "Polyominoes",
       "Hexominoes",
@@ -1732,22 +1732,22 @@
       "Pentominoes"
     ],
     "correctIndex": 2,
-    "funFact": "Modern official Tetris games use a '7-Bag' randomizer that shuffles all seven tetrominoes like a deck of cards so you never suffer an impossible drought of straight pieces.",
+    "funFact": "Modern Tetris uses a \"7-Bag\" shuffler that deals all seven pieces like cards to prevent impossible droughts.",
     "difficulty": "hard"
   },
   {
     "id": "vid-125",
     "category": "videogames",
-    "prompt": "In 1982's 'Q*bert', what gibberish expletive—printed inside a speech bubble—does the orange big-nosed hero utter whenever he falls off the pyramid?",
+    "prompt": "Which iconic 1984 NES light-gun game came bundled with the Zapper and starred a famously snickering hunting dog?",
     "options": [
-      "$#@!*?",
-      "@!#?@!",
-      "#%&*!",
-      "!@%#&"
+      "Wild Gunman",
+      "Duck Hunt",
+      "Hogan’s Alley",
+      "Time Crisis"
     ],
     "correctIndex": 1,
-    "funFact": "Audio designer David Thiel generated Q*bert's hilarious babbling voice by feeding random bytes into a Votrax speech synthesizer chip.",
-    "difficulty": "hard"
+    "funFact": "Many players never realized a second person can plug in Controller 2 and secretly steer the flying ducks around the screen.",
+    "difficulty": "medium"
   },
   {
     "id": "vid-126",
@@ -1774,21 +1774,21 @@
       "Pac-Man unlocks a hidden wedding cutscene"
     ],
     "correctIndex": 1,
-    "funFact": "Because the fruit-counter byte rolls over from 255 back to 0, Level 256 becomes an unbeatable 'split-screen' glitched maze—the famous cap for a 3,333,360 perfect score.",
+    "funFact": "Because an 8-bit counter rolls over after 255, Level 256 glitches into an unbeatable split screen capping the perfect score.",
     "difficulty": "hard"
   },
   {
     "id": "vid-128",
     "category": "videogames",
-    "prompt": "Which Atari engineer—hired by Nolan Bushnell as Atari's third employee—designed and wired the original 'Pong' arcade hardware as a warm-up training exercise?",
+    "prompt": "Which pioneering 1989 simulation game by Will Wright let players design and manage an entire thriving city instead of fighting enemies?",
     "options": [
-      "Allan Alcorn",
-      "Ralph Baer",
-      "Ted Dabney",
-      "Steve Jobs"
+      "SimCity",
+      "Civilization",
+      "Populous",
+      "Theme Park"
     ],
     "correctIndex": 0,
-    "funFact": "Bushnell fibbed to Alcorn that General Electric had commissioned the game so Alcorn would take the training exercise seriously.",
+    "funFact": "Will Wright got the idea while designing maps for a helicopter shooter, realizing building towns was far more fun than bombing them.",
     "difficulty": "hard"
   },
   {
@@ -1830,7 +1830,7 @@
       "Dandelion"
     ],
     "correctIndex": 0,
-    "funFact": "The game's addictive in-world collectible card minigame, Gwent, proved so popular that Polish studio CD Projekt Red spun it off into a standalone game.",
+    "funFact": "The game’s addictive in-world card minigame, Gwent, became so popular that CD Projekt Red released it as a standalone title.",
     "difficulty": "easy"
   },
   {
@@ -1858,7 +1858,7 @@
       "Liberty City"
     ],
     "correctIndex": 0,
-    "funFact": "Grand Theft Auto V became the fastest entertainment product in history to cross $1 billion in retail sales, reaching the mark in just three days.",
+    "funFact": "Grand Theft Auto V became the fastest entertainment release ever to pass $1 billion in sales, doing so in three days.",
     "difficulty": "easy"
   },
   {
@@ -1872,8 +1872,8 @@
       "Dark Souls III"
     ],
     "correctIndex": 1,
-    "funFact": "Notice how many major demigods in Elden Ring—Godfrey, Rennala, Radahn, Malenia, Mohg, Morgott—begin with George R.R. Martin's own initials: G, R, or M.",
-    "difficulty": "easy"
+    "funFact": "Many major Elden Ring demigods—Godfrey, Rennala, Radahn, Malenia, Mohg, Morgott—begin with George R.R. Martin’s own initials.",
+    "difficulty": "medium"
   },
   {
     "id": "vid-135",
@@ -1900,7 +1900,7 @@
       "Arthur Morgan"
     ],
     "correctIndex": 3,
-    "funFact": "Actor Roger Clark recorded dialogue and motion capture for Arthur Morgan over five years, delivering more than 500,000 lines of game script across the cast.",
+    "funFact": "Actor Roger Clark spent five years recording Arthur Morgan’s voice and motion capture across the game’s massive 500,000-line script.",
     "difficulty": "medium"
   },
   {
@@ -1942,7 +1942,7 @@
       "Keyblade"
     ],
     "correctIndex": 3,
-    "funFact": "The series began by chance when Square and Disney executives happened to share an elevator in the Tokyo office building where both companies had offices.",
+    "funFact": "The crossover began by pure chance when Square and Disney executives struck up a conversation inside a shared Tokyo elevator.",
     "difficulty": "medium"
   },
   {
@@ -1970,7 +1970,7 @@
       "USCSS Nostromo"
     ],
     "correctIndex": 2,
-    "funFact": "The ship is named after the historic 1944 Battle of Normandy, honoring Allied cooperation between humanity and the alien Turians who co-designed it.",
+    "funFact": "Named after the 1944 Battle of Normandy, the frigate symbolizes cooperation between humanity and the alien Turians who co-built it.",
     "difficulty": "medium"
   },
   {
@@ -1984,7 +1984,7 @@
       "Wayshrines"
     ],
     "correctIndex": 1,
-    "funFact": "Director Hidetaka Miyazaki conceived 'Dark Souls' asynchronous multiplayer after strangers silently helped push his car up a snowy hill—and vanished without a word.",
+    "funFact": "Director Hidetaka Miyazaki conceived Dark Souls’ co-op after helpful strangers silently pushed his car up a snowy hill and vanished.",
     "difficulty": "medium"
   },
   {
@@ -1998,7 +1998,7 @@
       "Slime"
     ],
     "correctIndex": 3,
-    "funFact": "Dragon Quest games became so culturally massive in Japan that Square Enix traditionally releases new entries on weekends to keep people from skipping school and work.",
+    "funFact": "Dragon Quest is so massive in Japan that new entries traditionally launch on weekends so fans won’t skip school or work.",
     "difficulty": "medium"
   },
   {
@@ -2012,7 +2012,7 @@
       "Chrono Trigger"
     ],
     "correctIndex": 3,
-    "funFact": "Chrono Trigger helped popularize the 'New Game Plus' mode and featured over a dozen distinct endings depending on when you confront final boss Lavos.",
+    "funFact": "Chrono Trigger popularized \"New Game Plus\" mode and packed over a dozen distinct endings depending on when you fight Lavos.",
     "difficulty": "hard"
   },
   {
@@ -2026,22 +2026,22 @@
       "Malenia"
     ],
     "correctIndex": 3,
-    "funFact": "Malenia proved so punishing that a heroic online summon wearing nothing but a loincloth and a jar on his head—'Let Me Solo Her'—became a folk legend by defeating her thousands of times for struggling players.",
+    "funFact": "Malenia was so brutal that an online player wearing only a jar helmet—\"Let Me Solo Her\"—became a legend beating her for others.",
     "difficulty": "hard"
   },
   {
     "id": "vid-146",
     "category": "videogames",
-    "prompt": "In Sega's 'Yakuza' ('Like a Dragon') series, what bustling fictional Tokyo red-light district—modeled after real-life Kabukichō—hosts Kazuma Kiryu's dramas and karaoke nights?",
+    "prompt": "Which fearless British archaeologist has raided ancient ruins since her 1996 debut in the blockbuster \"Tomb Raider\" series?",
     "options": [
-      "Sotenbori",
-      "Shibuya Crossing",
-      "Akihabara",
-      "Kamurochō"
+      "Jill Valentine",
+      "Samus Aran",
+      "Aloy",
+      "Lara Croft"
     ],
     "correctIndex": 3,
-    "funFact": "Players can visit the same lovingly recreated few blocks of Kamurochō across nearly 40 years of fictional in-game history from 1988 to the 2020s.",
-    "difficulty": "hard"
+    "funFact": "Originally conceived as a South American adventurer named Laura Cruz, she was renamed Lara Croft after developers flipped through a UK phonebook.",
+    "difficulty": "easy"
   },
   {
     "id": "vid-147",
@@ -2068,7 +2068,7 @@
       "Eorzea"
     ],
     "correctIndex": 1,
-    "funFact": "Genshin Impact became one of the highest-grossing mobile and PC games in history, earning over $1 billion on mobile alone within six months of launch.",
+    "funFact": "Genshin Impact became a global juggernaut, earning over $1 billion on mobile alone within just six months of launch.",
     "difficulty": "hard"
   },
   {
@@ -2082,7 +2082,7 @@
       "They lost their sweetroll to bandits"
     ],
     "correctIndex": 1,
-    "funFact": "Bethesda designer Emil Pagliarulo tossed the throwaway line into the script late in development, never imagining it would become one of the internet's biggest memes.",
+    "funFact": "Designer Emil Pagliarulo added the throwaway guard line late in development, never guessing it would become an all-time internet meme.",
     "difficulty": "hard"
   },
   {
@@ -2116,7 +2116,7 @@
   {
     "id": "vid-152",
     "category": "videogames",
-    "prompt": "What pioneering 1989 monochrome handheld from Nintendo came bundled with 'Tetris' in North America and ran for up to 30 hours on four AA batteries?",
+    "prompt": "What 1989 monochrome Nintendo handheld came bundled with \"Tetris\" in North America and ran up to 30 hours on four AA batteries?",
     "options": [
       "Sega Game Gear",
       "Game Boy",
@@ -2124,7 +2124,7 @@
       "Atari Lynx"
     ],
     "correctIndex": 1,
-    "funFact": "A Game Boy survived a Gulf War barracks bombing in 1991—melted on the outside, its screen and Tetris still worked and were displayed at Nintendo New York for decades.",
+    "funFact": "One Game Boy survived a 1991 Gulf War bombing—melted outside, its screen and Tetris still ran for decades on display.",
     "difficulty": "easy"
   },
   {
@@ -2138,7 +2138,7 @@
       "Nintendo 3DS"
     ],
     "correctIndex": 0,
-    "funFact": "Its launch title 'The Legend of Zelda: Breath of the Wild' briefly achieved an over-100% attach rate—meaning people bought copies of the game before even finding a console in stock.",
+    "funFact": "Launch hit \"Breath of the Wild\" briefly topped a 100% attach rate as eager fans bought the game before finding a Switch.",
     "difficulty": "easy"
   },
   {
@@ -2152,7 +2152,7 @@
       "Epic Games Store"
     ],
     "correctIndex": 0,
-    "funFact": "In its first year, many PC gamers loudly hated Steam for forcing online activation of 'Half-Life 2'—before its legendary seasonal sales won everyone over.",
+    "funFact": "Many PC gamers initially resented Steam for requiring online \"Half-Life 2\" activation before its legendary seasonal sales won everyone over.",
     "difficulty": "easy"
   },
   {
@@ -2167,7 +2167,7 @@
     ],
     "correctIndex": 0,
     "funFact": "Its Proton compatibility layer translates Windows DirectX calls on the fly so thousands of Windows PC games run seamlessly on Linux.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "vid-156",
@@ -2194,7 +2194,7 @@
       "Nintendo"
     ],
     "correctIndex": 3,
-    "funFact": "Just one day after Sony announced the 'Nintendo Play Station' prototype at CES 1991, Nintendo stunned Sony by announcing a rival deal with Philips—fueling Sony's determination to go solo.",
+    "funFact": "One day after Sony unveiled the \"Nintendo Play Station\" in 1991, Nintendo stunned Sony by partnering with Philips instead.",
     "difficulty": "medium"
   },
   {
@@ -2208,7 +2208,7 @@
       "Raiders of the Lost Ark"
     ],
     "correctIndex": 2,
-    "funFact": "Dismissed as an urban myth for 30 years, documentary filmmakers excavated the Alamogordo landfill in 2014 and pulled up hundreds of real E.T. cartridges.",
+    "funFact": "Dismissed as a myth for 30 years, filmmakers dug up the Alamogordo landfill in 2014 and unearthed hundreds of real E.T. cartridges.",
     "difficulty": "medium"
   },
   {
@@ -2222,8 +2222,8 @@
       "ColecoVision"
     ],
     "correctIndex": 0,
-    "funFact": "Because the Odyssey could only draw three white squares on screen, it shipped with translucent colored plastic overlays that players taped directly onto their TV glass.",
-    "difficulty": "medium"
+    "funFact": "Because the Odyssey only drew three white squares, players taped colored translucent plastic sheets straight onto their TV screens.",
+    "difficulty": "hard"
   },
   {
     "id": "vid-160",
@@ -2236,7 +2236,7 @@
       "Sega Genesis"
     ],
     "correctIndex": 1,
-    "funFact": "Despite critical gems like 'Soulcalibur', 'Crazy Taxi', and 'Jet Set Radio', Sega discontinued the Dreamcast in 2001 and transitioned into a third-party game publisher.",
+    "funFact": "Despite beloved classics like \"Soulcalibur\" and \"Crazy Taxi,\" Sega discontinued the Dreamcast in 2001 to focus solely on software.",
     "difficulty": "medium"
   },
   {
@@ -2250,7 +2250,7 @@
       "From 'Experimental Box'"
     ],
     "correctIndex": 1,
-    "funFact": "Marketing tried to replace 'Xbox' with sleeker names like 'Midway' and '11-X', but focus groups consistently rated 'Xbox' highest—so the prototype nickname stuck.",
+    "funFact": "Marketers tried renaming it \"Midway\" or \"11-X,\" but focus groups loved \"Xbox\" best, so the prototype nickname stuck.",
     "difficulty": "medium"
   },
   {
@@ -2264,7 +2264,7 @@
       "Mode 7 Turbo"
     ],
     "correctIndex": 2,
-    "funFact": "Sega marketers coined 'Blast Processing' from a real DMA memory trick and a higher CPU clock speed, turning it into one of the most memorable console-war ads ever.",
+    "funFact": "Sega turned a faster CPU clock and clever memory trick into \"Blast Processing,\" creating one of gaming’s most famous ad campaigns.",
     "difficulty": "medium"
   },
   {
@@ -2278,21 +2278,21 @@
       "Uzi"
     ],
     "correctIndex": 1,
-    "funFact": "Lee Sang-hyeok ('Faker') became the very first inductee into Riot Games' Hall of Legends in 2024 after more than a decade at the summit of pro esports.",
+    "funFact": "Lee Sang-hyeok (\"Faker\") became the very first inductee into Riot Games’ Hall of Legends in 2024 after a decade on top.",
     "difficulty": "medium"
   },
   {
     "id": "vid-164",
     "category": "videogames",
-    "prompt": "Which visionary Nintendo hardware engineer—creator of the D-pad, Game & Watch, and the Game Boy—championed 'Lateral Thinking with Withered Technology'?",
+    "prompt": "Long before making video games, what product did Nintendo originally manufacture when founded in Kyoto in 1889?",
     "options": [
-      "Hiroshi Yamauchi",
-      "Gunpei Yokoi",
-      "Genyo Takeda",
-      "Ken Kutaragi"
+      "Wooden chess sets",
+      "Playing cards",
+      "Wind-up tin toys",
+      "Pinball machines"
     ],
     "correctIndex": 1,
-    "funFact": "Yokoi's philosophy held that affordable, well-understood components combined creatively beat fragile, battery-draining bleeding-edge tech every time.",
+    "funFact": "Founder Fusajiro Yamauchi crafted handmade Japanese \"hanafuda\" flower playing cards, which Nintendo still produces in Kyoto today.",
     "difficulty": "hard"
   },
   {
@@ -2312,7 +2312,7 @@
   {
     "id": "vid-166",
     "category": "videogames",
-    "prompt": "What unique physical feature did Nintendo build onto the back of the 2001 purple GameCube console so players could easily tote it to a friend's house?",
+    "prompt": "What unusual physical feature did Nintendo build onto the back of the 2001 GameCube so players could carry it easily?",
     "options": [
       "A fold-out miniature screen",
       "A built-in carrying handle",
@@ -2348,22 +2348,22 @@
       "Evo"
     ],
     "correctIndex": 2,
-    "funFact": "Valve stunned the esports world at the very first International in 2011 by offering a $1 million grand prize when most tournaments paid just thousands.",
+    "funFact": "Valve shocked esports in 2011 by offering a $1 million grand prize when most gaming tournaments paid only a few thousand.",
     "difficulty": "hard"
   },
   {
     "id": "vid-169",
     "category": "videogames",
-    "prompt": "Which teenager sparked the modern consumer VR boom in 2012 by launching a $2.4 million Kickstarter for the Oculus Rift headset from his parents' garage?",
+    "prompt": "Which smash-hit virtual reality rhythm game has players slicing flying neon blocks in time with music using glowing sabers?",
     "options": [
-      "Gabe Newell",
-      "Palmer Luckey",
-      "John Carmack",
-      "Brendan Iribe"
+      "Synth Riders",
+      "Beat Saber",
+      "Pistol Whip",
+      "Superhot VR"
     ],
     "correctIndex": 1,
-    "funFact": "Doom co-creator John Carmack borrowed an early duct-taped prototype from Luckey to demo at E3 2012, catapulting Oculus toward a $2 billion acquisition by Facebook.",
-    "difficulty": "hard"
+    "funFact": "Created by a small Czech indie studio, Beat Saber became the first VR title to surpass $100 million in revenue.",
+    "difficulty": "medium"
   },
   {
     "id": "vid-170",
@@ -2382,21 +2382,21 @@
   {
     "id": "vid-171",
     "category": "videogames",
-    "prompt": "Which classic German strategy board game by Klaus Teuber has players trading sheep, brick, wheat, ore, and wood to build roads and settlements on hexagonal tiles?",
+    "prompt": "Which classic wooden block-stacking party game takes its name from the Swahili word meaning \"to build\"?",
     "options": [
-      "Carcassonne",
-      "Ticket to Ride",
-      "Agricola",
-      "Catan"
+      "Boggle",
+      "Connect Four",
+      "Twister",
+      "Jenga"
     ],
     "correctIndex": 3,
-    "funFact": "Originally published in 1995 as 'Die Siedler von Catan', it sparked the modern wave of 'Eurogames' across North America and Europe.",
+    "funFact": "Creator Leslie Scott grew up in East Africa playing the wooden-block balancing game with her family before launching Jenga in 1983.",
     "difficulty": "easy"
   },
   {
     "id": "vid-172",
     "category": "videogames",
-    "prompt": "In 'Dungeons & Dragons', what floating spherical monster with a giant central eye and ten writhing eyestalks is one of the game's most iconic originals?",
+    "prompt": "In \"Dungeons & Dragons,\" what floating spherical monster with one giant central eye and ten writhing eyestalks is an iconic original?",
     "options": [
       "Gelatinous Cube",
       "Mind Flayer",
@@ -2405,7 +2405,7 @@
     ],
     "correctIndex": 3,
     "funFact": "Beholders are copyrighted 'Product Identity' of Wizards of the Coast—meaning third-party fantasy publishers can't legally put them in non-D&D books.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "id": "vid-173",
@@ -2418,7 +2418,7 @@
       "Hearthstone"
     ],
     "correctIndex": 1,
-    "funFact": "An ultra-rare mint-condition 1993 Alpha 'Black Lotus' card—one of the 'Power Nine'—has sold at auction for over $500,000 (and a signed Pristine copy for $3 million!).",
+    "funFact": "An ultra-rare mint 1993 Alpha \"Black Lotus\" card has fetched millions of dollars at auction, crowning tabletop collecting.",
     "difficulty": "easy"
   },
   {
@@ -2432,13 +2432,13 @@
       "Dark Magician"
     ],
     "correctIndex": 1,
-    "funFact": "Creator Kazuki Takahashi originally wrote 'Yu-Gi-Oh!' about a different deadly game every chapter before fans fell so hard for the card duel that it took over the entire series.",
+    "funFact": "Creator Kazuki Takahashi originally wrote a different game every chapter until readers fell so hard for card duels it took over.",
     "difficulty": "easy"
   },
   {
     "id": "vid-175",
     "category": "videogames",
-    "prompt": "In Alan R. Moon's railroad-building board game 'Ticket to Ride', players collect colored train cards to connect cities across what continent in the original 2004 edition?",
+    "prompt": "In the railroad board game \"Ticket to Ride,\" players connect cities across which continent in the original 2004 edition?",
     "options": [
       "Europe",
       "North America",
@@ -2446,7 +2446,7 @@
       "South America"
     ],
     "correctIndex": 1,
-    "funFact": "Ticket to Ride won Germany's prestigious Spiel des Jahres ('Game of the Year') award in 2004 and has sold more than 18 million copies worldwide.",
+    "funFact": "Ticket to Ride won Germany’s prestigious Spiel des Jahres award in 2004 and has sold over 18 million copies worldwide.",
     "difficulty": "easy"
   },
   {
@@ -2460,8 +2460,8 @@
       "Gargoyle"
     ],
     "correctIndex": 1,
-    "funFact": "Invented by Gary Gygax in 1977, mimics have trained generations of RPG players to poke every single suspicious chest with a ten-foot pole first.",
-    "difficulty": "easy"
+    "funFact": "Invented by Gary Gygax in 1977, mimics taught generations of RPG players to poke every suspicious treasure chest first.",
+    "difficulty": "medium"
   },
   {
     "id": "vid-177",
@@ -2474,13 +2474,13 @@
       "Steve Jackson and Ian Livingstone"
     ],
     "correctIndex": 2,
-    "funFact": "The earliest D&D sessions grew out of miniature medieval battlefield rules called 'Chainmail', zoomed down to individual heroes crawling through Arneson's 'Blackmoor' dungeon.",
+    "funFact": "Early D&D grew from miniature medieval wargame rules called \"Chainmail,\" zoomed in on individual heroes exploring Arneson’s dungeon.",
     "difficulty": "medium"
   },
   {
     "id": "vid-178",
     "category": "videogames",
-    "prompt": "Which grimdark tabletop miniature wargame from Britain's Games Workshop opens every rulebook with the line 'In the grim darkness of the far future, there is only war'?",
+    "prompt": "Which sci-fi tabletop wargame from Games Workshop opens every rulebook with \"In the grim darkness of the far future, there is only war\"?",
     "options": [
       "Warhammer 40,000",
       "Warmachine",
@@ -2502,7 +2502,7 @@
       "Critical Role"
     ],
     "correctIndex": 3,
-    "funFact": "Critical Role began as a private home birthday game in 2012 before a 2019 Kickstarter for its animated series 'The Legend of Vox Machina' raised over $11.3 million.",
+    "funFact": "Critical Role started as a private birthday game in 2012 before a 2019 Kickstarter for its animated show raised $11.3 million.",
     "difficulty": "medium"
   },
   {
@@ -2516,7 +2516,7 @@
       "Six"
     ],
     "correctIndex": 1,
-    "funFact": "Pandemic's 2015 'Legacy' edition revolutionized tabletop gaming by asking players to permanently rip up cards and place stickers onto the board as the campaign evolved.",
+    "funFact": "Pandemic’s 2015 \"Legacy\" edition thrilled gamers by having them permanently tear up cards and alter the board across sessions.",
     "difficulty": "medium"
   },
   {
@@ -2550,7 +2550,7 @@
   {
     "id": "vid-183",
     "category": "videogames",
-    "prompt": "Which iconic Base Set 1999 holographic Pokémon trading card—depicting a fire-breathing Kanto starter evolution—regularly fetches hundreds of thousands of dollars in PSA 10 mint grade?",
+    "prompt": "Which iconic 1999 holographic Pokémon card—depicting a fire-breathing Kanto starter evolution—regularly sells for hundreds of thousands of dollars?",
     "options": [
       "Charizard",
       "Blastoise",
@@ -2559,12 +2559,12 @@
     ],
     "correctIndex": 0,
     "funFact": "A first-edition shadowless holographic Charizard famously sold for $420,000 at auction in 2022, making it the crown jewel of childhood binders everywhere.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "id": "vid-184",
     "category": "videogames",
-    "prompt": "In the medieval tile-laying board game 'Carcassonne', what adorable wooden human-shaped game pieces—coined by a Boston player in 2000—do you place as knights, monks, and farmers?",
+    "prompt": "In the medieval tile-laying board game \"Carcassonne,\" what wooden human-shaped playing pieces are placed as knights, monks, and farmers?",
     "options": [
       "Pawns",
       "Standees",
@@ -2572,41 +2572,41 @@
       "Chits"
     ],
     "correctIndex": 2,
-    "funFact": "Gamer Alison Hansel blended 'my' and 'people' into 'meeple' during a single game night—and the word was officially added to the Oxford English Dictionary in 2015.",
+    "funFact": "Gamer Alison Hansel blended \"my\" and \"people\" into \"meeple\" in 2000, and the word entered the Oxford English Dictionary in 2015.",
     "difficulty": "hard"
   },
   {
     "id": "vid-185",
     "category": "videogames",
-    "prompt": "Which Lovecraftian 1981 tabletop RPG published by Chaosium replaced heroic monster-slaying with fragile investigators risking their 'Sanity' score against cosmic horrors?",
+    "prompt": "In the original Pokémon games, which gigantic sleeping Pokémon blocks roads across Kanto until awakened with a Poké Flute?",
     "options": [
-      "Vampire: The Masquerade",
-      "Shadowrun",
-      "GURPS",
-      "Call of Cthulhu"
+      "Jigglypuff",
+      "Slowpoke",
+      "Dragonite",
+      "Snorlax"
     ],
     "correctIndex": 3,
-    "funFact": "Call of Cthulhu is actually more popular than Dungeons & Dragons in Japan, where massive replay videos on YouTube draw millions of viewers.",
-    "difficulty": "hard"
+    "funFact": "Snorlax’s appetite is so legendary that its Pokédex entry claims it eats nearly 400 kilograms of food before napping again.",
+    "difficulty": "medium"
   },
   {
     "id": "vid-186",
     "category": "videogames",
-    "prompt": "Created by Paizo Publishing in 2009 when many players wanted an alternative to D&D 4th Edition, what fantasy tabletop RPG is set in the world of Golarion?",
+    "prompt": "Which hit free-to-play digital collectible card game did Blizzard Entertainment launch in 2014 inside the \"Warcraft\" universe?",
     "options": [
-      "Pathfinder",
-      "Warhammer Fantasy",
-      "Dungeon World",
-      "13th Age"
+      "Hearthstone",
+      "Gwent",
+      "Shadowverse",
+      "Legends of Runeterra"
     ],
     "correctIndex": 0,
-    "funFact": "Pathfinder grew directly out of Dungeons & Dragons 3.5's Open Game License, earning fans' affectionate nickname 'D&D 3.75'.",
+    "funFact": "Built by a tiny internal team of 15 developers, Hearthstone grew past 100 million registered players within four years.",
     "difficulty": "hard"
   },
   {
     "id": "vid-187",
     "category": "videogames",
-    "prompt": "What is the name of the famous 'Dungeons & Dragons' campaign setting created by Canadian librarian Ed Greenwood, home to Baldur's Gate and Waterdeep?",
+    "prompt": "What famous \"Dungeons & Dragons\" fantasy campaign setting is home to the iconic cities of Baldur’s Gate and Waterdeep?",
     "options": [
       "Forgotten Realms",
       "Greyhawk",
@@ -2620,29 +2620,29 @@
   {
     "id": "vid-188",
     "category": "videogames",
-    "prompt": "Which British musician invented the murder-mystery board game 'Cluedo' (known as 'Clue' in North America) during World War II blackouts in Birmingham?",
+    "prompt": "Which classic word-tile board game was invented during the Great Depression by unemployed architect Alfred Mosher Butts as \"Criss-Crosswords\"?",
     "options": [
-      "Anthony E. Pratt",
-      "Charles Darrow",
-      "Alfred Mosher Butts",
-      "Albert Lamorisse"
+      "Scrabble",
+      "Bananagrams",
+      "Upwords",
+      "Boggle"
     ],
     "correctIndex": 0,
-    "funFact": "Originally titled 'Murder!', Pratt designed the game to entertain neighbors during long evenings in air-raid shelters before its 1949 debut.",
+    "funFact": "Butts calculated every letter’s point value and tile frequency by manually counting letters on the front page of The New York Times.",
     "difficulty": "hard"
   },
   {
     "id": "vid-189",
     "category": "videogames",
-    "prompt": "What classic two-player ancient strategy board game—played with black and white stones on a 19×19 grid—has more legal board positions than atoms in the observable universe?",
+    "prompt": "Which tabletop game publisher behind \"Magic: The Gathering\" acquired \"Dungeons & Dragons\" from TSR in 1997?",
     "options": [
-      "Go",
-      "Shogi",
-      "Mancala",
-      "Xiangqi"
+      "Wizards of the Coast",
+      "Games Workshop",
+      "Fantasy Flight Games",
+      "Paizo Publishing"
     ],
     "correctIndex": 0,
-    "funFact": "Originating in China over 2,500 years ago as Weiqi, Go was long considered the ultimate grand challenge for artificial intelligence until AlphaGo's 2016 breakthrough.",
+    "funFact": "Founded in a Renton, Washington basement in 1990, Wizards of the Coast was later acquired by toy giant Hasbro in 1999.",
     "difficulty": "hard"
   },
   {
@@ -2656,21 +2656,21 @@
       "Time And Relative Dimension In Space"
     ],
     "correctIndex": 3,
-    "funFact": "Its faulty 'Chameleon Circuit' got stuck disguised as a 1960s London police box during the very first episode in 1963—and the Doctor decided to leave it that way.",
+    "funFact": "Its broken \"Chameleon Circuit\" got stuck as a 1960s London police box in episode one, and the Doctor kept it.",
     "difficulty": "easy"
   },
   {
     "id": "vid-191",
     "category": "videogames",
-    "prompt": "In Douglas Adams's sci-fi comedy 'The Hitchhiker's Guide to the Galaxy', supercomputer Deep Thought spends 7.5 million years calculating what ultimate answer to life, the universe, and everything?",
+    "prompt": "In Marvel Comics and films, what is the civilian secret identity of the original web-slinging superhero Spider-Man?",
     "options": [
-      "108",
-      "7",
-      "3.14",
-      "42"
+      "Bruce Banner",
+      "Clark Kent",
+      "Steve Rogers",
+      "Peter Parker"
     ],
     "correctIndex": 3,
-    "funFact": "Adams insisted there was no hidden mathematical joke behind 42—he simply stared out into his garden and picked an ordinary, slightly funny-sounding number.",
+    "funFact": "Stan Lee insisted on putting a hyphen in \"Spider-Man\" simply so readers wouldn’t confuse his name visually with Superman.",
     "difficulty": "easy"
   },
   {
@@ -2698,8 +2698,8 @@
       "The Vulcan Mandate"
     ],
     "correctIndex": 0,
-    "funFact": "Despite being Starfleet's highest law, Captain James T. Kirk famously bent or outright broke the Prime Directive in well over a dozen episodes.",
-    "difficulty": "easy"
+    "funFact": "Despite it being Starfleet’s highest law, Captain James T. Kirk famously bent or broke the Prime Directive over a dozen times.",
+    "difficulty": "medium"
   },
   {
     "id": "vid-194",
@@ -2740,7 +2740,7 @@
       "Journey into Mystery"
     ],
     "correctIndex": 1,
-    "funFact": "Publisher Martin Goodman originally feared a teenage hero named after a creepy spider would flop, so he tucked the story into a dying magazine about to be canceled.",
+    "funFact": "Publisher Martin Goodman feared a teen spider hero would flop, so he hid the debut inside a dying anthology magazine.",
     "difficulty": "medium"
   },
   {
@@ -2760,29 +2760,29 @@
   {
     "id": "vid-198",
     "category": "videogames",
-    "prompt": "In Frank Herbert's sci-fi epic 'Dune', what desert planet is the sole known source of the priceless consciousness-expanding spice melange?",
+    "prompt": "In DC Comics, what glowing green radioactive mineral from Superman’s destroyed homeworld drains the Man of Steel’s powers?",
     "options": [
-      "Giedi Prime",
-      "Trantor",
-      "Arrakis",
-      "Caladan"
+      "Vibranium",
+      "Adamantium",
+      "Kryptonite",
+      "Dilithium"
     ],
     "correctIndex": 2,
-    "funFact": "Herbert was inspired to write 'Dune' after researching a U.S. Department of Agriculture project using beach grass to stabilize shifting sand dunes in Oregon.",
-    "difficulty": "medium"
+    "funFact": "Kryptonite debuted on the 1943 Superman radio show—invented so star voice actor Bud Collyer could take occasional vacations.",
+    "difficulty": "easy"
   },
   {
     "id": "vid-199",
     "category": "videogames",
-    "prompt": "Which iconic 1986 DC Comics limited series by writer Alan Moore and artist Dave Gibbons deconstructed superhero tropes through antiheroes like Rorschach and Dr. Manhattan?",
+    "prompt": "In \"The Lord of the Rings,\" what elvish-forged short sword carried by Frodo Baggins glows blue whenever orcs are nearby?",
     "options": [
-      "V for Vendetta",
-      "Watchmen",
-      "The Dark Knight Returns",
-      "Sandman"
+      "Andúril",
+      "Sting",
+      "Glamdring",
+      "Orcrist"
     ],
     "correctIndex": 1,
-    "funFact": "Watchmen became the only graphic novel included on Time magazine's 2005 list of the 100 greatest English-language novels since 1923.",
+    "funFact": "Bilbo Baggins originally found the dagger in a troll cave and named it Sting after battling giant spiders in Mirkwood.",
     "difficulty": "medium"
   },
   {
@@ -2796,21 +2796,21 @@
       "The Havdalah sign"
     ],
     "correctIndex": 1,
-    "funFact": "As a boy in Boston, Nimoy peeked during synagogue services when the Kohanim raised their hands in the shape of the Hebrew letter Shin—and brought it to Star Trek decades later.",
+    "funFact": "As a boy in Boston, Nimoy saw synagogue priests raise split fingers in the Hebrew letter Shin and brought it to Spock.",
     "difficulty": "medium"
   },
   {
     "id": "vid-201",
     "category": "videogames",
-    "prompt": "Which landmark 1988 Japanese cyberpunk anime film by Katsuhiro Otomo—set in Neo-Tokyo—inspired one of pop culture's most homaged motorcycle-slide shots?",
+    "prompt": "In the iconic manga and anime \"Dragon Ball,\" what alien warrior race do heroes Goku and Vegeta belong to?",
     "options": [
-      "Akira",
-      "Ghost in the Shell",
-      "Cowboy Bebop",
-      "Paprika"
+      "Saiyans",
+      "Namekians",
+      "Kryptonians",
+      "Shinobi"
     ],
     "correctIndex": 0,
-    "funFact": "Kaneda's red motorcycle power-slide in 'Akira' has been lovingly recreated in dozens of cartoons, movies, and games—from 'Batman: The Animated Series' to 'Nope' and 'Cyberpunk 2077'.",
+    "funFact": "Creator Akira Toriyama named nearly every Saiyan as a vegetable pun—including Kakarot (carrot), Vegeta (vegetable), and Broly (broccoli).",
     "difficulty": "medium"
   },
   {
@@ -2838,7 +2838,7 @@
       "NCC-74656"
     ],
     "correctIndex": 1,
-    "funFact": "Art director Matt Jefferies chose '1701' because the clean numbers were easy to read on blurry 1960s cathode-ray TV screens—and 'NC' came from classic U.S. civil aircraft codes.",
+    "funFact": "Art director Matt Jefferies chose \"1701\" so the crisp digits stayed readable on fuzzy 1960s cathode-ray TV screens.",
     "difficulty": "hard"
   },
   {
@@ -2852,13 +2852,13 @@
       "Punching a giant robot"
     ],
     "correctIndex": 2,
-    "funFact": "A pristine copy of Action Comics #1—which originally cost just 10 cents on newsstands—sold for a record $6 million at auction in 2024.",
+    "funFact": "Originally priced at just 10 cents on 1938 newsstands, a pristine copy of Action Comics #1 sold for $6 million in 2024.",
     "difficulty": "hard"
   },
   {
     "id": "vid-205",
     "category": "videogames",
-    "prompt": "Which sprawling Japanese pirate manga created by Eiichiro Oda in 1997 holds the Guinness World Record for the most copies published of a single-author comic series?",
+    "prompt": "Which sprawling Japanese pirate manga created by Eiichiro Oda in 1997 holds the record for most copies published by one author?",
     "options": [
       "Attack on Titan",
       "Bleach",
@@ -2880,7 +2880,7 @@
       "Mondas"
     ],
     "correctIndex": 2,
-    "funFact": "Although 'Doctor Who' began in 1963, the name Gallifrey wasn't spoken on screen until over ten years later in the 1973 serial 'The Time Warrior'.",
+    "funFact": "Although \"Doctor Who\" premiered in 1963, the name Gallifrey wasn’t spoken onscreen until a decade later in 1973.",
     "difficulty": "hard"
   },
   {

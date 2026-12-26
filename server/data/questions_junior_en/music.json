@@ -1,0 +1,702 @@
+[
+  {
+    "id": "jmus-1",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "How many strings does a standard acoustic guitar have?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "correctIndex": 2,
+    "funFact": "A standard guitar's six strings are usually tuned to the notes E, A, D, G, B, and E from thickest to thinnest."
+  },
+  {
+    "id": "jmus-2",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Which Disney movie features the powerhouse hit song 'Let It Go'?",
+    "options": [
+      "Frozen",
+      "Tangled",
+      "Moana",
+      "Brave"
+    ],
+    "correctIndex": 0,
+    "funFact": "'Let It Go' was recorded in more than 40 different languages for audiences around the world and won an Academy Award."
+  },
+  {
+    "id": "jmus-3",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Which classic keyboard instrument has black and white keys that strike hidden strings inside?",
+    "options": [
+      "Accordion",
+      "Trumpet",
+      "Harp",
+      "Piano"
+    ],
+    "correctIndex": 3,
+    "funFact": "Because tiny felt hammers strike the strings when you press a key, the piano is technically both a string and percussion instrument."
+  },
+  {
+    "id": "jmus-4",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "What is the person who stands in front of an orchestra and waves a baton called?",
+    "options": [
+      "Composer",
+      "Conductor",
+      "Soloist",
+      "Producer"
+    ],
+    "correctIndex": 1,
+    "funFact": "A conductor uses hand movements and facial expressions to keep dozens of musicians playing at the exact same speed and volume."
+  },
+  {
+    "id": "jmus-5",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Which pop superstar is famous for hits like 'Shake It Off', 'Anti-Hero', and the Eras Tour?",
+    "options": [
+      "Katy Perry",
+      "Ariana Grande",
+      "Taylor Swift",
+      "Dua Lipa"
+    ],
+    "correctIndex": 2,
+    "funFact": "Taylor Swift learned to play her first guitar chords when she was 12 years old and wrote her first song right after."
+  },
+  {
+    "id": "jmus-6",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "What are the written or sung words of a song called?",
+    "options": [
+      "Lyrics",
+      "Chords",
+      "Melodies",
+      "Rhythms"
+    ],
+    "correctIndex": 0,
+    "funFact": "The word 'lyrics' comes from the ancient Greek 'lyre', a small harp that poets played while singing their poems."
+  },
+  {
+    "id": "jmus-7",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Which legendary British band starred John Lennon, Paul McCartney, George Harrison, and Ringo Starr?",
+    "options": [
+      "The Rolling Stones",
+      "Queen",
+      "Coldplay",
+      "The Beatles"
+    ],
+    "correctIndex": 3,
+    "funFact": "The Beatles came from Liverpool, England, and remain the best-selling music act in history."
+  },
+  {
+    "id": "jmus-8",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Which small four-stringed instrument is famously associated with Hawaii?",
+    "options": [
+      "Banjo",
+      "Ukulele",
+      "Mandolin",
+      "Balalaika"
+    ],
+    "correctIndex": 1,
+    "funFact": "The Hawaiian word 'ukulele' roughly translates to 'jumping flea', describing how fast a player's fingers move across the strings."
+  },
+  {
+    "id": "jmus-9",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "What do musicians call the catchy main section of a song that repeats several times?",
+    "options": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ],
+    "correctIndex": 2,
+    "funFact": "Songwriters usually place the song's title right inside the chorus so listeners remember it right away."
+  },
+  {
+    "id": "jmus-10",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Which iconic singer was nicknamed the 'King of Pop' and made the moonwalk dance famous?",
+    "options": [
+      "Michael Jackson",
+      "Elvis Presley",
+      "Justin Timberlake",
+      "Stevie Wonder"
+    ],
+    "correctIndex": 0,
+    "funFact": "Michael Jackson's 1982 album 'Thriller' is the best-selling studio album of all time worldwide."
+  },
+  {
+    "id": "jmus-11",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Which Disney animated movie features the smash hit song 'We Don't Talk About Bruno'?",
+    "options": [
+      "Coco",
+      "Moana",
+      "Raya and the Last Dragon",
+      "Encanto"
+    ],
+    "correctIndex": 3,
+    "funFact": "'We Don't Talk About Bruno' became Disney's first song from an animated film to reach #1 on the Billboard Hot 100 since 'A Whole New World'."
+  },
+  {
+    "id": "jmus-12",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Which shiny brass instrument uses a long metal slide instead of valves to change notes?",
+    "options": [
+      "Trumpet",
+      "Trombone",
+      "Tuba",
+      "French horn"
+    ],
+    "correctIndex": 1,
+    "funFact": "The name 'trombone' comes from Italian and literally means 'large trumpet'."
+  },
+  {
+    "id": "jmus-13",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "What global music genre is the South Korean seven-member group BTS famous for?",
+    "options": [
+      "Country",
+      "Jazz",
+      "K-pop",
+      "Classical"
+    ],
+    "correctIndex": 2,
+    "funFact": "BTS's huge worldwide fan club is officially called ARMY, and the group has sung songs in Korean, Japanese, and English."
+  },
+  {
+    "id": "jmus-14",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Which four-stringed instrument do you rest under your chin and play with a wooden bow?",
+    "options": [
+      "Violin",
+      "Cello",
+      "Double bass",
+      "Harp"
+    ],
+    "correctIndex": 0,
+    "funFact": "A traditional violin bow is strung with around 150 to 200 strands of real horsehair coated with sticky tree rosin."
+  },
+  {
+    "id": "jmus-15",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Which stadium rock anthem by Queen begins with a famous 'stomp-stomp-clap' beat?",
+    "options": [
+      "Bohemian Rhapsody",
+      "Don't Stop Me Now",
+      "Another One Bites the Dust",
+      "We Will Rock You"
+    ],
+    "correctIndex": 3,
+    "funFact": "Guitarist Brian May wrote 'We Will Rock You' specifically so audiences in giant stadiums could participate by stomping and clapping."
+  },
+  {
+    "id": "jmus-16",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Which instrument family includes snares, cymbals, tambourines, and xylophones?",
+    "options": [
+      "Brass",
+      "Percussion",
+      "Strings",
+      "Woodwinds"
+    ],
+    "correctIndex": 1,
+    "funFact": "Percussion instruments are the oldest type of musical instruments in human history—anything you hit, shake, or scrape counts."
+  },
+  {
+    "id": "jmus-17",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Which instrument family do flutes, clarinets, and oboes belong to?",
+    "options": [
+      "Brass",
+      "Strings",
+      "Woodwinds",
+      "Keyboards"
+    ],
+    "correctIndex": 2,
+    "funFact": "Even though modern concert flutes are usually made of shiny silver or gold, they are still woodwinds because early flutes were carved from wood."
+  },
+  {
+    "id": "jmus-18",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "In 'The Lion King', which cheerful Swahili song title literally means 'no worries'?",
+    "options": [
+      "Hakuna Matata",
+      "Circle of Life",
+      "Be Prepared",
+      "Can You Feel the Love Tonight"
+    ],
+    "correctIndex": 0,
+    "funFact": "Timon the meerkat and Pumbaa the warthog sing 'Hakuna Matata' to cheer up young Simba in the jungle."
+  },
+  {
+    "id": "jmus-19",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Which traditional Scottish wind instrument sends air from a squeezed tartan bag through wooden pipes?",
+    "options": [
+      "Accordion",
+      "Harmonica",
+      "Ocarina",
+      "Bagpipes"
+    ],
+    "correctIndex": 3,
+    "funFact": "Great Highland bagpipes are so loud that they can easily be heard from more than a kilometer away outdoors."
+  },
+  {
+    "id": "jmus-20",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Which British singer-songwriter is famous for acoustic pop hits like 'Shape of You' and 'Perfect'?",
+    "options": [
+      "Harry Styles",
+      "Ed Sheeran",
+      "Shawn Mendes",
+      "Sam Smith"
+    ],
+    "correctIndex": 1,
+    "funFact": "Ed Sheeran performs many of his giant stadium concerts completely solo using only a guitar and a live loop pedal."
+  },
+  {
+    "id": "jmus-21",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "What do you call a musical group made up of exactly four performers?",
+    "options": [
+      "A duet",
+      "A trio",
+      "A quartet",
+      "A choir"
+    ],
+    "correctIndex": 2,
+    "funFact": "A classic string quartet consists of two violins, one viola, and one cello."
+  },
+  {
+    "id": "jmus-22",
+    "category": "music",
+    "difficulty": "easy",
+    "prompt": "Which famous winter song starts with 'Dashing through the snow, in a one-horse open sleigh'?",
+    "options": [
+      "Jingle Bells",
+      "Silent Night",
+      "Frosty the Snowman",
+      "Deck the Halls"
+    ],
+    "correctIndex": 0,
+    "funFact": "In 1965, astronauts on Gemini 6 played 'Jingle Bells' on a tiny harmonica and sleigh bells, making it the first song performed in space."
+  },
+  {
+    "id": "jmus-23",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "How many black and white keys are on a standard full-sized piano?",
+    "options": [
+      "64",
+      "72",
+      "80",
+      "88"
+    ],
+    "correctIndex": 3,
+    "funFact": "A standard 88-key piano has 52 white keys and 36 black keys spanning more than seven octaves."
+  },
+  {
+    "id": "jmus-24",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Which famous classical composer kept writing brilliant symphonies even after becoming completely deaf?",
+    "options": [
+      "Johann Sebastian Bach",
+      "Ludwig van Beethoven",
+      "Frédéric Chopin",
+      "Pyotr Tchaikovsky"
+    ],
+    "correctIndex": 1,
+    "funFact": "Beethoven composed his epic Ninth Symphony—including 'Ode to Joy'—when he could no longer hear a single note with his ears."
+  },
+  {
+    "id": "jmus-25",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "What Italian musical term refers to the speed or pace of a song?",
+    "options": [
+      "Pitch",
+      "Harmony",
+      "Tempo",
+      "Volume"
+    ],
+    "correctIndex": 2,
+    "funFact": "Tempo is often measured in beats per minute (BPM), and Italian words like 'allegro' mean fast while 'adagio' means slow."
+  },
+  {
+    "id": "jmus-26",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Which legendary Swedish pop group created the classics 'Dancing Queen' and 'Mamma Mia'?",
+    "options": [
+      "ABBA",
+      "Fleetwood Mac",
+      "Bee Gees",
+      "Roxette"
+    ],
+    "correctIndex": 0,
+    "funFact": "The name ABBA is made from the first initials of its four members: Agnetha, Björn, Benny, and Anni-Frid."
+  },
+  {
+    "id": "jmus-27",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "What is the name of the famous golden gramophone award given out for excellence in music?",
+    "options": [
+      "Oscar",
+      "Emmy",
+      "Tony",
+      "Grammy"
+    ],
+    "correctIndex": 3,
+    "funFact": "The Grammy Awards got their name from the gramophone, an early record player invented in the late 1800s."
+  },
+  {
+    "id": "jmus-28",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Which young American pop star sang 'Bad Guy' and won an Oscar for 'What Was I Made For?'?",
+    "options": [
+      "Sabrina Carpenter",
+      "Billie Eilish",
+      "Lorde",
+      "Dua Lipa"
+    ],
+    "correctIndex": 1,
+    "funFact": "Billie Eilish recorded her breakout debut album right in her older brother Finneas's bedroom at home."
+  },
+  {
+    "id": "jmus-29",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "In sheet music, what is the set of five horizontal lines where notes are written called?",
+    "options": [
+      "A scale",
+      "A clef",
+      "A staff",
+      "A chord"
+    ],
+    "correctIndex": 2,
+    "funFact": "Music students often learn the treble clef line notes E-G-B-D-F using the fun phrase 'Every Good Boy Does Fine'."
+  },
+  {
+    "id": "jmus-30",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Which curved instrument made of shiny brass belongs to the woodwind family and stars in jazz music?",
+    "options": [
+      "Saxophone",
+      "Clarinet",
+      "Cornet",
+      "Bassoon"
+    ],
+    "correctIndex": 0,
+    "funFact": "The saxophone was invented in the 1840s by Belgian instrument maker Adolphe Sax and uses a vibrating wooden reed to make sound."
+  },
+  {
+    "id": "jmus-31",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "What is the term for singing music using only human voices with no instruments at all?",
+    "options": [
+      "Acoustic",
+      "Karaoke",
+      "Falsetto",
+      "A cappella"
+    ],
+    "correctIndex": 3,
+    "funFact": "In Italian, 'a cappella' means 'in the style of the chapel', dating back to choirs singing in churches without instruments."
+  },
+  {
+    "id": "jmus-32",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Which pop-rock band is behind the high-energy hits 'Believer', 'Thunder', and 'Radioactive'?",
+    "options": [
+      "OneRepublic",
+      "Imagine Dragons",
+      "Maroon 5",
+      "Linkin Park"
+    ],
+    "correctIndex": 1,
+    "funFact": "The band's name 'Imagine Dragons' is actually a secret anagram of another phrase that only the band members know."
+  },
+  {
+    "id": "jmus-33",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Which Austrian child prodigy began composing his own music at just five years old?",
+    "options": [
+      "Johann Sebastian Bach",
+      "Antonio Vivaldi",
+      "Wolfgang Amadeus Mozart",
+      "Richard Wagner"
+    ],
+    "correctIndex": 2,
+    "funFact": "During his short life of 35 years, Mozart composed more than 600 pieces of music, including symphonies and famous operas."
+  },
+  {
+    "id": "jmus-34",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "How many scale notes span a musical octave, such as from one C up to the next higher C?",
+    "options": [
+      "8",
+      "6",
+      "10",
+      "12"
+    ],
+    "correctIndex": 0,
+    "funFact": "Just like 'octopus' means eight arms and 'octagon' means eight sides, 'octave' comes from the Latin word for eight."
+  },
+  {
+    "id": "jmus-35",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Which singer soared to global stardom with her breakout hit 'Drivers License' and 'Good 4 U'?",
+    "options": [
+      "Camila Cabello",
+      "Selena Gomez",
+      "Miley Cyrus",
+      "Olivia Rodrigo"
+    ],
+    "correctIndex": 3,
+    "funFact": "Olivia Rodrigo's debut album 'SOUR' helped her win three Grammy Awards, including Best New Artist."
+  },
+  {
+    "id": "jmus-36",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Which large bowed string instrument stands upright on a metal endpin between a seated player's knees?",
+    "options": [
+      "Viola",
+      "Cello",
+      "Lute",
+      "Banjo"
+    ],
+    "correctIndex": 1,
+    "funFact": "Many musicians love the cello because its warm, rich range sounds closer to the human singing voice than almost any other instrument."
+  },
+  {
+    "id": "jmus-37",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Which music style featuring rapping, DJing, and rhythmic beats began at block parties in the Bronx, New York?",
+    "options": [
+      "Rock and roll",
+      "Disco",
+      "Hip-hop",
+      "Blues"
+    ],
+    "correctIndex": 2,
+    "funFact": "Hip-hop culture kicked off in August 1973 when DJ Kool Herc looped funky drum breaks on twin turntables at a back-to-school party."
+  },
+  {
+    "id": "jmus-38",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Which energetic performer teamed up with Mark Ronson for 'Uptown Funk' and sang '24K Magic'?",
+    "options": [
+      "Bruno Mars",
+      "The Weeknd",
+      "Pharrell Williams",
+      "Charlie Puth"
+    ],
+    "correctIndex": 0,
+    "funFact": "Growing up in Hawaii, Bruno Mars performed on stage as a mini Elvis Presley impersonator when he was only four years old."
+  },
+  {
+    "id": "jmus-39",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Which Pixar movie features the heartfelt Oscar-winning guitar song 'Remember Me'?",
+    "options": [
+      "Soul",
+      "Luca",
+      "Up",
+      "Coco"
+    ],
+    "correctIndex": 3,
+    "funFact": "'Remember Me' was written by Kristen Anderson-Lopez and Robert Lopez, the same husband-and-wife team who wrote 'Let It Go'."
+  },
+  {
+    "id": "jmus-40",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "In sheet music, what does the bold letter 'f' (standing for 'forte') tell a musician to do?",
+    "options": [
+      "Play softly",
+      "Play loudly",
+      "Play twice as fast",
+      "Stop playing"
+    ],
+    "correctIndex": 1,
+    "funFact": "The opposite symbol 'p' stands for 'piano' (softly), which is actually how the pianoforte—today's piano—got its full name."
+  },
+  {
+    "id": "jmus-41",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Which relaxed offbeat music style began in Jamaica and was made world-famous by Bob Marley?",
+    "options": [
+      "Salsa",
+      "Jazz",
+      "Reggae",
+      "Country"
+    ],
+    "correctIndex": 2,
+    "funFact": "UNESCO officially added Jamaican reggae music to its global list of protected cultural treasures in 2018."
+  },
+  {
+    "id": "jmus-42",
+    "category": "music",
+    "difficulty": "medium",
+    "prompt": "Which tall triangular orchestra instrument has 47 strings plucked with both hands?",
+    "options": [
+      "Concert harp",
+      "Harpsichord",
+      "Sitar",
+      "Zither"
+    ],
+    "correctIndex": 0,
+    "funFact": "To help players find their place among 47 strings, all the C strings on a concert harp are colored red and all the F strings are blue or black."
+  },
+  {
+    "id": "jmus-43",
+    "category": "music",
+    "difficulty": "hard",
+    "prompt": "Which legendary movie composer wrote the iconic themes for 'Star Wars', 'Jurassic Park', and 'Harry Potter'?",
+    "options": [
+      "Hans Zimmer",
+      "Alan Menken",
+      "Danny Elfman",
+      "John Williams"
+    ],
+    "correctIndex": 3,
+    "funFact": "John Williams has received more than 50 Academy Award nominations—more than any other living person."
+  },
+  {
+    "id": "jmus-44",
+    "category": "music",
+    "difficulty": "hard",
+    "prompt": "Which letters of the alphabet are used to name the seven natural notes in Western music?",
+    "options": [
+      "A through F",
+      "A through G",
+      "A through H",
+      "C through J"
+    ],
+    "correctIndex": 1,
+    "funFact": "After G, the musical alphabet loops straight back around to A at a higher pitch."
+  },
+  {
+    "id": "jmus-45",
+    "category": "music",
+    "difficulty": "hard",
+    "prompt": "Which Italian master craftsman from the 1700s built violins that are now prized at millions of dollars?",
+    "options": [
+      "Leonardo da Vinci",
+      "Giuseppe Verdi",
+      "Antonio Stradivari",
+      "Niccolò Paganini"
+    ],
+    "correctIndex": 2,
+    "funFact": "Around 650 Stradivarius instruments still survive today, and scientists still study their wood and varnish to understand their sound."
+  },
+  {
+    "id": "jmus-46",
+    "category": "music",
+    "difficulty": "hard",
+    "prompt": "Which European capital city is famously called the 'City of Music' because Mozart, Beethoven, and Haydn lived there?",
+    "options": [
+      "Vienna",
+      "Prague",
+      "Rome",
+      "Zurich"
+    ],
+    "correctIndex": 0,
+    "funFact": "Vienna hosts more than 10,000 concerts every year, including the famous New Year's Concert watched around the globe."
+  },
+  {
+    "id": "jmus-47",
+    "category": "music",
+    "difficulty": "hard",
+    "prompt": "In music notation, what does placing a sharp sign (#) in front of a note do?",
+    "options": [
+      "Makes the note twice as long",
+      "Lowers the note by a half step",
+      "Makes the note silent",
+      "Raises the note by a half step"
+    ],
+    "correctIndex": 3,
+    "funFact": "On a piano, raising a white key by one half step usually means pressing the black key right above it."
+  },
+  {
+    "id": "jmus-48",
+    "category": "music",
+    "difficulty": "hard",
+    "prompt": "Which giant keyboard instrument powered by hundreds of air pipes is nicknamed the 'King of Instruments'?",
+    "options": [
+      "Synthesizer",
+      "Pipe organ",
+      "Grand piano",
+      "Accordion"
+    ],
+    "correctIndex": 1,
+    "funFact": "The largest playable pipe organs have thousands of pipes and multiple keyboards—including a giant pedalboard played with the feet."
+  },
+  {
+    "id": "jmus-49",
+    "category": "music",
+    "difficulty": "hard",
+    "prompt": "Which Baroque Italian composer wrote the famous violin masterpieces known as 'The Four Seasons'?",
+    "options": [
+      "Ludwig van Beethoven",
+      "Johann Sebastian Bach",
+      "Antonio Vivaldi",
+      "George Frideric Handel"
+    ],
+    "correctIndex": 2,
+    "funFact": "Vivaldi even wrote short poems to match each season, using the violins to imitate chirping birds, barking dogs, and summer storms."
+  },
+  {
+    "id": "jmus-50",
+    "category": "music",
+    "difficulty": "hard",
+    "prompt": "Which deep-toned percussion instrument looks like a large wooden xylophone with metal resonator tubes underneath?",
+    "options": [
+      "Marimba",
+      "Glockenspiel",
+      "Steelpan",
+      "Cymbal"
+    ],
+    "correctIndex": 0,
+    "funFact": "Skilled marimba players often hold two soft mallets in each hand so they can play four-note chords at once."
+  }
+]

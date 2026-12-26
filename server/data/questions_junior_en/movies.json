@@ -1,0 +1,702 @@
+[
+  {
+    "id": "jmov-1",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "In Disney's 'Frozen', what is the name of the cheerful snowman who loves warm hugs?",
+    "options": [
+      "Sven",
+      "Olaf",
+      "Kristoff",
+      "Marshmallow"
+    ],
+    "correctIndex": 1,
+    "funFact": "Olaf was magically brought to life by Elsa's ice powers and famously dreams about experiencing summer."
+  },
+  {
+    "id": "jmov-2",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "Which Pixar movie stars a pull-string cowboy named Woody and a space ranger named Buzz Lightyear?",
+    "options": [
+      "Monsters, Inc.",
+      "A Bug's Life",
+      "The Incredibles",
+      "Toy Story"
+    ],
+    "correctIndex": 3,
+    "funFact": "Released in 1995, 'Toy Story' was the very first feature-length movie ever made completely with computer animation."
+  },
+  {
+    "id": "jmov-3",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "In 'The Lion King', what is the name of the young lion cub who grows up to become king?",
+    "options": [
+      "Simba",
+      "Scar",
+      "Mufasa",
+      "Timon"
+    ],
+    "correctIndex": 0,
+    "funFact": "The name 'Simba' literally means 'lion' in the East African language Swahili."
+  },
+  {
+    "id": "jmov-4",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "What kind of fish are Marlin and his son Nemo in 'Finding Nemo'?",
+    "options": [
+      "Goldfish",
+      "Blue tangs",
+      "Clownfish",
+      "Pufferfish"
+    ],
+    "correctIndex": 2,
+    "funFact": "Real clownfish live safely among the stinging tentacles of sea anemones, just like Marlin and Nemo do in the movie."
+  },
+  {
+    "id": "jmov-5",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "In 'Despicable Me', what are Gru's tiny, banana-loving yellow helpers called?",
+    "options": [
+      "Gremlins",
+      "Minions",
+      "Smurfs",
+      "Goblins"
+    ],
+    "correctIndex": 1,
+    "funFact": "The silly language spoken by the Minions mixes bits of English, Spanish, French, Italian, and food words."
+  },
+  {
+    "id": "jmov-6",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "What is the name of the magical boarding school Harry Potter attends?",
+    "options": [
+      "Narnia",
+      "Beauxbatons",
+      "Camelot",
+      "Hogwarts"
+    ],
+    "correctIndex": 3,
+    "funFact": "Students travel to Hogwarts on a bright scarlet steam train called the Hogwarts Express from Platform 9¾."
+  },
+  {
+    "id": "jmov-7",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "In 'Shrek', what kind of animal is Shrek's super-talkative best friend?",
+    "options": [
+      "A donkey",
+      "A horse",
+      "A pig",
+      "A goat"
+    ],
+    "correctIndex": 0,
+    "funFact": "Comedian Eddie Murphy provided the lively voice of Donkey across all the 'Shrek' movies."
+  },
+  {
+    "id": "jmov-8",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "Which Marvel superhero swings through New York City on webs after being bitten by a special spider?",
+    "options": [
+      "Iron Man",
+      "Ant-Man",
+      "Spider-Man",
+      "Batman"
+    ],
+    "correctIndex": 2,
+    "funFact": "Peter Parker invented his own wrist-mounted web-shooters using his high-school science skills."
+  },
+  {
+    "id": "jmov-9",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "In Disney's 'Moana', what glowing green object must Moana sail across the ocean to return?",
+    "options": [
+      "Maui's necklace",
+      "The heart of Te Fiti",
+      "A golden compass",
+      "The pearl of Motunui"
+    ],
+    "correctIndex": 1,
+    "funFact": "Moana sails with the shapeshifting demigod Maui, who is voiced by Dwayne 'The Rock' Johnson."
+  },
+  {
+    "id": "jmov-10",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "In Pixar's 'Ratatouille', what kind of animal is Remy, the secret master chef in Paris?",
+    "options": [
+      "A mouse",
+      "A squirrel",
+      "A hamster",
+      "A rat"
+    ],
+    "correctIndex": 3,
+    "funFact": "Pixar animators actually hired real French chef Thomas Keller to help design the dishes shown in 'Ratatouille'."
+  },
+  {
+    "id": "jmov-11",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "Which animated movie stars a noodle-loving panda named Po who becomes the Dragon Warrior?",
+    "options": [
+      "Kung Fu Panda",
+      "Madagascar",
+      "Zootopia",
+      "Turning Red"
+    ],
+    "correctIndex": 0,
+    "funFact": "Po trains alongside the Furious Five—Tigress, Monkey, Mantis, Viper, and Crane—all named after real kung fu styles."
+  },
+  {
+    "id": "jmov-12",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "In Pixar's 'Inside Out', which glowing yellow emotion tries her hardest to keep Riley happy?",
+    "options": [
+      "Sadness",
+      "Fear",
+      "Joy",
+      "Disgust"
+    ],
+    "correctIndex": 2,
+    "funFact": "Pixar filmmakers consulted real psychologists to make sure the emotions in 'Inside Out' reflected how feelings actually work."
+  },
+  {
+    "id": "jmov-13",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "Which iconic sci-fi movie series features lightsabers, Jedi Knights, and Darth Vader?",
+    "options": [
+      "Star Trek",
+      "Star Wars",
+      "Avatar",
+      "Transformers"
+    ],
+    "correctIndex": 1,
+    "funFact": "Sound designer Ben Burtt created the famous lightsaber hum by blending the buzz of an old film projector with TV interference."
+  },
+  {
+    "id": "jmov-14",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "In Disney's 'Encanto', who is the only member of the Madrigal family without a magical gift?",
+    "options": [
+      "Isabela",
+      "Luisa",
+      "Dolores",
+      "Mirabel"
+    ],
+    "correctIndex": 3,
+    "funFact": "Even without a superpower, Mirabel ends up being the one who heals her family and restores the magic of Casita."
+  },
+  {
+    "id": "jmov-15",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "In 'Aladdin', what magical object does Aladdin rub to summon the wisecracking blue Genie?",
+    "options": [
+      "A magic lamp",
+      "A golden ring",
+      "A crystal ball",
+      "A flying carpet"
+    ],
+    "correctIndex": 0,
+    "funFact": "Robin Williams improvised so many funny lines as the Genie that the animators had hours of unused jokes left over."
+  },
+  {
+    "id": "jmov-16",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "Which Marvel superhero team brings together Iron Man, Thor, Captain America, and the Hulk?",
+    "options": [
+      "The Justice League",
+      "The Fantastic Four",
+      "The Avengers",
+      "The Guardians"
+    ],
+    "correctIndex": 2,
+    "funFact": "The first 'Avengers' movie in 2012 was the first time Marvel combined heroes from several separate solo films into one team."
+  },
+  {
+    "id": "jmov-17",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "In 'How to Train Your Dragon', what does Hiccup name his playful black Night Fury dragon?",
+    "options": [
+      "Smaug",
+      "Toothless",
+      "Mushu",
+      "Stormfly"
+    ],
+    "correctIndex": 1,
+    "funFact": "Animators modeled Toothless's cute movements and expressions after real house cats and playful dogs."
+  },
+  {
+    "id": "jmov-18",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "In Disney's 'Zootopia', what kind of animal is determined rookie police officer Judy Hopps?",
+    "options": [
+      "A fox",
+      "A deer",
+      "A mouse",
+      "A rabbit"
+    ],
+    "correctIndex": 3,
+    "funFact": "Judy Hopps teams up with clever fox Nick Wilde to solve a mystery across Zootopia's different climate districts."
+  },
+  {
+    "id": "jmov-19",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "Which classic adventure movie is about scientists cloning real dinosaurs for an island theme park?",
+    "options": [
+      "Jurassic Park",
+      "King Kong",
+      "Jumanji",
+      "Ice Age"
+    ],
+    "correctIndex": 0,
+    "funFact": "The terrifying roar of the T. rex in 'Jurassic Park' was created by mixing sounds from a baby elephant, a tiger, and an alligator."
+  },
+  {
+    "id": "jmov-20",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "In 'Monsters, Inc.', what is the name of the green one-eyed monster who is Sulley's best friend?",
+    "options": [
+      "Randall Boggs",
+      "Henry Waternoose",
+      "Mike Wazowski",
+      "Boo"
+    ],
+    "correctIndex": 2,
+    "funFact": "Sulley's fluffy blue fur had over 2.3 million individual animated hairs, which pushed computer animation to new limits in 2001."
+  },
+  {
+    "id": "jmov-21",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "What is the name of the wooden puppet whose nose grows longer whenever he tells a lie?",
+    "options": [
+      "Geppetto",
+      "Pinocchio",
+      "Peter Pan",
+      "Dumbo"
+    ],
+    "correctIndex": 1,
+    "funFact": "Disney's 1940 movie 'Pinocchio' won two Academy Awards for its music, including the classic song 'When You Wish Upon a Star'."
+  },
+  {
+    "id": "jmov-22",
+    "category": "movies",
+    "difficulty": "easy",
+    "prompt": "In Pixar's 'The Incredibles', what superpower does Elastigirl have?",
+    "options": [
+      "Super speed",
+      "Turning invisible",
+      "Controlling ice",
+      "Stretching her body"
+    ],
+    "correctIndex": 3,
+    "funFact": "Elastigirl can stretch up to 30 meters long and even reshape herself into a parachute or a speedboat to rescue her family."
+  },
+  {
+    "id": "jmov-23",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "In Pixar's 'Up', how does Carl Fredricksen fly his entire house to South America?",
+    "options": [
+      "Thousands of helium balloons",
+      "Giant jet engines",
+      "A team of eagles",
+      "A magical whirlwind"
+    ],
+    "correctIndex": 0,
+    "funFact": "Pixar artists drew more than 20,000 individual balloons for the scene where Carl's house first lifts off the ground."
+  },
+  {
+    "id": "jmov-24",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "In Disney's 'Tangled', what is the name of Rapunzel's tiny green pet chameleon?",
+    "options": [
+      "Maximus",
+      "Sebastian",
+      "Pascal",
+      "Mushu"
+    ],
+    "correctIndex": 2,
+    "funFact": "Pascal never speaks a single word in 'Tangled', yet he communicates everything through his hilarious facial expressions and color changes!"
+  },
+  {
+    "id": "jmov-25",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "In Pixar's 'Coco', which colorful Mexican holiday takes place when Miguel visits the Land of the Dead?",
+    "options": [
+      "Cinco de Mayo",
+      "Day of the Dead",
+      "New Year's Eve",
+      "Carnival"
+    ],
+    "correctIndex": 1,
+    "funFact": "In Mexican tradition, bright orange marigold petals are laid out to guide spirits home during Día de los Muertos."
+  },
+  {
+    "id": "jmov-26",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "What is the nickname of the famous golden trophy handed out every year at the Academy Awards?",
+    "options": [
+      "The Emmy",
+      "The Grammy",
+      "The Tony",
+      "The Oscar"
+    ],
+    "correctIndex": 3,
+    "funFact": "Each Oscar statue stands about 34 centimeters tall, weighs nearly 4 kilograms, and is plated in 24-karat gold."
+  },
+  {
+    "id": "jmov-27",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "In Pixar's 'Cars', what racing number is painted on the side of Lightning McQueen?",
+    "options": [
+      "95",
+      "42",
+      "77",
+      "10"
+    ],
+    "correctIndex": 0,
+    "funFact": "Lightning McQueen wears number 95 as a tribute to 1995, the year Pixar released its very first movie, 'Toy Story'."
+  },
+  {
+    "id": "jmov-28",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "Which Marvel hero carries a round red-white-and-blue shield made of vibranium?",
+    "options": [
+      "Thor",
+      "Hawkeye",
+      "Captain America",
+      "Doctor Strange"
+    ],
+    "correctIndex": 2,
+    "funFact": "In the Marvel universe, vibranium absorbs shockwaves so completely that the shield bounces right back without bending."
+  },
+  {
+    "id": "jmov-29",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "In Pixar's 'WALL-E', what is WALL-E's lonely job on a deserted future Earth?",
+    "options": [
+      "Planting giant forests",
+      "Compacting trash into cubes",
+      "Building rocket ships",
+      "Painting skyscrapers"
+    ],
+    "correctIndex": 1,
+    "funFact": "WALL-E stands for Waste Allocation Load Lifter: Earth-Class, and his only friend on Earth is a tiny pet cockroach."
+  },
+  {
+    "id": "jmov-30",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "What is the name of the super-fast blue hedgehog who battles Dr. Robotnik on the big screen?",
+    "options": [
+      "Tails",
+      "Knuckles",
+      "Shadow",
+      "Sonic"
+    ],
+    "correctIndex": 3,
+    "funFact": "Sonic's signature golden rings act as magical portals between worlds in his live-action adventure movies."
+  },
+  {
+    "id": "jmov-31",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "In 'Spider-Man: Into the Spider-Verse', who is the Brooklyn teenager who becomes a new Spider-Man?",
+    "options": [
+      "Miles Morales",
+      "Bruce Wayne",
+      "Tony Stark",
+      "Sam Wilson"
+    ],
+    "correctIndex": 0,
+    "funFact": "'Spider-Man: Into the Spider-Verse' won the Academy Award for Best Animated Feature with its comic-book art style."
+  },
+  {
+    "id": "jmov-32",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "In 'The Super Mario Bros. Movie', which fire-breathing villain wants to conquer the Mushroom Kingdom?",
+    "options": [
+      "Wario",
+      "Donkey Kong",
+      "Bowser",
+      "King Boo"
+    ],
+    "correctIndex": 2,
+    "funFact": "Actor Jack Black voiced Bowser and even sang the viral piano love song 'Peaches' in the movie."
+  },
+  {
+    "id": "jmov-33",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "In the 'Harry Potter' movies, what exciting sport do wizards play high in the air on broomsticks?",
+    "options": [
+      "Broomball",
+      "Quidditch",
+      "Wizards' Polo",
+      "Snitchball"
+    ],
+    "correctIndex": 1,
+    "funFact": "Catching the tiny winged Golden Snitch earns a team 150 points and ends the entire Quidditch match."
+  },
+  {
+    "id": "jmov-34",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "Which famous movie alien gets stranded on Earth, loves candy, and wants to 'phone home'?",
+    "options": [
+      "Yoda",
+      "Stitch",
+      "Groot",
+      "E.T."
+    ],
+    "correctIndex": 3,
+    "funFact": "E.T. stands for Extra-Terrestrial, and his famous bicycle flight across the full moon became one of cinema's most iconic images."
+  },
+  {
+    "id": "jmov-35",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "In the 'Paddington' movies, what kind of sandwich does Paddington Bear keep under his hat for emergencies?",
+    "options": [
+      "Marmalade",
+      "Peanut butter",
+      "Cheese and ham",
+      "Honey"
+    ],
+    "correctIndex": 0,
+    "funFact": "Paddington Bear traveled all the way from Darkest Peru to London and was named after Paddington railway station."
+  },
+  {
+    "id": "jmov-36",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "Which animation studio created 'Finding Nemo', 'Inside Out', and 'The Incredibles'?",
+    "options": [
+      "DreamWorks",
+      "Illumination",
+      "Pixar",
+      "Warner Bros."
+    ],
+    "correctIndex": 2,
+    "funFact": "Pixar's mascot, the hopping desk lamp Luxo Jr., was originally the star of a two-minute short film made in 1986."
+  },
+  {
+    "id": "jmov-37",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "In 'The Lego Movie', what is the name of the cheerful construction worker mistaken for 'The Special'?",
+    "options": [
+      "Wyldstyle",
+      "Emmet",
+      "Vitruvius",
+      "Benny"
+    ],
+    "correctIndex": 1,
+    "funFact": "Almost everything in 'The Lego Movie'—including the ocean waves, clouds, and explosions—was animated out of virtual Lego bricks."
+  },
+  {
+    "id": "jmov-38",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "In 'Star Wars', what is the name of Han Solo and Chewbacca's legendary spaceship?",
+    "options": [
+      "Enterprise",
+      "Death Star",
+      "X-Wing",
+      "Millennium Falcon"
+    ],
+    "correctIndex": 3,
+    "funFact": "Creator George Lucas reportedly got the idea for the Millennium Falcon's disc shape from looking at a hamburger with an olive on the side."
+  },
+  {
+    "id": "jmov-39",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "In Pixar's 'Turning Red', what giant fluffy animal does 13-year-old Mei Lee poof into when she gets super excited?",
+    "options": [
+      "A red panda",
+      "A grizzly bear",
+      "A red fox",
+      "A tiger"
+    ],
+    "correctIndex": 0,
+    "funFact": "Set in Toronto in 2002, 'Turning Red' was directed by Domee Shi, who previously won an Oscar for the short film 'Bao'."
+  },
+  {
+    "id": "jmov-40",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "In Disney's 'Big Hero 6', what is the name of the huggable inflatable healthcare robot?",
+    "options": [
+      "R2-D2",
+      "Optimus",
+      "Baymax",
+      "Bumblebee"
+    ],
+    "correctIndex": 2,
+    "funFact": "Animators designed Baymax's soft inflatable body after studying real-life 'soft robotics' research at Carnegie Mellon University."
+  },
+  {
+    "id": "jmov-41",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "Which Marvel superhero movie takes place in the hidden, high-tech African nation of Wakanda?",
+    "options": [
+      "Doctor Strange",
+      "Black Panther",
+      "Captain Marvel",
+      "Ant-Man"
+    ],
+    "correctIndex": 1,
+    "funFact": "'Black Panther' made history as the very first superhero movie ever nominated for the Academy Award for Best Picture."
+  },
+  {
+    "id": "jmov-42",
+    "category": "movies",
+    "difficulty": "medium",
+    "prompt": "In Pixar's 'Brave', which weapon is Scottish Princess Merida an expert at shooting?",
+    "options": [
+      "A sword",
+      "A slingshot",
+      "A spear",
+      "A bow and arrow"
+    ],
+    "correctIndex": 3,
+    "funFact": "Merida's wild curly red hair required Pixar to invent brand-new physics software to animate over 111,000 individual curls."
+  },
+  {
+    "id": "jmov-43",
+    "category": "movies",
+    "difficulty": "hard",
+    "prompt": "Which celebrated Japanese animation studio created 'Spirited Away' and 'My Neighbor Totoro'?",
+    "options": [
+      "Studio Ghibli",
+      "Toei Animation",
+      "Aardman Animations",
+      "Blue Sky Studios"
+    ],
+    "correctIndex": 0,
+    "funFact": "'Spirited Away' won the Academy Award for Best Animated Feature and was mostly hand-drawn frame by frame."
+  },
+  {
+    "id": "jmov-44",
+    "category": "movies",
+    "difficulty": "hard",
+    "prompt": "What was the very first full-length animated movie released by Walt Disney in 1937?",
+    "options": [
+      "Cinderella",
+      "Bambi",
+      "Snow White and the Seven Dwarfs",
+      "Dumbo"
+    ],
+    "correctIndex": 2,
+    "funFact": "Walt Disney received a special honorary Academy Award for 'Snow White'—one regular-sized Oscar alongside seven miniature ones."
+  },
+  {
+    "id": "jmov-45",
+    "category": "movies",
+    "difficulty": "hard",
+    "prompt": "Which sci-fi epic set on the glowing alien moon Pandora is the highest-grossing movie of all time worldwide?",
+    "options": [
+      "Titanic",
+      "Avatar",
+      "Avengers: Endgame",
+      "Jurassic World"
+    ],
+    "correctIndex": 1,
+    "funFact": "Director James Cameron worked with a linguist to invent a complete spoken language for Pandora's Na'vi people."
+  },
+  {
+    "id": "jmov-46",
+    "category": "movies",
+    "difficulty": "hard",
+    "prompt": "In 'The Lord of the Rings' movies, which young hobbit carries the One Ring all the way to Mount Doom?",
+    "options": [
+      "Bilbo Baggins",
+      "Gandalf",
+      "Aragorn",
+      "Frodo Baggins"
+    ],
+    "correctIndex": 3,
+    "funFact": "The epic trilogy was filmed across the dramatic mountains and green hills of New Zealand, where Hobbiton still stands as a tourist site."
+  },
+  {
+    "id": "jmov-47",
+    "category": "movies",
+    "difficulty": "hard",
+    "prompt": "What filmmaking technique creates movies like 'Wallace & Gromit' and 'Coraline' by photographing physical models one tiny movement at a time?",
+    "options": [
+      "Stop-motion animation",
+      "Green-screen keying",
+      "Motion capture",
+      "Time-lapse filming"
+    ],
+    "correctIndex": 0,
+    "funFact": "Stop-motion animators often take 24 separate photographs just to produce one single second of smooth movie action."
+  },
+  {
+    "id": "jmov-48",
+    "category": "movies",
+    "difficulty": "hard",
+    "prompt": "In Pixar's 'Inside Out 2', which frantic orange emotion moves into Riley's Headquarters when she turns 13?",
+    "options": [
+      "Envy",
+      "Embarrassment",
+      "Anxiety",
+      "Ennui"
+    ],
+    "correctIndex": 2,
+    "funFact": "'Inside Out 2' zoomed past $1 billion at the box office faster than any animated movie in history up to its release."
+  },
+  {
+    "id": "jmov-49",
+    "category": "movies",
+    "difficulty": "hard",
+    "prompt": "Which legendary movie director brought 'Jurassic Park', 'E.T.', and 'Indiana Jones' to theaters?",
+    "options": [
+      "George Lucas",
+      "Steven Spielberg",
+      "Christopher Nolan",
+      "Tim Burton"
+    ],
+    "correctIndex": 1,
+    "funFact": "Steven Spielberg started making home movies with his dad's 8mm camera when he was only 12 years old."
+  },
+  {
+    "id": "jmov-50",
+    "category": "movies",
+    "difficulty": "hard",
+    "prompt": "In the movie musical 'Wicked', what is the name of the green-skinned witch who befriends Glinda?",
+    "options": [
+      "Maleficent",
+      "Ursula",
+      "Dorothy",
+      "Elphaba"
+    ],
+    "correctIndex": 3,
+    "funFact": "The name 'Elphaba' was invented from the initials of L. Frank Baum—L-F-B—the author of 'The Wonderful Wizard of Oz'."
+  }
+]
