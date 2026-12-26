@@ -795,7 +795,8 @@ export class StudioScene {
 
     this.dustPoints.rotation.y = time * 0.04;
 
-    const voiceLevel = this.runtime.getVoiceLevel();
+    const viseme = voiceDirector.getVisemeState();
+    const voiceLevel = Math.max(viseme.energy, this.runtime.getVoiceLevel());
     let lookX = 0;
     if (tv?.stealer?.buzzedPlayerId) {
       const p = this.podiumPositions.get(tv.stealer.buzzedPlayerId);
@@ -804,7 +805,7 @@ export class StudioScene {
       const p = this.podiumPositions.get(tv.bomb.holderId);
       if (p) lookX = THREE.MathUtils.clamp(p.x / 5, -1, 1);
     }
-    this.hostRig.update(time, dt, this.runtime.hostMood, voiceLevel, lookX);
+    this.hostRig.update(time, dt, this.runtime.hostMood, voiceLevel, lookX, viseme);
 
     for (const handle of this.podiumMap.values()) {
       handle.update(time, dt);

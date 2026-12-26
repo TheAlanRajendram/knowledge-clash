@@ -10,6 +10,12 @@ export interface ActiveSubtitle {
   speaking: boolean;
 }
 
+export interface VisemeState {
+  openness: number; // 0..1 jaw drop (A/O/AH vowels)
+  width: number; // 0..1 mouth stretch (E/I/S/T phonemes)
+  energy: number; // 0..1 overall speech energy
+}
+
 type SubtitleListener = (sub: ActiveSubtitle | null) => void;
 type DuckListener = (ducked: boolean) => void;
 
@@ -27,15 +33,39 @@ const SPEAKER_LABELS: Record<string, string> = {
 };
 
 /**
- * Manages neural voice acting playback, Web Audio lip-sync amplitude analysis,
- * optional Web Speech API dynamic question reading, and live broadcast subtitles.
+ * Generates a short, crisp studio room impulse response (0.32s stereo early reflections)
+ * so voices sound recorded live inside a prime-time TV studio stage.
+ */
+function createStudioImpulse(ctx: AudioContext): AudioBuffer {
+  const sampleRate = ctx.sampleRate;
+  const length = Math.floor(sampleRate * 0.34);
+  const impulse = ctx.createBuffer(2, length, sampleRate);
+  for (let ch = 0; ch < 2; ch += 1) {
+    const data = impulse.getChannelData(ch);
+    for (let i = 0; i < length; i += 1) {
+      const t = i / length;
+      const decay = Math.pow(1 - t, 3.2);
+      data[i] = (Math.random() * 2 - 1) * decay * 0.45;
+    }
+  }
+  return impulse;
+}
+
+/**
+ * Manages Gemini 2.5 Pro & Flash studio voice acting playback over Socket.IO,
+ * real-time TV broadcast vocal mastering (EQ + compressor + live studio reverb),
+ * multi-band viseme lip-sync analysis, and live broadcast lower-third subtitles.
  */
 class VoiceDirector {
   private ctx: AudioContext | null = null;
   private analyser: AnalyserNode | null = null;
   private timeDomainData: Uint8Array<ArrayBuffer> | null = null;
-  private gainNode: GainNode | null = null;
+  private freqData: Uint8Array<ArrayBuffer> | null = null;
+  private inputGain: GainNode | null = null;
+  private wetGain: GainNode | null = null;
   private bufferCache = new Map<string, AudioBuffer>();
+  private rawCache = new Map<string, ArrayBuffer>();
+  private blobUrlCache = new Map<string, string>();
   private currentSource: AudioBufferSourceNode | null = null;
   private fallbackAudio: HTMLAudioElement | null = null;
 
@@ -44,11 +74,13 @@ class VoiceDirector {
   private speaking = false;
   private syntheticTalkUntil = 0;
   private subtitleClearTimer: number | null = null;
-  private queue: Array<{ clipId: string; priority?: boolean }> = [];
+  private queue: Array<{ clipId: string; isQuestion?: boolean; fallbackText?: string }> = [];
   private currentSubtitle: ActiveSubtitle | null = null;
   private subtitleListeners = new Set<SubtitleListener>();
   private duckListeners = new Set<DuckListener>();
   private lastPlayedByKey = new Map<string, number>();
+
+  public clipsLoadedCount = 0;
 
   unlock(sharedCtx?: AudioContext) {
     if (!this.ctx && typeof window !== 'undefined') {
@@ -64,12 +96,56 @@ class VoiceDirector {
     if (this.ctx && !this.analyser) {
       this.analyser = this.ctx.createAnalyser();
       this.analyser.fftSize = 256;
-      this.analyser.smoothingTimeConstant = 0.65;
+      this.analyser.smoothingTimeConstant = 0.58;
       this.timeDomainData = new Uint8Array(new ArrayBuffer(this.analyser.fftSize));
-      this.gainNode = this.ctx.createGain();
-      this.gainNode.gain.value = this.muted ? 0 : 1.0;
-      this.gainNode.connect(this.analyser);
-      this.analyser.connect(this.ctx.destination);
+      this.freqData = new Uint8Array(new ArrayBuffer(this.analyser.frequencyBinCount));
+
+      // === BROADCAST TV STUDIO VOCAL MASTERING CHAIN ===
+      this.inputGain = this.ctx.createGain();
+      this.inputGain.gain.value = this.muted ? 0 : 1.05;
+
+      const highpass = this.ctx.createBiquadFilter();
+      highpass.type = 'highpass';
+      highpass.frequency.value = 85;
+
+      const warmShelf = this.ctx.createBiquadFilter();
+      warmShelf.type = 'lowshelf';
+      warmShelf.frequency.value = 185;
+      warmShelf.gain.value = 2.2;
+
+      const presence = this.ctx.createBiquadFilter();
+      presence.type = 'peaking';
+      presence.frequency.value = 3400;
+      presence.Q.value = 1.1;
+      presence.gain.value = 2.8;
+
+      const compressor = this.ctx.createDynamicsCompressor();
+      compressor.threshold.value = -18;
+      compressor.knee.value = 18;
+      compressor.ratio.value = 4.2;
+      compressor.attack.value = 0.004;
+      compressor.release.value = 0.14;
+
+      // Subtle live studio room early reflections
+      const convolver = this.ctx.createConvolver();
+      convolver.buffer = createStudioImpulse(this.ctx);
+      const dryGain = this.ctx.createGain();
+      dryGain.gain.value = 0.9;
+      this.wetGain = this.ctx.createGain();
+      this.wetGain.gain.value = 0.12;
+
+      this.inputGain.connect(highpass);
+      highpass.connect(warmShelf);
+      warmShelf.connect(presence);
+      presence.connect(compressor);
+      compressor.connect(this.analyser);
+
+      this.analyser.connect(dryGain);
+      dryGain.connect(this.ctx.destination);
+
+      this.analyser.connect(convolver);
+      convolver.connect(this.wetGain);
+      this.wetGain.connect(this.ctx.destination);
     }
     if (this.ctx && this.ctx.state === 'suspended') {
       this.ctx.resume().catch(() => {});
@@ -78,8 +154,8 @@ class VoiceDirector {
 
   setMuted(muted: boolean) {
     this.muted = muted;
-    if (this.gainNode && this.ctx) {
-      this.gainNode.gain.setValueAtTime(muted ? 0 : 1.0, this.ctx.currentTime);
+    if (this.inputGain && this.ctx) {
+      this.inputGain.gain.setValueAtTime(muted ? 0 : 1.05, this.ctx.currentTime);
     }
     if (this.fallbackAudio) {
       this.fallbackAudio.muted = muted;
@@ -119,12 +195,18 @@ class VoiceDirector {
   }
 
   /**
-   * Returns 0..1 live voice amplitude for 3D Host Rex Sterling's real-time lip-sync!
+   * Multi-band FFT phoneme/viseme analysis driving 3D Rex Sterling's jaw openness + lip width.
    */
-  getVoiceLevel(): number {
-    if (this.muted) return 0;
+  getVisemeState(): VisemeState {
+    if (this.muted) return { openness: 0, width: 0, energy: 0 };
 
-    if (this.speaking && this.analyser && this.timeDomainData && this.ctx?.state === 'running') {
+    if (
+      this.speaking &&
+      this.analyser &&
+      this.timeDomainData &&
+      this.freqData &&
+      this.ctx?.state === 'running'
+    ) {
       this.analyser.getByteTimeDomainData(this.timeDomainData);
       let sumSq = 0;
       for (let i = 0; i < this.timeDomainData.length; i += 1) {
@@ -132,17 +214,42 @@ class VoiceDirector {
         sumSq += v * v;
       }
       const rms = Math.sqrt(sumSq / this.timeDomainData.length);
-      if (rms > 0.01) {
-        return Math.min(1, rms * 4.2);
+      if (rms > 0.008) {
+        this.analyser.getByteFrequencyData(this.freqData);
+        // Sample rate ~48kHz / 256 FFT => ~187Hz per bin
+        // Low-mid vowel band (bins 1..7 ~ 187Hz..1300Hz) => Jaw Openness (A/O/AH)
+        let lowMid = 0;
+        for (let b = 1; b <= 7 && b < this.freqData.length; b += 1) lowMid += this.freqData[b];
+        lowMid /= 7 * 255;
+
+        // High-mid sibilant/spread band (bins 8..28 ~ 1500Hz..5200Hz) => Lip Width (E/I/S)
+        let highMid = 0;
+        for (let b = 8; b <= 28 && b < this.freqData.length; b += 1) highMid += this.freqData[b];
+        highMid /= 21 * 255;
+
+        const energy = Math.min(1, rms * 4.4);
+        return {
+          openness: Math.min(1, lowMid * 2.3 + energy * 0.35),
+          width: Math.min(1, highMid * 2.8),
+          energy,
+        };
       }
     }
 
-    // Synthetic lip-sync envelope when Web Speech API or silent subtitle preview is active
     if (this.speaking || performance.now() < this.syntheticTalkUntil) {
-      const t = performance.now() * 0.018;
-      return Math.max(0.08, Math.min(0.95, 0.45 + 0.35 * Math.sin(t) * Math.cos(t * 0.63)));
+      const t = performance.now() * 0.017;
+      const energy = Math.max(0.1, Math.min(0.92, 0.45 + 0.35 * Math.sin(t) * Math.cos(t * 0.63)));
+      return {
+        openness: Math.min(1, energy * (0.75 + 0.3 * Math.sin(t * 1.4))),
+        width: Math.min(1, 0.35 + 0.45 * Math.abs(Math.cos(t * 1.1))),
+        energy,
+      };
     }
-    return 0;
+    return { openness: 0, width: 0, energy: 0 };
+  }
+
+  getVoiceLevel(): number {
+    return this.getVisemeState().energy;
   }
 
   stopAll() {
@@ -175,13 +282,43 @@ class VoiceDirector {
     }
   }
 
-  /**
-   * Pick one random clip from a list of IDs and play it.
-   */
   playRandom(clipIds: string[], opts?: { interrupt?: boolean; cooldownMs?: number }) {
-    if (clipIds.length === 0) return;
-    const chosen = clipIds[Math.floor(Math.random() * clipIds.length)];
+    const valid = clipIds.filter((id) => Boolean(VOICE_CLIPS[id]));
+    if (valid.length === 0) return;
+    const chosen = valid[Math.floor(Math.random() * valid.length)];
     this.playClip(chosen, opts);
+  }
+
+  playCharacterReaction(
+    avatarId: string,
+    kind: 'join' | 'hype' | 'panic' = 'join',
+    opts?: { interrupt?: boolean; cooldownMs?: number },
+  ) {
+    const candidate =
+      kind === 'join' ? `char_${avatarId}` : `char_${avatarId}_${kind}`;
+    const clipId = VOICE_CLIPS[candidate] ? candidate : `char_${avatarId}`;
+    this.playClip(clipId, opts);
+  }
+
+  /**
+   * Plays a pre-generated Gemini 2.5 studio recording of a trivia question in Rex Sterling's
+   * exact voice (queued seamlessly after any intro line), falling back to Web Speech only if missing.
+   */
+  playQuestionClip(questionId: string, promptText: string, opts?: { interrupt?: boolean }) {
+    if (!this.readQuestionsEnabled) return;
+    const clipId = `q_${questionId.toLowerCase().replace(/[^a-z0-9_]/g, '_')}`;
+    if (VOICE_CLIPS[clipId]) {
+      this.playClip(clipId, { interrupt: opts?.interrupt, cooldownMs: 1200 });
+      return;
+    }
+    if (opts?.interrupt) {
+      this.stopAll();
+      this.speakQuestionFallback(promptText);
+    } else if (this.speaking) {
+      this.queue.push({ clipId: '__fallback_q__', isQuestion: true, fallbackText: promptText });
+    } else {
+      this.speakQuestionFallback(promptText);
+    }
   }
 
   playClip(clipId: string, opts?: { interrupt?: boolean; cooldownMs?: number }) {
@@ -201,7 +338,7 @@ class VoiceDirector {
     }
 
     if (this.speaking) {
-      if (this.queue.length < 2) {
+      if (this.queue.length < 3) {
         this.queue.push({ clipId });
       }
       return;
@@ -210,17 +347,13 @@ class VoiceDirector {
     this.startClipPlayback(meta);
   }
 
-  private rawCache = new Map<string, ArrayBuffer>();
-  private blobUrlCache = new Map<string, string>();
-  public clipsLoadedCount = 0;
-
   private async fetchRawAudio(meta: VoiceClipMeta): Promise<ArrayBuffer | null> {
     const cached = this.rawCache.get(meta.id);
     if (cached) return cached.slice(0);
     try {
       const socket = getSocket();
       const b64 = await new Promise<string | null>((resolve) => {
-        const timeout = window.setTimeout(() => resolve(null), 4000);
+        const timeout = window.setTimeout(() => resolve(null), 5000);
         const send = () => {
           socket.emit(
             'voice:getClip',
@@ -292,7 +425,7 @@ class VoiceDirector {
     };
     this.emitSubtitle(sub);
 
-    const estDurationMs = Math.max(3200, Math.min(7200, meta.text.length * 58));
+    const estDurationMs = Math.max(3000, Math.min(7200, meta.text.length * 56));
     this.syntheticTalkUntil = performance.now() + estDurationMs;
 
     if (this.muted) {
@@ -304,12 +437,18 @@ class VoiceDirector {
     this.speaking = true;
     this.emitDuck(true);
 
-    if (this.ctx && this.ctx.state === 'running' && this.gainNode) {
+    // Give the Studio One Announcer slightly deeper arena reverb than Rex's handheld mic!
+    if (this.wetGain && this.ctx) {
+      const wetLevel = meta.speaker === 'announcer' ? 0.24 : meta.speaker === 'host' ? 0.12 : 0.08;
+      this.wetGain.gain.setTargetAtTime(wetLevel, this.ctx.currentTime, 0.03);
+    }
+
+    if (this.ctx && this.ctx.state === 'running' && this.inputGain) {
       const buffer = await this.loadBuffer(meta);
-      if (buffer && this.ctx && this.gainNode) {
+      if (buffer && this.ctx && this.inputGain) {
         const src = this.ctx.createBufferSource();
         src.buffer = buffer;
-        src.connect(this.gainNode);
+        src.connect(this.inputGain);
         this.currentSource = src;
         this.syntheticTalkUntil = performance.now() + buffer.duration * 1000;
         src.onended = () => {
@@ -323,7 +462,6 @@ class VoiceDirector {
       }
     }
 
-    // Fallback to HTMLAudioElement using decoded Blob URL from WebSocket
     try {
       const blobUrl = await this.getBlobUrl(meta);
       if (!blobUrl) {
@@ -364,6 +502,10 @@ class VoiceDirector {
 
     const next = this.queue.shift();
     if (next) {
+      if (next.isQuestion && next.fallbackText) {
+        this.speakQuestionFallback(next.fallbackText);
+        return;
+      }
       const nextMeta = VOICE_CLIPS[next.clipId];
       if (nextMeta) {
         this.startClipPlayback(nextMeta);
@@ -379,7 +521,7 @@ class VoiceDirector {
       mood: meta.mood,
       speaking: false,
     });
-    this.scheduleSubtitleClear(meta, 1800);
+    this.scheduleSubtitleClear(meta, 1700);
   }
 
   private scheduleSubtitleClear(meta: VoiceClipMeta, delayMs: number) {
@@ -391,25 +533,15 @@ class VoiceDirector {
     }, delayMs);
   }
 
-  /**
-   * Dynamic Web Speech API narration for reading live trivia questions aloud!
-   */
-  speakQuestion(questionText: string) {
+  private speakQuestionFallback(questionText: string) {
     if (this.muted || !this.readQuestionsEnabled) return;
     if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
-
     try {
       window.speechSynthesis.cancel();
       const utter = new SpeechSynthesisUtterance(questionText);
       utter.rate = 1.06;
       utter.pitch = 1.05;
       utter.volume = 0.92;
-      const voices = window.speechSynthesis.getVoices();
-      const preferred =
-        voices.find((v) => /en-GB/i.test(v.lang) && /male|daniel|oliver|ryan|google uk english male/i.test(v.name)) ||
-        voices.find((v) => /en-(GB|US)/i.test(v.lang));
-      if (preferred) utter.voice = preferred;
-
       utter.onstart = () => {
         this.speaking = true;
         this.syntheticTalkUntil = performance.now() + Math.max(2500, questionText.length * 60);
@@ -420,14 +552,9 @@ class VoiceDirector {
         this.syntheticTalkUntil = 0;
         this.emitDuck(false);
       };
-      utter.onerror = () => {
-        this.speaking = false;
-        this.syntheticTalkUntil = 0;
-        this.emitDuck(false);
-      };
       window.speechSynthesis.speak(utter);
     } catch {
-      // ignore speech synthesis errors
+      // ignore
     }
   }
 }

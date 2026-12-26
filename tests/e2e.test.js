@@ -154,6 +154,14 @@ describe('4-player real-time Socket.IO flow', () => {
     expect(voiceRes.mime).toBe('audio/mpeg');
     expect(voiceRes.data.length).toBeGreaterThan(10_000);
 
+    const qVoiceRes = await emitAck(tv, 'voice:getClip', { id: 'q_geo_1' });
+    expect(qVoiceRes.ok).toBe(true);
+    expect(qVoiceRes.data.length).toBeGreaterThan(10_000);
+
+    const panicRes = await emitAck(tv, 'voice:getClip', { id: 'char_fox_panic' });
+    expect(panicRes.ok).toBe(true);
+    expect(panicRes.data.length).toBeGreaterThan(8_000);
+
     const fillRes = await emitAck(tv, 'tv:fillBots', { count: 4 });
     expect(fillRes.ok).toBe(true);
     expect(fillRes.count).toBe(4);

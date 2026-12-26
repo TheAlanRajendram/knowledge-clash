@@ -279,12 +279,15 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
     if (prev) {
       const phaseChanged = prev.phase !== state.phase;
 
-      // Player joined lobby -> host welcome + character catchphrase!
+      // Player joined lobby -> character join catchphrase!
       if (state.phase === 'LOBBY' && state.players.length > prev.players.length) {
         sound.playJoin();
         const newest = state.players[state.players.length - 1];
         if (newest) {
-          voiceDirector.playClip(`char_${newest.avatarId}`, { interrupt: true, cooldownMs: 900 });
+          voiceDirector.playCharacterReaction(newest.avatarId, 'join', {
+            interrupt: true,
+            cooldownMs: 900,
+          });
         } else {
           voiceDirector.playRandom(['host_join_1', 'host_join_2', 'host_join_3'], {
             cooldownMs: 1800,
@@ -321,7 +324,7 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
         }
       }
 
-      // Question Active / Pyramid Question
+      // Question Active / Pyramid Question -> Seamless pre-voiced Gemini 2.5 Rex Sterling question!
       if (state.phase === 'QUESTION_ACTIVE' || state.phase === 'PYRAMID_QUESTION') {
         if (phaseChanged || prev.question?.id !== state.question?.id) {
           sound.playQuestionStart();
@@ -330,17 +333,18 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
 
           if (state.wasTieBreak && state.questionInRound === 1 && !state.isHighStakes) {
             voiceDirector.playClip('host_vote_tie', { interrupt: true });
+            if (state.question) {
+              voiceDirector.playQuestionClip(state.question.id, state.question.prompt);
+            }
+          } else if (state.question && voiceDirector.isReadQuestionsEnabled()) {
+            // Read the pre-voiced Gemini 2.5 studio question immediately for snappy TV show pacing!
+            voiceDirector.playQuestionClip(state.question.id, state.question.prompt, {
+              interrupt: true,
+            });
           } else {
             voiceDirector.playRandom(['host_q_start_1', 'host_q_start_2', 'host_q_start_3'], {
               interrupt: true,
             });
-          }
-
-          if (state.question?.prompt && voiceDirector.isReadQuestionsEnabled()) {
-            const promptText = state.question.prompt;
-            questionSpeakTimerRef.current = window.setTimeout(() => {
-              voiceDirector.speakQuestion(promptText);
-            }, 2400);
           }
         } else {
           const prevAns = prev.players.filter((p) => p.hasAnswered).length;
@@ -362,9 +366,10 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
             interrupt: true,
           });
         } else if (results.length > 0 && correctList.length === 0) {
-          voiceDirector.playRandom(['host_reveal_none_1', 'host_reveal_none_2'], {
-            interrupt: true,
-          });
+          voiceDirector.playRandom(
+            ['host_reveal_none_1', 'host_reveal_none_2', 'host_reveal_none_3'],
+            { interrupt: true },
+          );
         } else if (correctList.length === results.length && results.length >= 2) {
           voiceDirector.playClip('host_reveal_all', { interrupt: true });
         } else if (correctList.length === 1 && results.length >= 3) {
@@ -382,6 +387,10 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
       if (state.phase === 'STEALER_BUZZ' && (phaseChanged || prev.question?.id !== state.question?.id)) {
         if (prev.phase === 'STEALER_ANSWER') {
           voiceDirector.playClip('host_stealer_miss', { interrupt: true });
+        } else if (state.question && voiceDirector.isReadQuestionsEnabled()) {
+          voiceDirector.playQuestionClip(state.question.id, state.question.prompt, {
+            interrupt: true,
+          });
         } else {
           voiceDirector.playClip('host_stealer_open', { interrupt: true });
         }
@@ -400,6 +409,9 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
           voiceDirector.playRandom(['host_stealer_stolen_1', 'host_stealer_stolen_2'], {
             interrupt: true,
           });
+          if (state.stealer?.result?.winnerAvatarId) {
+            voiceDirector.playCharacterReaction(state.stealer.result.winnerAvatarId, 'hype');
+          }
         } else if (outcome === 'correct_no_target') {
           sound.playReveal(true);
           voiceDirector.playClip('host_reveal_good_1', { interrupt: true });
@@ -409,16 +421,25 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
         }
       }
 
-      // Pass the Bomb (Act 3)
+      // Pass the Bomb (Act 3) -> Contestant panic reactions + host action commentary!
       if (state.phase === 'BOMB_ACTIVE') {
+        const holder = state.players.find((p) => p.id === state.bomb?.holderId);
         if (prev.phase !== 'BOMB_ACTIVE' && prev.phase !== 'BOMB_PASS') {
           voiceDirector.playClip('host_bomb_start', { interrupt: true });
+          if (holder) voiceDirector.playCharacterReaction(holder.avatarId, 'panic');
         } else if (prev.bomb?.holderId && state.bomb?.holderId !== prev.bomb?.holderId) {
           sound.playBombPass();
-          voiceDirector.playRandom(['host_bomb_pass_1', 'host_bomb_pass_2'], {
-            interrupt: true,
-            cooldownMs: 1200,
-          });
+          if (holder) {
+            voiceDirector.playCharacterReaction(holder.avatarId, 'panic', {
+              interrupt: true,
+              cooldownMs: 1400,
+            });
+          } else {
+            voiceDirector.playRandom(['host_bomb_pass_1', 'host_bomb_pass_2'], {
+              interrupt: true,
+              cooldownMs: 1200,
+            });
+          }
         } else if (state.bomb?.intensity === 'frantic' && prev.bomb?.intensity !== 'frantic') {
           voiceDirector.playClip('host_bomb_frantic', { interrupt: true });
         }
@@ -458,7 +479,7 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
         voiceDirector.playClip('host_podium_win', { interrupt: true });
         const champ = state.players[0];
         if (champ) {
-          voiceDirector.playClip(`char_${champ.avatarId}`);
+          voiceDirector.playCharacterReaction(champ.avatarId, 'hype');
         }
       }
     }

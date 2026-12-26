@@ -1,193 +1,414 @@
 #!/usr/bin/env python3
-"""Generate studio-quality neural voice acting MP3 clips for Knowledge Clash."""
-import asyncio
+"""Generate actor-directed Gemini 2.5 Pro & Flash TTS voice acting MP3 clips for Knowledge Clash."""
+import argparse
+import base64
+import concurrent.futures
 import json
-import os
+import re
+import subprocess
+import sys
+import threading
+import time
+import urllib.error
+import urllib.request
 from pathlib import Path
-import edge_tts
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "public" / "audio" / "voices"
 MANIFEST_TS = ROOT / "src" / "data" / "voiceManifest.ts"
+PROJECT_ID = "knowledge-clash-tv-2026"
+ENDPOINT = "https://texttospeech.googleapis.com/v1/text:synthesize"
 
-HOST_VOICE = "en-GB-OliverNeural"
-HOST_RATE = "+7%"
-HOST_PITCH = "+4Hz"
+PRO_MODEL = "gemini-2.5-pro-tts"
+FLASH_MODEL = "gemini-2.5-flash-tts"
 
-ANNOUNCER_VOICE = "en-US-ChristopherNeural"
-ANNOUNCER_RATE = "-3%"
-ANNOUNCER_PITCH = "-8Hz"
+HOST_VOICE = "Puck"
+HOST_LANG = "en-GB"
+ANNOUNCER_VOICE = "Charon"
+ANNOUNCER_LANG = "en-US"
 
-# Each entry: (id, speaker, voice, rate, pitch, mood, text)
-LINES = [
-    # === STUDIO ANNOUNCER (Broadcast TV Framing) ===
-    ("ann_welcome", "announcer", ANNOUNCER_VOICE, ANNOUNCER_RATE, ANNOUNCER_PITCH, "welcome",
+# Acting direction presets for Rex Sterling (British Buzz! / Knowledge is Power showman)
+REX_WELCOME = "Speak as Rex Sterling, a charismatic, witty British prime-time TV game show host welcoming a live cheering studio audience with electric warmth and showbiz charm."
+REX_HYPE = "Speak as Rex Sterling, a high-energy British TV game show host pumping up the studio crowd with rapid, punchy showbiz excitement."
+REX_SUSPENSE = "Speak as Rex Sterling, a charismatic British TV game show host lowering your voice slightly with dramatic quiz-show tension and a teasing smile."
+REX_CELEBRATE = "Speak as Rex Sterling, an ecstatic British TV game show host bursting with genuine joy, energy, and studio celebration."
+REX_ROAST = "Speak as Rex Sterling, a cheeky, playfully sarcastic British TV game show host chuckling and gently roasting contestants who missed an easy question."
+REX_SHOCK = "Speak as Rex Sterling, a British TV game show host reacting with wide-eyed theatrical shock and breathless live-TV disbelief."
+REX_STEAL = "Speak as Rex Sterling, a mischievous British TV game show host relishing dramatic game-show betrayal and ruthless point stealing."
+REX_BOMB = "Speak as Rex Sterling, a breathless British TV game show host calling frantic, fast-paced live action as a ticking bomb is tossed around the stage."
+REX_FINALE = "Speak as Rex Sterling, a triumphant British TV game show host delivering a goosebump-inducing grand finale broadcast call."
+ANN_STYLE = "Speak as a deep, booming, legendary prime-time TV game show arena announcer with thunderous broadcast gravitas and stadium hype."
+
+# Each entry: (id, speaker, voice, lang, model, mood, prompt, text)
+CAST_LINES = [
+    # === STUDIO ONE ANNOUNCER ===
+    ("ann_welcome", "announcer", ANNOUNCER_VOICE, ANNOUNCER_LANG, PRO_MODEL, "welcome", ANN_STYLE,
      "Live from Studio One! Lights up, buzzers hot! This... is Knowledge Clash!"),
-    ("ann_act1", "announcer", ANNOUNCER_VOICE, ANNOUNCER_RATE, ANNOUNCER_PITCH, "hype",
+    ("ann_act1", "announcer", ANNOUNCER_VOICE, ANNOUNCER_LANG, PRO_MODEL, "hype", ANN_STYLE,
      "Act One! Point Builder! Vote the category, lock in fast, and stack your streak!"),
-    ("ann_act2", "announcer", ANNOUNCER_VOICE, ANNOUNCER_RATE, ANNOUNCER_PITCH, "steal",
+    ("ann_act2", "announcer", ANNOUNCER_VOICE, ANNOUNCER_LANG, PRO_MODEL, "steal", ANN_STYLE,
      "Act Two! Point Stealer! Fingers on the big red buzzer! Answer right, and rob your rivals blind!"),
-    ("ann_act3", "announcer", ANNOUNCER_VOICE, ANNOUNCER_RATE, ANNOUNCER_PITCH, "bomb",
+    ("ann_act3", "announcer", ANNOUNCER_VOICE, ANNOUNCER_LANG, PRO_MODEL, "bomb", ANN_STYLE,
      "Act Three! Pass the Bomb! The fuse is burning! Answer fast and toss it before it blows!"),
-    ("ann_act4", "announcer", ANNOUNCER_VOICE, ANNOUNCER_RATE, ANNOUNCER_PITCH, "suspense",
+    ("ann_act4", "announcer", ANNOUNCER_VOICE, ANNOUNCER_LANG, PRO_MODEL, "suspense", ANN_STYLE,
      "Act Four! High Stakes! Wager your fortune before you even see the question!"),
-    ("ann_act5", "announcer", ANNOUNCER_VOICE, ANNOUNCER_RATE, ANNOUNCER_PITCH, "finale",
+    ("ann_act5", "announcer", ANNOUNCER_VOICE, ANNOUNCER_LANG, PRO_MODEL, "finale", ANN_STYLE,
      "The Grand Finale! The Pyramid of Knowledge! Ten steps to glory! First to the summit takes the crown!"),
 
     # === HOST: LOBBY & WELCOME ===
-    ("host_lobby_1", "host", HOST_VOICE, HOST_RATE, HOST_PITCH, "welcome",
-     "Welcome to the studio, trivia legends! Grab your phones, scan that screen, and take your podiums!"),
-    ("host_lobby_2", "host", HOST_VOICE, HOST_RATE, HOST_PITCH, "hype",
-     "Studio lights are blazing and the crowd is electric! Step on up and claim your spotlight!"),
-    ("host_join_1", "host", HOST_VOICE, HOST_RATE, HOST_PITCH, "welcome",
+    ("host_lobby_1", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "welcome", REX_WELCOME,
+     "Welcome to the studio, trivia legends! Grab your phones, scan that screen, and step up to your podiums!"),
+    ("host_lobby_2", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "hype", REX_HYPE,
+     "Studio lights are blazing and the crowd is electric! Claim your spotlight and let's make some television!"),
+    ("host_join_1", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "welcome", REX_WELCOME,
      "Ooh, look who just walked onto the stage! Welcome to the arena!"),
-    ("host_join_2", "host", HOST_VOICE, HOST_RATE, HOST_PITCH, "hype",
+    ("host_join_2", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "hype", REX_HYPE,
      "Another fearless contender takes a podium! The competition just got serious!"),
-    ("host_join_3", "host", HOST_VOICE, HOST_RATE, HOST_PITCH, "welcome",
+    ("host_join_3", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "welcome", REX_WELCOME,
      "Give it up for our newest challenger! Let's see what you've got tonight!"),
-    ("host_show_start", "host", HOST_VOICE, HOST_RATE, HOST_PITCH, "hype",
+    ("host_show_start", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "hype", REX_HYPE,
      "Podiums locked! Cameras rolling! Let's kick off Knowledge Clash!"),
 
     # === HOST: CATEGORY VOTE ===
-    ("host_vote_open", "host", HOST_VOICE, HOST_RATE, HOST_PITCH, "hype",
+    ("host_vote_open", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "hype", REX_HYPE,
      "Four mystery category doors stand before you! Cast your secret votes on your phones right now!"),
-    ("host_vote_tie", "host", HOST_VOICE, HOST_RATE, HOST_PITCH, "shock",
-     "A dramatic tie-breaker! Let the studio wheel decide your fate!"),
+    ("host_vote_tie", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "shock", REX_SHOCK,
+     "Ooh! A dramatic tie-breaker! Let the studio wheel decide your fate!"),
 
     # === HOST: QUESTION ACTIVE & TENSION ===
-    ("host_q_start_1", "host", HOST_VOICE, HOST_RATE, HOST_PITCH, "hype",
+    ("host_q_start_1", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "hype", REX_HYPE,
      "Eyes on the big screen! Fastest correct answer grabs the speed bonus!"),
-    ("host_q_start_2", "host", HOST_VOICE, HOST_RATE, HOST_PITCH, "suspense",
+    ("host_q_start_2", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "suspense", REX_SUSPENSE,
      "Here comes your next brain-buster! Trust your gut and lock it in!"),
-    ("host_q_start_3", "host", HOST_VOICE, HOST_RATE, HOST_PITCH, "hype",
-     "Ready, contestants? Show me what's inside those brilliant minds!"),
-    ("host_q_hurry", "host", HOST_VOICE, "+12%", "+6Hz", "suspense",
+    ("host_q_start_3", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "hype", REX_HYPE,
+     "Fingers ready, contestants? Show me what's inside those brilliant minds!"),
+    ("host_q_hurry", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "suspense", REX_BOMB,
      "Clock is running down! Lock in your answers right now!"),
 
     # === HOST: ANSWER REVEAL ===
-    ("host_reveal_all", "host", HOST_VOICE, HOST_RATE, HOST_PITCH, "celebrate",
+    ("host_reveal_all", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "celebrate", REX_CELEBRATE,
      "Unbelievable! Every single contestant nailed it! Give yourselves a massive round of applause!"),
-    ("host_reveal_good_1", "host", HOST_VOICE, HOST_RATE, HOST_PITCH, "celebrate",
+    ("host_reveal_good_1", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "celebrate", REX_CELEBRATE,
      "Brilliant! Points flying onto the board! That's how you play Knowledge Clash!"),
-    ("host_reveal_good_2", "host", HOST_VOICE, HOST_RATE, HOST_PITCH, "celebrate",
+    ("host_reveal_good_2", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "celebrate", REX_CELEBRATE,
      "Sharp as a razor! Look at that scoreboard light up!"),
-    ("host_reveal_one", "host", HOST_VOICE, HOST_RATE, HOST_PITCH, "shock",
+    ("host_reveal_one", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "shock", REX_SHOCK,
      "Whoa! Only one genius in the entire studio got that right! What a clutch play!"),
-    ("host_reveal_none_1", "host", HOST_VOICE, HOST_RATE, "+2Hz", "roast",
+    ("host_reveal_none_1", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "roast", REX_ROAST,
      "Oh dear! Nobody got it right! Did everyone leave their brains in the green room?"),
-    ("host_reveal_none_2", "host", HOST_VOICE, HOST_RATE, "+2Hz", "roast",
-     "A total studio wipeout! Zero points! Let's pretend that question never happened!"),
-    ("host_reveal_streak", "host", HOST_VOICE, HOST_RATE, "+6Hz", "celebrate",
+    ("host_reveal_none_2", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "roast", REX_ROAST,
+     "A total studio wipeout! Zero points! Let's all politely pretend that question never happened!"),
+    ("host_reveal_none_3", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "roast", REX_ROAST,
+     "Not a single correct answer! Even the studio lighting guy knew that one!"),
+    ("host_reveal_streak", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "celebrate", REX_CELEBRATE,
      "Somebody call the fire department! That winning streak is absolutely unstoppable!"),
 
     # === HOST: POINT STEALER (BUZZ!) ===
-    ("host_stealer_open", "host", HOST_VOICE, HOST_RATE, HOST_PITCH, "steal",
+    ("host_stealer_open", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "steal", REX_STEAL,
      "Buzzers are live! Slam that big red button first to answer and steal six hundred points!"),
-    ("host_stealer_buzzed", "host", HOST_VOICE, "+12%", "+6Hz", "shock",
+    ("host_stealer_buzzed", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "shock", REX_SHOCK,
      "Buzzed in! The spotlight is all yours! Don't choke now!"),
-    ("host_stealer_pick", "host", HOST_VOICE, HOST_RATE, HOST_PITCH, "steal",
+    ("host_stealer_pick", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "steal", REX_STEAL,
      "Spot on! Now for the juicy part! Choose which rival loses six hundred points!"),
-    ("host_stealer_stolen_1", "host", HOST_VOICE, HOST_RATE, "+5Hz", "steal",
+    ("host_stealer_stolen_1", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "steal", REX_STEAL,
      "Oh, ruthless! Six hundred points ripped straight off the podium! No friendships survive Point Stealer!"),
-    ("host_stealer_stolen_2", "host", HOST_VOICE, HOST_RATE, "+5Hz", "steal",
+    ("host_stealer_stolen_2", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "steal", REX_STEAL,
      "Daylight robbery on live television! What an ice-cold steal!"),
-    ("host_stealer_miss", "host", HOST_VOICE, HOST_RATE, "+2Hz", "roast",
-     "Ooh, buzzed too fast and missed! Locked out! Everyone else, the buzzer is back open!"),
-    ("host_stealer_none", "host", HOST_VOICE, HOST_RATE, "+2Hz", "roast",
+    ("host_stealer_miss", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "roast", REX_ROAST,
+     "Ooh, buzzed too fast and missed! Locked out! Everyone else, the buzzer is wide open!"),
+    ("host_stealer_none", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "roast", REX_ROAST,
      "Time's up and nobody dared take the steal! Playing it safe, are we?"),
 
     # === HOST: PASS THE BOMB (BUZZ!) ===
-    ("host_bomb_start", "host", HOST_VOICE, "+10%", "+5Hz", "bomb",
+    ("host_bomb_start", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "bomb", REX_BOMB,
      "The fuse is lit and it's sizzling! Answer right to pass that ticking bomb before it blows!"),
-    ("host_bomb_pass_1", "host", HOST_VOICE, "+12%", "+6Hz", "bomb",
+    ("host_bomb_pass_1", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "bomb", REX_BOMB,
      "Defused and tossed! Hot potato flying across the studio!"),
-    ("host_bomb_pass_2", "host", HOST_VOICE, "+12%", "+6Hz", "bomb",
+    ("host_bomb_pass_2", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "bomb", REX_BOMB,
      "Just in time! That ticking bomb has a brand-new owner!"),
-    ("host_bomb_frantic", "host", HOST_VOICE, "+14%", "+8Hz", "shock",
+    ("host_bomb_frantic", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "shock", REX_BOMB,
      "Oh no, that fuse is nearly gone! It's going to blow any second!"),
-    ("host_bomb_boom_1", "host", HOST_VOICE, "+8%", "+4Hz", "shock",
+    ("host_bomb_boom_1", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "shock", REX_SHOCK,
      "Ka-boom! Caught holding the bomb! That's a massive blast to the scoreboard!"),
-    ("host_bomb_boom_2", "host", HOST_VOICE, "+8%", "+4Hz", "roast",
+    ("host_bomb_boom_2", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "roast", REX_ROAST,
      "Boom! Up in smoke! Everybody who dodged the blast grabs bonus survival points!"),
 
     # === HOST: HIGH STAKES WAGER ===
-    ("host_wager_open", "host", HOST_VOICE, HOST_RATE, HOST_PITCH, "suspense",
+    ("host_wager_open", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "suspense", REX_SUSPENSE,
      "Look at that category and decide your fate! Safe bet, or are you brave enough to go all in?"),
-    ("host_wager_reveal_big", "host", HOST_VOICE, HOST_RATE, "+6Hz", "celebrate",
+    ("host_wager_reveal_big", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "celebrate", REX_CELEBRATE,
      "Fortune favors the bold! What a monstrous payday on High Stakes!"),
-    ("host_wager_reveal_bust", "host", HOST_VOICE, HOST_RATE, "+2Hz", "roast",
+    ("host_wager_reveal_bust", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "roast", REX_ROAST,
      "Ouch! High risk, brutal crash! Those wagered points just vanished into thin air!"),
 
     # === HOST: STANDINGS ===
-    ("host_standings_1", "host", HOST_VOICE, HOST_RATE, HOST_PITCH, "hype",
+    ("host_standings_1", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "hype", REX_HYPE,
      "Let's check the studio leaderboard! Look who's sitting pretty at the top!"),
-    ("host_standings_2", "host", HOST_VOICE, HOST_RATE, HOST_PITCH, "suspense",
+    ("host_standings_2", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "suspense", REX_SUSPENSE,
      "Tight race on the scoreboard! Still plenty of drama left before the Grand Finale!"),
 
     # === HOST: PYRAMID OF KNOWLEDGE FINALE ===
-    ("host_pyramid_intro", "host", HOST_VOICE, HOST_RATE, "+5Hz", "finale",
+    ("host_pyramid_intro", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "finale", REX_FINALE,
      "Behold the Pyramid of Knowledge! Your score sets your launch pad! Fastest answer leaps three giant steps!"),
-    ("host_pyramid_climb_1", "host", HOST_VOICE, "+10%", "+6Hz", "celebrate",
+    ("host_pyramid_climb_1", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "celebrate", REX_CELEBRATE,
      "Look at them climb! Racing up the glowing steps toward immortality!"),
-    ("host_pyramid_climb_2", "host", HOST_VOICE, "+10%", "+6Hz", "suspense",
+    ("host_pyramid_climb_2", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "suspense", REX_SUSPENSE,
      "Neck and neck near the summit! One more question could crown our champion!"),
-    ("host_pyramid_summit", "host", HOST_VOICE, "+10%", "+8Hz", "finale",
+    ("host_pyramid_summit", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "finale", REX_FINALE,
      "They reached the summit! Stop the clocks! We have a Knowledge Clash Champion!"),
 
     # === HOST: FINAL PODIUM ===
-    ("host_podium_win", "host", HOST_VOICE, HOST_RATE, "+6Hz", "finale",
+    ("host_podium_win", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "finale", REX_FINALE,
      "Pop the champagne and drop the confetti! Step onto the golden podium, our undisputed Knowledge Clash Champion!"),
-    ("host_play_again", "host", HOST_VOICE, HOST_RATE, HOST_PITCH, "welcome",
+    ("host_play_again", "host", HOST_VOICE, HOST_LANG, PRO_MODEL, "welcome", REX_WELCOME,
      "What a show! Ready for a rematch? Hit Play Again and let's run it right back!"),
 
-    # === 8 CONTESTANT CHARACTER VOICE REACTIONS ===
-    ("char_nova", "nova", "en-US-AriaNeural", "+10%", "+6Hz", "celebrate",
+    # === 8 DISTINCT CONTESTANT CHARACTERS (JOIN + HYPE/STEAL + BOMB PANIC = 24 CLIPS!) ===
+    ("char_nova", "nova", "Aoede", "en-US", PRO_MODEL, "celebrate",
+     "Speak as Nova, a sparkling, confident cosmic superstar contestant bursting with bright playful energy.",
      "Star power activated! Watch me light up this stage!"),
-    ("char_whiskers", "whiskers", "en-US-AnaNeural", "+6%", "+4Hz", "celebrate",
+    ("char_nova_hype", "nova", "Aoede", "en-US", PRO_MODEL, "steal",
+     "Speak as Nova, gleaming with playful cosmic triumph on a TV game show.",
+     "Boom! Written in the stars, baby!"),
+    ("char_nova_panic", "nova", "Aoede", "en-US", PRO_MODEL, "bomb",
+     "Speak as Nova, hilariously flustered and breathless holding a ticking cartoon bomb.",
+     "Whoa, whoa, get this glowing bomb away from me!"),
+
+    ("char_whiskers", "whiskers", "Leda", "en-US", PRO_MODEL, "celebrate",
+     "Speak as Whiskers, a playful, mischievous, quick-witted cat character on a fun cartoon game show.",
      "Purr-fect! Nobody's beating these cat-like reflexes!"),
-    ("char_fox", "fox", "en-AU-WilliamMultilingualNeural", "+8%", "+4Hz", "celebrate",
+    ("char_whiskers_hype", "whiskers", "Leda", "en-US", PRO_MODEL, "steal",
+     "Speak as Whiskers, smugly cheeky and purring with delight after stealing points.",
+     "Claws out! Those points belong to me now!"),
+    ("char_whiskers_panic", "whiskers", "Leda", "en-US", PRO_MODEL, "bomb",
+     "Speak as Whiskers, startled and frantic like a spooked cartoon cat holding a ticking bomb.",
+     "Meow! Nine lives isn't enough for this bomb!"),
+
+    ("char_fox", "fox", "Fenrir", "en-AU", PRO_MODEL, "celebrate",
+     "Speak as Rusty, a slick, charismatic, mischievous Australian trickster fox contestant.",
      "Too slick! You just got outfoxed!"),
-    ("char_ember", "ember", "en-US-GuyNeural", "+8%", "+2Hz", "celebrate",
+    ("char_fox_hype", "fox", "Fenrir", "en-AU", PRO_MODEL, "steal",
+     "Speak as Rusty, grinning like a cheeky rogue pulling off a smooth game-show heist.",
+     "Yoink! Smooth as silk, mate!"),
+    ("char_fox_panic", "fox", "Fenrir", "en-AU", PRO_MODEL, "bomb",
+     "Speak as Rusty, sweating bullets and talking fast while holding a sizzling bomb.",
+     "Crikey! That fuse is way too short!"),
+
+    ("char_ember", "ember", "Orus", "en-US", PRO_MODEL, "celebrate",
+     "Speak as Ember, a bold, fiery, high-octane sports-hype contestant bringing intense heat.",
      "Bringing the heat! Try keeping up with that!"),
-    ("char_panda", "panda", "en-GB-HollieNeural", "+6%", "+6Hz", "celebrate",
+    ("char_ember_hype", "ember", "Orus", "en-US", PRO_MODEL, "steal",
+     "Speak as Ember, roaring with victorious hype after a clutch game-show play.",
+     "Too hot to handle! Scoreboard's on fire!"),
+    ("char_ember_panic", "ember", "Orus", "en-US", PRO_MODEL, "bomb",
+     "Speak as Ember, panicked and yelling fast while holding an exploding bomb.",
+     "Hey! Even I can't handle this much heat!"),
+
+    ("char_panda", "panda", "Zephyr", "en-GB", PRO_MODEL, "celebrate",
+     "Speak as Pip, a cheerful, bubbly, unexpectedly fierce British panda contestant.",
      "Bamboo-zled! Easy points, let's roll!"),
-    ("char_bananas", "bananas", "en-US-RogerNeural", "+12%", "+8Hz", "celebrate",
+    ("char_panda_hype", "panda", "Zephyr", "en-GB", PRO_MODEL, "steal",
+     "Speak as Pip, giggling sweetly while celebrating a cheeky game-show steal.",
+     "Oopsie! Don't mind if I nibble those points!"),
+    ("char_panda_panic", "panda", "Zephyr", "en-GB", PRO_MODEL, "bomb",
+     "Speak as Pip, squeaking in hilarious cartoon panic while juggling a ticking bomb.",
+     "Ah! Hot! Hot! Somebody take this bomb!"),
+
+    ("char_bananas", "bananas", "Sadachbia", "en-US", PRO_MODEL, "celebrate",
+     "Speak as Ziggy, a funky, hyperactive party-DJ game show contestant with wild hype.",
      "Going bananas! That's how you steal the show!"),
-    ("char_owl", "owl", "en-US-SteffanNeural", "-2%", "-4Hz", "celebrate",
+    ("char_bananas_hype", "bananas", "Sadachbia", "en-US", PRO_MODEL, "steal",
+     "Speak as Ziggy, hyping up the crowd like an MC dropping the bass on a winning move.",
+     "Drop the beat! Ziggy's running the studio!"),
+    ("char_bananas_panic", "bananas", "Sadachbia", "en-US", PRO_MODEL, "bomb",
+     "Speak as Ziggy, frantically talking fast like a DJ whose turntable just caught fire.",
+     "Whoa, remix emergency! Get this bomb outta here!"),
+
+    ("char_owl", "owl", "Iapetus", "en-GB", PRO_MODEL, "celebrate",
+     "Speak as Hoot, a delightfully posh, dry-witted scholarly British owl professor.",
      "Hoo's the smartest in the room? Elementary."),
-    ("char_cactus", "cactus", "en-US-EricNeural", "+5%", "-2Hz", "celebrate",
+    ("char_owl_hype", "owl", "Iapetus", "en-GB", PRO_MODEL, "steal",
+     "Speak as Hoot, chuckling with refined academic superiority after outsmarting rivals.",
+     "Splendid! Pure intellect triumphs once again."),
+    ("char_owl_panic", "owl", "Iapetus", "en-GB", PRO_MODEL, "bomb",
+     "Speak as Hoot, losing your scholarly composure in flustered British alarm.",
+     "Good heavens! This explosive device is terribly uncivilized!"),
+
+    ("char_cactus", "cactus", "Algenib", "en-US", PRO_MODEL, "celebrate",
+     "Speak as Spike, a cool, dry-humored Western desert sheriff cactus with swagger.",
      "Careful now! I'm feeling mighty sharp tonight!"),
+    ("char_cactus_hype", "cactus", "Algenib", "en-US", PRO_MODEL, "steal",
+     "Speak as Spike, chuckling like a confident cowboy outlaw taking the pot.",
+     "Yeehaw! Fastest draw in Studio One!"),
+    ("char_cactus_panic", "cactus", "Algenib", "en-US", PRO_MODEL, "bomb",
+     "Speak as Spike, startled cowboy hollering while holding a sizzling stick of dynamite.",
+     "Whoa there! This ain't my first rodeo, get it off me!"),
 ]
 
 
-async def synth_one(sem, item):
-    clip_id, speaker, voice, rate, pitch, mood, text = item
+class TokenManager:
+    def __init__(self):
+        self._lock = threading.Lock()
+        self._token = ""
+        self._expires_at = 0.0
+
+    def get(self) -> str:
+        with self._lock:
+            now = time.time()
+            if not self._token or now > self._expires_at:
+                self._token = subprocess.check_output(
+                    ["gcloud", "auth", "print-access-token", "--quiet"], text=True
+                ).strip()
+                self._expires_at = now + 2400  # refresh every 40 min
+            return self._token
+
+
+TOKEN_MGR = TokenManager()
+
+
+def load_questions():
+    raw = subprocess.check_output(
+        [
+            "node",
+            "-e",
+            "import('./server/questions.js').then(m => console.log(JSON.stringify(m.QUESTIONS.map(q => ({id: q.id, prompt: q.prompt})))))",
+        ],
+        cwd=str(ROOT),
+        text=True,
+    )
+    return json.loads(raw)
+
+
+def synthesize_gemini_tts(text: str, prompt: str, voice: str, lang: str, model: str) -> bytes:
+    payload = {
+        "input": {"prompt": prompt, "text": text},
+        "voice": {"languageCode": lang, "name": voice, "modelName": model},
+        "audioConfig": {"audioEncoding": "MP3"},
+    }
+    body = json.dumps(payload).encode("utf-8")
+
+    for attempt in range(5):
+        tok = TOKEN_MGR.get()
+        req = urllib.request.Request(
+            ENDPOINT,
+            data=body,
+            headers={
+                "Authorization": f"Bearer {tok}",
+                "X-Goog-User-Project": PROJECT_ID,
+                "Content-Type": "application/json",
+            },
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=45) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+            return base64.b64decode(data["audioContent"])
+        except urllib.error.HTTPError as e:
+            err_txt = e.read().decode(errors="ignore")[:220]
+            if e.code in (429, 500, 502, 503, 504) and attempt < 4:
+                wait = (1.6 ** attempt) + 0.5
+                time.sleep(wait)
+                continue
+            raise RuntimeError(f"HTTP {e.code}: {err_txt}")
+        except Exception as e:
+            if attempt < 4:
+                time.sleep(1.5 * (attempt + 1))
+                continue
+            raise RuntimeError(str(e))
+    raise RuntimeError("Exceeded retries")
+
+
+def process_clip(item, force: bool):
+    clip_id, speaker, voice, lang, model, mood, prompt, text = item
     out_file = OUT_DIR / f"{clip_id}.mp3"
-    async with sem:
-        if not out_file.exists() or out_file.stat().st_size < 1000:
-            communicate = edge_tts.Communicate(text=text, voice=voice, rate=rate, pitch=pitch)
-            await communicate.save(str(out_file))
-    size_kb = out_file.stat().st_size / 1024
-    print(f"  [ok] {clip_id}.mp3 ({size_kb:.1f} KB)")
+    if not force and out_file.exists() and out_file.stat().st_size > 2000:
+        return {
+            "id": clip_id,
+            "speaker": speaker,
+            "mood": mood,
+            "text": text,
+            "url": f"/audio/voices/{clip_id}.mp3",
+            "skipped": True,
+            "kb": out_file.stat().st_size / 1024,
+        }
+
+    audio_bytes = synthesize_gemini_tts(text, prompt, voice, lang, model)
+    out_file.write_bytes(audio_bytes)
     return {
         "id": clip_id,
         "speaker": speaker,
         "mood": mood,
         "text": text,
         "url": f"/audio/voices/{clip_id}.mp3",
+        "skipped": False,
+        "kb": len(audio_bytes) / 1024,
     }
 
 
-async def main():
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--cast-only", action="store_true", help="Only synthesize hero cast lines")
+    parser.add_argument("--questions-only", action="store_true", help="Only synthesize trivia questions")
+    parser.add_argument("--force", action="store_true", help="Overwrite existing MP3 files")
+    parser.add_argument("--workers", type=int, default=6, help="Concurrent API workers")
+    args = parser.parse_args()
+
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     MANIFEST_TS.parent.mkdir(parents=True, exist_ok=True)
-    sem = asyncio.Semaphore(6)
-    print(f"Synthesizing {len(LINES)} studio voice clips to {OUT_DIR}...")
-    entries = await asyncio.gather(*(synth_one(sem, item) for item in LINES))
 
-    manifest_map = {e["id"]: e for e in entries}
+    q_list = load_questions()
+    question_lines = [
+        (
+            f"q_{re.sub(r'[^a-z0-9_]', '_', q['id'].lower())}",
+            "host",
+            HOST_VOICE,
+            HOST_LANG,
+            FLASH_MODEL,
+            "suspense",
+            "Read this trivia question clearly, briskly, and engagingly as Rex Sterling, a charismatic British TV game show host in a live studio.",
+            q["prompt"],
+        )
+        for q in q_list
+    ]
+
+    if args.cast_only:
+        to_run = CAST_LINES
+    elif args.questions_only:
+        to_run = question_lines
+    else:
+        to_run = CAST_LINES + question_lines
+
+    print(f"Synthesizing {len(to_run)} Gemini 2.5 TTS clips (workers={args.workers}, force={args.force})...")
+    done = 0
+    errors = []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as pool:
+        futs = {pool.submit(process_clip, item, args.force): item[0] for item in to_run}
+        for fut in concurrent.futures.as_completed(futs):
+            cid = futs[fut]
+            try:
+                res = fut.result()
+                done += 1
+                tag = "skip" if res["skipped"] else "GEN "
+                if done % 10 == 0 or not res["skipped"] or done == len(to_run):
+                    print(f"  [{done:3d}/{len(to_run)}] [{tag}] {cid}.mp3 ({res['kb']:.1f} KB)", flush=True)
+            except Exception as e:
+                errors.append((cid, str(e)))
+                print(f"  [ERR] {cid}: {e}", file=sys.stderr, flush=True)
+
+    # Always write full manifest covering all cast + question clips that exist on disk
+    all_entries = {}
+    for clip_id, speaker, _v, _l, _m, mood, _p, text in CAST_LINES + question_lines:
+        if (OUT_DIR / f"{clip_id}.mp3").exists():
+            all_entries[clip_id] = {
+                "id": clip_id,
+                "speaker": speaker,
+                "mood": mood,
+                "text": text,
+                "url": f"/audio/voices/{clip_id}.mp3",
+            }
+
     ts_content = (
-        "// Auto-generated by scripts/generate_voices.py — do not edit by hand.\n"
+        "// Auto-generated by scripts/generate_voices.py (Gemini 2.5 Pro & Flash TTS)\n"
         "export type HostMood =\n"
         "  | 'welcome'\n"
         "  | 'hype'\n"
@@ -205,11 +426,13 @@ async def main():
         "  text: string;\n"
         "  url: string;\n"
         "}\n\n"
-        f"export const VOICE_CLIPS: Record<string, VoiceClipMeta> = {json.dumps(manifest_map, indent=2)};\n"
+        f"export const VOICE_CLIPS: Record<string, VoiceClipMeta> = {json.dumps(all_entries, indent=2)};\n"
     )
     MANIFEST_TS.write_text(ts_content, encoding="utf-8")
-    print(f"Wrote manifest to {MANIFEST_TS} ({len(entries)} clips).")
+    print(f"Done! Manifest updated with {len(all_entries)} clips ({len(errors)} errors).")
+    if errors:
+        sys.exit(1)
 
 
 if __name__ == "__main__":
-    asyncio.run(main())
+    main()

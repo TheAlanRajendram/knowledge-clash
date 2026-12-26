@@ -1,10 +1,18 @@
 import * as THREE from 'three';
 import type { HostMood } from '../data/voiceManifest';
+import type { VisemeState } from '../utils/voiceDirector';
 import { createLecternSignTexture } from './studioMaterials';
 
 export interface HostRig {
   group: THREE.Group;
-  update: (time: number, dt: number, mood: HostMood, voiceLevel: number, lookTargetX?: number) => void;
+  update: (
+    time: number,
+    dt: number,
+    mood: HostMood,
+    voiceLevel: number,
+    lookTargetX?: number,
+    viseme?: VisemeState,
+  ) => void;
   dispose: () => void;
 }
 
@@ -393,11 +401,20 @@ export function createHostCharacter(): HostRig {
   let nextBlinkAt = 2.0;
   let blinkAmount = 0;
   let smoothVoice = 0;
+  let smoothOpen = 0;
+  let smoothWidth = 0;
   let smoothLookX = 0;
 
-  const update: HostRig['update'] = (time, dt, mood, voiceLevel, lookTargetX = 0) => {
+  const update: HostRig['update'] = (time, dt, mood, voiceLevel, lookTargetX = 0, viseme) => {
     const safeDt = Math.min(dt, 0.08);
-    smoothVoice = THREE.MathUtils.lerp(smoothVoice, Math.min(1, voiceLevel), 1 - Math.exp(-safeDt * 24));
+    const vEnergy = viseme ? viseme.energy : voiceLevel;
+    const vOpen = viseme ? viseme.openness : voiceLevel;
+    const vWidth = viseme ? viseme.width : voiceLevel * 0.4;
+
+    const kLip = 1 - Math.exp(-safeDt * 28);
+    smoothVoice = THREE.MathUtils.lerp(smoothVoice, Math.min(1, vEnergy), kLip);
+    smoothOpen = THREE.MathUtils.lerp(smoothOpen, Math.min(1, vOpen), kLip);
+    smoothWidth = THREE.MathUtils.lerp(smoothWidth, Math.min(1, vWidth), kLip);
     smoothLookX = THREE.MathUtils.lerp(smoothLookX, lookTargetX, 1 - Math.exp(-safeDt * 5));
 
     // Natural blinking
@@ -414,12 +431,14 @@ export function createHostCharacter(): HostRig {
       lid.rotation.x = THREE.MathUtils.lerp(-1.1, 0.25, blinkAmount);
     }
 
-    // Real-time audio-driven lip-sync
-    const syllableOsc = 0.65 + 0.35 * Math.sin(time * 26);
-    const jawOpen = Math.min(1, smoothVoice * 1.45 * syllableOsc);
-    mouthCavity.scale.set(1.25 + jawOpen * 0.2, 0.22 + jawOpen * 1.05, 0.42);
-    lowerLip.position.y = -0.02 - jawOpen * 0.048;
-    upperTeeth.position.y = 0.016 + jawOpen * 0.008;
+    // Multi-band FFT viseme lip-sync: A/O opens jaw vertically; E/I/S widens mouth horizontally!
+    const jawOpen = Math.min(1, smoothOpen * 1.25);
+    const lipStretch = 1.15 + smoothWidth * 0.55 - jawOpen * 0.14;
+    mouthCavity.scale.set(lipStretch, 0.2 + jawOpen * 1.15, 0.42);
+    lowerLip.position.y = -0.02 - jawOpen * 0.052;
+    lowerLip.scale.x = 0.95 + smoothWidth * 0.25;
+    upperTeeth.position.y = 0.016 + jawOpen * 0.01;
+    upperTeeth.scale.x = 0.96 + smoothWidth * 0.18;
 
     const bounceSpeed = mood === 'celebrate' || mood === 'finale' || mood === 'hype' ? 5.0 : 2.2;
     const bounceAmp = mood === 'celebrate' || mood === 'finale' ? 0.055 : 0.02;
