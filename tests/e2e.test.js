@@ -143,4 +143,20 @@ describe('4-player real-time Socket.IO flow', () => {
     expect(rejoined.state.me.name).toBe('Liam');
     expect(rejoined.state.me.connected).toBe(true);
   });
+
+  it('streams neural voice acting clips over Socket.IO and supports filling AI studio bots', async () => {
+    const tv = await connectClient();
+    const created = await emitAck(tv, 'tv:createRoom');
+    expect(created.ok).toBe(true);
+
+    const voiceRes = await emitAck(tv, 'voice:getClip', { id: 'ann_welcome' });
+    expect(voiceRes.ok).toBe(true);
+    expect(voiceRes.mime).toBe('audio/mpeg');
+    expect(voiceRes.data.length).toBeGreaterThan(10_000);
+
+    const fillRes = await emitAck(tv, 'tv:fillBots', { count: 4 });
+    expect(fillRes.ok).toBe(true);
+    expect(fillRes.count).toBe(4);
+    expect(appServer.game.getTvState(created.roomCode).players.length).toBe(4);
+  });
 });

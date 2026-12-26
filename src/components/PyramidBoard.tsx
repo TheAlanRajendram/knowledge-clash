@@ -18,7 +18,7 @@ export function PyramidBoard({
       {steps.map((step) => {
         const isSummit = step === summit;
         const playersHere = players.filter((p) => Math.max(1, p.pyramidStep) === step);
-        const widthPct = 34 + ((summit - step) / (summit - 1)) * 66;
+        const widthPct = 64 + ((summit - step) / (summit - 1)) * 36;
 
         return (
           <div
@@ -31,7 +31,7 @@ export function PyramidBoard({
             <div className="pyramid-step-label">
               {isSummit ? (
                 <>
-                  <Crown size={18} strokeWidth={2.5} /> SUMMIT
+                  <Crown size={14} strokeWidth={2.5} /> SUMMIT
                 </>
               ) : (
                 `STEP ${step}`
@@ -42,7 +42,7 @@ export function PyramidBoard({
                 const res = climb?.results[p.id];
                 return (
                   <div key={p.id} className="pyramid-token animate-pop">
-                    <Avatar id={p.avatarId} size={isSummit ? 40 : 34} />
+                    <Avatar id={p.avatarId} size={isSummit ? 24 : 20} />
                     <span className="pyramid-token-name">{p.name}</span>
                     {res && res.stepsGained > 0 && (
                       <span className="pyramid-gain-pill">+{res.stepsGained}</span>

@@ -29,11 +29,13 @@ export function TimerBar({
   durationMs,
   serverTime,
   label,
+  hideSeconds = false,
 }: {
   phaseEndsAt: number | null;
   durationMs: number;
   serverTime?: number;
   label?: string;
+  hideSeconds?: boolean;
 }) {
   const remainingMs = useCountdown(phaseEndsAt, serverTime);
   const pct = durationMs > 0 ? Math.min(100, Math.max(0, (remainingMs / durationMs) * 100)) : 0;
@@ -45,10 +47,12 @@ export function TimerBar({
       <div className="timer-bar-track">
         <div className="timer-bar-fill" style={{ width: `${pct}%` }} />
       </div>
-      <div className="timer-bar-readout">
-        {label ? <span className="timer-bar-label">{label}</span> : null}
-        <span className="timer-bar-seconds">{seconds}s</span>
-      </div>
+      {!hideSeconds && (
+        <div className="timer-bar-readout">
+          {label ? <span className="timer-bar-label">{label}</span> : null}
+          <span className="timer-bar-seconds">{seconds}s</span>
+        </div>
+      )}
     </div>
   );
 }

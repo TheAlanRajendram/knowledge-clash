@@ -96,13 +96,15 @@ export function Avatar({
         )}
         {id === 'bananas' && (
           <g>
-            <circle cx="32" cy="33" r="18" fill="#FFFDF7" />
-            <rect x="20" y="26" width="11" height="8" rx="4" fill="#0B162C" />
-            <rect x="33" y="26" width="11" height="8" rx="4" fill="#0B162C" />
-            <line x1="30" y1="30" x2="34" y2="30" stroke="#0B162C" strokeWidth="3" />
-            <circle cx="25" cy="30" r="1.8" fill="#FDE047" />
-            <circle cx="39" cy="30" r="1.8" fill="#FDE047" />
-            <path d="M23 41 Q32 49 41 41" stroke="#0B162C" strokeWidth="3" fill="none" strokeLinecap="round" />
+            {/* Matching DJ headphones & golden hair tuft */}
+            <path d="M13 33 A19 19 0 0 1 51 33" stroke="#0B162C" strokeWidth="4.5" fill="none" />
+            <rect x="8" y="26" width="7" height="15" rx="3.5" fill="#0B162C" />
+            <rect x="49" y="26" width="7" height="15" rx="3.5" fill="#0B162C" />
+            <polygon points="32,5 25,18 39,18" fill="#FDE047" stroke="#0B162C" strokeWidth="1.5" />
+            <circle cx="32" cy="34" r="17" fill="#FFFDF7" />
+            <rect x="17" y="25" width="30" height="11" rx="5.5" fill="#0B162C" />
+            <rect x="20" y="28" width="24" height="5" rx="2.5" fill="#FDE047" />
+            <path d="M24 42 Q32 48 40 42" stroke="#0B162C" strokeWidth="3" fill="none" strokeLinecap="round" />
           </g>
         )}
         {id === 'owl' && (

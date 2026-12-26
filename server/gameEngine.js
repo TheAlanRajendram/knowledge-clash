@@ -121,9 +121,17 @@ export class GameManager {
     }
   }
 
+  _clearBotTimers(room) {
+    if (room.botTimers) {
+      for (const t of room.botTimers) clearTimeout(t);
+      room.botTimers = [];
+    }
+  }
+
   _clearAllTimers(room) {
     this._clearPhaseTimer(room);
     this._clearBombTimers(room);
+    this._clearBotTimers(room);
   }
 
   _schedule(room, delayMs, fn) {
@@ -137,6 +145,7 @@ export class GameManager {
 
   _emit(room) {
     room.updatedAt = Date.now();
+    this._scheduleBots(room);
     this.onStateChange(room.code);
   }
 
@@ -237,6 +246,8 @@ export class GameManager {
       // Shared
       phaseEndsAt: null,
       timer: null,
+      botTimers: [],
+      lastBotScheduleKey: '',
       createdAt: Date.now(),
       updatedAt: Date.now(),
     };
@@ -1881,5 +1892,173 @@ export class GameManager {
             }))
           : [],
     };
+  }
+
+  // === OPTIONAL AI STUDIO CONTESTANTS (FOR SOLO / DEMO / PARTY FILL) ===
+  addBot(rawCode) {
+    const code = sanitizeRoomCode(rawCode);
+    const room = this.rooms.get(code);
+    if (!room) return { error: 'Room not found.' };
+    if (room.phase !== 'LOBBY') return { error: 'Bots can only join in the lobby.' };
+    if (room.players.length >= MAX_PLAYERS) return { error: 'Room is already full.' };
+
+    const botRoster = [
+      { name: 'Nova AI', avatarId: 'nova' },
+      { name: 'Rusty AI', avatarId: 'fox' },
+      { name: 'Pip AI', avatarId: 'panda' },
+      { name: 'Ziggy AI', avatarId: 'bananas' },
+      { name: 'Whiskers AI', avatarId: 'whiskers' },
+      { name: 'Ember AI', avatarId: 'ember' },
+      { name: 'Hoot AI', avatarId: 'owl' },
+      { name: 'Spike AI', avatarId: 'cactus' },
+    ];
+    const taken = new Set(room.players.map((p) => p.avatarId));
+    const pick = botRoster.find((b) => !taken.has(b.avatarId)) || botRoster[room.players.length % botRoster.length];
+
+    const res = this.joinRoom({
+      roomCode: code,
+      name: pick.name,
+      avatarId: pick.avatarId,
+      socketId: null,
+    });
+    if (res.error) return res;
+    const bot = room.players.find((p) => p.id === res.playerId);
+    if (bot) {
+      bot.isBot = true;
+      bot.connected = true;
+    }
+    this._emit(room);
+    return { ok: true, playerId: res.playerId };
+  }
+
+  fillBots(rawCode, targetCount = 4) {
+    const code = sanitizeRoomCode(rawCode);
+    const room = this.rooms.get(code);
+    if (!room) return { error: 'Room not found.' };
+    if (room.phase !== 'LOBBY') return { error: 'Bots can only join in the lobby.' };
+    const limit = Math.min(MAX_PLAYERS, Math.max(MIN_PLAYERS, targetCount));
+    while (room.players.length < limit) {
+      const r = this.addBot(code);
+      if (r.error) break;
+    }
+    return { ok: true, count: room.players.length };
+  }
+
+  _queueBotTimer(room, delayMs, fn) {
+    const id = setTimeout(() => {
+      if (!this.rooms.has(room.code)) return;
+      fn();
+    }, delayMs);
+    room.botTimers.push(id);
+  }
+
+  _scheduleBots(room) {
+    const bots = room.players.filter((p) => p.isBot);
+    if (bots.length === 0) return;
+
+    const scheduleKey = `${room.phase}|${room.round}|${room.questionInRound}|${room.stealerIndex}|${room.stealerBuzzedPlayerId || ''}|${room.stealerWinnerId || ''}|${room.bombRound}|${room.bombHolderId || ''}|${room.bombPasses}|${room.highStakesIndex}|${room.pyramidQuestionIndex}|${room.currentQuestion?.id || ''}`;
+    if (scheduleKey === room.lastBotScheduleKey) return;
+    room.lastBotScheduleKey = scheduleKey;
+    this._clearBotTimers(room);
+
+    if (room.phase === 'CATEGORY_VOTE' && room.categoryOptions.length > 0) {
+      bots.forEach((bot, idx) => {
+        const delay = 900 + idx * 550 + crypto.randomInt(700);
+        this._queueBotTimer(room, delay, () => {
+          if (room.phase !== 'CATEGORY_VOTE' || room.categoryVotes[bot.id]) return;
+          const cat = room.categoryOptions[crypto.randomInt(room.categoryOptions.length)];
+          this.voteCategory(room.code, bot.id, cat.id);
+        });
+      });
+    } else if (room.phase === 'HIGH_STAKES_WAGER') {
+      bots.forEach((bot, idx) => {
+        const delay = 1000 + idx * 600 + crypto.randomInt(800);
+        this._queueBotTimer(room, delay, () => {
+          if (room.phase !== 'HIGH_STAKES_WAGER' || room.wagers[bot.id] !== undefined) return;
+          const opts = getWagerOptions(bot.score);
+          const chosen = opts[crypto.randomInt(opts.length)];
+          this.submitWager(room.code, bot.id, chosen.amount);
+        });
+      });
+    } else if (
+      (room.phase === 'QUESTION_ACTIVE' || room.phase === 'PYRAMID_QUESTION') &&
+      room.currentQuestion
+    ) {
+      const qId = room.currentQuestion.id;
+      const correctIdx = room.currentQuestion.correctIndex;
+      bots.forEach((bot, idx) => {
+        const delay = 1600 + idx * 750 + crypto.randomInt(2200);
+        this._queueBotTimer(room, delay, () => {
+          if (
+            (room.phase !== 'QUESTION_ACTIVE' && room.phase !== 'PYRAMID_QUESTION') ||
+            room.currentQuestion?.id !== qId ||
+            room.answers[bot.id]
+          ) {
+            return;
+          }
+          const smart = crypto.randomInt(100) < 72;
+          const optionIndex = smart ? correctIdx : (correctIdx + 1 + crypto.randomInt(3)) % 4;
+          this.submitAnswer(room.code, bot.id, optionIndex);
+        });
+      });
+    } else if (room.phase === 'STEALER_BUZZ') {
+      const eligible = bots.filter((b) => !room.stealerLockedOut.has(b.id));
+      if (eligible.length > 0) {
+        const fastestBot = eligible[crypto.randomInt(eligible.length)];
+        const delay = 1800 + crypto.randomInt(1800);
+        this._queueBotTimer(room, delay, () => {
+          if (room.phase !== 'STEALER_BUZZ') return;
+          this.buzzIn(room.code, fastestBot.id);
+        });
+      }
+    } else if (room.phase === 'STEALER_ANSWER' && room.stealerBuzzedPlayerId && room.currentQuestion) {
+      const holder = bots.find((b) => b.id === room.stealerBuzzedPlayerId);
+      if (holder) {
+        const correctIdx = room.currentQuestion.correctIndex;
+        this._queueBotTimer(room, 1400 + crypto.randomInt(1200), () => {
+          if (room.phase !== 'STEALER_ANSWER' || room.stealerBuzzedPlayerId !== holder.id) return;
+          const smart = crypto.randomInt(100) < 78;
+          const optionIndex = smart ? correctIdx : (correctIdx + 1 + crypto.randomInt(3)) % 4;
+          this.submitAnswer(room.code, holder.id, optionIndex);
+        });
+      }
+    } else if (room.phase === 'STEALER_PICK_TARGET' && room.stealerWinnerId) {
+      const winner = bots.find((b) => b.id === room.stealerWinnerId);
+      if (winner) {
+        this._queueBotTimer(room, 1400 + crypto.randomInt(900), () => {
+          if (room.phase !== 'STEALER_PICK_TARGET' || room.stealerWinnerId !== winner.id) return;
+          const targets = room.players
+            .filter((p) => p.id !== winner.id && p.connected)
+            .sort((a, b) => b.score - a.score);
+          if (targets[0]) this.pickStealTarget(room.code, winner.id, targets[0].id);
+        });
+      }
+    } else if (room.phase === 'BOMB_ACTIVE' && room.bombHolderId && room.currentQuestion) {
+      const holder = bots.find((b) => b.id === room.bombHolderId);
+      if (holder) {
+        const correctIdx = room.currentQuestion.correctIndex;
+        const qId = room.currentQuestion.id;
+        this._queueBotTimer(room, 1500 + crypto.randomInt(1600), () => {
+          if (room.phase !== 'BOMB_ACTIVE' || room.bombHolderId !== holder.id || room.currentQuestion?.id !== qId) {
+            return;
+          }
+          const smart = crypto.randomInt(100) < 76;
+          const optionIndex = smart ? correctIdx : (correctIdx + 1 + crypto.randomInt(3)) % 4;
+          this.submitAnswer(room.code, holder.id, optionIndex);
+        });
+      }
+    } else if (room.phase === 'BOMB_PASS' && room.bombHolderId) {
+      const holder = bots.find((b) => b.id === room.bombHolderId);
+      if (holder) {
+        this._queueBotTimer(room, 900 + crypto.randomInt(700), () => {
+          if (room.phase !== 'BOMB_PASS' || room.bombHolderId !== holder.id) return;
+          const targets = room.players.filter((p) => p.id !== holder.id && p.connected);
+          if (targets.length > 0) {
+            const pick = targets[crypto.randomInt(targets.length)];
+            this.passBomb(room.code, holder.id, pick.id);
+          }
+        });
+      }
+    }
   }
 }

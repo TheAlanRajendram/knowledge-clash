@@ -1,4 +1,5 @@
 import express from 'express';
+import fs from 'node:fs';
 import http from 'node:http';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -8,6 +9,8 @@ import { GameManager } from './gameEngine.js';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const distDir = path.resolve(__dirname, '../dist');
+const publicDir = path.resolve(__dirname, '../public');
+const voiceCache = new Map();
 
 export function createAppServer(options = {}) {
   const app = express();
@@ -44,6 +47,31 @@ export function createAppServer(options = {}) {
     res.json({ ok: true, rooms: game.rooms.size });
   });
 
+  function loadVoiceBase64(id) {
+    if (!/^[a-z0-9_]{2,48}$/.test(id)) return null;
+    let b64 = voiceCache.get(id);
+    if (!b64) {
+      const distPath = path.join(distDir, 'audio', 'voices', `${id}.mp3`);
+      const pubPath = path.join(publicDir, 'audio', 'voices', `${id}.mp3`);
+      const filePath = fs.existsSync(distPath) ? distPath : fs.existsSync(pubPath) ? pubPath : null;
+      if (!filePath) return null;
+      b64 = fs.readFileSync(filePath).toString('base64');
+      voiceCache.set(id, b64);
+    }
+    return b64;
+  }
+
+  app.get('/api/voice/:id', (req, res) => {
+    const id = String(req.params.id || '');
+    const b64 = loadVoiceBase64(id);
+    if (!b64) {
+      res.status(404).json({ error: 'Voice clip not found' });
+      return;
+    }
+    res.setHeader('Cache-Control', 'public, max-age=86400');
+    res.json({ id, mime: 'audio/mpeg', data: b64 });
+  });
+
   app.use(express.static(distDir));
   app.get('*', (req, res, next) => {
     if (req.path.startsWith('/api/') || req.path.startsWith('/socket.io/')) {
@@ -57,6 +85,16 @@ export function createAppServer(options = {}) {
     let activeRole = null;
     let activeRoomCode = null;
     let activePlayerId = null;
+
+    socket.on('voice:getClip', ({ id } = {}, ack) => {
+      if (typeof ack !== 'function') return;
+      const b64 = loadVoiceBase64(String(id || ''));
+      if (!b64) {
+        ack({ ok: false, error: 'Voice clip not found' });
+        return;
+      }
+      ack({ ok: true, id, mime: 'audio/mpeg', data: b64 });
+    });
 
     socket.on('tv:createRoom', (ack) => {
       const result = game.createRoom(socket.id);
@@ -106,6 +144,20 @@ export function createAppServer(options = {}) {
       if (activeRole !== 'tv' || !activeRoomCode) return;
       const result = game.playAgain(activeRoomCode);
       if (typeof ack === 'function') ack(result.error ? { ok: false, error: result.error } : { ok: true });
+    });
+
+    socket.on('tv:addBot', (ack) => {
+      if (activeRole !== 'tv' || !activeRoomCode) return;
+      const result = game.addBot(activeRoomCode);
+      if (result.error) socket.emit('room:error', result.error);
+      if (typeof ack === 'function') ack(result.error ? { ok: false, error: result.error } : { ok: true, playerId: result.playerId });
+    });
+
+    socket.on('tv:fillBots', ({ count } = {}, ack) => {
+      if (activeRole !== 'tv' || !activeRoomCode) return;
+      const result = game.fillBots(activeRoomCode, count || 4);
+      if (result.error) socket.emit('room:error', result.error);
+      if (typeof ack === 'function') ack(result.error ? { ok: false, error: result.error } : { ok: true, count: result.count });
     });
 
     socket.on('player:joinRoom', ({ roomCode, name, avatarId } = {}, ack) => {

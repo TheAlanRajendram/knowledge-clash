@@ -579,3 +579,156 @@
   gap: 0.55rem;
   flex-shrink: 0;
 }
+
+/* ============================================================================
+ * AAA WIRELESS BUZZ! x KNOWLEDGE IS POWER CONTROLLER SKIN (/play)
+ * ========================================================================== */
+.phone-shell {
+  position: relative;
+  background:
+    radial-gradient(ellipse 100% 45% at 50% 0%, rgba(245, 166, 35, 0.2), transparent 65%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.015) 0px,
+      rgba(255, 255, 255, 0.015) 1px,
+      transparent 1px,
+      transparent 14px
+    ),
+    linear-gradient(180deg, #0b1429 0%, #060b18 100%);
+  border-left: 1px solid rgba(255, 203, 98, 0.14);
+  border-right: 1px solid rgba(255, 203, 98, 0.14);
+  box-shadow: 0 0 60px rgba(0, 0, 0, 0.7);
+}
+
+/* Glowing Controller Top LED Light Bar (recessed cleanly inside bezel) */
+.phone-shell::before {
+  content: '';
+  position: absolute;
+  top: 6px;
+  left: 18%;
+  right: 18%;
+  height: 5px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #38bdf8, #ffcb62, #38bdf8);
+  box-shadow: 0 0 14px rgba(56, 189, 248, 0.75);
+}
+
+.phone-shell.bomb-danger-warm::before,
+.phone-shell.bomb-danger-frantic::before {
+  background: linear-gradient(90deg, #f97316, #ef4444, #f97316);
+  box-shadow: 0 2px 22px rgba(239, 68, 68, 0.95);
+}
+
+.phone-topbar {
+  padding: 0.55rem 0.75rem;
+  border-radius: 16px;
+  background: linear-gradient(180deg, rgba(20, 35, 68, 0.92), rgba(11, 20, 42, 0.95));
+  border: 1px solid rgba(255, 203, 98, 0.25);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+/* Dark Brushed-Metal Controller Join Deck */
+.phone-join-card {
+  background: linear-gradient(180deg, rgba(16, 30, 60, 0.96), rgba(9, 18, 38, 0.98));
+  color: var(--ivory);
+  border: 1.5px solid rgba(255, 203, 98, 0.42);
+  box-shadow: 0 20px 50px rgba(2, 6, 18, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+.phone-join-title {
+  color: var(--ivory);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  text-shadow: 0 4px 16px rgba(245, 166, 35, 0.3);
+}
+
+.phone-label {
+  color: var(--gold-bright);
+}
+
+.phone-input {
+  background: rgba(6, 12, 26, 0.85);
+  color: var(--ivory);
+  border: 2px solid rgba(96, 165, 250, 0.32);
+  box-shadow: inset 0 3px 10px rgba(0, 0, 0, 0.45);
+}
+
+.phone-input::placeholder {
+  color: rgba(248, 245, 237, 0.34);
+}
+
+.phone-input:focus {
+  border-color: var(--gold-bright);
+  box-shadow: inset 0 3px 10px rgba(0, 0, 0, 0.45), 0 0 0 3px rgba(245, 166, 35, 0.22);
+}
+
+.phone-avatar-btn {
+  background: rgba(255, 253, 247, 0.07);
+  color: var(--text-light);
+  border: 2px solid rgba(255, 253, 247, 0.12);
+}
+
+.phone-avatar-btn.selected {
+  border-color: var(--gold-bright);
+  background: rgba(245, 166, 35, 0.24);
+  box-shadow: 0 0 18px rgba(245, 166, 35, 0.32);
+}
+
+.phone-panel {
+  background: linear-gradient(180deg, rgba(16, 32, 64, 0.94), rgba(9, 18, 38, 0.98));
+  border: 1.5px solid rgba(255, 203, 98, 0.32);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 18px 40px rgba(2, 6, 18, 0.6);
+}
+
+/* Studio-Lit Dark Category Door Controller Pads */
+.phone-vote-card {
+  background: linear-gradient(165deg, rgba(22, 42, 82, 0.96), rgba(11, 22, 46, 0.98));
+  color: var(--ivory);
+  border: 2px solid rgba(255, 203, 98, 0.35);
+  box-shadow: 0 7px 0 rgba(3, 8, 20, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+}
+
+.phone-vote-card.picked {
+  border-color: var(--gold-bright);
+  background: linear-gradient(165deg, rgba(245, 166, 35, 0.28), rgba(16, 34, 70, 0.96));
+  box-shadow: 0 0 24px rgba(245, 166, 35, 0.38), 0 4px 0 rgba(3, 8, 20, 0.7);
+}
+
+/* Tactile Molded Buzz! Question & Answer Hardware Pads */
+.phone-question-box {
+  background: linear-gradient(180deg, rgba(15, 29, 58, 0.96), rgba(8, 17, 36, 0.98));
+  color: var(--ivory);
+  border: 1.5px solid rgba(255, 203, 98, 0.45);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 10px 24px rgba(0, 0, 0, 0.4);
+}
+
+.phone-option-btn {
+  border: 1.5px solid rgba(255, 255, 255, 0.25);
+  box-shadow:
+    0 6px 0 rgba(0, 0, 0, 0.42),
+    inset 0 2px 1px rgba(255, 255, 255, 0.28),
+    0 10px 20px rgba(0, 0, 0, 0.35);
+}
+
+.phone-wager-btn,
+.phone-target-btn {
+  background: linear-gradient(180deg, rgba(22, 42, 82, 0.96), rgba(11, 22, 46, 0.98));
+  color: var(--ivory);
+  border: 1.5px solid rgba(255, 203, 98, 0.38);
+  box-shadow: 0 6px 0 rgba(3, 8, 20, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+
+.phone-wager-btn.all-in {
+  color: var(--ink);
+  border-color: #fff3b0;
+}
+
+.phone-big-buzzer {
+  border: 12px solid #0f172a;
+  box-shadow:
+    0 0 0 3px rgba(255, 203, 98, 0.5),
+    0 16px 0 #700b26,
+    0 26px 52px rgba(225, 29, 72, 0.45),
+    inset 0 8px 18px rgba(255, 255, 255, 0.42);
+}
+
