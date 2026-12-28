@@ -67,7 +67,7 @@ export interface GameSettings {
   showLength: ShowLength;
   crownTargetShards: 4 | 6;
   totalRounds: 2 | 3;
-  questionSeconds: 15 | 20;
+  questionSeconds: 15 | 20 | 30 | 60;
   difficulty: DifficultyMix;
   enabledCategories: string[];
 }

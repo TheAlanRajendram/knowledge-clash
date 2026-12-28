@@ -313,7 +313,7 @@ export class GameManager {
         showLength: 'full', // 'full' (5-Act) | 'lineup' (6-Act w/ Lineup) | 'quick' (3-Act)
         crownTargetShards: 4, // 4 | 6
         totalRounds: 3, // used for classic mode (2 or 3)
-        questionSeconds: 15,
+        questionSeconds: 60,
         difficulty: 'mix', // 'mix' | 'casual' | 'brainiac'
         enabledCategories: CATEGORIES.map((c) => c.id),
       },
@@ -468,7 +468,12 @@ export class GameManager {
     if (partial.totalRounds === 2 || partial.totalRounds === 3) {
       room.settings.totalRounds = partial.totalRounds;
     }
-    if (partial.questionSeconds === 15 || partial.questionSeconds === 20) {
+    if (
+      partial.questionSeconds === 15 ||
+      partial.questionSeconds === 20 ||
+      partial.questionSeconds === 30 ||
+      partial.questionSeconds === 60
+    ) {
       room.settings.questionSeconds = partial.questionSeconds;
     }
     if (partial.difficulty === 'mix' || partial.difficulty === 'casual' || partial.difficulty === 'brainiac') {
@@ -650,6 +655,29 @@ export class GameManager {
       if (!actor || !actor.isVip) return { error: 'Only the VIP can restart.' };
     }
     this._beginMatch(room);
+    return { ok: true };
+  }
+
+  returnToLobby(rawCode, actorPlayerId = null) {
+    const room = this.rooms.get(sanitizeRoomCode(rawCode));
+    if (!room) return { error: 'Room not found.' };
+    if (actorPlayerId) {
+      const actor = room.players.find((p) => p.id === actorPlayerId);
+      if (!actor || !actor.isVip) return { error: 'Only the VIP can end the game.' };
+    }
+    this._clearAllTimers(room);
+    this._resetMatchState(room);
+    room.phase = 'LOBBY';
+    room.act = 0;
+    room.round = 0;
+    room.phaseEndsAt = null;
+    room.categoryOptions = [];
+    room.categoryVotes = {};
+    room.tieBreakCategories = null;
+    room.answers = {};
+    room.questionStartedAt = null;
+    room.questionDurationMs = 0;
+    this._emit(room);
     return { ok: true };
   }
 

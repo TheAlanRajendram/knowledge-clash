@@ -300,6 +300,14 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
   };
 
   const handleLeave = () => {
+    if (state && state.phase !== 'LOBBY' && state.phase !== 'PODIUM') {
+      const ok = window.confirm(
+        lang === 'da'
+          ? 'Vil du forlade spillet og vende tilbage til forsiden?'
+          : 'Leave the current game and return to the join screen?',
+      );
+      if (!ok) return;
+    }
     getSocket().emit('player:leaveRoom', () => {
       saveSession(null);
       setState(null);
@@ -698,16 +706,15 @@ export function PhonePage({ onNavigateHome }: { onNavigateHome: () => void }) {
             {sfxOn ? <Volume2 size={15} /> : <VolumeX size={15} />}
           </button>
           <span className="phone-room-pill">{state.roomCode}</span>
-          {state.phase === 'LOBBY' && (
-            <button
-              className="icon-btn"
-              style={{ width: '2rem', height: '2rem' }}
-              onClick={handleLeave}
-              aria-label={lang === 'da' ? 'Forlad rummet' : 'Leave room'}
-            >
-              <LogOut size={15} />
-            </button>
-          )}
+          <button
+            className="icon-btn"
+            style={{ width: '2rem', height: '2rem' }}
+            onClick={handleLeave}
+            aria-label={lang === 'da' ? 'Forlad rummet' : 'Leave room'}
+            title={lang === 'da' ? 'Forlad rummet' : 'Leave room'}
+          >
+            <LogOut size={15} />
+          </button>
         </div>
       </header>
 

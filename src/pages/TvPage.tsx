@@ -750,7 +750,7 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
     showLength?: ShowLength;
     crownTargetShards?: 4 | 6;
     totalRounds?: 2 | 3;
-    questionSeconds?: 15 | 20;
+    questionSeconds?: 15 | 20 | 30 | 60;
     difficulty?: DifficultyMix;
     enabledCategories?: string[];
   }) => {
@@ -802,6 +802,18 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
     unlockAudio();
     voiceDirector.playClip('host_play_again', { interrupt: true });
     getSocket().emit('tv:playAgain');
+  };
+
+  const handleEndGame = () => {
+    const ok = window.confirm(
+      lang === 'da'
+        ? 'Vil du afslutte det nuværende spil og vende tilbage til lobbyen?'
+        : 'Abandon the current game and return all players to the lobby?',
+    );
+    if (!ok) return;
+    unlockAudio();
+    voiceDirector.stopAll();
+    getSocket().emit('tv:endGame');
   };
 
   const joinDisplayUrl = useMemo(() => {
@@ -991,6 +1003,28 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
           >
             {muted ? <VolumeX size={20} /> : <Volume2 size={20} />}
           </button>
+
+          {state.phase !== 'LOBBY' && state.phase !== 'PODIUM' && (
+            <button
+              id="tv-end-game-btn"
+              className="btn-secondary"
+              onClick={handleEndGame}
+              style={{
+                padding: '0.45rem 0.85rem',
+                fontSize: '0.78rem',
+                fontWeight: 800,
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '0.35rem',
+                borderColor: 'rgba(242, 84, 91, 0.45)',
+                color: '#ffb4b8',
+              }}
+              title={lang === 'da' ? 'Afslut spillet og vend tilbage til lobbyen' : 'End game and return to lobby'}
+            >
+              <X size={15} />
+              <span>{lang === 'da' ? 'Afslut spil' : 'End Game'}</span>
+            </button>
+          )}
         </div>
       </header>
 
@@ -1234,13 +1268,13 @@ export function TvPage({ onNavigateHome }: { onNavigateHome: () => void }) {
                     <div className="tv-setting">
                       <span className="tv-setting-label">{t.timerLabel}</span>
                       <div className="tv-seg">
-                        {([15, 20] as const).map((sec) => (
+                        {([15, 20, 30, 60] as const).map((sec) => (
                           <button
                             key={sec}
                             className={state.settings.questionSeconds === sec ? 'active' : ''}
                             onClick={() => handleUpdateSettings({ questionSeconds: sec })}
                           >
-                            {sec}s
+                            {sec === 60 ? '1m' : `${sec}s`}
                           </button>
                         ))}
                       </div>

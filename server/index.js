@@ -151,6 +151,12 @@ export function createAppServer(options = {}) {
       if (typeof ack === 'function') ack(result.error ? { ok: false, error: result.error } : { ok: true });
     });
 
+    socket.on('tv:endGame', (ack) => {
+      if (activeRole !== 'tv' || !activeRoomCode) return;
+      const result = game.returnToLobby(activeRoomCode);
+      if (typeof ack === 'function') ack(result.error ? { ok: false, error: result.error } : { ok: true });
+    });
+
     socket.on('tv:addBot', (ack) => {
       if (activeRole !== 'tv' || !activeRoomCode) return;
       const result = game.addBot(activeRoomCode);
@@ -314,6 +320,12 @@ export function createAppServer(options = {}) {
     socket.on('player:playAgain', (ack) => {
       if (activeRole !== 'player' || !activeRoomCode || !activePlayerId) return;
       const result = game.playAgain(activeRoomCode, activePlayerId);
+      if (typeof ack === 'function') ack(result.error ? { ok: false, error: result.error } : { ok: true });
+    });
+
+    socket.on('player:endGame', (ack) => {
+      if (activeRole !== 'player' || !activeRoomCode || !activePlayerId) return;
+      const result = game.returnToLobby(activeRoomCode, activePlayerId);
       if (typeof ack === 'function') ack(result.error ? { ok: false, error: result.error } : { ok: true });
     });
 
